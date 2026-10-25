@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 79.42,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Năm người đưa tin. Một người ngập thư, bốn người ngồi chơi.",
+      "tts_text": "Năm người đưa tin. Một người ngập thư, bốn người ngồi chơi.",
+      "start": 0.0,
+      "duration": 3.04
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng Đình Sinh, năm ấy có một nghìn người, và một đội đưa tin năm người. Ai gửi thư thì tự tìm một người.",
+      "tts_text": "Làng Đình Sinh, năm ấy có một nghìn người, và một đội đưa tin năm người. Ai gửi thư thì tự tìm một người.",
+      "start": 3.34,
+      "duration": 5.6
+    },
+    {
+      "beat": 3,
+      "planned": "10–15s",
+      "text": "Lúc thư còn ít: không sao. Ai rảnh thì chạy.",
+      "tts_text": "Lúc thư còn ít: không sao. Ai rảnh thì chạy.",
+      "start": 9.24,
+      "duration": 2.64
+    },
+    {
+      "beat": 4,
+      "planned": "15–24s",
+      "text": "Lúc thư nhiều: dân quen ai thì tìm người đó. Mà cả làng đều quen Tí. Tí chạy không xuể, bốn người kia ngồi gốc đa.",
+      "tts_text": "Lúc thư nhiều: dân quen ai thì tìm người đó. Mà cả làng đều quen Tí. Tí chạy không xuể, bốn người kia ngồi gốc đa.",
+      "start": 12.18,
+      "duration": 6.08
+    },
+    {
+      "beat": 5,
+      "planned": "24–32s",
+      "text": "Rồi Bống ốm. Không ai biết, vẫn dúi thư cho Bống. Thư nằm im ba ngày.",
+      "tts_text": "Rồi Bống ốm. Không ai biết, vẫn dúi thư cho Bống. Thư nằm im ba ngày.",
+      "start": 18.56,
+      "duration": 3.92
+    },
+    {
+      "beat": 6,
+      "planned": "32–48s",
+      "text": "Cụ Bá cho đặt một bàn phân thư ở sân đình. Lúc đầu, bàn chia lần lượt: người này rồi người kế. Sau, bàn giao cho ai đang cầm ít thư nhất. Ai ốm thì tạm không giao. Có điều: giờ lá thư nào cũng phải qua cái bàn ấy.",
+      "tts_text": "Cụ Bá cho đặt một bàn phân thư ở sân đình. Lúc đầu, bàn chia lần lượt: người này rồi người kế. Sau, bàn giao cho ai đang cầm ít thư nhất. Ai ốm thì tạm không giao. Có điều: giờ lá thư nào cũng phải qua cái bàn ấy.",
+      "start": 22.78,
+      "duration": 10.96
+    },
+    {
+      "beat": 7,
+      "planned": "48–54s",
+      "text": "Trong phần mềm, cái bàn ấy là load balancer — bộ cân bằng tải. Nó nhận request rồi chia cho nhiều server phía sau.",
+      "tts_text": "Trong phần mềm, cái bàn ấy là load balancer — bộ cân bằng tải. Nó nhận request rồi chia cho nhiều server phía sau.",
+      "start": 34.04,
+      "duration": 6.24
+    },
+    {
+      "beat": 8,
+      "planned": "54–61s",
+      "text": "Chia lần lượt gọi là round robin. Đơn giản, nhưng việc nặng nhẹ khác nhau thì máy vẫn có thể lệch tải.",
+      "tts_text": "Chia lần lượt gọi là round robin. Đơn giản, nhưng việc nặng nhẹ khác nhau thì máy vẫn có thể lệch tải.",
+      "start": 40.58,
+      "duration": 5.04
+    },
+    {
+      "beat": 9,
+      "planned": "61–66s",
+      "text": "Giao cho người ít thư nhất gọi là least connections: request đi tới server đang có ít kết nối nhất.",
+      "tts_text": "Giao cho người ít thư nhất gọi là least connections: request đi tới server đang có ít kết nối nhất.",
+      "start": 45.92,
+      "duration": 5.76
+    },
+    {
+      "beat": 10,
+      "planned": "66–73s",
+      "text": "Bỏ qua người ốm là health check: server bị coi là không khoẻ thì tạm không nhận request, khoẻ lại mới được giao việc tiếp.",
+      "tts_text": "Bỏ qua người ốm là health check: server bị coi là không khoẻ thì tạm không nhận request, khoẻ lại mới được giao việc tiếp.",
+      "start": 51.98,
+      "duration": 5.76
+    },
+    {
+      "beat": 11,
+      "planned": "73–78s",
+      "text": "Cái giá: mọi request đều qua load balancer, nên chính nó cũng cần có bản dự phòng.",
+      "tts_text": "Cái giá: mọi request đều qua load balancer, nên chính nó cũng cần có bản dự phòng.",
+      "start": 58.04,
+      "duration": 5.04
+    },
+    {
+      "beat": 12,
+      "planned": "78–84s",
+      "text": "Khác với làng ở chỗ: ở làng, ghé hỏi là biết ai ốm. Máy hỏng thì thường không nói được gì. Load balancer phải tự dò — gửi yêu cầu kiểm tra định kỳ, hoặc đếm những lần gửi bị hỏng.",
+      "tts_text": "Khác với làng ở chỗ: ở làng, ghé hỏi là biết ai ốm. Máy hỏng thì thường không nói được gì. Load balancer phải tự dò — gửi yêu cầu kiểm tra định kỳ, hoặc đếm những lần gửi bị hỏng.",
+      "start": 63.38,
+      "duration": 10.08
+    },
+    {
+      "beat": 13,
+      "planned": "84–88s",
+      "text": "Thêm người chưa đủ. Phải chia việc cho đều.",
+      "tts_text": "Thêm người chưa đủ. Phải chia việc cho đều.",
+      "start": 73.76,
+      "duration": 2.24
+    },
+    {
+      "beat": 14,
+      "planned": "88–92s",
+      "text": "Nhưng rồi… người đưa tin lại phải đứng chờ người nhận viết thư trả lời.",
+      "tts_text": "Nhưng rồi… người đưa tin lại phải đứng chờ người nhận viết thư trả lời.",
+      "start": 76.3,
+      "duration": 3.12
+    }
+  ]
+}

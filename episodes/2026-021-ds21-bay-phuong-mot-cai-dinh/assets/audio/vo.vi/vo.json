@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 74.94,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Một cái đinh… đi qua bảy phường.",
+      "tts_text": "Một cái đinh… đi qua bảy phường.",
+      "start": 0.0,
+      "duration": 1.84
+    },
+    {
+      "beat": 2,
+      "planned": "3–8s",
+      "text": "Làng Đình Sinh, năm ấy có bảy nghìn người. Cả làng thi nhau tách phường.",
+      "tts_text": "Làng Đình Sinh, năm ấy có bảy nghìn người. Cả làng thi nhau tách phường.",
+      "start": 2.14,
+      "duration": 3.44
+    },
+    {
+      "beat": 3,
+      "planned": "8–13s",
+      "text": "Cái đinh có bảy công đoạn — mỗi công đoạn thành một phường.",
+      "tts_text": "Cái đinh có bảy công đoạn — mỗi công đoạn thành một phường.",
+      "start": 5.88,
+      "duration": 2.72
+    },
+    {
+      "beat": 4,
+      "planned": "13–23s",
+      "text": "Lúc hai phường: thêm một lá thư, không sao. Bảy phường: mỗi lần chuyển là một lá thư, một lần chờ, một tờ biên nhận.",
+      "tts_text": "Lúc hai phường: thêm một lá thư, không sao. Bảy phường: mỗi lần chuyển là một lá thư, một lần chờ, một tờ biên nhận.",
+      "start": 8.9,
+      "duration": 6.24
+    },
+    {
+      "beat": 5,
+      "planned": "23–30s",
+      "text": "Hôm phường tôi thép nghỉ, sáu phường kia đứng chờ. Bà Hai đặt một cái đinh, chờ hai ngày.",
+      "tts_text": "Hôm phường tôi thép nghỉ, sáu phường kia đứng chờ. Bà Hai đặt một cái đinh, chờ hai ngày.",
+      "start": 15.44,
+      "duration": 4.32
+    },
+    {
+      "beat": 6,
+      "planned": "30–44s",
+      "text": "Cụ Bá họp làng: công đoạn nào luôn đi cùng nhau thì gộp về phường rèn, làm trọn cái đinh. Chỉ tách những việc độc lập: than cho cả làng, rèn, nồi, sửa xe. Cái giá: các phường vẫn phải đặt hàng nhau — rèn cần than, xe cần đinh.",
+      "tts_text": "Cụ Bá họp làng: công đoạn nào luôn đi cùng nhau thì gộp về phường rèn, làm trọn cái đinh. Chỉ tách những việc độc lập: than cho cả làng, rèn, nồi, sửa xe. Cái giá: các phường vẫn phải đặt hàng nhau — rèn cần than, xe cần đinh.",
+      "start": 20.06,
+      "duration": 11.76
+    },
+    {
+      "beat": 7,
+      "planned": "44–50s",
+      "text": "Trong phần mềm, mỗi phường ấy là một microservice: service nhỏ, chạy riêng, nói chuyện qua mạng, triển khai độc lập.",
+      "tts_text": "Trong phần mềm, mỗi phường ấy là một microservice: service nhỏ, chạy riêng, nói chuyện qua mạng, triển khai độc lập.",
+      "start": 32.12,
+      "duration": 6.08
+    },
+    {
+      "beat": 8,
+      "planned": "50–56s",
+      "text": "Nhưng gọi qua mạng đắt hơn gọi trong cùng một chỗ. Chuỗi A gọi B, B gọi C càng dài, độ trễ càng cộng dồn.",
+      "tts_text": "Nhưng gọi qua mạng đắt hơn gọi trong cùng một chỗ. Chuỗi A gọi B, B gọi C càng dài, độ trễ càng cộng dồn.",
+      "start": 38.5,
+      "duration": 5.76
+    },
+    {
+      "beat": 9,
+      "planned": "56–62s",
+      "text": "Lời gọi nào cũng có thể hỏng vì bên kia không sẵn sàng — partial failure. Hệ thống phải được thiết kế để chịu được.",
+      "tts_text": "Lời gọi nào cũng có thể hỏng vì bên kia không sẵn sàng — partial failure. Hệ thống phải được thiết kế để chịu được.",
+      "start": 44.56,
+      "duration": 6.0
+    },
+    {
+      "beat": 10,
+      "planned": "62–67s",
+      "text": "Mỗi service thêm là thêm việc triển khai, theo dõi, xử lý lỗi — operational overhead.",
+      "tts_text": "Mỗi service thêm là thêm việc triển khai, theo dõi, xử lý lỗi — operational overhead.",
+      "start": 50.86,
+      "duration": 4.64
+    },
+    {
+      "beat": 11,
+      "planned": "67–74s",
+      "text": "Tách theo công đoạn thì các service phải đổi cùng nhau, gọi nhau liên tục — dấu hiệu chúng nên là một. Hãy tách theo năng lực nghiệp vụ độc lập.",
+      "tts_text": "Tách theo công đoạn thì các service phải đổi cùng nhau, gọi nhau liên tục — dấu hiệu chúng nên là một. Hãy tách theo năng lực nghiệp vụ độc lập.",
+      "start": 55.8,
+      "duration": 6.88
+    },
+    {
+      "beat": 12,
+      "planned": "74–79s",
+      "text": "Khác với làng ở chỗ: mạng nhanh hơn người đưa tin rất nhiều. Nhưng một yêu cầu có thể đi qua rất nhiều lời gọi.",
+      "tts_text": "Khác với làng ở chỗ: mạng nhanh hơn người đưa tin rất nhiều. Nhưng một yêu cầu có thể đi qua rất nhiều lời gọi.",
+      "start": 62.98,
+      "duration": 5.36
+    },
+    {
+      "beat": 13,
+      "planned": "79–85s",
+      "text": "Tách ra không tự làm việc đơn giản hơn. Nó chuyển một phần cái phức tạp ra đường làng.",
+      "tts_text": "Tách ra không tự làm việc đơn giản hơn. Nó chuyển một phần cái phức tạp ra đường làng.",
+      "start": 68.64,
+      "duration": 3.84
+    },
+    {
+      "beat": 14,
+      "planned": "85–89s",
+      "text": "Nhưng rồi… phường rèn đổi mẫu phiếu đặt hàng.",
+      "tts_text": "Nhưng rồi… phường rèn đổi mẫu phiếu đặt hàng.",
+      "start": 72.78,
+      "duration": 2.16
+    }
+  ]
+}

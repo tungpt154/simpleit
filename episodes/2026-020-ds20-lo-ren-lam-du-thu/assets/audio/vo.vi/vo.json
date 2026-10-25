@@ -1,0 +1,127 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 79.08,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Một mẻ nồi hỏng… cả lò rèn phải tắt.",
+      "tts_text": "Một mẻ nồi hỏng… cả lò rèn phải tắt.",
+      "start": 0.0,
+      "duration": 2.24
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Làng Đình Sinh, năm ấy đã sáu nghìn người. Lò bác Thiết làm đủ thứ: dao, cuốc, nồi, bản lề.",
+      "tts_text": "Làng Đình Sinh, năm ấy đã sáu nghìn người. Lò bác Thiết làm đủ thứ: dao, cuốc, nồi, bản lề.",
+      "start": 2.54,
+      "duration": 5.2
+    },
+    {
+      "beat": 3,
+      "planned": "9–13s",
+      "text": "Lúc đầu, chung một lò là nhanh nhất.",
+      "tts_text": "Lúc đầu, chung một lò là nhanh nhất.",
+      "start": 8.04,
+      "duration": 1.84
+    },
+    {
+      "beat": 4,
+      "planned": "13–22s",
+      "text": "Làng lớn dần. Muốn thêm lửa cho nồi, phải nhóm to cả lò. Sửa khuôn bản lề, mẻ dao lại hỏng.",
+      "tts_text": "Làng lớn dần. Muốn thêm lửa cho nồi, phải nhóm to cả lò. Sửa khuôn bản lề, mẻ dao lại hỏng.",
+      "start": 10.18,
+      "duration": 5.36
+    },
+    {
+      "beat": 5,
+      "planned": "22–30s",
+      "text": "Một mẻ nồi hỏng: muốn sửa, phải tắt cả lò. Thợ mới phải học hết mọi thứ.",
+      "tts_text": "Một mẻ nồi hỏng: muốn sửa, phải tắt cả lò. Thợ mới phải học hết mọi thứ.",
+      "start": 15.84,
+      "duration": 4.16
+    },
+    {
+      "beat": 6,
+      "planned": "30–45s",
+      "text": "Bác Thiết chia xưởng thành từng gian, vách rõ ràng, muốn nhờ gian khác thì đi qua cửa. Nhưng vẫn chung một xưởng, chung một lò — sửa gian nào vẫn phải tắt lò. Chỉ gian nồi, cần lửa riêng, mới dựng lò riêng. Cái giá: tốn công giữ vách.",
+      "tts_text": "Bác Thiết chia xưởng thành từng gian, vách rõ ràng, muốn nhờ gian khác thì đi qua cửa. Nhưng vẫn chung một xưởng, chung một lò — sửa gian nào vẫn phải tắt lò. Chỉ gian nồi, cần lửa riêng, mới dựng lò riêng. Cái giá: tốn công giữ vách.",
+      "start": 20.3,
+      "duration": 11.84
+    },
+    {
+      "beat": 7,
+      "planned": "45–50s",
+      "text": "Trong phần mềm, cái lò ấy gọi là monolith — mọi chức năng chung một khối, triển khai cùng nhau.",
+      "tts_text": "Trong phần mềm, cái lò ấy gọi là monolith — mọi chức năng chung một khối, triển khai cùng nhau.",
+      "start": 32.44,
+      "duration": 4.72
+    },
+    {
+      "beat": 8,
+      "planned": "50–57s",
+      "text": "Monolith không xấu: một chỗ code, một đường triển khai, gọi nhau trực tiếp, không qua mạng. Martin Fowler từng viết: phần lớn hệ thống nên là một monolith.",
+      "tts_text": "Monolith không xấu: một chỗ code, một đường triển khai, gọi nhau trực tiếp, không qua mạng. Martin Fowler từng viết: phần lớn hệ thống nên là một monolith.",
+      "start": 37.46,
+      "duration": 8.16
+    },
+    {
+      "beat": 9,
+      "planned": "57–62s",
+      "text": "Cái khó đến khi nó lớn: các phần dính chặt — coupling. Sửa một chỗ, vỡ chỗ không liên quan.",
+      "tts_text": "Cái khó đến khi nó lớn: các phần dính chặt — coupling. Sửa một chỗ, vỡ chỗ không liên quan.",
+      "start": 45.92,
+      "duration": 5.12
+    },
+    {
+      "beat": 10,
+      "planned": "62–68s",
+      "text": "Đổi một phần nhỏ cũng phải build và deploy lại cả khối. Cần thêm sức cho một phần, phải nhân cả khối lên.",
+      "tts_text": "Đổi một phần nhỏ cũng phải build và deploy lại cả khối. Cần thêm sức cho một phần, phải nhân cả khối lên.",
+      "start": 51.34,
+      "duration": 5.76
+    },
+    {
+      "beat": 11,
+      "planned": "68–75s",
+      "text": "Cách bác Thiết làm là modular monolith: vẫn triển khai một khối, nhưng ranh giới giữa các phần được giữ nghiêm, mỗi phần có cửa riêng.",
+      "tts_text": "Cách bác Thiết làm là modular monolith: vẫn triển khai một khối, nhưng ranh giới giữa các phần được giữ nghiêm, mỗi phần có cửa riêng.",
+      "start": 57.4,
+      "duration": 6.32
+    },
+    {
+      "beat": 12,
+      "planned": "75–78s",
+      "text": "Phần nào thật sự cần triển khai hay scale riêng, mới tách ra.",
+      "tts_text": "Phần nào thật sự cần triển khai hay scale riêng, mới tách ra.",
+      "start": 64.02,
+      "duration": 2.88
+    },
+    {
+      "beat": 13,
+      "planned": "78–82s",
+      "text": "Khác với làng ở chỗ: vách trong phần mềm là vách vô hình. Không có công cụ kiểm tra, rất dễ bị khoét.",
+      "tts_text": "Khác với làng ở chỗ: vách trong phần mềm là vách vô hình. Không có công cụ kiểm tra, rất dễ bị khoét.",
+      "start": 67.2,
+      "duration": 5.36
+    },
+    {
+      "beat": 14,
+      "planned": "82–87s",
+      "text": "Làm chung một lò không có lỗi. Lỗi là khi một mẻ hỏng làm tắt cả lò.",
+      "tts_text": "Làm chung một lò không có lỗi. Lỗi là khi một mẻ hỏng làm tắt cả lò.",
+      "start": 72.86,
+      "duration": 3.84
+    },
+    {
+      "beat": 15,
+      "planned": "87–90s",
+      "text": "Nhưng rồi… cả làng thi nhau tách phường.",
+      "tts_text": "Nhưng rồi… cả làng thi nhau tách phường.",
+      "start": 77.0,
+      "duration": 2.08
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 75.36,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Bà Hai chờ một lá thư. Khách của bà chờ bà.",
+      "tts_text": "Bà Hai chờ một lá thư. Khách của bà chờ bà.",
+      "start": 0.0,
+      "duration": 2.56
+    },
+    {
+      "beat": 2,
+      "planned": "3–12s",
+      "text": "Làng Đình Sinh, năm ấy có một nghìn người. Khách hỏi mua dao, bà Hai gửi thư sang lò rèn bên xóm Bến hỏi giá. Phải có trả lời, bà mới báo được cho khách.",
+      "tts_text": "Làng Đình Sinh, năm ấy có một nghìn người. Khách hỏi mua dao, bà Hai gửi thư sang lò rèn bên xóm Bến hỏi giá. Phải có trả lời, bà mới báo được cho khách.",
+      "start": 2.86,
+      "duration": 8.0
+    },
+    {
+      "beat": 3,
+      "planned": "12–17s",
+      "text": "Chờ một khắc: bình thường. Tí đi rồi về.",
+      "tts_text": "Chờ một khắc: bình thường. Tí đi rồi về.",
+      "start": 11.16,
+      "duration": 2.32
+    },
+    {
+      "beat": 4,
+      "planned": "17–26s",
+      "text": "Chờ nửa buổi: khách bỏ đi. Bà vẫn ngồi, vì biết đâu Tí sắp về. Gạo không bán, quầy không dọn.",
+      "tts_text": "Chờ nửa buổi: khách bỏ đi. Bà vẫn ngồi, vì biết đâu Tí sắp về. Gạo không bán, quầy không dọn.",
+      "start": 13.78,
+      "duration": 5.28
+    },
+    {
+      "beat": 5,
+      "planned": "26–33s",
+      "text": "Trời tối: Tí kẹt ở bến đò, đò hỏng. Không ai báo về. Bà Hai không biết nên chờ tiếp hay thôi.",
+      "tts_text": "Trời tối: Tí kẹt ở bến đò, đò hỏng. Không ai báo về. Bà Hai không biết nên chờ tiếp hay thôi.",
+      "start": 19.36,
+      "duration": 5.36
+    },
+    {
+      "beat": 6,
+      "planned": "33–47s",
+      "text": "Từ đó bà đặt lệ: quá giờ Ngọ chưa có tin thì thôi, bán việc khác, mai tính. Nhưng có hôm bà đặt giờ sớm quá. Bà vừa dẹp đơn, Tí về tới nơi — bỏ cuộc oan.",
+      "tts_text": "Từ đó bà đặt lệ: quá giờ Ngọ chưa có tin thì thôi, bán việc khác, mai tính. Nhưng có hôm bà đặt giờ sớm quá. Bà vừa dẹp đơn, Tí về tới nơi — bỏ cuộc oan.",
+      "start": 25.02,
+      "duration": 8.64
+    },
+    {
+      "beat": 7,
+      "planned": "47–53s",
+      "text": "Trong phần mềm, giờ Ngọ ấy là timeout: thời gian tối đa bên gọi chịu chờ một request.",
+      "tts_text": "Trong phần mềm, giờ Ngọ ấy là timeout: thời gian tối đa bên gọi chịu chờ một request.",
+      "start": 33.96,
+      "duration": 4.48
+    },
+    {
+      "beat": 8,
+      "planned": "53–61s",
+      "text": "Không có timeout, request có thể treo mãi, giữ chặt tài nguyên. Nhiều request treo cùng lúc, máy có thể cạn tài nguyên.",
+      "tts_text": "Không có timeout, request có thể treo mãi, giữ chặt tài nguyên. Nhiều request treo cùng lúc, máy có thể cạn tài nguyên.",
+      "start": 38.74,
+      "duration": 6.72
+    },
+    {
+      "beat": 9,
+      "planned": "61–69s",
+      "text": "Chọn giá trị là chuyện khó. Dài quá thì timeout mất tác dụng. Ngắn quá thì báo lỗi oan, rồi bị gửi lại, càng thêm tải.",
+      "tts_text": "Chọn giá trị là chuyện khó. Dài quá thì timeout mất tác dụng. Ngắn quá thì báo lỗi oan, rồi bị gửi lại, càng thêm tải.",
+      "start": 45.76,
+      "duration": 6.72
+    },
+    {
+      "beat": 10,
+      "planned": "69–77s",
+      "text": "Một cách hay dùng: đo thời gian phản hồi thường ngày, rồi chọn mức mà chỉ rất ít request bị cắt oan — ví dụ 0,1%.",
+      "tts_text": "Một cách hay dùng: đo thời gian phản hồi thường ngày, rồi chọn mức mà chỉ rất ít request bị cắt oan — ví dụ 0,1%.",
+      "start": 52.78,
+      "duration": 7.36
+    },
+    {
+      "beat": 11,
+      "planned": "77–83s",
+      "text": "Khác với làng ở chỗ: bà Hai dẹp đơn là xong chuyện. Máy hết giờ chỉ là thôi chờ — request không tự bị huỷ. Bên kia có thể vẫn đang làm, hoặc đã làm xong.",
+      "tts_text": "Khác với làng ở chỗ: bà Hai dẹp đơn là xong chuyện. Máy hết giờ chỉ là thôi chờ — request không tự bị huỷ. Bên kia có thể vẫn đang làm, hoặc đã làm xong.",
+      "start": 60.44,
+      "duration": 8.72
+    },
+    {
+      "beat": 12,
+      "planned": "83–87s",
+      "text": "Không có giờ hẹn, chờ đợi có thể không có hồi kết.",
+      "tts_text": "Không có giờ hẹn, chờ đợi có thể không có hồi kết.",
+      "start": 69.46,
+      "duration": 2.56
+    },
+    {
+      "beat": 13,
+      "planned": "87–91s",
+      "text": "Nhưng rồi… quá giờ rồi — thư đã tới lò rèn hay chưa?",
+      "tts_text": "Nhưng rồi… quá giờ rồi — thư đã tới lò rèn hay chưa?",
+      "start": 72.32,
+      "duration": 3.04
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 76.35,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Ông Lành về nhà, cầm bút lên — và làng có hai sổ chính.",
+      "tts_text": "Ông Lành về nhà, cầm bút lên — và làng có hai sổ chính.",
+      "start": 0.0,
+      "duration": 2.8
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng Đình Sinh, hai nghìn người. Không ai báo ông Lành: sổ chính giờ ở đình.",
+      "tts_text": "Làng Đình Sinh, hai nghìn người. Không ai báo ông Lành: sổ chính giờ ở đình.",
+      "start": 3.1,
+      "duration": 3.6
+    },
+    {
+      "beat": 3,
+      "planned": "10–15s",
+      "text": "Ngày đầu: chẳng ai để ý.",
+      "tts_text": "Ngày đầu: chẳng ai để ý.",
+      "start": 7.0,
+      "duration": 1.6
+    },
+    {
+      "beat": 4,
+      "planned": "15–21s",
+      "text": "Ngày thứ ba: bác Thiết trả nợ ở đình, vay thêm ở nhà ông Lành.",
+      "tts_text": "Ngày thứ ba: bác Thiết trả nợ ở đình, vay thêm ở nhà ông Lành.",
+      "start": 8.9,
+      "duration": 3.36
+    },
+    {
+      "beat": 5,
+      "planned": "21–25s",
+      "text": "Ngày thứ mười: nợ bác Thiết, mỗi sổ một số.",
+      "tts_text": "Ngày thứ mười: nợ bác Thiết, mỗi sổ một số.",
+      "start": 12.56,
+      "duration": 2.88
+    },
+    {
+      "beat": 6,
+      "planned": "25–45s",
+      "text": "Làng giữ năm bản sổ, năm người giữ — ông Lành, người ở đình, nhà cụ Bá, và hai nhà nữa. Muốn làm sổ chính, phải được ba trong năm người bầu. Sổ ai thiếu dòng hơn sổ mình thì không bầu. Mỗi lần bầu, bìa sổ ghi số khoá mới; trang mang khoá cũ bị trả về. Cái giá: phải chờ đủ ba phiếu.",
+      "tts_text": "Làng giữ năm bản sổ, năm người giữ — ông Lành, người ở đình, nhà cụ Bá, và hai nhà nữa. Muốn làm sổ chính, phải được ba trong năm người bầu. Sổ ai thiếu dòng hơn sổ mình thì không bầu. Mỗi lần bầu, bìa sổ ghi số khoá mới; trang mang khoá cũ bị trả về. Cái giá: phải chờ đủ ba phiếu.",
+      "start": 15.74,
+      "duration": 15.75
+    },
+    {
+      "beat": 7,
+      "planned": "45–50s",
+      "text": "Trong phần mềm, chuyện hai nơi cùng tưởng mình là chính gọi là split brain.",
+      "tts_text": "Trong phần mềm, chuyện hai nơi cùng tưởng mình là chính gọi là split brain.",
+      "start": 31.79,
+      "duration": 3.44
+    },
+    {
+      "beat": 8,
+      "planned": "50–55s",
+      "text": "Cách chống: đa số — quorum — ở đây là quá nửa số phiếu. Năm thì cần ba.",
+      "tts_text": "Cách chống: đa số — quorum — ở đây là quá nửa số phiếu. Năm thì cần ba.",
+      "start": 35.53,
+      "duration": 4.56
+    },
+    {
+      "beat": 9,
+      "planned": "55–62s",
+      "text": "Hai nhóm quá nửa luôn có ít nhất một người chung. Mỗi người chỉ bầu một lần mỗi khoá — nên mỗi khoá có nhiều nhất một chủ.",
+      "tts_text": "Hai nhóm quá nửa luôn có ít nhất một người chung. Mỗi người chỉ bầu một lần mỗi khoá — nên mỗi khoá có nhiều nhất một chủ.",
+      "start": 40.39,
+      "duration": 6.24
+    },
+    {
+      "beat": 10,
+      "planned": "62–69s",
+      "text": "Nhiều máy cùng đi tới một quyết định như thế gọi là consensus — đồng thuận. Ở Raft, máy không bầu cho máy có log cũ hơn mình.",
+      "tts_text": "Nhiều máy cùng đi tới một quyết định như thế gọi là consensus — đồng thuận. Ở Raft, máy không bầu cho máy có log cũ hơn mình.",
+      "start": 46.93,
+      "duration": 6.96
+    },
+    {
+      "beat": 11,
+      "planned": "69–76s",
+      "text": "Số khoá chính là term, tăng sau mỗi lần bầu. Nơi nhận soi term: lệnh mang term cũ bị từ chối — đó là fencing.",
+      "tts_text": "Số khoá chính là term, tăng sau mỗi lần bầu. Nơi nhận soi term: lệnh mang term cũ bị từ chối — đó là fencing.",
+      "start": 54.19,
+      "duration": 6.16
+    },
+    {
+      "beat": 12,
+      "planned": "76–80s",
+      "text": "Cái giá: mất quá nửa thì không bầu được ai — phần còn lại phải ngừng nhận ghi.",
+      "tts_text": "Cái giá: mất quá nửa thì không bầu được ai — phần còn lại phải ngừng nhận ghi.",
+      "start": 60.65,
+      "duration": 3.84
+    },
+    {
+      "beat": 13,
+      "planned": "80–85s",
+      "text": "Khác với làng ở chỗ: trong Raft, mỗi dòng ghi cũng phải chép tới quá nửa số máy mới tính là xong.",
+      "tts_text": "Khác với làng ở chỗ: trong Raft, mỗi dòng ghi cũng phải chép tới quá nửa số máy mới tính là xong.",
+      "start": 64.79,
+      "duration": 5.04
+    },
+    {
+      "beat": 14,
+      "planned": "85–88s",
+      "text": "Hai người cùng làm chủ một cuốn sổ thì cuốn sổ không còn chủ.",
+      "tts_text": "Hai người cùng làm chủ một cuốn sổ thì cuốn sổ không còn chủ.",
+      "start": 70.13,
+      "duration": 3.2
+    },
+    {
+      "beat": 15,
+      "planned": "88–90s",
+      "text": "Nhưng rồi… con đường duy nhất giữa hai xóm bị nước cắt.",
+      "tts_text": "Nhưng rồi… con đường duy nhất giữa hai xóm bị nước cắt.",
+      "start": 73.63,
+      "duration": 2.72
+    }
+  ]
+}

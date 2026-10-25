@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 76.62,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Sáng trả nợ rồi. Chiều, sổ vẫn bảo còn nợ.",
+      "tts_text": "Sáng trả nợ rồi. Chiều, sổ vẫn bảo còn nợ.",
+      "start": 0.0,
+      "duration": 2.48
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng Đình Sinh, năm ấy có một nghìn rưỡi người. Sổ nợ giờ có ba bản: nhà ông Lành, ở đình, và nhà cụ Bá.",
+      "tts_text": "Làng Đình Sinh, năm ấy có một nghìn rưỡi người. Sổ nợ giờ có ba bản: nhà ông Lành, ở đình, và nhà cụ Bá.",
+      "start": 2.78,
+      "duration": 5.76
+    },
+    {
+      "beat": 3,
+      "planned": "10–16s",
+      "text": "Lúc ít việc: tối nào Tí cũng chép kịp. Sáng ra, ba bản như một.",
+      "tts_text": "Lúc ít việc: tối nào Tí cũng chép kịp. Sáng ra, ba bản như một.",
+      "start": 8.84,
+      "duration": 3.92
+    },
+    {
+      "beat": 4,
+      "planned": "16–24s",
+      "text": "Lúc một nghìn rưỡi người: trang mới chất thành chồng. Bản ở đình chậm nửa ngày, có hôm cả ngày.",
+      "tts_text": "Lúc một nghìn rưỡi người: trang mới chất thành chồng. Bản ở đình chậm nửa ngày, có hôm cả ngày.",
+      "start": 13.06,
+      "duration": 4.72
+    },
+    {
+      "beat": 5,
+      "planned": "24–34s",
+      "text": "Bà Hai trả nợ ở nhà ông Lành. Chiều ra đình tra: vẫn còn nợ. Người khác thấy thế, ghi luôn vào bản ở đình. Thế là ba cuốn lệch nhau thật.",
+      "tts_text": "Bà Hai trả nợ ở nhà ông Lành. Chiều ra đình tra: vẫn còn nợ. Người khác thấy thế, ghi luôn vào bản ở đình. Thế là ba cuốn lệch nhau thật.",
+      "start": 18.08,
+      "duration": 6.96
+    },
+    {
+      "beat": 6,
+      "planned": "34–48s",
+      "text": "Ông Lành ra luật: chỉ sổ chính nhà ông được ghi. Hai bản kia chép theo, chỉ để tra. Ai vừa trả nợ thì tra ngay ở sổ chính. Cái giá: trước nhà ông Lành, hàng người lại dài ra.",
+      "tts_text": "Ông Lành ra luật: chỉ sổ chính nhà ông được ghi. Hai bản kia chép theo, chỉ để tra. Ai vừa trả nợ thì tra ngay ở sổ chính. Cái giá: trước nhà ông Lành, hàng người lại dài ra.",
+      "start": 25.34,
+      "duration": 8.56
+    },
+    {
+      "beat": 7,
+      "planned": "48–54s",
+      "text": "Trong phần mềm, khoảng chậm của bản ở đình gọi là replication lag — độ trễ sao chép.",
+      "tts_text": "Trong phần mềm, khoảng chậm của bản ở đình gọi là replication lag — độ trễ sao chép.",
+      "start": 34.2,
+      "duration": 5.12
+    },
+    {
+      "beat": 8,
+      "planned": "54–60s",
+      "text": "Luật của ông Lành có tên: leader–follower. Một máy chính nhận mọi lệnh ghi. Các máy theo chép lại, và trả lời câu hỏi đọc.",
+      "tts_text": "Luật của ông Lành có tên: leader–follower. Một máy chính nhận mọi lệnh ghi. Các máy theo chép lại, và trả lời câu hỏi đọc.",
+      "start": 39.62,
+      "duration": 6.64
+    },
+    {
+      "beat": 9,
+      "planned": "60–67s",
+      "text": "Đọc ở máy theo có thể ra số cũ. Nhưng nếu thôi ghi mới, sớm muộn mọi bản sẽ khớp: nhất quán sau cùng — eventual consistency.",
+      "tts_text": "Đọc ở máy theo có thể ra số cũ. Nhưng nếu thôi ghi mới, sớm muộn mọi bản sẽ khớp: nhất quán sau cùng — eventual consistency.",
+      "start": 46.56,
+      "duration": 7.68
+    },
+    {
+      "beat": 10,
+      "planned": "67–74s",
+      "text": "Còn ai vừa ghi thì phải thấy ngay điều mình ghi: read-your-writes. Cách đơn giản: đọc lại ở máy chính.",
+      "tts_text": "Còn ai vừa ghi thì phải thấy ngay điều mình ghi: read-your-writes. Cách đơn giản: đọc lại ở máy chính.",
+      "start": 54.54,
+      "duration": 5.2
+    },
+    {
+      "beat": 11,
+      "planned": "74–78s",
+      "text": "Cái giá: mọi lệnh ghi vẫn dồn vào một máy.",
+      "tts_text": "Cái giá: mọi lệnh ghi vẫn dồn vào một máy.",
+      "start": 60.04,
+      "duration": 2.4
+    },
+    {
+      "beat": 12,
+      "planned": "78–82s",
+      "text": "Khác với làng ở chỗ: máy chép tự động, thường rất nhanh. Nhưng máy theo mà yếu hay quá tải thì vẫn tụt lại xa — và nhanh đến mấy cũng chưa phải ngay lập tức.",
+      "tts_text": "Khác với làng ở chỗ: máy chép tự động, thường rất nhanh. Nhưng máy theo mà yếu hay quá tải thì vẫn tụt lại xa — và nhanh đến mấy cũng chưa phải ngay lập tức.",
+      "start": 62.74,
+      "duration": 7.6
+    },
+    {
+      "beat": 13,
+      "planned": "82–87s",
+      "text": "Chép nhiều bản thì dễ. Làm cho mọi bản nói cùng một điều mới khó.",
+      "tts_text": "Chép nhiều bản thì dễ. Làm cho mọi bản nói cùng một điều mới khó.",
+      "start": 70.64,
+      "duration": 3.52
+    },
+    {
+      "beat": 14,
+      "planned": "87–90s",
+      "text": "Nhưng rồi… lụt về, nhà ông Lành ngập.",
+      "tts_text": "Nhưng rồi… lụt về, nhà ông Lành ngập.",
+      "start": 74.46,
+      "duration": 2.16
+    }
+  ]
+}

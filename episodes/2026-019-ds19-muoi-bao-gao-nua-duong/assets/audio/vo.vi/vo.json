@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 85.1,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Mười bao gạo… biến mất trên giấy.",
+      "tts_text": "Mười bao gạo… biến mất trên giấy.",
+      "start": 0.0,
+      "duration": 1.68
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng Đình Sinh, năm ấy có năm nghìn người. Mỗi xóm một cuốn sổ. Xóm Đông thừa gạo, xóm Đoài thiếu.",
+      "tts_text": "Làng Đình Sinh, năm ấy có năm nghìn người. Mỗi xóm một cuốn sổ. Xóm Đông thừa gạo, xóm Đoài thiếu.",
+      "start": 1.98,
+      "duration": 5.52
+    },
+    {
+      "beat": 3,
+      "planned": "10–17s",
+      "text": "Hồi chỉ có một cuốn sổ: trừ bên này, cộng bên kia, cùng một trang. Xong.",
+      "tts_text": "Hồi chỉ có một cuốn sổ: trừ bên này, cộng bên kia, cùng một trang. Xong.",
+      "start": 7.8,
+      "duration": 4.48
+    },
+    {
+      "beat": 4,
+      "planned": "17–27s",
+      "text": "Giờ là hai cuốn sổ. Xóm Đông trừ mười bao, xe lên đường. Giữa đường, xe gãy trục, phải quay về. Sổ xóm Đoài chưa cộng gì.",
+      "tts_text": "Giờ là hai cuốn sổ. Xóm Đông trừ mười bao, xe lên đường. Giữa đường, xe gãy trục, phải quay về. Sổ xóm Đoài chưa cộng gì.",
+      "start": 12.58,
+      "duration": 7.12
+    },
+    {
+      "beat": 5,
+      "planned": "27–34s",
+      "text": "Ai tra sổ lúc ấy cũng thấy hụt mười bao. Gạo không mất — sổ chỉ đang ghi dở.",
+      "tts_text": "Ai tra sổ lúc ấy cũng thấy hụt mười bao. Gạo không mất — sổ chỉ đang ghi dở.",
+      "start": 20.0,
+      "duration": 4.24
+    },
+    {
+      "beat": 6,
+      "planned": "34–44s",
+      "text": "Cách một: chia từng bước, bước nào cũng có cách gỡ. Xóm Đoài không nhận được thì gạo quay về, xóm Đông ghi thêm dòng \"hoàn mười bao\".",
+      "tts_text": "Cách một: chia từng bước, bước nào cũng có cách gỡ. Xóm Đoài không nhận được thì gạo quay về, xóm Đông ghi thêm dòng \"hoàn mười bao\".",
+      "start": 24.54,
+      "duration": 6.32
+    },
+    {
+      "beat": 7,
+      "planned": "44–54s",
+      "text": "Cách hai: hai sổ cùng viết bút chì \"giữ chỗ\", chờ chú Tào hô \"ghi\" thì cùng tô mực. Chắc hơn, nhưng chậm — chú Tào vắng thì cả hai sổ treo đó.",
+      "tts_text": "Cách hai: hai sổ cùng viết bút chì \"giữ chỗ\", chờ chú Tào hô \"ghi\" thì cùng tô mực. Chắc hơn, nhưng chậm — chú Tào vắng thì cả hai sổ treo đó.",
+      "start": 31.16,
+      "duration": 7.76
+    },
+    {
+      "beat": 8,
+      "planned": "54–60s",
+      "text": "Trong phần mềm, đây là distributed transaction — một lần ghi trải qua nhiều database.",
+      "tts_text": "Trong phần mềm, đây là distributed transaction — một lần ghi trải qua nhiều database.",
+      "start": 39.22,
+      "duration": 4.72
+    },
+    {
+      "beat": 9,
+      "planned": "60–66s",
+      "text": "Trong một database, transaction có atomicity: hoặc mọi thao tác thành công, hoặc không gì cả. Qua nhiều database, điều đó không tự có.",
+      "tts_text": "Trong một database, transaction có atomicity: hoặc mọi thao tác thành công, hoặc không gì cả. Qua nhiều database, điều đó không tự có.",
+      "start": 44.24,
+      "duration": 8.16
+    },
+    {
+      "beat": 10,
+      "planned": "66–74s",
+      "text": "Cách một là saga: chuỗi giao dịch nhỏ, mỗi bước có compensating action để gỡ. Nhưng gỡ là ghi thêm, không phải xoá sạch. Và lúc đang dở, người khác vẫn thấy.",
+      "tts_text": "Cách một là saga: chuỗi giao dịch nhỏ, mỗi bước có compensating action để gỡ. Nhưng gỡ là ghi thêm, không phải xoá sạch. Và lúc đang dở, người khác vẫn thấy.",
+      "start": 52.7,
+      "duration": 8.96
+    },
+    {
+      "beat": 11,
+      "planned": "74–80s",
+      "text": "Cách hai là two-phase commit: các bên chuẩn bị, giữ khoá, chờ lệnh điều phối. Điều phối hỏng lúc các bên đang giữ chỗ, cả nhóm bị treo.",
+      "tts_text": "Cách hai là two-phase commit: các bên chuẩn bị, giữ khoá, chờ lệnh điều phối. Điều phối hỏng lúc các bên đang giữ chỗ, cả nhóm bị treo.",
+      "start": 61.96,
+      "duration": 7.6
+    },
+    {
+      "beat": 12,
+      "planned": "80–85s",
+      "text": "Khác với làng ở chỗ: xe gãy thì ai cũng thấy. Trên mạng, thường không biết bước kia hỏng hay chỉ chậm — nên mỗi bước phải làm lại được mà không trùng.",
+      "tts_text": "Khác với làng ở chỗ: xe gãy thì ai cũng thấy. Trên mạng, thường không biết bước kia hỏng hay chỉ chậm — nên mỗi bước phải làm lại được mà không trùng.",
+      "start": 69.86,
+      "duration": 7.52
+    },
+    {
+      "beat": 13,
+      "planned": "85–90s",
+      "text": "Trong một cuốn sổ, ghi là xong. Giữa hai cuốn sổ, phải tính cả lúc đang đi nửa đường.",
+      "tts_text": "Trong một cuốn sổ, ghi là xong. Giữa hai cuốn sổ, phải tính cả lúc đang đi nửa đường.",
+      "start": 77.68,
+      "duration": 4.4
+    },
+    {
+      "beat": 14,
+      "planned": "90–93s",
+      "text": "Nhưng rồi… lò rèn bác Thiết nhận làm đủ mọi thứ.",
+      "tts_text": "Nhưng rồi… lò rèn bác Thiết nhận làm đủ mọi thứ.",
+      "start": 82.38,
+      "duration": 2.72
+    }
+  ]
+}

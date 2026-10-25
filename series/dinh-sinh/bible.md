@@ -140,10 +140,10 @@ Hướng thay đổi so với `ukiyoe` (đề xuất, sẽ chốt khi làm style
 **Phần Engineering**: cùng tờ giấy điệp nhưng "lật mặt sau" — sơ đồ nét mực tàu xanh chàm, khối đơn giản, nhãn ngắn; các hình làng (trưởng làng, hòm thư…) thu nhỏ thành biểu tượng cạnh nhãn kỹ thuật, để người xem thấy rõ "cái này là cái kia". Thuật ngữ tiếng Anh viết đúng chính tả gốc.
 
 **Giọng đọc: TTS** (giọng tổng hợp) — đã chốt 2026-10-26.
-- Chọn **một** giọng tiếng Việt **giọng Bắc**, ấm, hợp vai người kể chuyện làng; dùng cố định cho cả mùa (ghi tên dịch vụ, tên giọng, tham số tốc độ/cao độ vào `series/dinh-sinh/voice.md` khi chốt). Bản tiếng Anh dùng một giọng tiếng Anh riêng, cũng cố định.
+- **Đã chốt:** VieNeu-TTS v3 Turbo, giọng **Thanh Bình** — xem `series/dinh-sinh/voice.md`. Dùng cố định cho cả mùa. Bản tiếng Anh dùng một giọng tiếng Anh riêng, cũng cố định (chưa chọn).
 - Không dùng giọng nhái/clone người thật. Thoại nhân vật (cụ Bá, bà Hai…) dùng cùng giọng người kể hoặc vài giọng TTS phân biệt — chốt khi làm tập 1.
-- TTS hay đọc sai thuật ngữ tiếng Anh (`bottleneck`, `idempotency`, `Raft`…) và từ đồng âm khác nghĩa ("tôi thép"). Ghi cách đọc chuẩn của từng thuật ngữ vào `series/dinh-sinh/pronunciation.md`; QA phải nghe lại toàn bộ VO, đối chiếu với script.
-- Tốc độ đọc ở bible §6 phải hiệu chỉnh lại bằng giọng TTS đã chọn (đo tập 1).
+- TTS hay đọc sai thuật ngữ tiếng Anh và từ đồng âm khác nghĩa ("tôi thép"). Cách đọc chuẩn của từng thuật ngữ nằm ở `series/dinh-sinh/pronunciation.tsv` (chỉ áp lên lời đọc, không đổi chữ trên màn hình); QA phải nghe lại toàn bộ VO, đối chiếu với script.
+- Tốc độ đọc: sẽ đo lại bằng Thanh Bình (hai giọng VieNeu đã thử đọc lời đọc tập 1 trong 72–78 giây, ~240–255 từ/phút).
 - Ghi chú TTS trong mô tả mỗi video và bật nhãn AI theo `series/dinh-sinh/publish-notes.md`.
 
 **Âm thanh**: nhạc gốc với nhạc cụ dân tộc (sáo trúc, đàn bầu, trống, mõ, phách) — không dùng bản thu hay giai điệu có bản quyền. **Tiếng mõ** là tín hiệu cố định chuyển sang phần Engineering. Tiếng nền làng: gà gáy, tiếng chợ, gió luỹ tre.

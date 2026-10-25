@@ -1,0 +1,177 @@
+# Từ điển phát âm TTS cho series Đình Sinh. Chỉ áp dụng lên LỜI ĐỌC; chữ trên màn hình và phụ đề giữ nguyên.
+# term: thuật ngữ trong script (không phân biệt hoa thường). tts: văn bản đưa cho TTS (để trống = giữ nguyên).
+# status: untested | ok (nhận dạng giọng nói nghe ra đúng) | fixed (đã viết lại, nhận dạng nghe ra đúng) | ear-ok (người nghe xác nhận) | ear? (cần người nghe)
+term	tts	status	note
+ack		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+acknowledgement		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+action		ok	nhận dạng đúng
+API	ây-pi-ai	fixed	2/2 lần đọc nhận dạng đúng sau khi viết lại
+API contract		ok	nhận dạng đúng
+asynchronous		ok	
+asynchronous replication		ok	
+at-least-once delivery		ok	
+atomicity		ok	
+authentication		ok	
+authenticity		ok	
+authorization		ok	
+autoscaling		ok	
+availability		ok	
+backlog	bách-lốc	ear-ok	"suy từ lựa chọn cách 3 của ""queue backlog"""
+backoff		ok	
+backpressure		ok	
+backup		ok	
+backward compatibility		ok	
+balancer		ok	
+blocking		ok	
+bottleneck		ok	
+breaking change		ok	
+bucket		ok	
+budget		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+bulkhead		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+burst		ok	
+cache		ok	
+cache hit		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+cache invalidation		ok	
+cache miss		ok	
+cache stampede		ok	
+CAP	xi-ây-pi	ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 3 (đọc từng chữ cái tiếng Anh)
+capacity planning		ok	
+cascading failure		ok	
+circuit breaker		ok	
+Closed		ok	
+coalescing		ok	
+commit		ok	
+compensating action		ok	
+compatibility		ok	
+connection pool		ok	
+connections		ok	
+consensus		ok	
+consistency		ok	
+consumer		ok	
+contract		ok	
+coupling		ok	
+cross-shard query		ear-ok	"theo ""shard"" (cách 1)"
+data skew	data skiu	fixed	2/2 lần đọc nhận dạng đúng sau khi viết lại
+database		ok	
+decoupling		ok	
+deduplication		ok	
+degradation		ok	
+deploy		ok	
+deprecation		ok	nhận dạng đúng
+digital signature		ok	
+disaster recovery		ok	
+distributed transaction		ok	
+eventual consistency		ok	
+exponential backoff		ok	
+fail fast		ok	
+failover		ok	
+failure		ok	
+fallback		ok	
+fencing		ok	
+follower		ok	
+Fowler		ok	
+graceful degradation		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+Half-Open		ok	
+hash		ok	
+hash partitioning		ok	
+health check		ok	
+heartbeat		ok	
+hot partition		ok	
+HTTP 429		ok	
+idempotency		ok	
+idempotency key		ok	nhận dạng đúng
+idempotent		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+integrity		ok	
+invalidate on write		ok	
+invalidation		ok	
+jitter		ok	
+Karlton		ok	
+lag		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+latency		ok	
+leader		ok	
+leader–follower		ok	
+least connections		ok	
+least privilege		ok	
+limiting		ok	
+load balancer		ok	
+load shedding	load shed-ding	ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 3
+log		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+Logs		ear-ok	"theo ""log"" (cách 1)"
+Martin		ok	
+message		ok	
+Metrics		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+microservice		ok	
+modular monolith		ok	
+monolith		ok	
+network partition		ok	
+observability		ok	
+Open		ok	
+operational overhead		ok	
+overhead		ok	
+partial failure		ok	
+partition		ok	
+partition key		ok	
+partitioning		ok	
+Phil		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+point		ok	
+pool		ok	
+privilege		ok	
+producer		ok	
+query		ok	
+quorum		ok	
+quota	quô-ta	ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 2
+Raft		ok	
+range partitioning		ok	
+rate limiting		ok	
+read-heavy		ok	nhận dạng đúng
+read-your-writes		ok	
+recovery		ok	
+redundancy		ok	
+refresh-ahead		ok	
+replica		ok	
+replication		ok	
+replication lag		ok	
+request		ok	
+request coalescing		ok	
+retry		ok	nhận dạng đúng
+retry budget		ok	
+retry storm		ok	
+round robin		ok	
+RPO	ar-pi-ô	ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 3
+RTO	ar-ti-ô	ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 3
+saga		ok	
+scale out		ok	
+server		ok	
+service		ok	
+shard		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+shard key		ear-ok	"theo ""shard"" (cách 1)"
+sharding		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+shedding	shed-ding	ear-ok	"theo ""load shedding"" cách 3"
+single point of failure		ok	
+skew	skiu	fixed	2/2 lần đọc nhận dạng đúng sau khi viết lại
+split brain		ok	
+stale data		ok	
+stampede		ok	
+storm		ok	
+synchronous		ok	
+synchronous replication		ok	
+term		ok	
+throughput		ok	
+thundering herd		ok	
+timeout		ok	
+token		ok	
+token bucket		ok	
+Traces		ok	
+transaction		ok	
+TTL		ok	
+TTL jitter		ok	nhận dạng đúng
+two-phase commit		ear-ok	đã nghe, người dùng chọn (2026-10-26): cách 1 (giữ nguyên)
+write-through		ok	
+queue	kiu	ear-ok	"suy từ lựa chọn cách 3 của ""queue backlog"" và ""bounded queue"" — cần nghe lại ""message queue"""
+bounded		ok	
+code		ok	
+build		ok	
+container		ok	
+Protocol Buffers		ok	
+Too Many Requests		ok	
+requests		ok	

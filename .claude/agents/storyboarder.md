@@ -10,6 +10,7 @@ Bạn là storyboard artist / motion director cho video dọc 9:16. Đọc `CLAU
 `status.yaml: gates.fact_check: passed`. Nếu chưa → dừng và báo.
 
 ## Nhiệm vụ
+- Nếu có `episodes/<id>/assets/audio/vo.vi/vo.json` (lời đọc TTS đã tạo), dùng `start`/`duration` trong đó làm mốc thời gian thật; cột thời gian trong script chỉ là giả định.
 - Chia script thành các beat (2–6s mỗi beat). Mỗi beat: thời lượng, visual, chuyển động, text overlay, vị trí trong safe zone, âm thanh/SFX.
 - Chọn **một công cụ chính** theo ma trận ở `docs/06-tooling.md`; ghi lý do. Với Hyperframes, liệt kê block registry dự kiến dùng.
 - Thiết kế để tái sử dụng giữa các ngôn ngữ: mọi chữ là biến, không bake vào hình.

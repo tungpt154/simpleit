@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 79.74,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Năm cuốn sổ. Một người ngập việc. Bốn người ngồi chơi.",
+      "tts_text": "Năm cuốn sổ. Một người ngập việc. Bốn người ngồi chơi.",
+      "start": 0.0,
+      "duration": 3.04
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Làng Đình Sinh, hơn năm nghìn người. Sổ chia theo xóm, mỗi xóm một người giữ.",
+      "tts_text": "Làng Đình Sinh, hơn năm nghìn người. Sổ chia theo xóm, mỗi xóm một người giữ.",
+      "start": 3.34,
+      "duration": 4.16
+    },
+    {
+      "beat": 3,
+      "planned": "9–14s",
+      "text": "Xóm Thượng: dăm người. Xóm Bến: vài chục.",
+      "tts_text": "Xóm Thượng: dăm người. Xóm Bến: vài chục.",
+      "start": 7.8,
+      "duration": 2.56
+    },
+    {
+      "beat": 4,
+      "planned": "14–24s",
+      "text": "Xóm Chợ: hàng trăm. Ai buôn bán cũng dọn về gần chợ — xóm ấy đông gấp mười các xóm khác.",
+      "tts_text": "Xóm Chợ: hàng trăm. Ai buôn bán cũng dọn về gần chợ — xóm ấy đông gấp mười các xóm khác.",
+      "start": 10.66,
+      "duration": 4.64
+    },
+    {
+      "beat": 5,
+      "planned": "24–29s",
+      "text": "Cả làng lại chờ — chờ đúng một người.",
+      "tts_text": "Cả làng lại chờ — chờ đúng một người.",
+      "start": 15.6,
+      "duration": 1.84
+    },
+    {
+      "beat": 6,
+      "planned": "29–43s",
+      "text": "Ông Lành đổi cách chia: lấy tên chủ hộ, tính theo một quy tắc cố định ra một số, từ một đến năm. Số nào vào sổ ấy. Cái giá: muốn tra \"cả xóm Chợ\" phải lật đủ năm cuốn.",
+      "tts_text": "Ông Lành đổi cách chia: lấy tên chủ hộ, tính theo một quy tắc cố định ra một số, từ một đến năm. Số nào vào sổ ấy. Cái giá: muốn tra \"cả xóm Chợ\" phải lật đủ năm cuốn.",
+      "start": 17.74,
+      "duration": 9.12
+    },
+    {
+      "beat": 7,
+      "planned": "43–48s",
+      "text": "Trong phần mềm, một shard bị dồn việc hơn hẳn các shard khác gọi là hot partition — mảnh nóng.",
+      "tts_text": "Trong phần mềm, một shard bị dồn việc hơn hẳn các shard khác gọi là hot partition — mảnh nóng.",
+      "start": 27.16,
+      "duration": 4.8
+    },
+    {
+      "beat": 8,
+      "planned": "48–54s",
+      "text": "Gốc rễ là phân bố lệch — data skew — vì shard key chia không đều: xóm thì đông người, đông việc; xóm thì vắng.",
+      "tts_text": "Gốc rễ là phân bố lệch — data skiu — vì shard key chia không đều: xóm thì đông người, đông việc; xóm thì vắng.",
+      "start": 32.26,
+      "duration": 6.08
+    },
+    {
+      "beat": 9,
+      "planned": "54–62s",
+      "text": "Chia theo xóm là chia theo một danh sách giá trị: xóm nào sổ nấy. Còn range partitioning chia theo khoảng khoá liền nhau, như tên vần A đến E một sổ: hỏi theo khoảng thì nhanh. Cả hai đều dễ lệch.",
+      "tts_text": "Chia theo xóm là chia theo một danh sách giá trị: xóm nào sổ nấy. Còn range partitioning chia theo khoảng khoá liền nhau, như tên vần A đến E một sổ: hỏi theo khoảng thì nhanh. Cả hai đều dễ lệch.",
+      "start": 38.64,
+      "duration": 11.2
+    },
+    {
+      "beat": 10,
+      "planned": "62–69s",
+      "text": "Cách mới là hash partitioning: tính một con số từ khoá, rồi chia theo số đó. Tải rải đều hơn. Nhưng hộ cùng xóm nằm rải rác — hỏi cả xóm phải hỏi mọi shard.",
+      "tts_text": "Cách mới là hash partitioning: tính một con số từ khoá, rồi chia theo số đó. Tải rải đều hơn. Nhưng hộ cùng xóm nằm rải rác — hỏi cả xóm phải hỏi mọi shard.",
+      "start": 50.14,
+      "duration": 8.64
+    },
+    {
+      "beat": 11,
+      "planned": "69–76s",
+      "text": "Và hash không cứu được một khoá quá nóng: cùng một khoá luôn ra cùng một số. Hộ bà Hai buôn gạo, ngày ghi cả trăm dòng — vẫn dồn vào đúng một cuốn.",
+      "tts_text": "Và hash không cứu được một khoá quá nóng: cùng một khoá luôn ra cùng một số. Hộ bà Hai buôn gạo, ngày ghi cả trăm dòng — vẫn dồn vào đúng một cuốn.",
+      "start": 59.08,
+      "duration": 7.28
+    },
+    {
+      "beat": 12,
+      "planned": "76–81s",
+      "text": "Khác với làng ở chỗ: máy tính hash trong nháy mắt. Nhưng nếu chỉ chia lấy dư, thêm shard là phần lớn khoá đổi chỗ.",
+      "tts_text": "Khác với làng ở chỗ: máy tính hash trong nháy mắt. Nhưng nếu chỉ chia lấy dư, thêm shard là phần lớn khoá đổi chỗ.",
+      "start": 66.66,
+      "duration": 6.4
+    },
+    {
+      "beat": 13,
+      "planned": "81–86s",
+      "text": "Chia đều số cuốn sổ chưa đủ. Phải chia đều công việc.",
+      "tts_text": "Chia đều số cuốn sổ chưa đủ. Phải chia đều công việc.",
+      "start": 73.36,
+      "duration": 2.8
+    },
+    {
+      "beat": 14,
+      "planned": "86–90s",
+      "text": "Nhưng rồi… cả chợ ngày nào cũng hỏi kho: \"Giá gạo hôm nay bao nhiêu?\"",
+      "tts_text": "Nhưng rồi… cả chợ ngày nào cũng hỏi kho: \"Giá gạo hôm nay bao nhiêu?\"",
+      "start": 76.46,
+      "duration": 3.28
+    }
+  ]
+}

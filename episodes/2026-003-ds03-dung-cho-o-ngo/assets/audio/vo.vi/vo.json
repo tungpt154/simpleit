@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 76.38,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Năm người đưa tin. Cả năm đang đứng chờ trước cửa nhà người khác.",
+      "tts_text": "Năm người đưa tin. Cả năm đang đứng chờ trước cửa nhà người khác.",
+      "start": 0.0,
+      "duration": 3.12
+    },
+    {
+      "beat": 2,
+      "planned": "3–11s",
+      "text": "Làng Đình Sinh, năm ấy có một nghìn người. Thư đã chia đều. Nhưng luật cũ vẫn còn: đưa thư xong, phải đứng chờ thư trả lời.",
+      "tts_text": "Làng Đình Sinh, năm ấy có một nghìn người. Thư đã chia đều. Nhưng luật cũ vẫn còn: đưa thư xong, phải đứng chờ thư trả lời.",
+      "start": 3.42,
+      "duration": 6.16
+    },
+    {
+      "beat": 3,
+      "planned": "11–16s",
+      "text": "Thư hỏi ngắn: không sao. Người nhận trả lời ngay.",
+      "tts_text": "Thư hỏi ngắn: không sao. Người nhận trả lời ngay.",
+      "start": 9.88,
+      "duration": 2.88
+    },
+    {
+      "beat": 4,
+      "planned": "16–25s",
+      "text": "Thư đặt sắt tới lò rèn. Bác Thiết đang dở mẻ sắt: \"Đợi rèn xong đã.\" Tí đứng ở ngõ suốt buổi.",
+      "tts_text": "Thư đặt sắt tới lò rèn. Bác Thiết đang dở mẻ sắt: \"Đợi rèn xong đã.\" Tí đứng ở ngõ suốt buổi.",
+      "start": 13.06,
+      "duration": 5.2
+    },
+    {
+      "beat": 5,
+      "planned": "25–33s",
+      "text": "Rồi cả đội cùng thế. Tèo chờ ngoài ruộng, Na chờ ở bến. Ở đình, thư mới chất đầy — không ai rảnh mà chạy.",
+      "tts_text": "Rồi cả đội cùng thế. Tèo chờ ngoài ruộng, Na chờ ở bến. Ở đình, thư mới chất đầy — không ai rảnh mà chạy.",
+      "start": 18.56,
+      "duration": 5.84
+    },
+    {
+      "beat": 6,
+      "planned": "33–47s",
+      "text": "Cụ Bá cho mỗi nhà đóng một hòm thư. Người đưa tin bỏ thư vào hòm rồi đi luôn. Bác Thiết rèn xong mới đọc; thư trả lời, chuyến sau mang về. Có điều: người gửi không còn biết kết quả ngay.",
+      "tts_text": "Cụ Bá cho mỗi nhà đóng một hòm thư. Người đưa tin bỏ thư vào hòm rồi đi luôn. Bác Thiết rèn xong mới đọc; thư trả lời, chuyến sau mang về. Có điều: người gửi không còn biết kết quả ngay.",
+      "start": 24.7,
+      "duration": 9.12
+    },
+    {
+      "beat": 7,
+      "planned": "47–54s",
+      "text": "Trong phần mềm, đứng chờ ở ngõ là gọi synchronous — đồng bộ: bên gọi phải chờ việc xong rồi mới đi tiếp.",
+      "tts_text": "Trong phần mềm, đứng chờ ở ngõ là gọi synchronous — đồng bộ: bên gọi phải chờ việc xong rồi mới đi tiếp.",
+      "start": 34.12,
+      "duration": 5.6
+    },
+    {
+      "beat": 8,
+      "planned": "54–58s",
+      "text": "Nếu chờ kiểu đứng im như Tí, bên gọi bị chặn — blocking — không làm được việc khác.",
+      "tts_text": "Nếu chờ kiểu đứng im như Tí, bên gọi bị chặn — blocking — không làm được việc khác.",
+      "start": 40.02,
+      "duration": 4.48
+    },
+    {
+      "beat": 9,
+      "planned": "58–67s",
+      "text": "Hòm thư là message queue — hàng đợi tin nhắn. Bên gửi bỏ message vào rồi đi tiếp. Hàng đợi giữ nó tới khi bên nhận lấy ra. Đó là asynchronous — bất đồng bộ.",
+      "tts_text": "Hòm thư là message kiu — hàng đợi tin nhắn. Bên gửi bỏ message vào rồi đi tiếp. Hàng đợi giữ nó tới khi bên nhận lấy ra. Đó là asynchronous — bất đồng bộ.",
+      "start": 44.8,
+      "duration": 8.08
+    },
+    {
+      "beat": 10,
+      "planned": "67–72s",
+      "text": "Hai bên không cần sẵn sàng cùng lúc — gọi là decoupling, tách rời. Bác Thiết bận, thư vẫn nằm chờ trong hòm.",
+      "tts_text": "Hai bên không cần sẵn sàng cùng lúc — gọi là decoupling, tách rời. Bác Thiết bận, thư vẫn nằm chờ trong hòm.",
+      "start": 53.18,
+      "duration": 6.08
+    },
+    {
+      "beat": 11,
+      "planned": "72–77s",
+      "text": "Cái giá: hàng đợi chỉ chuyển tin một chiều. Muốn biết kết quả, phải có đường trả lời riêng.",
+      "tts_text": "Cái giá: hàng đợi chỉ chuyển tin một chiều. Muốn biết kết quả, phải có đường trả lời riêng.",
+      "start": 59.56,
+      "duration": 4.08
+    },
+    {
+      "beat": 12,
+      "planned": "77–83s",
+      "text": "Khác với làng ở chỗ: máy có thể gửi đi, rồi làm việc khác trong lúc đợi trả lời — không phải đứng không như Tí.",
+      "tts_text": "Khác với làng ở chỗ: máy có thể gửi đi, rồi làm việc khác trong lúc đợi trả lời — không phải đứng không như Tí.",
+      "start": 63.94,
+      "duration": 5.6
+    },
+    {
+      "beat": 13,
+      "planned": "83–89s",
+      "text": "Đứng chờ không làm việc xong nhanh hơn. Nó chỉ làm người chờ không làm được việc gì khác.",
+      "tts_text": "Đứng chờ không làm việc xong nhanh hơn. Nó chỉ làm người chờ không làm được việc gì khác.",
+      "start": 69.84,
+      "duration": 4.08
+    },
+    {
+      "beat": 14,
+      "planned": "89–92s",
+      "text": "Nhưng rồi… hòm thư nhà kho lương bắt đầu tràn.",
+      "tts_text": "Nhưng rồi… hòm thư nhà kho lương bắt đầu tràn.",
+      "start": 74.22,
+      "duration": 2.16
+    }
+  ]
+}

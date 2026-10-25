@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 81.1,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Một lò than tắt… và cả làng đứng chờ.",
+      "tts_text": "Một lò than tắt… và cả làng đứng chờ.",
+      "start": 0.0,
+      "duration": 2.4
+    },
+    {
+      "beat": 2,
+      "planned": "3–11s",
+      "text": "Làng Đình Sinh, năm ấy có bảy nghìn người. Lò rèn bác Thiết giờ thành bốn phường: than, rèn, nồi, sửa xe.",
+      "tts_text": "Làng Đình Sinh, năm ấy có bảy nghìn người. Lò rèn bác Thiết giờ thành bốn phường: than, rèn, nồi, sửa xe.",
+      "start": 2.7,
+      "duration": 6.32
+    },
+    {
+      "beat": 3,
+      "planned": "11–17s",
+      "text": "Sáng: phường than giao chậm. Thợ phường rèn đứng ở cửa lò than, chờ.",
+      "tts_text": "Sáng: phường than giao chậm. Thợ phường rèn đứng ở cửa lò than, chờ.",
+      "start": 9.32,
+      "duration": 3.92
+    },
+    {
+      "beat": 4,
+      "planned": "17–24s",
+      "text": "Trưa: phường sửa xe chờ đinh, bản lề của phường rèn.",
+      "tts_text": "Trưa: phường sửa xe chờ đinh, bản lề của phường rèn.",
+      "start": 13.54,
+      "duration": 2.8
+    },
+    {
+      "beat": 5,
+      "planned": "24–33s",
+      "text": "Chiều: chợ không có hàng. Bà Hai chờ xe, khách chờ bà. Chỉ một lò than nguội — mà cả làng đứng.",
+      "tts_text": "Chiều: chợ không có hàng. Bà Hai chờ xe, khách chờ bà. Chỉ một lò than nguội — mà cả làng đứng.",
+      "start": 16.64,
+      "duration": 5.04
+    },
+    {
+      "beat": 6,
+      "planned": "33–48s",
+      "text": "Bác Thiết đặt một \"cầu dao\" ở cửa phường: than trễ ba lần liền thì thôi không đặt, khách hỏi thì báo ngay \"tạm hết\", hoặc bán tạm dao rèn sẵn. Qua một buổi, cho một người sang thử. Than về thì đặt lại. Cái giá: có khách bị từ chối sớm.",
+      "tts_text": "Bác Thiết đặt một \"cầu dao\" ở cửa phường: than trễ ba lần liền thì thôi không đặt, khách hỏi thì báo ngay \"tạm hết\", hoặc bán tạm dao rèn sẵn. Qua một buổi, cho một người sang thử. Than về thì đặt lại. Cái giá: có khách bị từ chối sớm.",
+      "start": 21.98,
+      "duration": 12.24
+    },
+    {
+      "beat": 7,
+      "planned": "48–53s",
+      "text": "Trong phần mềm, chuyện này gọi là cascading failure — lỗi dây chuyền.",
+      "tts_text": "Trong phần mềm, chuyện này gọi là cascading failure — lỗi dây chuyền.",
+      "start": 34.52,
+      "duration": 3.76
+    },
+    {
+      "beat": 8,
+      "planned": "53–60s",
+      "text": "Bên gọi phải chờ bên chậm, trong lúc chờ vẫn giữ tài nguyên: luồng, kết nối, bộ nhớ. Cạn tài nguyên, cả phần không liên quan cũng hỏng theo.",
+      "tts_text": "Bên gọi phải chờ bên chậm, trong lúc chờ vẫn giữ tài nguyên: luồng, kết nối, bộ nhớ. Cạn tài nguyên, cả phần không liên quan cũng hỏng theo.",
+      "start": 38.58,
+      "duration": 6.72
+    },
+    {
+      "beat": 9,
+      "planned": "60–67s",
+      "text": "Cầu dao ấy là circuit breaker. Closed: gọi bình thường, đếm lỗi. Lỗi quá ngưỡng thì Open: từ chối ngay, không gọi nữa.",
+      "tts_text": "Cầu dao ấy là circuit breaker. Closed: gọi bình thường, đếm lỗi. Lỗi quá ngưỡng thì Open: từ chối ngay, không gọi nữa.",
+      "start": 45.6,
+      "duration": 6.64
+    },
+    {
+      "beat": 10,
+      "planned": "67–73s",
+      "text": "Hết thời gian chờ thì sang Half-Open: cho vài yêu cầu đi thử. Thành công thì đóng lại; còn lỗi thì mở tiếp.",
+      "tts_text": "Hết thời gian chờ thì sang Half-Open: cho vài yêu cầu đi thử. Thành công thì đóng lại; còn lỗi thì mở tiếp.",
+      "start": 52.54,
+      "duration": 5.6
+    },
+    {
+      "beat": 11,
+      "planned": "73–79s",
+      "text": "Báo \"tạm hết\" ngay gọi là fail fast — lỗi sớm, rẻ, thay vì chờ hết giờ. Còn bán tạm dao rèn sẵn thay cho lỗi gọi là fallback.",
+      "tts_text": "Báo \"tạm hết\" ngay gọi là fail fast — lỗi sớm, rẻ, thay vì chờ hết giờ. Còn bán tạm dao rèn sẵn thay cho lỗi gọi là fallback.",
+      "start": 58.44,
+      "duration": 6.88
+    },
+    {
+      "beat": 12,
+      "planned": "79–85s",
+      "text": "Khác với làng ở chỗ: không có bác Thiết nào đứng canh. Cầu dao tự đếm lỗi, tự đổi trạng thái theo ngưỡng đặt sẵn — đặt sai thì ngắt oan, hoặc mở lại quá vội.",
+      "tts_text": "Khác với làng ở chỗ: không có bác Thiết nào đứng canh. Cầu dao tự đếm lỗi, tự đổi trạng thái theo ngưỡng đặt sẵn — đặt sai thì ngắt oan, hoặc mở lại quá vội.",
+      "start": 65.62,
+      "duration": 8.16
+    },
+    {
+      "beat": 13,
+      "planned": "85–90s",
+      "text": "Biết dừng sớm là cách để một chỗ hỏng không kéo cả làng hỏng theo.",
+      "tts_text": "Biết dừng sớm là cách để một chỗ hỏng không kéo cả làng hỏng theo.",
+      "start": 74.08,
+      "duration": 3.6
+    },
+    {
+      "beat": 14,
+      "planned": "90–93s",
+      "text": "Nhưng rồi… hôm ấy, đội khuân vác chung bị phường than giữ hết.",
+      "tts_text": "Nhưng rồi… hôm ấy, đội khuân vác chung bị phường than giữ hết.",
+      "start": 77.98,
+      "duration": 3.12
+    }
+  ]
+}

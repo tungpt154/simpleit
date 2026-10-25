@@ -40,13 +40,14 @@ Gợi ý mặc định:
 
 ## Âm thanh, voiceover
 
-- Voiceover: **TTS** (đã chốt 2026-10-26). Tạo giọng bằng skill `media-use`. Tuân thủ quy định nhãn AI ở `docs/04-platform-specs.md`. Với series Đình Sinh, xem thêm bible §8.
+- Voiceover: **TTS** (đã chốt 2026-10-26). Tiếng Việt: VieNeu chạy local qua `scripts/tts/` (Kokoro trong skill `media-use` không có tiếng Việt). Tiếng Anh: Kokoro là ứng viên. Tuân thủ quy định nhãn AI ở `docs/04-platform-specs.md`. Với series Đình Sinh, xem thêm bible §8.
 - File voice và nhạc của tập: `episodes/<id>/assets/audio/`. Nhạc dùng chung: `shared/audio/` (kèm license).
 
 ## Câu hỏi mở cần chốt (cập nhật khi có quyết định)
 
 - [x] Voiceover: **TTS** (2026-10-26)
-- [ ] Dịch vụ TTS và giọng cụ thể (giọng Bắc cho tiếng Việt)?
+- [x] Giọng tiếng Việt: VieNeu-TTS v3 Turbo, giọng Thanh Bình, chạy local (2026-10-26) — `series/dinh-sinh/voice.md`
+- [ ] Giọng tiếng Anh?
 - [ ] Phiên bản Remotion / Hyperframes cố định cho dự án?
 - [ ] Style Lemo Opuscar chủ đạo?
 - [ ] Render local hay cloud?

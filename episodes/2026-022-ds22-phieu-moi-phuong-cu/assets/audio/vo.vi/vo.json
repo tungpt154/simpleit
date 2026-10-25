@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 78.7,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Phiếu đặt hàng gửi đúng chỗ… mà vẫn bị trả về.",
+      "tts_text": "Phiếu đặt hàng gửi đúng chỗ… mà vẫn bị trả về.",
+      "start": 0.0,
+      "duration": 2.56
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Làng Đình Sinh, năm ấy có bảy nghìn người. Đặt phường rèn phải điền phiếu: số hiệu, món, cỡ.",
+      "tts_text": "Làng Đình Sinh, năm ấy có bảy nghìn người. Đặt phường rèn phải điền phiếu: số hiệu, món, cỡ.",
+      "start": 2.86,
+      "duration": 4.88
+    },
+    {
+      "beat": 3,
+      "planned": "9–14s",
+      "text": "Phường rèn thấy ô \"cỡ\" mơ hồ, bèn bỏ đi, thay bằng \"dài\" và \"rộng\".",
+      "tts_text": "Phường rèn thấy ô \"cỡ\" mơ hồ, bèn bỏ đi, thay bằng \"dài\" và \"rộng\".",
+      "start": 8.04,
+      "duration": 3.52
+    },
+    {
+      "beat": 4,
+      "planned": "14–21s",
+      "text": "Lúc vài khách quen: chạy sang dặn là xong. Giờ các phường khác, cả năm xóm vẫn giữ phiếu cũ.",
+      "tts_text": "Lúc vài khách quen: chạy sang dặn là xong. Giờ các phường khác, cả năm xóm vẫn giữ phiếu cũ.",
+      "start": 11.86,
+      "duration": 4.88
+    },
+    {
+      "beat": 5,
+      "planned": "21–28s",
+      "text": "Phiếu cũ đến: bị trả lại, hoặc đoán bừa mà rèn. Bà Hai đặt con dao cỡ vừa, nhận về con dao dài như kiếm.",
+      "tts_text": "Phiếu cũ đến: bị trả lại, hoặc đoán bừa mà rèn. Bà Hai đặt con dao cỡ vừa, nhận về con dao dài như kiếm.",
+      "start": 17.04,
+      "duration": 6.0
+    },
+    {
+      "beat": 6,
+      "planned": "28–43s",
+      "text": "Cụ Bá ra lệ: chỉ thêm ô mới; bỏ trống thì làm như cũ. Không xoá, không đổi nghĩa ô cũ. Đổi lớn thì in mẫu hai, nhận cả hai mẫu ít lâu, đóng dấu \"sắp bỏ\" lên mẫu cũ, treo bảng báo ngày thôi nhận. Cái giá: phải đọc cả hai mẫu.",
+      "tts_text": "Cụ Bá ra lệ: chỉ thêm ô mới; bỏ trống thì làm như cũ. Không xoá, không đổi nghĩa ô cũ. Đổi lớn thì in mẫu hai, nhận cả hai mẫu ít lâu, đóng dấu \"sắp bỏ\" lên mẫu cũ, treo bảng báo ngày thôi nhận. Cái giá: phải đọc cả hai mẫu.",
+      "start": 23.34,
+      "duration": 12.24
+    },
+    {
+      "beat": 7,
+      "planned": "43–48s",
+      "text": "Trong phần mềm, mẫu phiếu ấy là API contract — giao ước giữa service và những bên gọi nó.",
+      "tts_text": "Trong phần mềm, mẫu phiếu ấy là ây-pi-ai contract — giao ước giữa service và những bên gọi nó.",
+      "start": 35.88,
+      "duration": 5.44
+    },
+    {
+      "beat": 8,
+      "planned": "48–53s",
+      "text": "Giữ được giao ước gọi là backward compatibility: bên gọi cũ vẫn chạy khi bên kia lên bản mới.",
+      "tts_text": "Giữ được giao ước gọi là backward compatibility: bên gọi cũ vẫn chạy khi bên kia lên bản mới.",
+      "start": 41.62,
+      "duration": 5.44
+    },
+    {
+      "beat": 9,
+      "planned": "53–58s",
+      "text": "Thêm trường mới thường an toàn — miễn là không bắt buộc, và thiếu nó thì mọi việc như cũ.",
+      "tts_text": "Thêm trường mới thường an toàn — miễn là không bắt buộc, và thiếu nó thì mọi việc như cũ.",
+      "start": 47.36,
+      "duration": 4.64
+    },
+    {
+      "beat": 10,
+      "planned": "58–63s",
+      "text": "Xoá trường, đổi tên, hay đổi nghĩa một trường là breaking change — làm hỏng bên gọi cũ.",
+      "tts_text": "Xoá trường, đổi tên, hay đổi nghĩa một trường là breaking change — làm hỏng bên gọi cũ.",
+      "start": 52.3,
+      "duration": 4.72
+    },
+    {
+      "beat": 11,
+      "planned": "63–71s",
+      "text": "Buộc phải phá vỡ thì ra phiên bản mới, giữ bản cũ chạy song song, đánh dấu sắp bỏ — deprecation — và báo trước ngày tắt hẳn.",
+      "tts_text": "Buộc phải phá vỡ thì ra phiên bản mới, giữ bản cũ chạy song song, đánh dấu sắp bỏ — deprecation — và báo trước ngày tắt hẳn.",
+      "start": 57.32,
+      "duration": 6.64
+    },
+    {
+      "beat": 12,
+      "planned": "71–78s",
+      "text": "Khác với làng ở chỗ: người đọc phiếu lạ còn biết hỏi lại. Phần mềm thì không — như Protocol Buffers, bản cũ gặp trường lạ thì lặng lẽ bỏ qua.",
+      "tts_text": "Khác với làng ở chỗ: người đọc phiếu lạ còn biết hỏi lại. Phần mềm thì không — như Protocol Buffers, bản cũ gặp trường lạ thì lặng lẽ bỏ qua.",
+      "start": 64.26,
+      "duration": 7.36
+    },
+    {
+      "beat": 13,
+      "planned": "78–84s",
+      "text": "Đổi luật thì dễ. Bắt cả làng đổi theo cùng một lúc thì không.",
+      "tts_text": "Đổi luật thì dễ. Bắt cả làng đổi theo cùng một lúc thì không.",
+      "start": 71.92,
+      "duration": 3.04
+    },
+    {
+      "beat": 14,
+      "planned": "84–89s",
+      "text": "Nhưng rồi… lò than chậm, phường rèn ngồi chờ, kéo theo cả làng.",
+      "tts_text": "Nhưng rồi… lò than chậm, phường rèn ngồi chờ, kéo theo cả làng.",
+      "start": 75.26,
+      "duration": 3.44
+    }
+  ]
+}

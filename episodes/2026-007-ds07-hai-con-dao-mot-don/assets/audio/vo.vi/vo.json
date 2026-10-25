@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 78.06,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Một đơn hàng. Hai con dao.",
+      "tts_text": "Một đơn hàng. Hai con dao.",
+      "start": 0.0,
+      "duration": 1.6
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng Đình Sinh, năm ấy có một nghìn người. Luật làng: quá giờ không thấy biên nhận thì gửi lại.",
+      "tts_text": "Làng Đình Sinh, năm ấy có một nghìn người. Luật làng: quá giờ không thấy biên nhận thì gửi lại.",
+      "start": 1.9,
+      "duration": 4.72
+    },
+    {
+      "beat": 3,
+      "planned": "10–16s",
+      "text": "Lần đầu: bà Hai đặt một con dao. Thư gửi lại, bác Thiết rèn hai.",
+      "tts_text": "Lần đầu: bà Hai đặt một con dao. Thư gửi lại, bác Thiết rèn hai.",
+      "start": 6.92,
+      "duration": 3.6
+    },
+    {
+      "beat": 4,
+      "planned": "16–22s",
+      "text": "Rồi kho lương nhận hai thư \"xuất mười bao gạo\". Chú Tào xuất cả hai.",
+      "tts_text": "Rồi kho lương nhận hai thư \"xuất mười bao gạo\". Chú Tào xuất cả hai.",
+      "start": 10.82,
+      "duration": 3.6
+    },
+    {
+      "beat": 5,
+      "planned": "22–28s",
+      "text": "Mùa mưa, thư gửi lại càng nhiều, đồ làm trùng chất đầy góc lò.",
+      "tts_text": "Mùa mưa, thư gửi lại càng nhiều, đồ làm trùng chất đầy góc lò.",
+      "start": 14.72,
+      "duration": 3.28
+    },
+    {
+      "beat": 6,
+      "planned": "28–44s",
+      "text": "Cụ Bá đặt lệ: mỗi đơn một số hiệu, kèm tên người gửi, không trùng đơn nào. Bác Thiết ghi sổ những số đã làm. Thư tới, bác lật sổ: số mới thì làm, số cũ thì chỉ gửi lại biên nhận. Cái giá: thêm một cuốn sổ, lần nào cũng phải lật.",
+      "tts_text": "Cụ Bá đặt lệ: mỗi đơn một số hiệu, kèm tên người gửi, không trùng đơn nào. Bác Thiết ghi sổ những số đã làm. Thư tới, bác lật sổ: số mới thì làm, số cũ thì chỉ gửi lại biên nhận. Cái giá: thêm một cuốn sổ, lần nào cũng phải lật.",
+      "start": 18.3,
+      "duration": 13.04
+    },
+    {
+      "beat": 7,
+      "planned": "44–51s",
+      "text": "Trong phần mềm, việc này gọi là idempotency: làm một lần hay nhiều lần, tác dụng như nhau.",
+      "tts_text": "Trong phần mềm, việc này gọi là idempotency: làm một lần hay nhiều lần, tác dụng như nhau.",
+      "start": 31.64,
+      "duration": 4.56
+    },
+    {
+      "beat": 8,
+      "planned": "51–60s",
+      "text": "Số hiệu đơn là idempotency key: bên gửi tạo một mã duy nhất, gửi lại dùng đúng mã cũ. Bên nhận thấy mã đã gặp thì trả lại kết quả lần trước.",
+      "tts_text": "Số hiệu đơn là idempotency key: bên gửi tạo một mã duy nhất, gửi lại dùng đúng mã cũ. Bên nhận thấy mã đã gặp thì trả lại kết quả lần trước.",
+      "start": 36.5,
+      "duration": 7.6
+    },
+    {
+      "beat": 9,
+      "planned": "60–67s",
+      "text": "Lật sổ để bỏ bản trùng là deduplication — khử trùng lặp. Nên ghi số hiệu cùng lúc với làm việc, kẻo làm xong chưa kịp ghi.",
+      "tts_text": "Lật sổ để bỏ bản trùng là deduplication — khử trùng lặp. Nên ghi số hiệu cùng lúc với làm việc, kẻo làm xong chưa kịp ghi.",
+      "start": 44.4,
+      "duration": 6.72
+    },
+    {
+      "beat": 10,
+      "planned": "67–73s",
+      "text": "Có việc tự nó đã idempotent: \"ghi nợ là mười đồng\" gửi mấy lần cũng thế. \"Cộng thêm mười đồng\" thì không.",
+      "tts_text": "Có việc tự nó đã idempotent: \"ghi nợ là mười đồng\" gửi mấy lần cũng thế. \"Cộng thêm mười đồng\" thì không.",
+      "start": 51.42,
+      "duration": 5.12
+    },
+    {
+      "beat": 11,
+      "planned": "73–80s",
+      "text": "Không có \"đúng một lần\" miễn phí. Message vẫn có thể tới nhiều lần; bên nhận bỏ qua bản trùng thì kết quả như một lần.",
+      "tts_text": "Không có \"đúng một lần\" miễn phí. Message vẫn có thể tới nhiều lần; bên nhận bỏ qua bản trùng thì kết quả như một lần.",
+      "start": 56.84,
+      "duration": 6.0
+    },
+    {
+      "beat": 12,
+      "planned": "80–85s",
+      "text": "Khác với làng ở chỗ: bác Thiết giữ sổ được mãi. Máy thường chỉ nhớ số hiệu một thời gian; xoá sớm quá, bản trùng đến muộn lại bị làm lần nữa.",
+      "tts_text": "Khác với làng ở chỗ: bác Thiết giữ sổ được mãi. Máy thường chỉ nhớ số hiệu một thời gian; xoá sớm quá, bản trùng đến muộn lại bị làm lần nữa.",
+      "start": 63.14,
+      "duration": 7.2
+    },
+    {
+      "beat": 13,
+      "planned": "85–89s",
+      "text": "Gửi lại là chuyện thường. Làm lại mới là chuyện nguy hiểm.",
+      "tts_text": "Gửi lại là chuyện thường. Làm lại mới là chuyện nguy hiểm.",
+      "start": 70.64,
+      "duration": 2.96
+    },
+    {
+      "beat": 14,
+      "planned": "89–93s",
+      "text": "Nhưng rồi… cầu sang xóm Chợ gãy nửa buổi. Sửa xong, cả làng gửi lại cùng một lúc.",
+      "tts_text": "Nhưng rồi… cầu sang xóm Chợ gãy nửa buổi. Sửa xong, cả làng gửi lại cùng một lúc.",
+      "start": 73.9,
+      "duration": 4.16
+    }
+  ]
+}

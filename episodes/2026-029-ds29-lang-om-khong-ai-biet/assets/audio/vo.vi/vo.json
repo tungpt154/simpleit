@@ -1,0 +1,111 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 77.77,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Đội tuần báo mọi thứ ổn… mà cả chợ đang chờ.",
+      "tts_text": "Đội tuần báo mọi thứ ổn… mà cả chợ đang chờ.",
+      "start": 0.0,
+      "duration": 2.64
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng Đình Sinh, năm ấy có chín nghìn rưỡi người. Một sáng, chợ chậm hẳn.",
+      "tts_text": "Làng Đình Sinh, năm ấy có chín nghìn rưỡi người. Một sáng, chợ chậm hẳn.",
+      "start": 2.94,
+      "duration": 3.84
+    },
+    {
+      "beat": 3,
+      "planned": "10–18s",
+      "text": "Anh Tuần đi một vòng. Lò rèn đỏ lửa, kho mở cửa, bến đò có người. Anh báo: \"Mọi thứ ổn.\"",
+      "tts_text": "Anh Tuần đi một vòng. Lò rèn đỏ lửa, kho mở cửa, bến đò có người. Anh báo: \"Mọi thứ ổn.\"",
+      "start": 7.08,
+      "duration": 5.04
+    },
+    {
+      "beat": 4,
+      "planned": "18–25s",
+      "text": "Nhưng bà Hai chờ gạo từ sáng tới trưa. Không ai biết chậm ở đâu.",
+      "tts_text": "Nhưng bà Hai chờ gạo từ sáng tới trưa. Không ai biết chậm ở đâu.",
+      "start": 12.42,
+      "duration": 3.04
+    },
+    {
+      "beat": 5,
+      "planned": "25–42s",
+      "text": "Thầy Phúc bảo: làng cũng như người, phải bắt mạch đều. Mỗi trạm đếm việc, đo thời gian chờ. Mỗi trạm ghi sổ trực: chuyện gì, lúc nào. Mỗi lá thư buộc một dải vải chàm, qua trạm nào ghi lại. Dân bắt đầu chờ lâu thì đánh trống. Cái giá: thêm việc ghi chép ở mọi trạm.",
+      "tts_text": "Thầy Phúc bảo: làng cũng như người, phải bắt mạch đều. Mỗi trạm đếm việc, đo thời gian chờ. Mỗi trạm ghi sổ trực: chuyện gì, lúc nào. Mỗi lá thư buộc một dải vải chàm, qua trạm nào ghi lại. Dân bắt đầu chờ lâu thì đánh trống. Cái giá: thêm việc ghi chép ở mọi trạm.",
+      "start": 15.76,
+      "duration": 14.81
+    },
+    {
+      "beat": 6,
+      "planned": "42–48s",
+      "text": "Lần theo dải vải chàm, thấy ngay: thư nào cũng kẹt ở bến đò — đò hỏng một mái chèo, mỗi chuyến chở được nửa.",
+      "tts_text": "Lần theo dải vải chàm, thấy ngay: thư nào cũng kẹt ở bến đò — đò hỏng một mái chèo, mỗi chuyến chở được nửa.",
+      "start": 30.87,
+      "duration": 5.44
+    },
+    {
+      "beat": 7,
+      "planned": "48–53s",
+      "text": "Trong phần mềm, đây là observability — khả năng quan sát: hỏi được hệ thống từ bên ngoài đang hỏng ở đâu, vì sao.",
+      "tts_text": "Trong phần mềm, đây là observability — khả năng quan sát: hỏi được hệ thống từ bên ngoài đang hỏng ở đâu, vì sao.",
+      "start": 36.61,
+      "duration": 6.08
+    },
+    {
+      "beat": 8,
+      "planned": "53–62s",
+      "text": "Muốn hỏi được, hệ thống phải tự phát tín hiệu. Metrics: số đo lúc chạy, như bắt mạch. Logs: bản ghi sự kiện có thời điểm, như sổ trực.",
+      "tts_text": "Muốn hỏi được, hệ thống phải tự phát tín hiệu. Metrics: số đo lúc chạy, như bắt mạch. Logs: bản ghi sự kiện có thời điểm, như sổ trực.",
+      "start": 42.99,
+      "duration": 7.6
+    },
+    {
+      "beat": 9,
+      "planned": "62–68s",
+      "text": "Traces: đường đi của một yêu cầu qua nhiều service, nhờ một mã chung đi kèm — như dải vải chàm buộc theo lá thư.",
+      "tts_text": "Traces: đường đi của một yêu cầu qua nhiều service, nhờ một mã chung đi kèm — như dải vải chàm buộc theo lá thư.",
+      "start": 50.89,
+      "duration": 5.84
+    },
+    {
+      "beat": 10,
+      "planned": "68–75s",
+      "text": "Ít nhất nên đo bốn thứ — bốn tín hiệu vàng: thời gian chờ, lượng việc, tỉ lệ lỗi, và mức đầy. Và đánh trống theo triệu chứng người dùng thấy — không phải chỉ vì một lò nóng.",
+      "tts_text": "Ít nhất nên đo bốn thứ — bốn tín hiệu vàng: thời gian chờ, lượng việc, tỉ lệ lỗi, và mức đầy. Và đánh trống theo triệu chứng người dùng thấy — không phải chỉ vì một lò nóng.",
+      "start": 57.03,
+      "duration": 8.64
+    },
+    {
+      "beat": 11,
+      "planned": "75–83s",
+      "text": "Khác với làng ở chỗ: máy không than ốm. \"Còn trả lời\" chưa có nghĩa là phục vụ tốt — và máy chỉ kể những gì đã cài cho nó ghi.",
+      "tts_text": "Khác với làng ở chỗ: máy không than ốm. \"Còn trả lời\" chưa có nghĩa là phục vụ tốt — và máy chỉ kể những gì đã cài cho nó ghi.",
+      "start": 65.97,
+      "duration": 6.24
+    },
+    {
+      "beat": 12,
+      "planned": "83–88s",
+      "text": "Không đo thì chỉ đoán. Mà làng càng đông, đoán sai càng đắt.",
+      "tts_text": "Không đo thì chỉ đoán. Mà làng càng đông, đoán sai càng đắt.",
+      "start": 72.51,
+      "duration": 2.96
+    },
+    {
+      "beat": 13,
+      "planned": "88–91s",
+      "text": "Nhưng rồi… đêm ấy, kho lương cháy.",
+      "tts_text": "Nhưng rồi… đêm ấy, kho lương cháy.",
+      "start": 75.77,
+      "duration": 2.0
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 78.62,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Hai lá thư, cùng một nét chữ… một lá là giả.",
+      "tts_text": "Hai lá thư, cùng một nét chữ… một lá là giả.",
+      "start": 0.0,
+      "duration": 2.8
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng Đình Sinh, năm ấy vẫn chín nghìn người.",
+      "tts_text": "Làng Đình Sinh, năm ấy vẫn chín nghìn người.",
+      "start": 3.1,
+      "duration": 2.16
+    },
+    {
+      "beat": 3,
+      "planned": "10–17s",
+      "text": "Không vào được kho, người lạ đổi cách. Chú Tào nhận một lá thư: \"Cụ Bá lệnh xuất năm mươi bao gạo.\"",
+      "tts_text": "Không vào được kho, người lạ đổi cách. Chú Tào nhận một lá thư: \"Cụ Bá lệnh xuất năm mươi bao gạo.\"",
+      "start": 5.56,
+      "duration": 5.52
+    },
+    {
+      "beat": 4,
+      "planned": "17–24s",
+      "text": "Nét chữ giống hệt. Chú Tào làm theo; năm mươi bao gạo ra khỏi làng.",
+      "tts_text": "Nét chữ giống hệt. Chú Tào làm theo; năm mươi bao gạo ra khỏi làng.",
+      "start": 11.38,
+      "duration": 3.84
+    },
+    {
+      "beat": 5,
+      "planned": "24–31s",
+      "text": "Cụ Bá chưa từng viết lá thư ấy. Nhìn chữ, không ai phân biệt được.",
+      "tts_text": "Cụ Bá chưa từng viết lá thư ấy. Nhìn chữ, không ai phân biệt được.",
+      "start": 15.52,
+      "duration": 3.36
+    },
+    {
+      "beat": 6,
+      "planned": "31–45s",
+      "text": "Từ đó, cụ Bá có một con dấu riêng, chỉ cụ giữ. Mẫu dấu treo ở đình, ai cũng đối chiếu. Dấu không khớp mẫu: không làm. Cái giá: dấu thật vẫn có thể bị khắc giả.",
+      "tts_text": "Từ đó, cụ Bá có một con dấu riêng, chỉ cụ giữ. Mẫu dấu treo ở đình, ai cũng đối chiếu. Dấu không khớp mẫu: không làm. Cái giá: dấu thật vẫn có thể bị khắc giả.",
+      "start": 19.18,
+      "duration": 8.72
+    },
+    {
+      "beat": 7,
+      "planned": "45–51s",
+      "text": "Trong phần mềm, con dấu ấy là digital signature — chữ ký số.",
+      "tts_text": "Trong phần mềm, con dấu ấy là digital signature — chữ ký số.",
+      "start": 28.2,
+      "duration": 3.6
+    },
+    {
+      "beat": 8,
+      "planned": "51–60s",
+      "text": "Người ký có một cặp khoá. Khoá bí mật để ký — chỉ người ấy giữ, như con dấu của cụ. Khoá công khai để kiểm — ai cũng có, nhưng phải chắc đó đúng là khoá của cụ, như mẫu dấu treo ở chính đình làng.",
+      "tts_text": "Người ký có một cặp khoá. Khoá bí mật để ký — chỉ người ấy giữ, như con dấu của cụ. Khoá công khai để kiểm — ai cũng có, nhưng phải chắc đó đúng là khoá của cụ, như mẫu dấu treo ở chính đình làng.",
+      "start": 32.1,
+      "duration": 10.16
+    },
+    {
+      "beat": 9,
+      "planned": "60–67s",
+      "text": "Chữ ký tính từ chính nội dung thư, thường qua một bản tóm tắt. Kiểm khớp là thư không bị sửa — integrity — và đúng người giữ khoá ấy đã ký — authenticity.",
+      "tts_text": "Chữ ký tính từ chính nội dung thư, thường qua một bản tóm tắt. Kiểm khớp là thư không bị sửa — integrity — và đúng người giữ khoá ấy đã ký — authenticity.",
+      "start": 42.56,
+      "duration": 8.56
+    },
+    {
+      "beat": 10,
+      "planned": "67–74s",
+      "text": "Thuật toán được thiết kế để không có khoá bí mật thì không tạo được chữ ký hợp lệ. Nhưng khoá lộ, kẻ gian ký như thật.",
+      "tts_text": "Thuật toán được thiết kế để không có khoá bí mật thì không tạo được chữ ký hợp lệ. Nhưng khoá lộ, kẻ gian ký như thật.",
+      "start": 51.42,
+      "duration": 5.84
+    },
+    {
+      "beat": 11,
+      "planned": "74–79s",
+      "text": "Ký không phải mã hoá. Thư có chữ ký, ai cầm cũng đọc được. Muốn giấu, phải mã hoá.",
+      "tts_text": "Ký không phải mã hoá. Thư có chữ ký, ai cầm cũng đọc được. Muốn giấu, phải mã hoá.",
+      "start": 57.56,
+      "duration": 5.04
+    },
+    {
+      "beat": 12,
+      "planned": "79–86s",
+      "text": "Khác với làng ở chỗ: con dấu in lên tờ nào cũng y hệt, chẳng gắn gì với chữ. Chữ ký số thì gắn với nội dung: sửa một chữ là không còn khớp.",
+      "tts_text": "Khác với làng ở chỗ: con dấu in lên tờ nào cũng y hệt, chẳng gắn gì với chữ. Chữ ký số thì gắn với nội dung: sửa một chữ là không còn khớp.",
+      "start": 62.9,
+      "duration": 7.28
+    },
+    {
+      "beat": 13,
+      "planned": "86–91s",
+      "text": "Nét chữ thì bắt chước được. Thứ cần là bằng chứng mà không giữ khoá thì không làm giả nổi.",
+      "tts_text": "Nét chữ thì bắt chước được. Thứ cần là bằng chứng mà không giữ khoá thì không làm giả nổi.",
+      "start": 70.48,
+      "duration": 4.48
+    },
+    {
+      "beat": 14,
+      "planned": "91–94s",
+      "text": "Nhưng rồi… làng đông, chuyện lạ xảy ra mà không ai biết từ đâu.",
+      "tts_text": "Nhưng rồi… làng đông, chuyện lạ xảy ra mà không ai biết từ đâu.",
+      "start": 75.26,
+      "duration": 3.36
+    }
+  ]
+}

@@ -29,4 +29,4 @@
 2. Đọc to và bấm giờ ít nhất tập 1 để hiệu chỉnh tốc độ đọc (bible §6 đang dùng ước lượng ~220 âm tiết/phút).
 3. Nhờ người am hiểu tranh Đông Hồ xem lại bảng màu/chất liệu ở bible §8.
 4. ~~Kiểm tra tên "Đình Sinh"~~ — đã kiểm tra: tên này có trong một câu ca dao về Hải Dương, nhiều khả năng là tên một làng có thật, nên mọi bài đăng đều có dòng "làng hư cấu" (xem [publish-notes.md](publish-notes.md)).
-5. ~~Chốt giọng đọc~~ — đã chốt **TTS**. Còn phải chọn dịch vụ và giọng Bắc cụ thể, rồi đọc thử tập 1 để hiệu chỉnh tốc độ (bible §8).
+5. ~~Chốt giọng đọc~~ — đã chốt: **VieNeu-TTS, giọng Thanh Bình** ([voice.md](voice.md)). Còn việc: hỏi tác giả VieNeu về giấy phép dùng thương mại, nghe và chỉnh [từ điển phát âm](pronunciation.tsv).

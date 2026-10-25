@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 77.58,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Tấm bảng vừa xoá… cả chợ ùa vào kho.",
+      "tts_text": "Tấm bảng vừa xoá… cả chợ ùa vào kho.",
+      "start": 0.0,
+      "duration": 2.24
+    },
+    {
+      "beat": 2,
+      "planned": "3–11s",
+      "text": "Làng Đình Sinh, năm ấy có năm nghìn người. Xóm nào cũng có bảng giá riêng. Luật làng: giờ Thìn, mọi bảng xoá đi, chép lại từ kho.",
+      "tts_text": "Làng Đình Sinh, năm ấy có năm nghìn người. Xóm nào cũng có bảng giá riêng. Luật làng: giờ Thìn, mọi bảng xoá đi, chép lại từ kho.",
+      "start": 2.54,
+      "duration": 6.56
+    },
+    {
+      "beat": 3,
+      "planned": "11–17s",
+      "text": "Lúc chợ vắng: bảng xoá, vài người vào kho hỏi, rồi chép lại lên bảng. Xong.",
+      "tts_text": "Lúc chợ vắng: bảng xoá, vài người vào kho hỏi, rồi chép lại lên bảng. Xong.",
+      "start": 9.4,
+      "duration": 4.08
+    },
+    {
+      "beat": 4,
+      "planned": "17–27s",
+      "text": "Hôm ấy chợ đông. Đúng giờ Thìn, bảng trắng trơn. Hai trăm người không thấy giá, cùng chạy vào kho — cùng hỏi đúng một câu.",
+      "tts_text": "Hôm ấy chợ đông. Đúng giờ Thìn, bảng trắng trơn. Hai trăm người không thấy giá, cùng chạy vào kho — cùng hỏi đúng một câu.",
+      "start": 13.78,
+      "duration": 5.84
+    },
+    {
+      "beat": 5,
+      "planned": "27–36s",
+      "text": "Năm xóm xoá cùng một giờ, nên cả năm xóm cùng kéo đến. Kho ngập người, gạo không xuất được.",
+      "tts_text": "Năm xóm xoá cùng một giờ, nên cả năm xóm cùng kéo đến. Kho ngập người, gạo không xuất được.",
+      "start": 19.92,
+      "duration": 4.72
+    },
+    {
+      "beat": 6,
+      "planned": "36–50s",
+      "text": "Cụ Bá ra ba lệ. Bảng trống thì chỉ một người đi hỏi, ai cũng đợi người ấy. Chép giá mới lên trước, rồi mới xoá giá cũ. Và mỗi xóm xoá lệch nhau một lúc. Cái giá: phải có người canh bảng, và có lúc phải đứng đợi.",
+      "tts_text": "Cụ Bá ra ba lệ. Bảng trống thì chỉ một người đi hỏi, ai cũng đợi người ấy. Chép giá mới lên trước, rồi mới xoá giá cũ. Và mỗi xóm xoá lệch nhau một lúc. Cái giá: phải có người canh bảng, và có lúc phải đứng đợi.",
+      "start": 24.94,
+      "duration": 11.6
+    },
+    {
+      "beat": 7,
+      "planned": "50–56s",
+      "text": "Trong phần mềm, chuyện này gọi là cache stampede — hay thundering herd.",
+      "tts_text": "Trong phần mềm, chuyện này gọi là cache stampede — hay thundering herd.",
+      "start": 36.84,
+      "duration": 3.76
+    },
+    {
+      "beat": 8,
+      "planned": "56–63s",
+      "text": "Một mục được đọc nhiều vừa hết hạn: rất nhiều yêu cầu cùng miss, cùng đi hỏi nguồn. Nguồn chậm đi, yêu cầu lại dồn thêm.",
+      "tts_text": "Một mục được đọc nhiều vừa hết hạn: rất nhiều yêu cầu cùng miss, cùng đi hỏi nguồn. Nguồn chậm đi, yêu cầu lại dồn thêm.",
+      "start": 40.9,
+      "duration": 5.84
+    },
+    {
+      "beat": 9,
+      "planned": "63–68s",
+      "text": "Cách thứ nhất là request coalescing: cùng một câu hỏi, chỉ một yêu cầu đi lấy, những yêu cầu khác chờ kết quả đó.",
+      "tts_text": "Cách thứ nhất là request coalescing: cùng một câu hỏi, chỉ một yêu cầu đi lấy, những yêu cầu khác chờ kết quả đó.",
+      "start": 47.04,
+      "duration": 6.08
+    },
+    {
+      "beat": 10,
+      "planned": "68–73s",
+      "text": "Cách thứ hai: làm mới trước khi hết hạn — refresh-ahead.",
+      "tts_text": "Cách thứ hai: làm mới trước khi hết hạn — refresh-ahead.",
+      "start": 53.42,
+      "duration": 3.36
+    },
+    {
+      "beat": 11,
+      "planned": "73–78s",
+      "text": "Cách thứ ba: cộng thêm một chút ngẫu nhiên vào thời hạn — TTL jitter — để các mục không hết hạn cùng lúc.",
+      "tts_text": "Cách thứ ba: cộng thêm một chút ngẫu nhiên vào thời hạn — TTL jitter — để các mục không hết hạn cùng lúc.",
+      "start": 57.08,
+      "duration": 5.36
+    },
+    {
+      "beat": 12,
+      "planned": "78–84s",
+      "text": "Khác với làng ở chỗ: dân làng còn nhìn thấy đám đông, được dặn là biết đứng đợi. Các yêu cầu trong máy thì không thấy nhau — việc gom phải được viết sẵn vào hệ thống.",
+      "tts_text": "Khác với làng ở chỗ: dân làng còn nhìn thấy đám đông, được dặn là biết đứng đợi. Các yêu cầu trong máy thì không thấy nhau — việc gom phải được viết sẵn vào hệ thống.",
+      "start": 62.74,
+      "duration": 8.0
+    },
+    {
+      "beat": 13,
+      "planned": "84–89s",
+      "text": "Cái bảng không chỉ giúp trả lời nhanh. Nó đang che chắn cho cả cái kho.",
+      "tts_text": "Cái bảng không chỉ giúp trả lời nhanh. Nó đang che chắn cho cả cái kho.",
+      "start": 71.04,
+      "duration": 3.6
+    },
+    {
+      "beat": 14,
+      "planned": "89–92s",
+      "text": "Nhưng rồi… xóm Đông chuyển mười bao gạo sang xóm Đoài.",
+      "tts_text": "Nhưng rồi… xóm Đông chuyển mười bao gạo sang xóm Đoài.",
+      "start": 74.94,
+      "duration": 2.64
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 74.88,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Người lạ vào tận kho lương… bằng một câu nói.",
+      "tts_text": "Người lạ vào tận kho lương… bằng một câu nói.",
+      "start": 0.0,
+      "duration": 2.32
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng Đình Sinh, năm ấy có chín nghìn người. Sau hội, người lạ ra vào.",
+      "tts_text": "Làng Đình Sinh, năm ấy có chín nghìn người. Sau hội, người lạ ra vào.",
+      "start": 2.62,
+      "duration": 3.76
+    },
+    {
+      "beat": 3,
+      "planned": "10–17s",
+      "text": "Ông Cổng chỉ hỏi một câu: \"Anh là ai?\" Làng nhỏ thì ai ông cũng biết mặt.",
+      "tts_text": "Ông Cổng chỉ hỏi một câu: \"Anh là ai?\" Làng nhỏ thì ai ông cũng biết mặt.",
+      "start": 6.68,
+      "duration": 4.48
+    },
+    {
+      "beat": 4,
+      "planned": "17–24s",
+      "text": "Hôm ấy, một người lạ đáp: \"Cháu là cháu cụ Bá.\" Ông Cổng không biết mặt, nghe tên cụ thì cho qua.",
+      "tts_text": "Hôm ấy, một người lạ đáp: \"Cháu là cháu cụ Bá.\" Ông Cổng không biết mặt, nghe tên cụ thì cho qua.",
+      "start": 11.46,
+      "duration": 5.44
+    },
+    {
+      "beat": 5,
+      "planned": "24–31s",
+      "text": "Qua cổng, người ấy đi thẳng vào kho lương. Không ai hỏi thêm — \"đã qua cổng rồi\".",
+      "tts_text": "Qua cổng, người ấy đi thẳng vào kho lương. Không ai hỏi thêm — \"đã qua cổng rồi\".",
+      "start": 17.2,
+      "duration": 4.16
+    },
+    {
+      "beat": 6,
+      "planned": "31–46s",
+      "text": "Cụ Bá tách thành hai câu hỏi. Một: \"Có đúng là anh không?\" — phải có thẻ bài, có người làng nhận mặt. Hai: \"Anh được vào đâu?\" — tra sổ quyền. Chú Tào được vào kho. Cháu cụ Bá thật cũng chỉ được vào nhà cụ. Cái giá: ra vào chậm hơn, sổ phải luôn đúng.",
+      "tts_text": "Cụ Bá tách thành hai câu hỏi. Một: \"Có đúng là anh không?\" — phải có thẻ bài, có người làng nhận mặt. Hai: \"Anh được vào đâu?\" — tra sổ quyền. Chú Tào được vào kho. Cháu cụ Bá thật cũng chỉ được vào nhà cụ. Cái giá: ra vào chậm hơn, sổ phải luôn đúng.",
+      "start": 21.66,
+      "duration": 13.28
+    },
+    {
+      "beat": 7,
+      "planned": "46–52s",
+      "text": "Trong phần mềm, câu hỏi thứ nhất là authentication — xác thực: kiểm tra bạn có đúng là người bạn nói không.",
+      "tts_text": "Trong phần mềm, câu hỏi thứ nhất là authentication — xác thực: kiểm tra bạn có đúng là người bạn nói không.",
+      "start": 35.24,
+      "duration": 5.52
+    },
+    {
+      "beat": 8,
+      "planned": "52–59s",
+      "text": "Câu hỏi thứ hai là authorization — phân quyền: quyết định bạn được làm gì, vào đâu. Nó là bước khác, thường đến sau xác thực.",
+      "tts_text": "Câu hỏi thứ hai là authorization — phân quyền: quyết định bạn được làm gì, vào đâu. Nó là bước khác, thường đến sau xác thực.",
+      "start": 41.06,
+      "duration": 6.24
+    },
+    {
+      "beat": 9,
+      "planned": "59–66s",
+      "text": "Người qua được bước một vẫn có thể bị từ chối ở bước hai — cháu cụ Bá thật cũng không vào được kho.",
+      "tts_text": "Người qua được bước một vẫn có thể bị từ chối ở bước hai — cháu cụ Bá thật cũng không vào được kho.",
+      "start": 47.6,
+      "duration": 4.64
+    },
+    {
+      "beat": 10,
+      "planned": "66–73s",
+      "text": "Mỗi người chỉ được đúng quyền cần cho việc của mình — gọi là least privilege, đặc quyền tối thiểu. Chưa được cấp quyền thì mặc định là không.",
+      "tts_text": "Mỗi người chỉ được đúng quyền cần cho việc của mình — gọi là least privilege, đặc quyền tối thiểu. Chưa được cấp quyền thì mặc định là không.",
+      "start": 52.54,
+      "duration": 6.72
+    },
+    {
+      "beat": 11,
+      "planned": "73–82s",
+      "text": "Khác với làng ở chỗ: máy không nhìn mặt được ai. Ai đưa đúng mật khẩu, khoá hay mã thì máy coi là người ấy — nên phải giữ kỹ những thứ đó, và kiểm quyền ở mọi yêu cầu.",
+      "tts_text": "Khác với làng ở chỗ: máy không nhìn mặt được ai. Ai đưa đúng mật khẩu, khoá hay mã thì máy coi là người ấy — nên phải giữ kỹ những thứ đó, và kiểm quyền ở mọi yêu cầu.",
+      "start": 59.56,
+      "duration": 8.4
+    },
+    {
+      "beat": 12,
+      "planned": "82–87s",
+      "text": "Biết bạn là ai chưa có nghĩa là bạn được vào mọi nơi.",
+      "tts_text": "Biết bạn là ai chưa có nghĩa là bạn được vào mọi nơi.",
+      "start": 68.26,
+      "duration": 2.96
+    },
+    {
+      "beat": 13,
+      "planned": "87–91s",
+      "text": "Nhưng rồi… không vào được kho, kẻ gian làm giả thư trưởng làng.",
+      "tts_text": "Nhưng rồi… không vào được kho, kẻ gian làm giả thư trưởng làng.",
+      "start": 71.52,
+      "duration": 3.36
+    }
+  ]
+}

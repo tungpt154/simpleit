@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 76.94,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Bà Hai bán đúng giá trên bảng… mà vẫn lỗ.",
+      "tts_text": "Bà Hai bán đúng giá trên bảng… mà vẫn lỗ.",
+      "start": 0.0,
+      "duration": 2.4
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng Đình Sinh, năm ấy có năm nghìn người. Từ hôm có tấm bảng ở cổng chợ, chẳng ai phải vào kho hỏi giá nữa.",
+      "tts_text": "Làng Đình Sinh, năm ấy có năm nghìn người. Từ hôm có tấm bảng ở cổng chợ, chẳng ai phải vào kho hỏi giá nữa.",
+      "start": 2.7,
+      "duration": 5.52
+    },
+    {
+      "beat": 3,
+      "planned": "10–17s",
+      "text": "Lúc giá cả tháng mới đổi một lần: bảng sai cũng chẳng mấy khi.",
+      "tts_text": "Lúc giá cả tháng mới đổi một lần: bảng sai cũng chẳng mấy khi.",
+      "start": 8.52,
+      "duration": 2.96
+    },
+    {
+      "beat": 4,
+      "planned": "17–27s",
+      "text": "Rồi giá đổi trong một buổi sáng. Kho tăng giá gạo, sổ kho đã sửa. Ngoài cổng chợ, bảng vẫn con số hôm qua.",
+      "tts_text": "Rồi giá đổi trong một buổi sáng. Kho tăng giá gạo, sổ kho đã sửa. Ngoài cổng chợ, bảng vẫn con số hôm qua.",
+      "start": 11.78,
+      "duration": 5.68
+    },
+    {
+      "beat": 5,
+      "planned": "27–34s",
+      "text": "Bà Hai lấy gạo ở kho, ghi nợ, cuối tháng mới tính. Bà bán theo giá bảng cũ. Cuối tháng cộng sổ: lỗ.",
+      "tts_text": "Bà Hai lấy gạo ở kho, ghi nợ, cuối tháng mới tính. Bà bán theo giá bảng cũ. Cuối tháng cộng sổ: lỗ.",
+      "start": 17.76,
+      "duration": 5.44
+    },
+    {
+      "beat": 6,
+      "planned": "34–48s",
+      "text": "Làng bàn ra hai cách. Mỗi sáng xoá bảng, chép lại từ kho. Kho đổi giá thì cử người chạy ra xoá dòng ấy ngay. Góc bảng ghi thêm giờ chép cho người xem biết. Bảng càng tươi, người càng phải chạy nhiều.",
+      "tts_text": "Làng bàn ra hai cách. Mỗi sáng xoá bảng, chép lại từ kho. Kho đổi giá thì cử người chạy ra xoá dòng ấy ngay. Góc bảng ghi thêm giờ chép cho người xem biết. Bảng càng tươi, người càng phải chạy nhiều.",
+      "start": 23.5,
+      "duration": 10.0
+    },
+    {
+      "beat": 7,
+      "planned": "48–54s",
+      "text": "Trong phần mềm, đây là cache invalidation — làm cho bản sao trong cache khỏi nói chuyện cũ.",
+      "tts_text": "Trong phần mềm, đây là cache invalidation — làm cho bản sao trong cache khỏi nói chuyện cũ.",
+      "start": 33.8,
+      "duration": 5.04
+    },
+    {
+      "beat": 8,
+      "planned": "54–58s",
+      "text": "Câu đùa nổi tiếng, thường được cho là của Phil Karlton, xếp nó vào hai việc khó nhất của ngành.",
+      "tts_text": "Câu đùa nổi tiếng, thường được cho là của Phil Karlton, xếp nó vào hai việc khó nhất của ngành.",
+      "start": 39.14,
+      "duration": 4.32
+    },
+    {
+      "beat": 9,
+      "planned": "58–63s",
+      "text": "Dữ liệu đã cũ mà vẫn được trả ra gọi là stale data.",
+      "tts_text": "Dữ liệu đã cũ mà vẫn được trả ra gọi là stale data.",
+      "start": 43.76,
+      "duration": 3.2
+    },
+    {
+      "beat": 10,
+      "planned": "63–70s",
+      "text": "Cách thứ nhất là TTL: hết hạn sau một khoảng thời gian. Ngắn quá thì cứ phải vào kho; dài quá thì bảng cũ lâu.",
+      "tts_text": "Cách thứ nhất là TTL: hết hạn sau một khoảng thời gian. Ngắn quá thì cứ phải vào kho; dài quá thì bảng cũ lâu.",
+      "start": 47.26,
+      "duration": 6.32
+    },
+    {
+      "beat": 11,
+      "planned": "70–78s",
+      "text": "Cách thứ hai: ghi vào kho trước, rồi xoá mục trong cache — invalidate on write. Nếu muốn ghi kho và sửa bảng trong cùng một lần, đó là write-through: tươi ngay, nhưng ghi chậm hơn.",
+      "tts_text": "Cách thứ hai: ghi vào kho trước, rồi xoá mục trong cache — invalidate on write. Nếu muốn ghi kho và sửa bảng trong cùng một lần, đó là write-through: tươi ngay, nhưng ghi chậm hơn.",
+      "start": 53.88,
+      "duration": 9.52
+    },
+    {
+      "beat": 12,
+      "planned": "78–84s",
+      "text": "Khác với làng ở chỗ: máy làm rất nhiều việc cùng lúc, nên thứ tự cũng quan trọng. Xoá bảng trước khi sửa kho, giá cũ có thể bị chép lại ngay.",
+      "tts_text": "Khác với làng ở chỗ: máy làm rất nhiều việc cùng lúc, nên thứ tự cũng quan trọng. Xoá bảng trước khi sửa kho, giá cũ có thể bị chép lại ngay.",
+      "start": 63.7,
+      "duration": 7.36
+    },
+    {
+      "beat": 13,
+      "planned": "84–89s",
+      "text": "Bảng giá nhanh hơn kho. Nhưng kho mới là nơi nói thật.",
+      "tts_text": "Bảng giá nhanh hơn kho. Nhưng kho mới là nơi nói thật.",
+      "start": 71.36,
+      "duration": 2.96
+    },
+    {
+      "beat": 14,
+      "planned": "89–92s",
+      "text": "Nhưng rồi… bảng bị xoá đúng lúc chợ đông nhất.",
+      "tts_text": "Nhưng rồi… bảng bị xoá đúng lúc chợ đông nhất.",
+      "start": 74.62,
+      "duration": 2.32
+    }
+  ]
+}

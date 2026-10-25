@@ -1,0 +1,111 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 74.48,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Hội làng đông gấp ba… mà bếp chỉ nấu đủ một.",
+      "tts_text": "Hội làng đông gấp ba… mà bếp chỉ nấu đủ một.",
+      "start": 0.0,
+      "duration": 2.4
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng Đình Sinh, năm ấy có tám nghìn rưỡi người. Hội làng năm nay, khách thập phương kéo về.",
+      "tts_text": "Làng Đình Sinh, năm ấy có tám nghìn rưỡi người. Hội làng năm nay, khách thập phương kéo về.",
+      "start": 2.7,
+      "duration": 4.48
+    },
+    {
+      "beat": 3,
+      "planned": "10–16s",
+      "text": "Làng đã phát thẻ ở cổng. Nhưng hội làng thì không thể đuổi khách về mãi.",
+      "tts_text": "Làng đã phát thẻ ở cổng. Nhưng hội làng thì không thể đuổi khách về mãi.",
+      "start": 7.48,
+      "duration": 3.6
+    },
+    {
+      "beat": 4,
+      "planned": "16–26s",
+      "text": "Khách đông gấp ba dự tính. Bếp nấu không kịp. Mâm này chờ mâm kia, người già ngồi đói từ sáng.",
+      "tts_text": "Khách đông gấp ba dự tính. Bếp nấu không kịp. Mâm này chờ mâm kia, người già ngồi đói từ sáng.",
+      "start": 11.38,
+      "duration": 5.2
+    },
+    {
+      "beat": 5,
+      "planned": "26–34s",
+      "text": "Mượn thêm bếp, gọi người xóm khác sang nấu. Nhưng nhóm lửa, vo gạo, cơm chín — mất cả canh giờ.",
+      "tts_text": "Mượn thêm bếp, gọi người xóm khác sang nấu. Nhưng nhóm lửa, vo gạo, cơm chín — mất cả canh giờ.",
+      "start": 16.88,
+      "duration": 5.12
+    },
+    {
+      "beat": 6,
+      "planned": "34–47s",
+      "text": "Trong lúc chờ, làng cắt món phụ: không giò, không nem. Mâm nào cũng có cơm, có canh. Người già, trẻ nhỏ được dọn trước. Khách đến muộn, đành hẹn dịp sau. Cái giá: không ai được ăn đủ món.",
+      "tts_text": "Trong lúc chờ, làng cắt món phụ: không giò, không nem. Mâm nào cũng có cơm, có canh. Người già, trẻ nhỏ được dọn trước. Khách đến muộn, đành hẹn dịp sau. Cái giá: không ai được ăn đủ món.",
+      "start": 22.3,
+      "duration": 10.16
+    },
+    {
+      "beat": 7,
+      "planned": "47–52s",
+      "text": "Trong phần mềm, việc này gọi là graceful degradation — suy giảm có kiểm soát.",
+      "tts_text": "Trong phần mềm, việc này gọi là graceful degradation — suy giảm có kiểm soát.",
+      "start": 32.76,
+      "duration": 4.24
+    },
+    {
+      "beat": 8,
+      "planned": "52–59s",
+      "text": "Thiếu sức, hệ thống tắt bớt chức năng không thiết yếu để giữ chức năng cốt lõi. Trả lời có thể kém đầy đủ, nhưng vẫn chạy.",
+      "tts_text": "Thiếu sức, hệ thống tắt bớt chức năng không thiết yếu để giữ chức năng cốt lõi. Trả lời có thể kém đầy đủ, nhưng vẫn chạy.",
+      "start": 37.3,
+      "duration": 6.24
+    },
+    {
+      "beat": 9,
+      "planned": "59–67s",
+      "text": "Khi gần quá tải, hệ thống còn chủ động bỏ bớt yêu cầu, ưu tiên theo mức quan trọng. Gọi là load shedding. Để những yêu cầu được nhận vẫn nhanh.",
+      "tts_text": "Khi gần quá tải, hệ thống còn chủ động bỏ bớt yêu cầu, ưu tiên theo mức quan trọng. Gọi là load shed-ding. Để những yêu cầu được nhận vẫn nhanh.",
+      "start": 43.84,
+      "duration": 7.28
+    },
+    {
+      "beat": 10,
+      "planned": "67–75s",
+      "text": "Thêm máy tự động gọi là autoscaling. Nhưng máy mới cần thời gian để khởi động, và đợt đông có khi qua rồi máy mới sẵn sàng. Nên vẫn phải tính trước sức chứa — capacity planning.",
+      "tts_text": "Thêm máy tự động gọi là autoscaling. Nhưng máy mới cần thời gian để khởi động, và đợt đông có khi qua rồi máy mới sẵn sàng. Nên vẫn phải tính trước sức chứa — capacity planning.",
+      "start": 51.42,
+      "duration": 9.2
+    },
+    {
+      "beat": 11,
+      "planned": "75–83s",
+      "text": "Khác với làng ở chỗ: máy không tự biết đâu là \"cơm canh\". Người làm hệ thống phải chọn trước phần nào được cắt — và thử trước khi có chuyện.",
+      "tts_text": "Khác với làng ở chỗ: máy không tự biết đâu là \"cơm canh\". Người làm hệ thống phải chọn trước phần nào được cắt — và thử trước khi có chuyện.",
+      "start": 60.92,
+      "duration": 6.4
+    },
+    {
+      "beat": 12,
+      "planned": "83–88s",
+      "text": "Khi không đủ cho tất cả, hãy giữ lại điều quan trọng nhất.",
+      "tts_text": "Khi không đủ cho tất cả, hãy giữ lại điều quan trọng nhất.",
+      "start": 67.62,
+      "duration": 2.88
+    },
+    {
+      "beat": 13,
+      "planned": "88–92s",
+      "text": "Nhưng rồi… hội đông, người lạ ra vào — có người lạ vào được kho lương.",
+      "tts_text": "Nhưng rồi… hội đông, người lạ ra vào — có người lạ vào được kho lương.",
+      "start": 70.8,
+      "duration": 3.68
+    }
+  ]
+}

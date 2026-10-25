@@ -1,0 +1,127 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 78.28,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Một ngọn đèn đổ… và cả chợ ngừng bán chịu.",
+      "tts_text": "Một ngọn đèn đổ… và cả chợ ngừng bán chịu.",
+      "start": 0.0,
+      "duration": 2.24
+    },
+    {
+      "beat": 2,
+      "planned": "3–11s",
+      "text": "Làng Đình Sinh, năm ấy đã có một nghìn người. Ai nợ ai, ai đã trả, đều nằm trong một cuốn sổ — của ông Lành, thủ bạ.",
+      "tts_text": "Làng Đình Sinh, năm ấy đã có một nghìn người. Ai nợ ai, ai đã trả, đều nằm trong một cuốn sổ — của ông Lành, thủ bạ.",
+      "start": 2.54,
+      "duration": 5.84
+    },
+    {
+      "beat": 3,
+      "planned": "11–16s",
+      "text": "Lúc năm mươi người: ông Lành nhớ hết trong đầu. Sổ chỉ để cho chắc.",
+      "tts_text": "Lúc năm mươi người: ông Lành nhớ hết trong đầu. Sổ chỉ để cho chắc.",
+      "start": 8.68,
+      "duration": 3.84
+    },
+    {
+      "beat": 4,
+      "planned": "16–24s",
+      "text": "Lúc năm trăm người: sổ dày lên. Bà Hai cho ai mua chịu cũng sai người sang hỏi ông Lành.",
+      "tts_text": "Lúc năm trăm người: sổ dày lên. Bà Hai cho ai mua chịu cũng sai người sang hỏi ông Lành.",
+      "start": 12.82,
+      "duration": 4.4
+    },
+    {
+      "beat": 5,
+      "planned": "24–36s",
+      "text": "Lúc một nghìn người: cả chợ bán chịu nhờ cuốn sổ ấy. Rồi một đêm, đèn dầu đổ. Sổ cháy sém. Ông Lành lại ốm. Ba ngày liền, không ai tra được, chợ ngừng bán chịu.",
+      "tts_text": "Lúc một nghìn người: cả chợ bán chịu nhờ cuốn sổ ấy. Rồi một đêm, đèn dầu đổ. Sổ cháy sém. Ông Lành lại ốm. Ba ngày liền, không ai tra được, chợ ngừng bán chịu.",
+      "start": 17.52,
+      "duration": 8.24
+    },
+    {
+      "beat": 6,
+      "planned": "36–48s",
+      "text": "Cụ Bá cho chép thêm hai bản: một để ở đình, một ở nhà cụ. Tối nào Tí cũng chép trang mới sang. Tốn công hơn — và ba bản phải luôn giống nhau.",
+      "tts_text": "Cụ Bá cho chép thêm hai bản: một để ở đình, một ở nhà cụ. Tối nào Tí cũng chép trang mới sang. Tốn công hơn — và ba bản phải luôn giống nhau.",
+      "start": 26.06,
+      "duration": 7.92
+    },
+    {
+      "beat": 7,
+      "planned": "48–53s",
+      "text": "Trong phần mềm, cuốn sổ duy nhất ấy là single point of failure — điểm lỗi duy nhất.",
+      "tts_text": "Trong phần mềm, cuốn sổ duy nhất ấy là single point of failure — điểm lỗi duy nhất.",
+      "start": 34.28,
+      "duration": 4.4
+    },
+    {
+      "beat": 8,
+      "planned": "53–57s",
+      "text": "Một chỗ mà hỏng thì cả hệ thống dừng — ví dụ một database chỉ chạy trên đúng một máy.",
+      "tts_text": "Một chỗ mà hỏng thì cả hệ thống dừng — ví dụ một database chỉ chạy trên đúng một máy.",
+      "start": 38.98,
+      "duration": 4.48
+    },
+    {
+      "beat": 9,
+      "planned": "57–63s",
+      "text": "Cách làng làm gọi là redundancy — dự phòng: có nhiều bản giống nhau của cùng một thành phần.",
+      "tts_text": "Cách làng làm gọi là redundancy — dự phòng: có nhiều bản giống nhau của cùng một thành phần.",
+      "start": 43.76,
+      "duration": 4.64
+    },
+    {
+      "beat": 10,
+      "planned": "63–69s",
+      "text": "Với dữ liệu, đó là sao chép — replication. Mỗi bản trên máy khác là một bản sao — replica.",
+      "tts_text": "Với dữ liệu, đó là sao chép — replication. Mỗi bản trên máy khác là một bản sao — replica.",
+      "start": 48.7,
+      "duration": 5.52
+    },
+    {
+      "beat": 11,
+      "planned": "69–74s",
+      "text": "Một máy hỏng, vẫn còn bản khác để tra, và có thể thay thế. Hệ thống vẫn có thể phục vụ — gọi là availability, độ sẵn sàng.",
+      "tts_text": "Một máy hỏng, vẫn còn bản khác để tra, và có thể thay thế. Hệ thống vẫn có thể phục vụ — gọi là availability, độ sẵn sàng.",
+      "start": 54.52,
+      "duration": 7.36
+    },
+    {
+      "beat": 12,
+      "planned": "74–78s",
+      "text": "Cái giá: thêm máy, thêm tiền, và phải giữ các bản khớp nhau.",
+      "tts_text": "Cái giá: thêm máy, thêm tiền, và phải giữ các bản khớp nhau.",
+      "start": 62.18,
+      "duration": 3.28
+    },
+    {
+      "beat": 13,
+      "planned": "78–82s",
+      "text": "Khác với làng ở chỗ: máy chép tự động, gần như liên tục. Nhưng thường vẫn trễ một chút, nên có lúc các bản chưa khớp.",
+      "tts_text": "Khác với làng ở chỗ: máy chép tự động, gần như liên tục. Nhưng thường vẫn trễ một chút, nên có lúc các bản chưa khớp.",
+      "start": 65.76,
+      "duration": 6.32
+    },
+    {
+      "beat": 14,
+      "planned": "82–87s",
+      "text": "Thứ gì chỉ có một, ngày nó hỏng, cả làng dừng lại.",
+      "tts_text": "Thứ gì chỉ có một, ngày nó hỏng, cả làng dừng lại.",
+      "start": 72.38,
+      "duration": 2.88
+    },
+    {
+      "beat": 15,
+      "planned": "87–90s",
+      "text": "Nhưng rồi… bản ở đình và bản nhà ông Lành ghi khác nhau.",
+      "tts_text": "Nhưng rồi… bản ở đình và bản nhà ông Lành ghi khác nhau.",
+      "start": 75.56,
+      "duration": 2.72
+    }
+  ]
+}

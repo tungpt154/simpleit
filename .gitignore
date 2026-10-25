@@ -24,3 +24,8 @@ credentials*.json
 .DS_Store
 .vscode/
 .idea/
+
+# Lời đọc TTS tạo lại được bằng scripts/tts/render.py — chỉ giữ vo.json (mốc thời gian)
+episodes/*/assets/audio/vo.vi/*
+!episodes/*/assets/audio/vo.vi/vo.json
+series/dinh-sinh/voice-test

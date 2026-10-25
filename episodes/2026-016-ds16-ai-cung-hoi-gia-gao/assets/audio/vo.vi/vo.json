@@ -1,0 +1,119 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 75.66,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Một câu hỏi. Chú Tào trả lời từ sáng đến tối.",
+      "tts_text": "Một câu hỏi. Chú Tào trả lời từ sáng đến tối.",
+      "start": 0.0,
+      "duration": 2.48
+    },
+    {
+      "beat": 2,
+      "planned": "3–11s",
+      "text": "Làng Đình Sinh, năm ấy có năm nghìn người. Sổ đã chia về từng xóm. Nhưng giá gạo hôm nay thì chỉ kho lương biết.",
+      "tts_text": "Làng Đình Sinh, năm ấy có năm nghìn người. Sổ đã chia về từng xóm. Nhưng giá gạo hôm nay thì chỉ kho lương biết.",
+      "start": 2.78,
+      "duration": 5.52
+    },
+    {
+      "beat": 3,
+      "planned": "11–17s",
+      "text": "Lúc chợ vắng: vài người ghé hỏi. Chú Tào vừa đong gạo vừa trả lời.",
+      "tts_text": "Lúc chợ vắng: vài người ghé hỏi. Chú Tào vừa đong gạo vừa trả lời.",
+      "start": 8.6,
+      "duration": 3.44
+    },
+    {
+      "beat": 4,
+      "planned": "17–26s",
+      "text": "Lúc chợ đông: ai mua bán cũng chạy vào kho. \"Giá gạo hôm nay bao nhiêu?\" Cùng một câu, cùng một con số, trả lời trăm lần.",
+      "tts_text": "Lúc chợ đông: ai mua bán cũng chạy vào kho. \"Giá gạo hôm nay bao nhiêu?\" Cùng một câu, cùng một con số, trả lời trăm lần.",
+      "start": 12.34,
+      "duration": 6.32
+    },
+    {
+      "beat": 5,
+      "planned": "26–36s",
+      "text": "Bà Hai chạy đi chạy về, khách đứng chờ ở quầy. Trong kho, gạo cần xuất thì nằm đó — chú Tào còn bận trả lời.",
+      "tts_text": "Bà Hai chạy đi chạy về, khách đứng chờ ở quầy. Trong kho, gạo cần xuất thì nằm đó — chú Tào còn bận trả lời.",
+      "start": 18.96,
+      "duration": 5.44
+    },
+    {
+      "beat": 6,
+      "planned": "36–48s",
+      "text": "Chú Tào nghĩ ra một cách: viết giá lên tấm bảng ở cổng chợ. Ai cần thì nhìn bảng. Bảng chưa có thứ mình cần thì mới vào kho hỏi, rồi chép lên cho người sau. Cái giá phải trả: bảng chỉ đúng khi giá chưa đổi.",
+      "tts_text": "Chú Tào nghĩ ra một cách: viết giá lên tấm bảng ở cổng chợ. Ai cần thì nhìn bảng. Bảng chưa có thứ mình cần thì mới vào kho hỏi, rồi chép lên cho người sau. Cái giá phải trả: bảng chỉ đúng khi giá chưa đổi.",
+      "start": 24.7,
+      "duration": 10.88
+    },
+    {
+      "beat": 7,
+      "planned": "48–53s",
+      "text": "Trong phần mềm, tấm bảng ấy gọi là cache — bộ nhớ đệm.",
+      "tts_text": "Trong phần mềm, tấm bảng ấy gọi là cache — bộ nhớ đệm.",
+      "start": 35.88,
+      "duration": 3.04
+    },
+    {
+      "beat": 8,
+      "planned": "53–61s",
+      "text": "Cache giữ tạm bản sao của dữ liệu hay được hỏi, ở chỗ gần hơn nơi gốc. Nhờ vậy trả lời nhanh hơn — latency giảm — và nơi gốc đỡ phải gánh.",
+      "tts_text": "Cache giữ tạm bản sao của dữ liệu hay được hỏi, ở chỗ gần hơn nơi gốc. Nhờ vậy trả lời nhanh hơn — latency giảm — và nơi gốc đỡ phải gánh.",
+      "start": 39.22,
+      "duration": 7.6
+    },
+    {
+      "beat": 9,
+      "planned": "61–69s",
+      "text": "Nhìn bảng thấy ngay: cache hit. Bảng chưa có: cache miss — phải vào kho, rồi ghi lên bảng cho lần sau.",
+      "tts_text": "Nhìn bảng thấy ngay: cache hit. Bảng chưa có: cache miss — phải vào kho, rồi ghi lên bảng cho lần sau.",
+      "start": 47.12,
+      "duration": 5.44
+    },
+    {
+      "beat": 10,
+      "planned": "69–77s",
+      "text": "Cache hợp với dữ liệu đọc nhiều, ít đổi — read-heavy — như giá gạo. Nếu hầu như lần nào cũng miss, cái bảng chỉ thêm việc.",
+      "tts_text": "Cache hợp với dữ liệu đọc nhiều, ít đổi — read-heavy — như giá gạo. Nếu hầu như lần nào cũng miss, cái bảng chỉ thêm việc.",
+      "start": 52.86,
+      "duration": 6.48
+    },
+    {
+      "beat": 11,
+      "planned": "77–81s",
+      "text": "Và vì là bản sao, dữ liệu trong cache có thể cũ hơn nơi gốc.",
+      "tts_text": "Và vì là bản sao, dữ liệu trong cache có thể cũ hơn nơi gốc.",
+      "start": 59.64,
+      "duration": 3.28
+    },
+    {
+      "beat": 12,
+      "planned": "81–86s",
+      "text": "Khác với làng ở chỗ: chỗ trong cache có hạn, thường nhỏ hơn nơi gốc. Đầy rồi thì phải xoá bớt — thường là thứ lâu rồi không ai hỏi.",
+      "tts_text": "Khác với làng ở chỗ: chỗ trong cache có hạn, thường nhỏ hơn nơi gốc. Đầy rồi thì phải xoá bớt — thường là thứ lâu rồi không ai hỏi.",
+      "start": 63.22,
+      "duration": 6.4
+    },
+    {
+      "beat": 13,
+      "planned": "86–90s",
+      "text": "Câu hỏi giống nhau không cần đi tận kho để trả lời.",
+      "tts_text": "Câu hỏi giống nhau không cần đi tận kho để trả lời.",
+      "start": 69.92,
+      "duration": 2.72
+    },
+    {
+      "beat": 14,
+      "planned": "90–93s",
+      "text": "Nhưng rồi… giá gạo tăng sáng nay, bảng vẫn ghi giá cũ.",
+      "tts_text": "Nhưng rồi… giá gạo tăng sáng nay, bảng vẫn ghi giá cũ.",
+      "start": 72.94,
+      "duration": 2.72
+    }
+  ]
+}
