@@ -1,0 +1,26 @@
+# Renders & media nặng
+episodes/*/exports/
+episodes/*/video/out/
+episodes/*/video/node_modules/
+**/*.mp4
+**/*.mov
+**/*.wav
+!brand/assets/**/*.wav
+!shared/audio/**/*.wav
+
+# Node / build
+node_modules/
+.remotion/
+dist/
+build/
+
+# Secrets — KHÔNG commit
+.env
+.env.*
+*.pem
+credentials*.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
