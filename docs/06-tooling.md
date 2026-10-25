@@ -40,12 +40,13 @@ Gợi ý mặc định:
 
 ## Âm thanh, voiceover
 
-- Voiceover: thu giọng thật hoặc TTS (xem mục "Câu hỏi mở" cuối file này). Nếu dùng giọng AI, tuân thủ quy định nhãn AI của nền tảng.
+- Voiceover: **TTS** (đã chốt 2026-10-26). Tạo giọng bằng skill `media-use`. Tuân thủ quy định nhãn AI ở `docs/04-platform-specs.md`. Với series Đình Sinh, xem thêm bible §8.
 - File voice và nhạc của tập: `episodes/<id>/assets/audio/`. Nhạc dùng chung: `shared/audio/` (kèm license).
 
 ## Câu hỏi mở cần chốt (cập nhật khi có quyết định)
 
-- [ ] Voiceover: giọng thật hay TTS? Dịch vụ TTS nào?
+- [x] Voiceover: **TTS** (2026-10-26)
+- [ ] Dịch vụ TTS và giọng cụ thể (giọng Bắc cho tiếng Việt)?
 - [ ] Phiên bản Remotion / Hyperframes cố định cho dự án?
 - [ ] Style Lemo Opuscar chủ đạo?
 - [ ] Render local hay cloud?

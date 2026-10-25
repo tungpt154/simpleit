@@ -18,5 +18,43 @@ Quy tắc: cột **Dùng trên video** là cách viết chuẩn. Giải thích d
 | RAG | RAG | Cho AI tra tài liệu trước rồi mới trả lời |
 | prompt | prompt | Câu lệnh/hướng dẫn đưa cho AI |
 | hallucination | ảo giác (hallucination) | AI nói sai một cách tự tin |
+| bottleneck | nút thắt cổ chai (bottleneck) | Một chỗ mà mọi việc phải đi qua, giới hạn tốc độ của cả hệ thống |
+| load balancing | cân bằng tải (load balancing) | Chia đều việc cho nhiều người/máy cùng làm |
+| health check | kiểm tra sức khoẻ (health check) | Hỏi định kỳ xem máy còn làm việc được không, để thôi giao việc cho máy hỏng |
+| synchronous / asynchronous | đồng bộ / bất đồng bộ | Đứng chờ trả lời rồi mới làm tiếp / gửi đi rồi làm việc khác |
+| message queue | hàng đợi tin nhắn (message queue) | Chỗ để việc nằm chờ đến lượt xử lý, như hòm thư |
+| backpressure | backpressure | Báo người gửi chậm lại khi bên nhận không kịp xử lý |
+| timeout | timeout (giờ hẹn) | Thời gian chờ tối đa; quá giờ thì thôi không chờ nữa |
+| retry | thử lại (retry) | Gửi lại một yêu cầu khi chưa biết nó có thành công không |
+| acknowledgement (ack) | xác nhận (ack) | Bên nhận báo lại "đã nhận" |
+| exponential backoff / jitter | backoff / jitter | Mỗi lần thử lại chờ lâu hơn, cộng thêm một khoảng ngẫu nhiên để không ai thử lại cùng lúc |
+| single point of failure | điểm lỗi duy nhất (SPOF) | Một thứ mà nếu hỏng thì cả hệ thống dừng |
+| replication / replica | sao chép (replication) / bản sao (replica) | Giữ nhiều bản dữ liệu ở nhiều nơi, cùng cập nhật |
+| replication lag | độ trễ sao chép | Khoảng thời gian bản sao chưa kịp có dữ liệu mới nhất |
+| eventual consistency | nhất quán sau cùng | Các bản rồi sẽ giống nhau, nhưng có lúc tạm khác nhau |
+| failover | chuyển đổi dự phòng (failover) | Khi máy chính hỏng, chuyển sang dùng máy dự phòng |
+| split brain | split brain | Hai nơi cùng tưởng mình là "chính", ghi đè lên nhau |
+| quorum | đa số (quorum) | Số phiếu tối thiểu cần để ra quyết định, thường là quá nửa |
+| network partition | phân mảnh mạng (network partition) | Đường liên lạc giữa các phần của hệ thống bị đứt |
+| sharding / partitioning | chia mảnh dữ liệu (sharding) | Chia dữ liệu ra nhiều nơi, mỗi nơi giữ một phần |
+| hot partition | mảnh nóng (hot partition) | Một mảnh dữ liệu phải làm nhiều việc hơn hẳn các mảnh khác |
+| cache invalidation | làm mới cache | Xoá/cập nhật dữ liệu trong cache khi dữ liệu gốc đã đổi |
+| TTL (time to live) | TTL | Thời hạn dữ liệu được giữ trong cache trước khi bị coi là cũ |
+| cache stampede | cache stampede | Cache vừa hết hạn, mọi người cùng dồn vào nguồn gốc một lúc |
+| saga | saga | Chia một giao dịch lớn thành các bước nhỏ, bước nào cũng có cách hoàn tác |
+| two-phase commit (2PC) | commit hai pha | Mọi bên "giữ chỗ" trước, rồi cùng ghi khi có lệnh chung |
+| monolith | monolith (khối liền) | Cả ứng dụng là một khối, triển khai cùng nhau |
+| microservices | microservices | Ứng dụng tách thành nhiều dịch vụ nhỏ, độc lập |
+| API contract | giao ước API (API contract) | Thoả thuận về cách hai bên gửi/nhận dữ liệu |
+| backward compatibility | tương thích ngược | Thay đổi mới mà bên cũ vẫn dùng được |
+| circuit breaker | cầu dao (circuit breaker) | Tạm ngừng gọi sang chỗ đang hỏng để khỏi bị kéo theo |
+| bulkhead | vách ngăn (bulkhead) | Chia tài nguyên thành từng ngăn để một chỗ hỏng không lan ra |
+| rate limiting | giới hạn tần suất (rate limiting) | Chỉ cho phép một số yêu cầu trong một khoảng thời gian |
+| graceful degradation | suy giảm có kiểm soát | Khi quá tải, tắt bớt phần phụ để giữ phần quan trọng |
+| authentication / authorization | xác thực / phân quyền | "Bạn có đúng là bạn không?" / "Bạn được làm gì?" |
+| digital signature | chữ ký số | Bằng chứng toán học rằng nội dung đến từ đúng người và chưa bị sửa |
+| observability | khả năng quan sát (observability) | Hiểu được bên trong hệ thống đang xảy ra gì, qua metrics, logs, traces |
+| backup / disaster recovery | sao lưu / khôi phục sau thảm hoạ | Bản lưu riêng để dựng lại hệ thống khi mất mát lớn |
+| RPO / RTO | RPO / RTO | Mất tối đa bao nhiêu dữ liệu / bao lâu phải hoạt động lại |
 
 _Thêm thuật ngữ mới theo thứ tự alphabet của cột EN khi danh sách đủ dài._

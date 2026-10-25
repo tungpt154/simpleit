@@ -56,6 +56,7 @@ idea → brief → research → script → FACT-CHECK GATE → storyboard → pr
 | Thuật ngữ Việt–Anh                         | `docs/glossary.md`                    |
 | Vai trò các agent                          | `.claude/agents/*.md`                 |
 | Template từng bước                         | `templates/episode/`                  |
+| Series "Chuyện làng Đình Sinh" (tập 1–30)  | `series/dinh-sinh/bible.md`, `series/dinh-sinh/outline.md` — **bắt buộc đọc** trước khi làm bất kỳ tập `ds*` nào |
 
 ## Các agent (subagents)
 

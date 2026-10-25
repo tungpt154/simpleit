@@ -1,0 +1,32 @@
+# Chuyện làng Đình Sinh — Mùa 1 (30 tập)
+
+- **Bible** (thế giới, nhân vật, giọng kể, bảng ẩn dụ, phong cách hình ảnh): [bible.md](bible.md)
+- **Dàn ý 30 tập** (chuỗi vấn đề → giải pháp → mầm tập sau): [outline.md](outline.md)
+- **Kịch bản từng tập:** `episodes/2026-0NN-dsNN-*/script.vi.md` (kèm `brief.md`, `research/sources.md`, `fact-check.md`, `status.yaml`)
+
+## Trạng thái (2026-10-26)
+
+| Hạng mục | Trạng thái |
+|---|---|
+| Kịch bản tiếng Việt, 30 tập | ✅ xong (bản v2) |
+| Fact-check độc lập | ✅ 30/30 `passed` (vòng 1 → sửa → kiểm lại) |
+| Đọc thử, bấm giờ bằng giọng thật | ⏳ chưa — vài tập đang ở 92–94s theo timeline giấy |
+| Style "Tranh Đông Hồ" (Lemo Opuscar, dựa trên `ukiyoe`) | ⏳ chưa — cần style frame + demo được duyệt |
+| Storyboard / dựng / QA | ⏳ chưa |
+| Bản tiếng Anh | ⏳ chưa — làm sau khi chốt bản Việt |
+
+## Chương
+
+| Chương | Tập | Chủ đề |
+|---|---|---|
+| I — Tin đi trong làng | 1–8 | bottleneck, load balancing, sync/async, backpressure, timeout, retry, idempotency, backoff & jitter |
+| II — Sổ sách của làng | 9–19 | SPOF, replication, failover, split brain/quorum, CAP, sharding, hot partition, caching, invalidation, stampede, distributed transaction |
+| III — Làng thành thị trấn | 20–30 | monolith, microservices, API contract, circuit breaker, bulkhead, rate limiting, graceful degradation, authN/authZ, chữ ký số, observability, backup & DR |
+
+## Việc cần con người làm trước khi dựng
+
+1. Đọc 30 kịch bản, nhất là các câu kết và giọng kể — đây là tiếng nói của kênh.
+2. Đọc to và bấm giờ ít nhất tập 1 để hiệu chỉnh tốc độ đọc (bible §6 đang dùng ước lượng ~220 âm tiết/phút).
+3. Nhờ người am hiểu tranh Đông Hồ xem lại bảng màu/chất liệu ở bible §8.
+4. ~~Kiểm tra tên "Đình Sinh"~~ — đã kiểm tra: tên này có trong một câu ca dao về Hải Dương, nhiều khả năng là tên một làng có thật, nên mọi bài đăng đều có dòng "làng hư cấu" (xem [publish-notes.md](publish-notes.md)).
+5. ~~Chốt giọng đọc~~ — đã chốt **TTS**. Còn phải chọn dịch vụ và giọng Bắc cụ thể, rồi đọc thử tập 1 để hiệu chỉnh tốc độ (bible §8).

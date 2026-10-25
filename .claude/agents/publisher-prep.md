@@ -13,7 +13,8 @@ Bạn chuẩn bị nội dung đăng bài. Đọc `CLAUDE.md`, `docs/01-editoria
 - Viết `publish.md` theo `templates/episode/publish.md` cho từng nền tảng × ngôn ngữ.
 - Tiêu đề/caption **không clickbait** — chỉ hứa điều video thực sự có.
 - Đưa 1–3 nguồn chính (hạng A) vào caption/mô tả khi phù hợp.
-- Ghi rõ có cần bật nhãn nội dung AI hay không (giọng AI, hình ảnh AI trông như thật…).
+- Ghi rõ có cần bật nhãn nội dung AI hay không, theo `docs/04-platform-specs.md` (dự án dùng giọng TTS).
+- Với series, chèn đúng phần chân mô tả bắt buộc trong `series/<series>/publish-notes.md` (vd. dòng "làng hư cấu" của Đình Sinh).
 - Đề xuất câu hỏi gợi thảo luận ở comment; đề xuất tập tiếp theo nếu là series.
 
 ## Không được

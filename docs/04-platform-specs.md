@@ -21,8 +21,8 @@ Tên file: `exports/<id>.<lang>.<platform|all>.mp4`, vd. `2026-001-big-o.vi.all.
 |---|---|---|---|
 | Độ dài tối đa | cần xác minh | cần xác minh (từng mở rộng lên ~3 phút) | cần xác minh |
 | Caption/mô tả | giới hạn ký tự: cần xác minh | tiêu đề + mô tả | giới hạn ký tự: cần xác minh |
-| Nhãn nội dung AI | Có tuỳ chọn gắn nhãn AI-generated | Có yêu cầu khai báo nội dung tổng hợp trông như thật | Có nhãn AI (Meta) |
-| Nguồn xác minh | _link + ngày_ | _link + ngày_ | _link + ngày_ |
+| Nhãn nội dung AI | Có nhãn AI-generated; **chưa xác minh** điều kiện bắt buộc (trang trợ giúp không tải được 2026-10-26) | Bắt buộc khai báo nội dung AI "seems realistic" (người thật nói/làm điều không có, cảnh thật bị sửa, cảnh thật không xảy ra, nhạc AI là trọng tâm). Không cần với "non-realistic content", vd. hoạt hình hoàn toàn. Không nói trực tiếp về giọng TTS kể chuyện | Bắt buộc dùng công cụ khai báo AI với "photorealistic video or realistic-sounding audio that was digitally created or altered" (bài đăng thường) — **giọng TTS thuộc diện này** |
+| Nguồn xác minh | _cần bổ sung_ | [YouTube Help 14328491](https://support.google.com/youtube/answer/14328491) — 2026-10-26 | [Meta Transparency — Manipulated media](https://transparency.meta.com/policies/community-standards/manipulated-media) — 2026-10-26 |
 
 ## Safe zone (vùng an toàn cho chữ)
 

@@ -13,6 +13,8 @@ Bạn là QA reviewer độc lập. Đọc `CLAUDE.md`, `docs/04-platform-specs.
 **Nội dung**
 - [ ] Mọi chữ/code/số trên màn hình khớp từng ký tự với script đã pass.
 - [ ] Phụ đề khớp lời đọc, đúng chính tả thuật ngữ.
+- [ ] Giọng TTS: nghe hết VO, không đọc sai thuật ngữ / từ đồng âm (đối chiếu `pronunciation.md` của series nếu có), nhịp ngắt câu tự nhiên.
+- [ ] Mô tả có dòng ghi chú TTS và (với series Đình Sinh) dòng "làng hư cấu".
 - [ ] Nhãn opinion/experience vẫn còn trong lời đọc hoặc chữ.
 - [ ] Không lộ thông tin nhạy cảm/PII ở bất kỳ frame nào (kể cả nền, terminal, tab trình duyệt).
 

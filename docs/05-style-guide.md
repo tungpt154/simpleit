@@ -18,7 +18,7 @@
 | 45–55s | **Takeaway** | Một câu người xem nhớ được và dùng được. |
 | 55–60s | **Close** | CTA nhẹ (câu hỏi gợi comment, hoặc "phần 2"). Không xin like/follow quá lố. |
 
-Tốc độ đọc tham khảo: tiếng Việt ~150–170 từ/phút, tiếng Anh ~140–160 từ/phút. 60s ≈ 140–160 từ — viết xong hãy đọc to và bấm giờ.
+Tốc độ đọc tham khảo (ước lượng nội bộ, hãy hiệu chỉnh bằng giọng đọc thật): tiếng Việt đếm theo **âm tiết**, ~210–240 âm tiết/phút; tiếng Anh ~140–160 từ/phút. Ví dụ 60s ≈ 210–240 âm tiết (vi) hoặc ≈ 140–160 từ (en). Viết xong hãy đọc to và bấm giờ.
 
 ## Thuật ngữ
 

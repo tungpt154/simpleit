@@ -1,0 +1,158 @@
+# Series Bible — Chuyện làng Đình Sinh
+
+> Đọc file này **trước** khi viết, kiểm chứng hay dựng bất kỳ tập nào của series. Nó bổ sung (không thay thế) `CLAUDE.md` và `docs/`.
+
+## 1. Ý tưởng
+
+Một ngôi làng hư cấu ở vùng Bắc Bộ tên **Đình Sinh**. Ban đầu chỉ vài chục người. Mỗi lần làng lớn lên, một vấn đề mới xuất hiện. Người xem chỉ cần hiểu **"làng đang gặp chuyện gì"**; cuối mỗi tập họ nhận ra: *đây chính là vấn đề mà hệ thống phần mềm cũng gặp*.
+
+- Người xem **không cần biết system design trước**.
+- Mỗi tập là một chuyện ngắn **tự đứng được**, rút ra một bài học và một hướng xử lý.
+- **Cách giải quyết của tập trước sinh ra vấn đề của tập sau** — người xem thấy hệ thống "tiến hoá" mà không cần giảng lý thuyết.
+
+**Thành công** = một người không học IT xem xong vẫn kể lại được chuyện làng, và một kỹ sư xem xong gật đầu "đúng, chính nó".
+**Thất bại dù video đẹp** = ẩn dụ khiến người xem hiểu **sai** khái niệm kỹ thuật.
+
+## 2. Thế giới
+
+Làng Đình Sinh là **hư cấu**, phi thời gian (không gắn với triều đại, sự kiện lịch sử, địa danh hay nhân vật có thật). Không có yếu tố chính trị.
+
+> **Trùng tên với địa danh thật (đã kiểm tra 2026-10-26).** Một câu ca dao về Hải Dương có nhắc tên "Đình Sinh": *"Đình Sinh, Quán Sếu, làng Tràng / Trong ba làng ấy không làm cũng có ăn."* Chú thích kèm theo cho biết đây là ba làng Thanh Liễu, Khuê Liễu, Liễu Tràng (huyện Gia Lộc xưa), nổi tiếng nghề khắc in ván gỗ. Nguồn: [Wikiquote — Ca dao, tục ngữ, thành ngữ nói về tỉnh Hải Dương](https://vi.wikiquote.org/wiki/Ca_dao,_t%E1%BB%A5c_ng%E1%BB%AF,_th%C3%A0nh_ng%E1%BB%AF_n%C3%B3i_v%E1%BB%81_t%E1%BB%89nh_H%E1%BA%A3i_D%C6%B0%C6%A1ng). Đây là nguồn hạng C, không dẫn nguồn gốc, nên **chưa xác minh** được làng nào tên Đình Sinh và hiện còn tồn tại hay không. Vì vậy:
+> - **Mọi video và bài đăng của series đều phải có dòng miễn trừ "làng hư cấu"** (xem `series/dinh-sinh/publish-notes.md`).
+> - Không dùng câu ca dao trên, không nhắc Hải Dương, Gia Lộc hay nghề khắc ván in như thể chúng là bối cảnh của làng trong phim, và không mô phỏng phong tục, nhân vật hay sự kiện của bất kỳ làng có thật nào.
+
+**Bản đồ làng** (các địa điểm cố định, dùng nhất quán giữa các tập):
+
+| Địa điểm | Mô tả | Thường gắn với |
+|---|---|---|
+| Cổng làng | Cổng gạch rêu phong, có người gác | ranh giới hệ thống, xác thực |
+| Luỹ tre | Bao quanh làng | ranh giới mạng |
+| Sân đình & cây đa | Trung tâm làng, nơi họp, nơi đặt bàn phân thư | điều phối, bảng thông báo |
+| Giếng làng | Nơi mọi người gặp nhau | tài nguyên dùng chung |
+| Chợ | Quầy bà Hai, bảng giá ở cổng chợ | client, cache |
+| Kho lương | Kho thóc gạo của làng, chú Thủ Kho | database, nguồn sự thật |
+| Nhà ông Thủ Bạ | Nơi giữ sổ sách | storage, sổ chính |
+| Lò rèn | Bác Thiết | service, monolith |
+| Bến đò & cây cầu | Đường sang xóm Chợ / làng bên | network link |
+| Các xóm | xóm Đông, xóm Đoài, xóm Chợ, xóm Bến, xóm Thượng | partition, shard |
+| Nhà thầy lang | Thầy Phúc | health check, observability |
+| Điếm canh | Đội tuần tra của anh Tuần | monitoring |
+
+**Dân số theo series** (mốc gợi ý, chỉ để tạo cảm giác lớn dần): Tập 1–8: 50 → ~1.000 người · Tập 9–19: ~1.000 → ~5.000 · Tập 20–30: ~5.000 → ~10.000 (làng thành một thị trấn nhỏ). Mọi con số là **minh hoạ**, gắn nhãn `ASSUMPTION`.
+
+## 3. Nhân vật
+
+Ít nhân vật, xuất hiện lặp lại để người xem nhận ra. Tên là tên hư cấu.
+
+| Nhân vật | Vai trong làng | Tính cách / dấu hiệu nhận biết | Xuất hiện chính |
+|---|---|---|---|
+| **Cụ Bá** — trưởng làng | Người quyết định | Điềm đạm, râu bạc, khăn xếp, hay vuốt râu khi nghĩ | 1, 12, 27–28, 30 |
+| **Tí** — người đưa tin đầu tiên | Chạy thư | Nhỏ, nhanh, chân đất, túi thư vải chàm | 1–8 |
+| Đội đưa tin: **Tèo, Bống, Mít, Na** | Chạy thư (từ tập 2) | Mỗi người một màu khăn | 2–8 |
+| **Bà Hai** — bán gạo ở chợ | "Người dùng" của hệ thống | Tinh, tính nhẩm nhanh, nói thẳng | 5–7, 10, 13, 16–18 |
+| **Bác Thiết** — thợ rèn | Làm theo đơn | Khoẻ, cục tính, thật thà | 3, 6–7, 20–23 |
+| **Ông Lành** — thủ bạ | Giữ sổ sách | Cẩn thận, đeo kính, bút lông | 9–15 |
+| **Chú Tào** — thủ kho | Giữ kho lương | Bận rộn, hay quên, tốt bụng | 4, 16–19, 24, 30 |
+| **Năm người giữ sổ** | Mỗi người giữ một bản sổ (ông Lành, người ở đình, nhà cụ Bá và hai người nữa) | Tự bầu nhau làm sổ chính | 12 |
+| **Ông Cổng** — người gác cổng | Gác cổng làng | Ngồi trên ghế tre, cái điếu cày | 25, 27 |
+| **Anh Tuần** — trương tuần | Tuần tra | Gậy tre, đèn lồng | 29 |
+| **Thầy Phúc** — thầy lang | Chữa bệnh | Bắt mạch, sổ bệnh | 29 |
+
+Giữ nhân vật **thiện lương**; kẻ gian (tập 27–28) là "người lạ" không mặt rõ, không gắn với vùng miền hay nhóm người nào.
+
+## 4. Bảng ẩn dụ chuẩn
+
+Dùng **nhất quán** giữa các tập. Muốn đổi → sửa ở đây trước.
+
+| Trong làng | Trong phần mềm |
+|---|---|
+| Người dân gửi/nhận tin | client / service gửi request |
+| Trưởng làng chuyển mọi tin | server/điều phối tập trung |
+| Người đưa tin | worker / kết nối mạng mang request |
+| Bàn phân thư ở sân đình | load balancer |
+| Hòm thư trước nhà | message queue / mailbox |
+| Giờ hẹn ("quá giờ Ngọ") | timeout |
+| Biên nhận đóng dấu | acknowledgement (ack) |
+| Số hiệu đơn hàng kèm tên người gửi (vd. "Hai-73") | idempotency key (chỉ dùng "số hiệu" cho khái niệm này) |
+| Thăm giấy cuộn bốc ngẫu nhiên | jitter |
+| Nắm hạt gạo trên bảng luật (hết gạo là hết lượt gửi lại) | retry budget |
+| Dải vải màu buộc theo lá thư qua từng trạm | trace ID / distributed tracing |
+| Cây cầu / bến đò | đường mạng |
+| Cuốn sổ | database / bản ghi dữ liệu |
+| Bản chép sổ | replica |
+| Bản sao cất ở làng bên | backup offsite |
+| Sổ của từng xóm | shard / partition |
+| Bảng giá ở cổng chợ | cache |
+| Kho lương | nguồn sự thật (source of truth) |
+| Lò rèn / các phường nghề | service / monolith / microservices |
+| Mẫu phiếu đặt hàng | API contract |
+| Thẻ tre phát ở cổng chợ | rate limit token |
+| Người gác cổng | authentication / authorization |
+| Con dấu của trưởng làng | chữ ký số (digital signature) |
+| Bắt mạch, sổ trực, đánh trống | metrics, logs, alerting |
+
+## 5. Giọng kể
+
+- **Người kể chuyện** ngôi thứ ba, giọng Bắc, ấm, chậm vừa, hơi hóm — như người lớn trong làng kể cho con cháu nghe, nhưng câu ngắn kiểu video ngắn.
+- Mở tập bằng câu mốc: **"Làng Đình Sinh, năm ấy có [N] người."** (hoặc một biến thể giữ nhịp này).
+- Kể bằng **nhịp tăng dần**: "Lúc 50 người: không sao. Lúc 200 người: … Lúc 1.000 người: …".
+- Nhân vật nói **ít**, câu thoại ngắn, đời thường.
+- Không bịa ca dao, tục ngữ rồi gọi là "ông bà ta nói". Nếu dùng ca dao/tục ngữ thật → phải có nguồn và đúng nghĩa. Câu kết của mỗi tập là **câu của series**, không phải tục ngữ.
+- Phần Engineering chuyển giọng sang **giải thích thẳng**: "Trong phần mềm, chuyện này gọi là…". Vẫn câu ngắn, không thuật ngữ thừa.
+
+## 6. Cấu trúc một tập (70–90 giây)
+
+| # | Nhịp | Thời lượng | Nội dung |
+|---|---|---|---|
+| 1 | **Hook** | 0–3s | Hình ảnh rắc rối + một câu. Ví dụ: hàng người dài trước nhà trưởng làng. |
+| 2 | **Làng hôm ấy** | ~3–12s | Mốc dân số, cách làng đang làm. |
+| 3 | **Làng lớn dần** | ~12–35s | Nhịp tăng dần; vấn đề hiện ra bằng hình ảnh, chưa có thuật ngữ. |
+| 4 | **Làng xoay xở** | ~35–50s | Cách làng giải quyết, kèm cái giá phải trả. |
+| 5 | **Lật sang Engineering** | ~50–70s | Tiếng mõ → tờ giấy lật. Tên khái niệm chính (to), 2–4 khái niệm liên quan (nhỏ), mỗi khái niệm chỉ về một hình ảnh trong làng. |
+| 6 | **Ẩn dụ khác ở đâu** | ~3–5s | Một câu: "Khác với làng ở chỗ…" — chỗ ẩn dụ không khớp với phần mềm thật. |
+| 7 | **Câu kết** | ~5s | Một câu, nói bằng ngôn ngữ làng nhưng đúng với phần mềm. In trên cartouche. |
+| 8 | **Hé lộ tập sau** | ~2–3s | "Nhưng rồi…" — vấn đề mà chính giải pháp vừa rồi tạo ra. |
+
+VO tối đa **~330 âm tiết** (≈ 90s ở ~220 âm tiết/phút — ước lượng, hiệu chỉnh theo giọng đọc thật). Đếm nhanh: `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w`. Đọc to và bấm giờ.
+
+## 7. Quy tắc chính xác cho ẩn dụ
+
+1. **Ẩn dụ phục vụ khái niệm, không ngược lại.** Nếu câu chuyện hay nhưng khiến khái niệm sai → đổi câu chuyện.
+2. Mọi câu ở phần Engineering là `FACT` và cần nguồn hạng A/B (`docs/07-fact-check-protocol.md`). Câu chuyện làng là `ASSUMPTION` (hư cấu).
+3. **Mỗi giải pháp đều có giá** — luôn nói cái giá (chậm hơn, tốn hơn, phức tạp hơn). Cái giá đó thường là mầm của tập sau.
+4. Không tuyệt đối hoá: "luôn", "không bao giờ", "giải quyết hoàn toàn" chỉ dùng khi đúng về mặt kỹ thuật.
+5. Nhịp **"Khác với làng ở chỗ…"** là bắt buộc: chỉ ra một điểm ẩn dụ không khớp để người xem không hiểu sai.
+6. Không đánh giá công nghệ cụ thể (Kafka, Redis…) trong series này, trừ khi đó là ví dụ minh hoạ có nguồn. Series dạy **khái niệm**.
+7. Khái niệm nào đã giải thích ở tập trước, tập sau có thể nhắc lại bằng **hình ảnh làng** đã quen (hòm thư, bảng giá…).
+
+## 8. Phong cách hình ảnh — "Tranh Đông Hồ sống động"
+
+**Công cụ chính:** Lemo Opuscar, một **style riêng** dựng từ style thư viện `ukiyoe` (khắc gỗ: mảng màu phẳng, nét khắc đen, giấy có thớ, lệch bản in) theo quy trình "Make a style your own" (`~/lemo-opuscar/MY-STYLES.md`). Khung **1080×1920**. Style frame và phim demo phải được duyệt **trước** khi dựng tập 1.
+
+Hướng thay đổi so với `ukiyoe` (đề xuất, sẽ chốt khi làm style):
+- **Giấy**: giấy điệp (nền ngà, ánh lấp lánh nhẹ của bột vỏ điệp) thay cho washi.
+- **Bảng màu từ chất liệu tự nhiên của tranh Đông Hồ**: đen (than lá tre), đỏ son, vàng (hoa hoè), xanh (lá chàm), trên nền trắng điệp. Đỏ dùng hiếm — con dấu, khăn, câu kết. *(Cần người am hiểu tranh Đông Hồ kiểm tra lại trước khi chốt.)*
+- **Hình khối**: nhân vật tròn trịa, phẳng, nét khắc đậm, mặt vài nét — tinh thần tranh dân gian; bố cục chính diện, rõ ràng.
+- **Mô-típ làng Bắc Bộ**: cổng làng, luỹ tre, cây đa, mái đình cong, giếng, ao, ruộng lúa, đò, đê.
+- **Không** sao chép bất kỳ bức tranh Đông Hồ nổi tiếng cụ thể nào (bố cục, nhân vật) — chỉ mượn **ngữ pháp** hình ảnh.
+- **Chữ**: cartouche (khung chữ) kiểu tranh dân gian, font hỗ trợ **đầy đủ dấu tiếng Việt** (kiểm tra ặ, ữ, ỗ, ợ, ỷ).
+
+**Phần Engineering**: cùng tờ giấy điệp nhưng "lật mặt sau" — sơ đồ nét mực tàu xanh chàm, khối đơn giản, nhãn ngắn; các hình làng (trưởng làng, hòm thư…) thu nhỏ thành biểu tượng cạnh nhãn kỹ thuật, để người xem thấy rõ "cái này là cái kia". Thuật ngữ tiếng Anh viết đúng chính tả gốc.
+
+**Giọng đọc: TTS** (giọng tổng hợp) — đã chốt 2026-10-26.
+- Chọn **một** giọng tiếng Việt **giọng Bắc**, ấm, hợp vai người kể chuyện làng; dùng cố định cho cả mùa (ghi tên dịch vụ, tên giọng, tham số tốc độ/cao độ vào `series/dinh-sinh/voice.md` khi chốt). Bản tiếng Anh dùng một giọng tiếng Anh riêng, cũng cố định.
+- Không dùng giọng nhái/clone người thật. Thoại nhân vật (cụ Bá, bà Hai…) dùng cùng giọng người kể hoặc vài giọng TTS phân biệt — chốt khi làm tập 1.
+- TTS hay đọc sai thuật ngữ tiếng Anh (`bottleneck`, `idempotency`, `Raft`…) và từ đồng âm khác nghĩa ("tôi thép"). Ghi cách đọc chuẩn của từng thuật ngữ vào `series/dinh-sinh/pronunciation.md`; QA phải nghe lại toàn bộ VO, đối chiếu với script.
+- Tốc độ đọc ở bible §6 phải hiệu chỉnh lại bằng giọng TTS đã chọn (đo tập 1).
+- Ghi chú TTS trong mô tả mỗi video và bật nhãn AI theo `series/dinh-sinh/publish-notes.md`.
+
+**Âm thanh**: nhạc gốc với nhạc cụ dân tộc (sáo trúc, đàn bầu, trống, mõ, phách) — không dùng bản thu hay giai điệu có bản quyền. **Tiếng mõ** là tín hiệu cố định chuyển sang phần Engineering. Tiếng nền làng: gà gáy, tiếng chợ, gió luỹ tre.
+
+## 9. Song ngữ
+
+Bản tiếng Việt là bản gốc. Bản tiếng Anh (*"The Village of Dinh Sinh"*) do `localizer` chuyển thể sau khi bản Việt qua fact-check; giữ nguyên nhân vật, tên làng, khái niệm và nguồn; câu kết được viết lại cho tự nhiên bằng tiếng Anh.
+
+## 10. Các file liên quan
+
+- Dàn ý 30 tập: `series/dinh-sinh/outline.md`
+- Tập mẫu (chuẩn để các tập khác làm theo): `episodes/2026-001-ds01-tin-nhan-qua-truong-lang/script.vi.md`
