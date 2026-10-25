@@ -11,7 +11,9 @@
 | Kịch bản tiếng Việt, 30 tập | ✅ xong (bản v2) |
 | Fact-check độc lập | ✅ 30/30 `passed` (vòng 1 → sửa → kiểm lại) |
 | Đọc thử, bấm giờ bằng giọng thật | ⏳ chưa — vài tập đang ở 92–94s theo timeline giấy |
-| Style "Tranh Đông Hồ" (Lemo Opuscar, dựa trên `ukiyoe`) | ⏳ chưa — cần style frame + demo được duyệt |
+| Style "Tranh Đông Hồ" (Lemo Opuscar, dựa trên `ukiyoe`) | ✅ đã dựng và lưu: khung hình mẫu + demo 21 giây ([`brand/styles/dong-ho/`](../../brand/styles/dong-ho/STYLE.md)); ⏳ chờ chuyên gia tranh Đông Hồ kiểm tra |
+| Lời đọc tiếng Việt, 30 tập (TTS Thanh Bình) | ✅ đã tạo ([voice.md](voice.md)) — ⏳ chưa nghe từng tập |
+| Bộ nhân vật cố định (14 nhân vật) + khung hình "Engineering" (mặt sau tờ tranh) | ✅ đã dựng ([cast.md](cast.md)); ⏳ chưa có người xem lại; "năm người giữ sổ" (tập 12) chưa dựng |
 | Storyboard / dựng / QA | ⏳ chưa |
 | Bản tiếng Anh | ⏳ chưa — làm sau khi chốt bản Việt |
 

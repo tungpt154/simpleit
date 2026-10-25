@@ -127,17 +127,17 @@ VO tối đa **~330 âm tiết** (≈ 90s ở ~220 âm tiết/phút — ước l
 
 ## 8. Phong cách hình ảnh — "Tranh Đông Hồ sống động"
 
-**Công cụ chính:** Lemo Opuscar, một **style riêng** dựng từ style thư viện `ukiyoe` (khắc gỗ: mảng màu phẳng, nét khắc đen, giấy có thớ, lệch bản in) theo quy trình "Make a style your own" (`~/lemo-opuscar/MY-STYLES.md`). Khung **1080×1920**. Style frame và phim demo phải được duyệt **trước** khi dựng tập 1.
-
-Hướng thay đổi so với `ukiyoe` (đề xuất, sẽ chốt khi làm style):
-- **Giấy**: giấy điệp (nền ngà, ánh lấp lánh nhẹ của bột vỏ điệp) thay cho washi.
-- **Bảng màu từ chất liệu tự nhiên của tranh Đông Hồ**: đen (than lá tre), đỏ son, vàng (hoa hoè), xanh (lá chàm), trên nền trắng điệp. Đỏ dùng hiếm — con dấu, khăn, câu kết. *(Cần người am hiểu tranh Đông Hồ kiểm tra lại trước khi chốt.)*
-- **Hình khối**: nhân vật tròn trịa, phẳng, nét khắc đậm, mặt vài nét — tinh thần tranh dân gian; bố cục chính diện, rõ ràng.
-- **Mô-típ làng Bắc Bộ**: cổng làng, luỹ tre, cây đa, mái đình cong, giếng, ao, ruộng lúa, đò, đê.
+**Đã dựng và lưu (2026-10-26):** style riêng `dong-ho` ("Tranh khắc gỗ Đông Hồ"), chuyển thể từ style khắc gỗ `ukiyoe` của Lemo Opuscar. Khung **1080×1920**.
+- Đặc tả đầy đủ: [`brand/styles/dong-ho/STYLE.md`](../../brand/styles/dong-ho/STYLE.md); năm thay đổi so với style gốc: `CHANGES.md`; khung hình mẫu: `styleframe.jpg`; ảnh so sánh: `styleframe-vs-base.jpg`; phim demo 21 giây: `~/lemo-my-styles/dong-ho/test.mp4` (không lưu trong repo).
+- Bản gốc để gọi trong Lemo Opuscar nằm ở `~/lemo-my-styles/dong-ho/` ("Make a film in my Đông Hồ style about…"); mã nguồn engine ở `demo/` (`print.js`, `scene.js`, `main.js`).
+- **Tóm tắt style**: giấy điệp; mọi mảng màu phẳng (không loang màu); nét khắc đen dày; **5 màu tự nhiên** — đen `#201d1b`, đỏ `#c53a28`, vàng `#e6b62b`, xanh `#2f7d6d`, trắng là giấy; màu in chồng lên nhau pha màu (vàng + xanh = lục); nhân vật tròn trịa, đầu to, mặt để trống giấy với hai chấm má đỏ; chữ ngang — **Alfa Slab One** cho tiêu đề, **Noto Serif** cho phụ đề (OFL, đủ dấu tiếng Việt); con ấn đỏ vuông **không có chữ**; âm thanh: đàn tranh (bản thu thật), sáo (flute thay thế), mõ, chiêng nhỏ, trống tay, tiếng lướt gần giống đàn bầu.
+- **Đỏ và vàng dùng nhiều** (khác dự kiến ban đầu "đỏ hiếm"), đúng không khí tranh Tết.
+- **Chưa có chuyên gia kiểm tra** bảng màu và chất liệu. Hai điều chưa xác minh được từ nguồn: thứ tự in (nét trước hay màu trước) và việc mảng màu hoàn toàn phẳng với nét dày — xem `CHANGES.md`.
+- Mô-típ làng Bắc Bộ dùng trong khung mẫu: đình (mái cong, cột đỏ), cây đa, luỹ tre, chiếu, ấm trà. Còn lại để dùng sau: cổng làng, giếng, ao, ruộng lúa, đò, đê.
 - **Không** sao chép bất kỳ bức tranh Đông Hồ nổi tiếng cụ thể nào (bố cục, nhân vật) — chỉ mượn **ngữ pháp** hình ảnh.
-- **Chữ**: cartouche (khung chữ) kiểu tranh dân gian, font hỗ trợ **đầy đủ dấu tiếng Việt** (kiểm tra ặ, ữ, ỗ, ợ, ỷ).
+- **Bộ nhân vật cố định đã dựng** (cụ Bá, Tí, Tèo, Bống, Mít, Na, bà Hai, bác Thiết, ông Lành, chú Tào, ông Cổng, anh Tuần, thầy Phúc, người lạ và dân làng): xem [cast.md](cast.md) và hai tờ mẫu `cast-sheet-1.jpg`, `cast-sheet-2.jpg` trong `brand/styles/dong-ho/`. Mã: `brand/styles/dong-ho/demo/cast.js`.
 
-**Phần Engineering**: cùng tờ giấy điệp nhưng "lật mặt sau" — sơ đồ nét mực tàu xanh chàm, khối đơn giản, nhãn ngắn; các hình làng (trưởng làng, hòm thư…) thu nhỏ thành biểu tượng cạnh nhãn kỹ thuật, để người xem thấy rõ "cái này là cái kia". Thuật ngữ tiếng Anh viết đúng chính tả gốc.
+**Phần Engineering** *(đã có khung hình mẫu `engineering-frame.jpg`, ví dụ bằng "bottleneck" của tập 1)*: "lật mặt sau" tờ tranh — giấy dó trơn (không có điệp, ấm hơn, sợi dài), hình tờ trước **mờ mờ xuyên qua** (soi ngược); sơ đồ nét đen và xanh, khối đơn giản, nhãn ngắn, **một điểm nhấn đỏ** cho thứ quan trọng nhất (tập 1: hộp "điểm nghẽn"); các hình làng (trưởng làng, hòm thư…) thu nhỏ thành biểu tượng cạnh nhãn kỹ thuật, để người xem thấy rõ "cái này là cái kia". Thuật ngữ tiếng Anh viết đúng chính tả gốc.
 
 **Giọng đọc: TTS** (giọng tổng hợp) — đã chốt 2026-10-26.
 - **Đã chốt:** VieNeu-TTS v3 Turbo, giọng **Thanh Bình** — xem `series/dinh-sinh/voice.md`. Dùng cố định cho cả mùa. Bản tiếng Anh dùng một giọng tiếng Anh riêng, cũng cố định (chưa chọn).

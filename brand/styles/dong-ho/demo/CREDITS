@@ -1,0 +1,16 @@
+Tranh Đông Hồ style demo — asset sources & licences
+
+Artwork     All drawn procedurally in code (print.js, scene.js, main.js): paper, shell flecks, woodgrain, rubbing,
+            colour separations, figures, the communal house, the banyan, the pattern bands, the stamp.
+            Original composition; no existing print, character, logo or brand is reproduced.
+Engine      print.js adapted from the Lemo-Opuscar "ukiyoe" demo engine (print.js). MIT License — Lemomo
+            (github.com/lemomo-ai/lemo-opuscar). Copyright (c) the Lemo-Opuscar authors; the MIT notice is a licence, not a credit in the film.
+Music       Original short score (mix.py). Samples (real recordings), all CC0 1.0:
+            Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+            Instruments used: dan_tranh, dan_tranh_trem, woodblock, gong2, frame_drum (VCSL); flute, log_drum (VSCO 2 CE).
+            Single-string glide: physical model (core/audio/pluck.py, no samples), an approximation of the đàn bầu, not a recording.
+Sound FX    Synthesised in code (mix.py + core/audio/sfx.py). No recordings.
+Fonts       Alfa Slab One (Eduardo Tunni) and Noto Serif (Google) — Google Fonts, SIL Open Font License 1.1.
+            fonts/ holds the unmodified TTF files and their OFL texts.
+Reference   Grammar studied (not copied): the folk woodblock prints of Đông Hồ village (Bắc Ninh); facts on paper (giấy điệp),
+            natural pigments and the two kinds of block from Vietnamese and English Wikipedia (accessed 2026-10-26).

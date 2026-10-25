@@ -35,7 +35,9 @@ Gợi ý mặc định:
 
 ## Lemo Opuscar
 
-- Skill: `lemo-opuscar`. Chọn style một lần cho cả series để giữ nhận diện; lưu style đã tuỳ biến và ghi tên vào `brand/README.md`.
+- Skill: `lemo-opuscar` (thư viện ở `~/lemo-opuscar`). Chọn style một lần cho cả series để giữ nhận diện; lưu style đã tuỳ biến và ghi tên vào `brand/README.md`.
+- **Style riêng của dự án:** `dong-ho` (Tranh khắc gỗ Đông Hồ), khung 1080×1920, ở `~/lemo-my-styles/dong-ho/` (bản đọc được trong repo: `brand/styles/dong-ho/`). Gọi: "Make a film in my Đông Hồ style about…". Mã engine dùng lại được: `brand/styles/dong-ho/demo/` (`print.js`, `scene.js`).
+- Lời đọc tiếng Việt: tạo bằng `scripts/tts/` (xem `series/dinh-sinh/voice.md`) **trước khi** storyboard; thời lượng từng nhịp lấy từ `vo.json`.
 - Phù hợp cho cảm xúc và câu chuyện; **phần kỹ thuật vẫn phải chính xác** — sơ đồ/code trong phim stylized vẫn qua fact-check.
 
 ## Âm thanh, voiceover

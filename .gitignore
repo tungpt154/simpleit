@@ -29,3 +29,5 @@ credentials*.json
 episodes/*/assets/audio/vo.vi/*
 !episodes/*/assets/audio/vo.vi/vo.json
 series/dinh-sinh/voice-test
+# Lemo-Opuscar style builds (regenerable with demo/build.sh)
+brand/styles/*/out/

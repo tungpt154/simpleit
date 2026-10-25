@@ -9,6 +9,7 @@
 | Tỉ lệ | 9:16 (dọc) |
 | Độ phân giải | 1080 × 1920 |
 | FPS | 30 (dùng 60 chỉ khi có lý do, vd. demo animation mượt) |
+| FPS (tập dựng bằng Lemo Opuscar) | 24 — chuẩn của thư viện; **chưa xác nhận** với từng nền tảng, thử đăng nháp trước |
 | Container / codec | MP4, H.264 (video), AAC (audio) |
 | Âm lượng | Đặt mục tiêu khoảng −14 LUFS integrated, true peak ≤ −1 dBTP (quy ước phổ biến cho nội dung streaming — điều chỉnh nếu nền tảng có khuyến nghị khác) |
 | Độ dài mục tiêu | **30–90s** (nội dung giáo dục; ngắn hơn nếu ý chính đơn giản) |
