@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không cần biết system design.
 
 ## Ví dụ thực tế mở đầu
-Năm người đưa tin, cả năm đứng chờ trước cửa nhà người nhận; Tí đứng ở ngõ lò rèn đợi bác Thiết rèn xong mẻ sắt để lấy thư trả lời.
+Năm người đưa tin, cả năm đứng chờ trước cửa nhà người nhận; Cam đứng ở ngõ lò rèn đợi bác Thiết rèn xong mẻ sắt để lấy thư trả lời.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Synchronous: bên gọi chờ việc xong rồi mới đi tiếp; trong lúc chờ bị chặn (blocking).

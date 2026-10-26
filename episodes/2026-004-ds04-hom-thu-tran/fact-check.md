@@ -20,7 +20,7 @@ Cách đối chiếu: S1–S4 tải lại trực tiếp ngày 2026-10-26, so kh�
 | 7 | "Khác với làng ở chỗ: hàng đợi trong máy không ướt mưa. Nhưng nếu không được lưu bền, máy sập vẫn có thể làm mất message." | VO + on-screen nhịp 12 | FACT | S1 | verified | — | S1: "If the broker doesn't persist messages to durable storage, a crash or capacity limit can cause enqueued data to be lost". |
 | 8 | Nhịp 6: "Cái giá: người gửi phải chậm lại." | VO nhịp 6 | ASSUMPTION/FACT gián tiếp | S1 | đúng nhưng thiếu | minor | Giải pháp có hai phần (giới hạn hòm + thêm người đọc) nhưng chỉ nói giá của phần đầu. Bible §7.3: mọi giải pháp đều có giá. **Đề xuất (tuỳ chọn, nếu còn thời lượng):** "Cái giá: người gửi phải chậm lại, và kho tốn thêm người." |
 | 9 | "Hòm thư không làm việc thay ai. Nó chỉ cho việc một chỗ để chờ." | cartouche nhịp 13 | OPINION (câu kết) | — | đúng | — | Đúng sắc thái hàng đợi chỉ làm phẳng đợt dồn. |
-| 10 | "Nhưng rồi… Tí đi xóm Bến, trời tối mà chưa về." / "Tập sau: Chờ đến bao giờ?" | nhịp 14 | ASSUMPTION (teaser) | — | khớp | — | Khớp tập 5 (Tí kẹt ở bến đò khi đi lò rèn xóm Bến). |
+| 10 | "Nhưng rồi… Cam đi xóm Bến, trời tối mà chưa về." / "Tập sau: Chờ đến bao giờ?" | nhịp 14 | ASSUMPTION (teaser) | — | khớp | — | Khớp tập 5 (Cam kẹt ở bến đò khi đi lò rèn xóm Bến). |
 
 ## Ẩn dụ
 - Dẫn tới hiểu đúng: hàng đợi không tăng sức xử lý; khi việc đến lâu dài nhanh hơn việc đi, phải giới hạn, đẩy ngược, hoặc thêm người — và thêm người chỉ giúp nếu phía sau chịu nổi. Không có tuyệt đối hoá sai ngoài #4.
@@ -52,6 +52,6 @@ Tự mở lại S3 (Google SRE ch.22) bằng curl. Câu "Usually, if the queue i
 
 **Lỗi mới:** không có. VO 328 âm tiết, kết thúc 92s.
 
-**Nhất quán:** Teaser "Tí đi xóm Bến, trời tối mà chưa về" dẫn đúng sang tập 5 (Tí kẹt ở bến đò khi sang lò rèn xóm Bến).
+**Nhất quán:** Teaser "Cam đi xóm Bến, trời tối mà chưa về" dẫn đúng sang tập 5 (Cam kẹt ở bến đò khi sang lò rèn xóm Bến).
 
 **Verdict:** Blocker 0 · Major 0 · Minor 0 → **passed**.

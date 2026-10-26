@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 74.94,
+  "total": 75.18,
   "beats": [
     {
       "beat": 1,
@@ -22,17 +22,17 @@
     {
       "beat": 3,
       "planned": "11–17s",
-      "text": "Lúc năm mươi người: không vấn đề gì. Cụ vừa chuyển tin, vừa uống chè.",
-      "tts_text": "Lúc năm mươi người: không vấn đề gì. Cụ vừa chuyển tin, vừa uống chè.",
+      "text": "Lúc năm mươi người: không vấn đề gì. Cụ vừa chuyển tin, vừa uống trà.",
+      "tts_text": "Lúc năm mươi người: không vấn đề gì. Cụ vừa chuyển tin, vừa uống trà.",
       "start": 9.48,
-      "duration": 3.36
+      "duration": 3.6
     },
     {
       "beat": 4,
       "planned": "17–26s",
       "text": "Lúc hai trăm người: cụ không làm gì khác ngoài chuyển tin. Việc làng đành để đấy.",
       "tts_text": "Lúc hai trăm người: cụ không làm gì khác ngoài chuyển tin. Việc làng đành để đấy.",
-      "start": 13.14,
+      "start": 13.38,
       "duration": 4.24
     },
     {
@@ -40,7 +40,7 @@
       "planned": "26–38s",
       "text": "Lúc một nghìn người: cả làng chờ cụ. Bà Hai muốn hỏi bác Thiết một câu, đứng đợi từ sáng tới trưa. Bác Thiết rảnh tay — chỉ là tin chưa tới.",
       "tts_text": "Lúc một nghìn người: cả làng chờ cụ. Bà Hai muốn hỏi bác Thiết một câu, đứng đợi từ sáng tới trưa. Bác Thiết rảnh tay — chỉ là tin chưa tới.",
-      "start": 17.68,
+      "start": 17.92,
       "duration": 7.36
     },
     {
@@ -48,7 +48,7 @@
       "planned": "38–50s",
       "text": "Cụ Bá vuốt râu: \"Việc chuyển tin, giao cho người khác.\" Làng lập một đội đưa tin — năm người, chạy cùng lúc. Cụ chỉ giữ lại việc quyết định.",
       "tts_text": "Cụ Bá vuốt râu: \"Việc chuyển tin, giao cho người khác.\" Làng lập một đội đưa tin — năm người, chạy cùng lúc. Cụ chỉ giữ lại việc quyết định.",
-      "start": 25.34,
+      "start": 25.58,
       "duration": 7.28
     },
     {
@@ -56,7 +56,7 @@
       "planned": "50–55s",
       "text": "Trong phần mềm, cụ Bá có tên: bottleneck — nút thắt cổ chai.",
       "tts_text": "Trong phần mềm, cụ Bá có tên: bottleneck — nút thắt cổ chai.",
-      "start": 32.92,
+      "start": 33.16,
       "duration": 3.44
     },
     {
@@ -64,7 +64,7 @@
       "planned": "55–63s",
       "text": "Khi mọi yêu cầu phải đi qua một chỗ — điều phối tập trung — cả hệ thống chỉ chạy nhanh bằng chỗ đó.",
       "tts_text": "Khi mọi yêu cầu phải đi qua một chỗ — điều phối tập trung — cả hệ thống chỉ chạy nhanh bằng chỗ đó.",
-      "start": 36.66,
+      "start": 36.9,
       "duration": 5.04
     },
     {
@@ -72,7 +72,7 @@
       "planned": "63–72s",
       "text": "Số việc xong mỗi giờ — throughput — bị chặn lại. Việc đến nhiều hơn sức xử lý thì phải xếp hàng, nên thời gian chờ — latency — tăng lên.",
       "tts_text": "Số việc xong mỗi giờ — throughput — bị chặn lại. Việc đến nhiều hơn sức xử lý thì phải xếp hàng, nên thời gian chờ — latency — tăng lên.",
-      "start": 42.0,
+      "start": 42.24,
       "duration": 7.28
     },
     {
@@ -80,7 +80,7 @@
       "planned": "72–77s",
       "text": "Ai cũng phải đứng đợi tin đi rồi về mới làm tiếp — gọi là giao tiếp đồng bộ.",
       "tts_text": "Ai cũng phải đứng đợi tin đi rồi về mới làm tiếp — gọi là giao tiếp đồng bộ.",
-      "start": 49.58,
+      "start": 49.82,
       "duration": 4.32
     },
     {
@@ -88,7 +88,7 @@
       "planned": "77–82s",
       "text": "Cách làng làm gọi là scale out: thêm người làm song song, thay vì bắt một người làm nhanh hơn.",
       "tts_text": "Cách làng làm gọi là scale out: thêm người làm song song, thay vì bắt một người làm nhanh hơn.",
-      "start": 54.2,
+      "start": 54.44,
       "duration": 4.48
     },
     {
@@ -96,7 +96,7 @@
       "planned": "82–86s",
       "text": "Khác với làng ở chỗ: máy không biết mệt như cụ Bá. Nhưng mỗi máy vẫn chỉ xử lý được chừng ấy việc mỗi giây — quá mức đó, việc phải xếp hàng, hoặc bị bỏ.",
       "tts_text": "Khác với làng ở chỗ: máy không biết mệt như cụ Bá. Nhưng mỗi máy vẫn chỉ xử lý được chừng ấy việc mỗi giây — quá mức đó, việc phải xếp hàng, hoặc bị bỏ.",
-      "start": 58.98,
+      "start": 59.22,
       "duration": 8.08
     },
     {
@@ -104,7 +104,7 @@
       "planned": "86–91s",
       "text": "Hệ thống không chậm vì người trong làng làm việc chậm. Nó chậm vì tất cả đều phải đi qua cùng một người.",
       "tts_text": "Hệ thống không chậm vì người trong làng làm việc chậm. Nó chậm vì tất cả đều phải đi qua cùng một người.",
-      "start": 67.36,
+      "start": 67.6,
       "duration": 4.8
     },
     {
@@ -112,7 +112,7 @@
       "planned": "91–94s",
       "text": "Nhưng rồi… năm người đưa tin — ai nhận thư nào?",
       "tts_text": "Nhưng rồi… năm người đưa tin — ai nhận thư nào?",
-      "start": 72.46,
+      "start": 72.7,
       "duration": 2.48
     }
   ]

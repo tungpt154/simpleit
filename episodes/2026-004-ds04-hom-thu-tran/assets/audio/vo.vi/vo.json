@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 78.62,
+  "total": 78.7,
   "beats": [
     {
       "beat": 1,
@@ -110,10 +110,10 @@
     {
       "beat": 14,
       "planned": "89–92s",
-      "text": "Nhưng rồi… Tí đi xóm Bến, trời tối mà chưa về.",
-      "tts_text": "Nhưng rồi… Tí đi xóm Bến, trời tối mà chưa về.",
+      "text": "Nhưng rồi… Cam đi xóm Bến, trời tối mà chưa về.",
+      "tts_text": "Nhưng rồi… Cam đi xóm Bến, trời tối mà chưa về.",
       "start": 75.98,
-      "duration": 2.64
+      "duration": 2.72
     }
   ]
 }

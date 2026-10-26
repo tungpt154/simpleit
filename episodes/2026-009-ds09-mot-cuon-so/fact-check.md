@@ -12,7 +12,7 @@ Phương pháp: tải lại từng URL trong `research/sources.md` (curl → tr�
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
 | 1 | "Một ngọn đèn đổ… và cả chợ ngừng bán." / **Một ngọn đèn đổ — cả chợ ngừng bán** | VO + on-screen nhịp 1 (hook) | ASSUMPTION | — | Hook phóng đại so với nội dung: nhịp 5 nói "Chợ ngừng **bán chịu**", quầy bà Hai treo biển "Không bán chịu" | minor | VO: "Một ngọn đèn đổ… và cả chợ ngừng bán chịu." · On-screen: **Một ngọn đèn đổ — cả chợ ngừng bán chịu**. Visual: bỏ "quầy chợ đóng", thay bằng biển "Không bán chịu". |
-| 2 | Mốc 1.000 / 50 / 500 người, "ba ngày", đèn đổ, ông Lành ốm, cụ Bá cho chép hai bản, Tí chép mỗi tối | VO nhịp 2–6 | ASSUMPTION | — | hư cấu, nhất quán bible (dân số tập 9–19: ~1.000→5.000; ông Lành tập 9–15) | — | — |
+| 2 | Mốc 1.000 / 50 / 500 người, "ba ngày", đèn đổ, ông Lành ốm, cụ Bá cho chép hai bản, Cam chép mỗi tối | VO nhịp 2–6 | ASSUMPTION | — | hư cấu, nhất quán bible (dân số tập 9–19: ~1.000→5.000; ông Lành tập 9–15) | — | — |
 | 3 | "Trong phần mềm, cuốn sổ duy nhất ấy là single point of failure — điểm hỏng duy nhất." | VO + on-screen nhịp 7 | FACT | S1, S4 | verified (thuật ngữ đúng; S1 "avoid having single points of failure", S4 "avoid single points of failure, including the underlying physical infrastructure") | minor | Glossary dự án quy định "điểm lỗi duy nhất (SPOF)". Đổi on-screen và VO: "…là **single point of failure** — điểm lỗi duy nhất." |
 | 4 | "Một chỗ mà hỏng thì cả hệ thống dừng — ví dụ một database chỉ chạy trên đúng một máy." | VO + on-screen nhịp 8 | FACT (định nghĩa diễn giải) + ASSUMPTION (ví dụ) | S1, S4 | verified — **suy luận hợp lý**: không có câu định nghĩa nguyên văn, nhưng S1 ("Is there redundancy at each point in the path? When a subsystem fails, will the application fail over…?") ngầm định đúng nghĩa này; khớp glossary ("Một thứ mà nếu hỏng thì cả hệ thống dừng"). Ví dụ database một máy là minh hoạ đúng. | — | Chấp nhận. |
 | 5 | "redundancy — dự phòng: có nhiều bản giống nhau của cùng một thành phần" | VO + on-screen nhịp 9 | FACT | S2 | verified ("multiple identical instances of a workload component") | — | — |
@@ -26,7 +26,7 @@ Phương pháp: tải lại từng URL trong `research/sources.md` (curl → tr�
 ## Ẩn dụ
 - Cuốn sổ duy nhất = database một máy; ba bản ở ba mái nhà = replica đặt ở vị trí tách biệt (khớp S4: tách vị trí để tránh hỏng cùng lúc). Dẫn người xem tới hiểu **đúng**.
 - Ghi chú cho fact-checker về nhịp 11 (không nói bản còn lại tự nhận ghi) là đúng và cẩn thận; không mâu thuẫn tập 30 (không nói replica thay backup).
-- Điểm phụ: Tí là người chép duy nhất — cũng là một "điểm hỏng duy nhất" trong quy trình chép. Không cần sửa (không gây hiểu sai), có thể dùng làm chi tiết vui về sau.
+- Điểm phụ: Cam là người chép duy nhất — cũng là một "điểm hỏng duy nhất" trong quy trình chép. Không cần sửa (không gây hiểu sai), có thể dùng làm chi tiết vui về sau.
 
 ## Code
 - Không có code.
@@ -36,7 +36,7 @@ Phương pháp: tải lại từng URL trong `research/sources.md` (curl → tr�
 - Hook: chứng minh được **sau khi sửa** "ngừng bán" → "ngừng bán chịu" (claim #1).
 
 ## Nhất quán series
-- Nhân vật (ông Lành, cụ Bá, Tí, bà Hai), địa điểm, bảng ẩn dụ §4 (cuốn sổ = database, bản chép = replica): nhất quán.
+- Nhân vật (ông Lành, cụ Bá, Cam, bà Hai), địa điểm, bảng ẩn dụ §4 (cuốn sổ = database, bản chép = replica): nhất quán.
 - Teaser khớp outline tập 10. Không có ca dao/tục ngữ bịa.
 - Quan sát (không tính lỗi, thuộc QA): mốc thời gian kết thúc 94s, vượt khung 70–90s của bible §6 / 80–90s của brief; VO ~316 từ, dưới trần 330 âm tiết — bấm giờ khi thu.
 

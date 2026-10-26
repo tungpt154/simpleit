@@ -29,7 +29,7 @@
 | 11 | 72–79s | Người gửi là **producer**, người đọc là **consumer**. Thêm consumer cùng đọc một hàng đợi thì xử lý nhanh hơn — miễn là chỗ phía sau chịu nổi. | `producer` → queue → `consumer` ×3 | Ba biểu tượng người đọc thư lấy từ một hàng đợi; phía sau là kho lương. | FACT [S1][S4] |
 | 12 | 79–84s | Khác với làng ở chỗ: hàng đợi trong máy không ướt mưa. Nhưng nếu không được lưu bền, máy sập vẫn có thể làm mất message. | **Khác với làng:** không ướt mưa — nhưng vẫn có thể mất | Biểu tượng hòm thư; một tia sét đánh vào máy chủ, vài message tan biến. | FACT [S1] |
 | 13 | 84–89s | Hòm thư không làm việc thay ai. Nó chỉ cho việc một chỗ để chờ. | Cartouche đỏ son: *"Hòm thư không làm việc thay ai. Nó chỉ cho việc một chỗ để chờ."* | Quay về mặt trước: hòm có biển tre, ba người đọc thư trong kho, con dấu đỏ ở góc tranh. | OPINION (câu kết của series, đúng về kỹ thuật) |
-| 14 | 89–92s | Nhưng rồi… Tí đi xóm Bến, trời tối mà chưa về. | **Tập sau:** Chờ đến bao giờ? | Đèn dầu ở chợ; bóng tối phủ đường ra bến đò; không thấy Tí. | ASSUMPTION |
+| 14 | 89–92s | Nhưng rồi… Cam đi xóm Bến, trời tối mà chưa về. | **Tập sau:** Chờ đến bao giờ? | Đèn dầu ở chợ; bóng tối phủ đường ra bến đò; không thấy Cam. | ASSUMPTION |
 
 Nhãn: `FACT [S#]` · `OPINION` · `EXPERIENCE` · `ASSUMPTION` (hư cấu / minh hoạ)
 

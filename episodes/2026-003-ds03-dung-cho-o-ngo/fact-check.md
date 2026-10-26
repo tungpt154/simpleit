@@ -13,17 +13,17 @@ Cách đối chiếu: S1–S4 (Azure Architecture Center) tải lại trực ti�
 |---|---|---|---|---|---|---|---|
 | 1 | Nhịp 1–6: người đưa tin đứng chờ trả lời; bác Thiết dở mẻ sắt; hòm thư mỗi nhà | VO + on-screen | ASSUMPTION | — | (hư cấu) | — | Nhất quán với tập 2 (bàn phân thư) và bible (hòm thư = message queue). |
 | 2 | "…đứng chờ ở ngõ là gọi synchronous — đồng bộ: bên gọi phải chờ việc xong rồi mới đi tiếp." | VO + on-screen nhịp 7 | FACT | S3, S4 | verified | — | S3: "the application logic must wait for each task to complete before it continues" (câu này nằm trong mục "khi nào không nên dùng pattern", nhưng mô tả đúng nghĩa đồng bộ); S4: "synchronous request-reply". |
-| 3 | "Trong lúc chờ, bên gọi bị chặn — blocking — không làm được việc khác." | VO + on-screen nhịp 8 | FACT | S1, S3 | partially | minor | Câu nói như thể mọi lời gọi đồng bộ đều chặn bên gọi; chính nhịp 12 lại nói máy có thể chờ mà vẫn làm việc khác (S4: "synchronous API call in a nonblocking way"). Trong cùng tập đã gỡ, nên không phải major, nhưng nên viết có điều kiện ngay từ đầu. **Sửa:** "Nếu chờ kiểu đứng im như Tí, bên gọi bị chặn — blocking — không làm được việc khác." |
+| 3 | "Trong lúc chờ, bên gọi bị chặn — blocking — không làm được việc khác." | VO + on-screen nhịp 8 | FACT | S1, S3 | partially | minor | Câu nói như thể mọi lời gọi đồng bộ đều chặn bên gọi; chính nhịp 12 lại nói máy có thể chờ mà vẫn làm việc khác (S4: "synchronous API call in a nonblocking way"). Trong cùng tập đã gỡ, nên không phải major, nhưng nên viết có điều kiện ngay từ đầu. **Sửa:** "Nếu chờ kiểu đứng im như Cam, bên gọi bị chặn — blocking — không làm được việc khác." |
 | 4 | "Hòm thư là message queue — hàng đợi tin nhắn. Bên gửi bỏ message vào rồi đi tiếp. Hàng đợi giữ nó tới khi bên nhận lấy ra. Đó là asynchronous — bất đồng bộ." | VO + on-screen nhịp 9 | FACT | S1, S2 | verified | — | S2: "The queue acts as a buffer and stores the message until the service retrieves it"; S1: "it shouldn't have to wait until the consumer completes the operation". |
 | 5 | "Hai bên không cần sẵn sàng cùng lúc — gọi là decoupling, tách rời. Bác Thiết bận, thư vẫn nằm chờ trong hòm." | VO + on-screen nhịp 10 | FACT | S1 | verified | — | S1: "A message broker provides temporal decoupling. The producer and consumer don't have to run concurrently." |
 | 6 | "Cái giá: hàng đợi chỉ chuyển tin một chiều. Muốn biết kết quả, phải có đường trả lời riêng." | VO + on-screen nhịp 11 | FACT | S2, S4 | verified | — | S2: "Message queues are a one-way communication mechanism. If a task expects a reply … implement a mechanism"; S4: "extra complexity when the client requires success notification". |
-| 7 | "Khác với làng ở chỗ: máy có thể gửi đi, rồi làm việc khác trong lúc đợi trả lời — không phải đứng không như Tí." | VO + on-screen nhịp 12 | FACT | S4 | verified | — | S4: "Application code can make a synchronous API call in a nonblocking way". Diễn đạt "có thể" — đúng mức. |
+| 7 | "Khác với làng ở chỗ: máy có thể gửi đi, rồi làm việc khác trong lúc đợi trả lời — không phải đứng không như Cam." | VO + on-screen nhịp 12 | FACT | S4 | verified | — | S4: "Application code can make a synchronous API call in a nonblocking way". Diễn đạt "có thể" — đúng mức. |
 | 8 | "Đứng chờ không làm việc xong nhanh hơn. Nó chỉ làm người chờ không làm được việc gì khác." | VO + cartouche nhịp 13 | OPINION (câu kết) | — | đúng | — | Nói về "đứng chờ" (blocking), không phải mọi lời gọi đồng bộ — đúng. Không hứa async làm từng việc nhanh hơn — đúng. |
 | 9 | "Nhưng rồi… hòm thư nhà kho lương bắt đầu tràn." / "Tập sau: Hòm thư tràn" | nhịp 14 | ASSUMPTION (teaser) | — | khớp | — | Khớp tập 4; chú Tào ở kho lương đúng bible. |
 
 ## Ẩn dụ
 - Dẫn tới hiểu đúng: async qua hàng đợi giải phóng bên gửi và cho phép bên nhận làm khi rảnh; cái giá (không biết kết quả ngay, phải có đường trả lời) được nói rõ.
-- Lưu ý mapping: theo bible, người đưa tin = worker/kết nối mang request; "Tí đứng chờ" = tài nguyên của bên gọi bị giữ trong lời gọi đồng bộ — hợp lý.
+- Lưu ý mapping: theo bible, người đưa tin = worker/kết nối mang request; "Cam đứng chờ" = tài nguyên của bên gọi bị giữ trong lời gọi đồng bộ — hợp lý.
 - Nhịp 12 làm đúng việc của "Khác với làng": tách synchronous khỏi blocking. Chỉ cần làm nhịp 8 khớp với nó (#3).
 
 ## Code
@@ -45,7 +45,7 @@ Cách đối chiếu: S1–S4 (Azure Architecture Center) tải lại trực ti�
 ## Re-check (v2) — 2026-10-26
 
 **Các lỗi vòng 1:**
-- #3 (minor, nhịp 8 nói như thể mọi lời gọi đồng bộ đều chặn) → **đã sửa.** VO giờ có điều kiện: "Nếu chờ kiểu đứng im như Tí, bên gọi bị chặn — blocking…". Đã khớp với nhịp 12 (S4: "synchronous API call in a nonblocking way").
+- #3 (minor, nhịp 8 nói như thể mọi lời gọi đồng bộ đều chặn) → **đã sửa.** VO giờ có điều kiện: "Nếu chờ kiểu đứng im như Cam, bên gọi bị chặn — blocking…". Đã khớp với nhịp 12 (S4: "synchronous API call in a nonblocking way").
 
 **Lỗi mới:** không có. VO 331 âm tiết, kết thúc 92s.
 

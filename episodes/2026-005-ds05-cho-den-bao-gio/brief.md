@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề.
 
 ## Ví dụ thực tế mở đầu
-Bà Hai chờ thư trả lời từ lò rèn để báo giá cho khách; Tí kẹt ở bến đò; khách của bà cũng đứng chờ.
+Bà Hai chờ thư trả lời từ lò rèn để báo giá cho khách; Cam kẹt ở bến đò; khách của bà cũng đứng chờ.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Timeout là thời gian tối đa client chờ một request hoàn tất.

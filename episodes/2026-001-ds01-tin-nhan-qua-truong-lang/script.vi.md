@@ -17,11 +17,11 @@
 | # | Thời điểm | VO (lời đọc) | On-screen (chữ/code) | Visual gợi ý | Nhãn |
 |---|---|---|---|---|---|
 | 1 | 0–3s | Cả làng xếp hàng… chỉ để nhắn một câu. | **Cả làng xếp hàng — để nhắn một câu** | Toàn cảnh tranh Đông Hồ: hàng người uốn quanh luỹ tre, dẫn tới cổng nhà cụ Bá. | ASSUMPTION |
-| 2 | 3–11s | Làng Đình Sinh, năm ấy có năm mươi người. Luật làng có một điều: muốn nhắn ai câu gì, phải nhờ cụ Bá — trưởng làng — chuyển giúp. | Cartouche: **Làng Đình Sinh · 50 người** · sơ đồ nhỏ: `Người A → Trưởng làng → Người B` | Cụ Bá ngồi chiếu, chén chè; một người thì thầm vào tai cụ, cụ quay sang chuyển cho người khác. | ASSUMPTION |
-| 3 | 11–17s | Lúc năm mươi người: không vấn đề gì. Cụ vừa chuyển tin, vừa uống chè. | **50 người — không vấn đề** | Hai, ba người đến rồi đi; cụ thong thả. | ASSUMPTION |
-| 4 | 17–26s | Lúc hai trăm người: cụ không làm gì khác ngoài chuyển tin. Việc làng đành để đấy. | **200 người — cụ chỉ còn chuyển tin** | Chén chè nguội; cuộn giấy "Việc đê", "Việc mùa" phủ bụi bên cạnh; hàng người dài ra. | ASSUMPTION |
+| 2 | 3–11s | Làng Đình Sinh, năm ấy có năm mươi người. Luật làng có một điều: muốn nhắn ai câu gì, phải nhờ cụ Bá — trưởng làng — chuyển giúp. | Cartouche: **Làng Đình Sinh · 50 người** · sơ đồ nhỏ: `Người A → Trưởng làng → Người B` | Cụ Bá ngồi chiếu, chén trà; một người thì thầm vào tai cụ, cụ quay sang chuyển cho người khác. | ASSUMPTION |
+| 3 | 11–17s | Lúc năm mươi người: không vấn đề gì. Cụ vừa chuyển tin, vừa uống trà. | **50 người — không vấn đề** | Hai, ba người đến rồi đi; cụ thong thả. | ASSUMPTION |
+| 4 | 17–26s | Lúc hai trăm người: cụ không làm gì khác ngoài chuyển tin. Việc làng đành để đấy. | **200 người — cụ chỉ còn chuyển tin** | Chén trà nguội; cuộn giấy "Việc đê", "Việc mùa" phủ bụi bên cạnh; hàng người dài ra. | ASSUMPTION |
 | 5 | 26–38s | Lúc một nghìn người: cả làng chờ cụ. Bà Hai muốn hỏi bác Thiết một câu, đứng đợi từ sáng tới trưa. Bác Thiết rảnh tay — chỉ là tin chưa tới. | **1.000 người — cả làng chờ** | Chia đôi khung: bà Hai đứng chờ, mặt trời lên đỉnh; bác Thiết ngồi khoanh tay ở lò rèn nguội. Ở giữa là cụ Bá bị vây kín. | ASSUMPTION |
-| 6 | 38–50s | Cụ Bá vuốt râu: "Việc chuyển tin, giao cho người khác." Làng lập một đội đưa tin — năm người, chạy cùng lúc. Cụ chỉ giữ lại việc quyết định. | **Đội đưa tin: 5 người** | Tí cùng Tèo, Bống, Mít, Na — mỗi người một khăn màu — toả ra năm ngõ; cụ Bá lại cầm cuộn "Việc đê". | ASSUMPTION |
+| 6 | 38–50s | Cụ Bá vuốt râu: "Việc chuyển tin, giao cho người khác." Làng lập một đội đưa tin — năm người, chạy cùng lúc. Cụ chỉ giữ lại việc quyết định. | **Đội đưa tin: 5 người** | Cam cùng Quýt, Dừa, Mít, Na — mỗi người một khăn màu — toả ra năm ngõ; cụ Bá lại cầm cuộn "Việc đê". | ASSUMPTION |
 | 7 | 50–55s | *(tiếng mõ)* Trong phần mềm, cụ Bá có tên: **bottleneck** — nút thắt cổ chai. | **BOTTLENECK** · nút thắt cổ chai | Tờ giấy lật sang mặt sau: sơ đồ mực chàm. Hình cụ Bá thu nhỏ thành biểu tượng cạnh một ô "Server trung tâm". | FACT [S1] |
 | 8 | 55–63s | Khi mọi yêu cầu phải đi qua một chỗ — điều phối tập trung — cả hệ thống chỉ chạy nhanh bằng chỗ đó. | `centralized coordination` · nhiều mũi tên dồn vào một ô | Các mũi tên từ nhiều "Người" dồn vào một ô duy nhất. | FACT [S1] |
 | 9 | 63–72s | Số việc xong mỗi giờ — **throughput** — bị chặn lại. Việc đến nhiều hơn sức xử lý thì phải xếp hàng, nên thời gian chờ — **latency** — tăng lên. | `throughput` = việc xong / giờ · `latency` = thời gian chờ | Ô trung tâm có hàng đợi dài dần; đồng hồ cạnh bà Hai quay nhanh. | FACT [S1][S2][S3] |
@@ -29,7 +29,7 @@
 | 11 | 77–82s | Cách làng làm gọi là **scale out**: thêm người làm song song, thay vì bắt một người làm nhanh hơn. | `scale out` = thêm người, không phải ép một người | Một ô tách thành năm ô song song. | FACT [S1] |
 | 12 | 82–86s | Khác với làng ở chỗ: máy không biết mệt như cụ Bá. Nhưng mỗi máy vẫn chỉ xử lý được chừng ấy việc mỗi giây — quá mức đó, việc phải xếp hàng, hoặc bị bỏ. | **Khác với làng:** máy không mệt — nhưng vẫn có giới hạn | Biểu tượng máy chủ cạnh cụ Bá; một vạch "giới hạn". | FACT [S2][S3] |
 | 13 | 86–91s | Hệ thống không chậm vì người trong làng làm việc chậm. Nó chậm vì tất cả đều phải đi qua cùng một người. | Cartouche đỏ son: *"Hệ thống không chậm vì người trong làng làm việc chậm. Nó chậm vì tất cả đều phải đi qua cùng một người."* | Quay về mặt trước tờ tranh: làng thông thoáng, con dấu đỏ đóng góc tranh. | OPINION (câu kết của series, đúng về kỹ thuật) |
-| 14 | 91–94s | Nhưng rồi… năm người đưa tin — ai nhận thư nào? | **Tập sau:** Năm người đưa tin, một hàng dài | Tí bị vây kín thư; bốn người kia ngồi gốc đa. | ASSUMPTION |
+| 14 | 91–94s | Nhưng rồi… năm người đưa tin — ai nhận thư nào? | **Tập sau:** Năm người đưa tin, một hàng dài | Cam bị vây kín thư; bốn người kia ngồi gốc đa. | ASSUMPTION |
 
 Nhãn: `FACT [S#]` · `OPINION` · `EXPERIENCE` · `ASSUMPTION` (hư cấu / minh hoạ)
 

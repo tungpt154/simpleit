@@ -3,7 +3,7 @@ title: "Tin nhắn phải đi qua trưởng làng"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi, en]
-stage: fact-check          # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: production         # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
   fact_check: passed # pending|failed|passed
   qa: pending

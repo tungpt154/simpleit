@@ -6,8 +6,9 @@ import { CAST } from './cast.js';
 
 // ───────── character model sheets ─────────
 const SHEETS = {
-  cast1: { title: 'BỘ NHÂN VẬT', sub: 'Tờ 1/2', ids: ['cuBa', 'ti', 'teo', 'bong', 'mit', 'na', 'baHai', 'bacThiet', 'ongLanh'] },
+  cast1: { title: 'BỘ NHÂN VẬT', sub: 'Tờ 1/2', ids: ['cuBa', 'cam', 'quyt', 'dua', 'mit', 'na', 'baHai', 'bacThiet', 'ongLanh'] },
   cast2: { title: 'BỘ NHÂN VẬT', sub: 'Tờ 2/2', ids: ['chuTao', 'ongCong', 'anhTuan', 'thayPhuc', 'nguoiLa', 'danNonLa', 'danQuaiThao', 'beHaiBui', 'cuBaSeated'] },
+  cast3: { title: 'DÁNG NGỒI', sub: 'Tờ phụ (tập 1)', ids: ['bacThietSit', 'quytSit', 'duaSit', 'mitSit', 'naSit'] },
 };
 const COLX = [205, 540, 875], ROWY = [560, 1060, 1560];
 function sheetLayers(id) {
@@ -48,6 +49,7 @@ function sheetOverlay(id) {
 export const PAGES = {
   cast1: { paper: 'front', layers: sheetLayers('cast1'), overlay: sheetOverlay('cast1') },
   cast2: { paper: 'front', layers: sheetLayers('cast2'), overlay: sheetOverlay('cast2') },
+  cast3: { paper: 'front', layers: sheetLayers('cast3'), overlay: sheetOverlay('cast3') },
 };
 
 // ───────── Engineering: the back of the sheet ─────────

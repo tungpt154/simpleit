@@ -55,6 +55,6 @@ Kiểm lại script v2 + sources.md. Tự mở lại nguồn: S5 (Azure Competin
 **Lỗi mới:**
 - N1 · minor · Thời lượng và metadata không khớp nhau. Bảng thời gian kết thúc ở **94s**, trong khi header ghi "~325 âm tiết → ~85–90s". Lệnh đếm của bible cho ra **333**. Sửa: cập nhật header thành "~333 → ~90–94s", rồi đọc to và bấm giờ. Nếu vượt 90s thì rút nhịp 2, ví dụ "Luật làng: muốn nhắn ai, phải nhờ cụ Bá chuyển giúp."
 
-**Nhất quán:** Teaser dẫn đúng sang tập 2 (Tí bị vây kín thư, bốn người ngồi gốc đa = hook tập 2). Nhân vật và thuật ngữ khớp bible và glossary.
+**Nhất quán:** Teaser dẫn đúng sang tập 2 (Cam bị vây kín thư, bốn người ngồi gốc đa = hook tập 2). Nhân vật và thuật ngữ khớp bible và glossary.
 
 **Verdict:** Blocker 0 · Major 0 · Minor 1 → **passed**.

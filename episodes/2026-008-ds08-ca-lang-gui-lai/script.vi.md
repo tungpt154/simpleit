@@ -17,7 +17,7 @@
 | # | Thời điểm | VO (lời đọc) | On-screen (chữ/code) | Visual gợi ý | Nhãn |
 |---|---|---|---|---|---|
 | 1 | 0–3s | Cầu vừa sửa xong… thì cả làng cùng ùa lên. | **Cầu vừa sửa xong — cả làng ùa lên** | Cây cầu tre sang xóm Chợ, hàng trăm người đưa tin chen lên cùng lúc, cầu oằn xuống. | ASSUMPTION |
-| 2 | 3–11s | Làng Đình Sinh, năm ấy có một nghìn người. Thư sang xóm Chợ đều qua một cây cầu. Luật làng: chưa thấy biên nhận thì gửi lại. | Cartouche: **Làng Đình Sinh · 1.000 người · 1 cây cầu** · `không thấy biên nhận → gửi lại` | Cây cầu tre bắc qua sông; người đưa tin qua lại; biên nhận đóng dấu đỏ (tập 6) trong túi Tí. | ASSUMPTION |
+| 2 | 3–11s | Làng Đình Sinh, năm ấy có một nghìn người. Thư sang xóm Chợ đều qua một cây cầu. Luật làng: chưa thấy biên nhận thì gửi lại. | Cartouche: **Làng Đình Sinh · 1.000 người · 1 cây cầu** · `không thấy biên nhận → gửi lại` | Cây cầu tre bắc qua sông; người đưa tin qua lại; biên nhận đóng dấu đỏ (tập 6) trong túi Cam. | ASSUMPTION |
 | 3 | 11–16s | Sáng ấy, cầu gãy. Thư không qua, biên nhận không về. | **Cầu gãy — biên nhận không về** | Nhịp giữa cầu sụp; thư dồn ở đầu cầu bên này. | ASSUMPTION |
 | 4 | 16–23s | Ai cũng gửi lại. Rồi gửi lại nữa. Đầu cầu, người đưa tin đứng chen kín. | **Ai cũng gửi lại — liên tục** | Đầu cầu đông dần theo từng khung; bà Hai, chú Tào cùng dúi thư mới. | ASSUMPTION |
 | 5 | 23–31s | Trưa, cầu sửa xong. Cả đám đông cùng dồn lên một lúc. Cầu lại quá tải, lại phải đóng. | **Sửa xong — dồn lên — lại đóng** | Thợ vừa buộc nút lạt cuối; đám đông ùa lên; tấm biển "đóng cầu" treo lại. | ASSUMPTION |

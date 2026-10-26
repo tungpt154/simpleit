@@ -1,0 +1,115 @@
+1
+00:00:00,000 --> 00:00:02,450
+The village in line… for one message.
+
+2
+00:00:02,460 --> 00:00:04,950
+Dinh Sinh had fifty people back then.
+
+3
+00:00:05,000 --> 00:00:07,300
+The rule: every message goes through
+
+4
+00:00:07,300 --> 00:00:09,480
+Cụ Bá, the village head.
+
+5
+00:00:09,480 --> 00:00:11,322
+Fifty people: no trouble.
+
+6
+00:00:11,322 --> 00:00:13,351
+He relays, sips tea.
+
+7
+00:00:13,380 --> 00:00:16,390
+Two hundred people: he only relays messages.
+
+8
+00:00:16,390 --> 00:00:17,840
+Village work waits.
+
+9
+00:00:17,920 --> 00:00:19,940
+A thousand people: everyone waits.
+
+10
+00:00:19,940 --> 00:00:23,190
+Bà Hai waits all morning to ask Bác Thiết.
+
+11
+00:00:23,190 --> 00:00:25,540
+Bác Thiết is free. The message isn't here.
+
+12
+00:00:25,580 --> 00:00:28,490
+Cụ Bá: "Let others carry messages."
+
+13
+00:00:28,490 --> 00:00:31,540
+A courier team of five, running at once.
+
+14
+00:00:31,540 --> 00:00:33,140
+He keeps only the decisions.
+
+15
+00:00:33,160 --> 00:00:36,740
+In software, Cụ Bá has a name: bottleneck.
+
+16
+00:00:36,900 --> 00:00:39,740
+Centralized coordination: every request through one place.
+
+17
+00:00:39,740 --> 00:00:42,140
+The system can't outrun it.
+
+18
+00:00:42,240 --> 00:00:45,090
+Throughput — jobs done per hour — is capped.
+
+19
+00:00:45,090 --> 00:00:48,040
+Work beyond capacity queues up,
+
+20
+00:00:48,040 --> 00:00:49,740
+so the wait — latency — grows.
+
+21
+00:00:49,820 --> 00:00:52,590
+Wait for the reply, then move on —
+
+22
+00:00:52,590 --> 00:00:54,390
+synchronous communication.
+
+23
+00:00:54,440 --> 00:00:57,240
+That's scale out: add workers in parallel,
+
+24
+00:00:57,240 --> 00:00:59,140
+instead of making one faster.
+
+25
+00:00:59,220 --> 00:01:02,090
+Unlike the village, machines don't tire.
+
+26
+00:01:02,090 --> 00:01:04,590
+But each handles only so much per second —
+
+27
+00:01:04,590 --> 00:01:07,540
+beyond that, work queues or is dropped.
+
+28
+00:01:07,600 --> 00:01:12,400
+It's not the people who are slow. It's everyone passing through one person.
+
+29
+00:01:12,700 --> 00:01:15,240
+But five couriers… who gets which letter?

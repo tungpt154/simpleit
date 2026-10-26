@@ -56,5 +56,19 @@ Quy tắc: cột **Dùng trên video** là cách viết chuẩn. Giải thích d
 | observability | khả năng quan sát (observability) | Hiểu được bên trong hệ thống đang xảy ra gì, qua metrics, logs, traces |
 | backup / disaster recovery | sao lưu / khôi phục sau thảm hoạ | Bản lưu riêng để dựng lại hệ thống khi mất mát lớn |
 | RPO / RTO | RPO / RTO | Mất tối đa bao nhiêu dữ liệu / bao lâu phải hoạt động lại |
+| centralized coordination | điều phối tập trung (centralized coordination) | Mọi yêu cầu phải đi qua một chỗ để được điều phối |
+| scale out | scale out | Thêm người/máy làm song song thay vì làm một máy mạnh hơn |
+| synchronous communication | giao tiếp đồng bộ (synchronous communication) | Gửi đi rồi đợi trả lời xong mới làm tiếp (không đồng nghĩa với "bị chặn") |
+
+### Series "Chuyện làng Đình Sinh" — tên và cách gọi EN (thêm từ ds01)
+
+| Tiếng Việt | EN dùng trên video | Ghi chú |
+|---|---|---|
+| Làng Đình Sinh | Dinh Sinh (village) | Bỏ dấu theo `series/dinh-sinh/publish-notes.md`; tên bản EN của series: *The Village of Dinh Sinh* |
+| trưởng làng | village head | Gloss lần đầu cho Cụ Bá |
+| Cụ Bá, Bà Hai, Bác Thiết | Cụ Bá, Bà Hai, Bác Thiết | Giữ nguyên tên và dấu; kính ngữ không dịch (chưa chốt cách gloss, xem script.en.md ds01) |
+| người đưa tin / đội đưa tin | courier / courier team | Tập 2 dùng cùng từ |
+| thời gian chờ (ds01, nghĩa rộng của latency) | waiting time / the wait | Nhãn: `latency = waiting time` |
+| số việc xong mỗi giờ (ds01) | jobs done per hour | Đơn vị minh hoạ |
 
 _Thêm thuật ngữ mới theo thứ tự alphabet của cột EN khi danh sách đủ dài._

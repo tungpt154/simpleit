@@ -7,9 +7,9 @@
 | Nhân vật | Vai | Dấu hiệu cố định | Mã |
 |---|---|---|---|
 | Cụ Bá | trưởng làng | khăn xếp đen, râu bạc dài, áo dài chàm viền vàng; đứng hoặc ngồi | `cuBa`, `cuBaSeated` |
-| Tí | người đưa tin đầu tiên | **khăn đỏ**, dáng chạy, túi vải | `ti` |
-| Tèo | đội đưa tin | **khăn vàng**, áo đen, chống nạnh | `teo` |
-| Bống | đội đưa tin | **khăn xanh**, bím tóc, áo đỏ | `bong` |
+| Cam | người đưa tin đầu tiên | **khăn đỏ**, dáng chạy, túi vải | `cam` |
+| Quýt | đội đưa tin | **khăn vàng**, áo đen, chống nạnh | `quyt` |
+| Dừa | đội đưa tin | **khăn xanh**, bím tóc, áo đỏ | `dua` |
 | Mít | đội đưa tin | **khăn đen**, áo vàng, mập tròn | `mit` |
 | Na | đội đưa tin | **khăn trắng** (để trống giấy), tóc đuôi gà | `na` |
 | Bà Hai | bán gạo ở chợ | khăn mỏ quạ đen, yếm đỏ, váy đen, thúng gạo, một ngón tay tính nhẩm | `baHai` |
@@ -20,16 +20,18 @@
 | Anh Tuần | trương tuần | khăn xếp, gậy tre, đèn lồng đỏ | `anhTuan` |
 | Thầy Phúc | thầy lang | búi tó bạc, áo trắng viền xanh, thúng thuốc, hai ngón tay bắt mạch | `thayPhuc` |
 | Người lạ | tập 27–28 | quần áo đen trơn, nón mê sùm sụp, **mặt để trống**, một bọc nhỏ | `nguoiLa` |
+| Bác Thiết (ngồi) | thợ rèn, tập 1 (nhịp 5) | ngồi ghế đẩu, **khoanh tay**; cùng khăn đỏ, tạp dề da, lông mày rậm | `bacThietSit` |
+| Đội đưa tin (ngồi) | tập 1 (nhịp 14, gốc đa) | ngồi xếp bằng; **giữ nguyên** khăn/áo/tóc của từng người (Quýt vàng, Dừa xanh, Mít đen, Na trắng) | `quytSit`, `duaSit`, `mitSit`, `naSit` (tạo từ `drawCourier(id, …, 'sit')`) |
 | Người dân (không tên) | dân làng | nón lá + áo chàm; nón quai thao + yếm đỏ; em bé hai búi tóc | `danNonLa`, `danQuaiThao`, `beHaiBui` |
 
-Màu khăn của đội đưa tin dùng để **phân biệt từng người** khi nhiều người cùng xuất hiện (tập 2–8): đỏ, vàng, xanh, đen, trắng. Đừng dùng màu này cho người khác trong cùng cảnh.
+Màu khăn của đội đưa tin dùng để **phân biệt từng người** khi nhiều người cùng xuất hiện (tập 1–8): đỏ, vàng, xanh, đen, trắng. Đừng dùng màu này cho người khác trong cùng cảnh.
 
 ## Quyết định thiết kế do tôi đưa ra (bible chưa nói) — có thể đổi
-- Bống và Na là bé gái; Tí, Tèo, Mít là bé trai. Cả năm khoảng tuổi thiếu niên (vẽ nhỏ hơn người lớn khoảng 20%).
+- Dừa và Na là bé gái; Cam, Quýt, Mít là bé trai. Cả năm khoảng tuổi thiếu niên (vẽ nhỏ hơn người lớn khoảng 20%).
 - Anh Tuần còn trẻ; thầy Phúc và ông Cổng cao tuổi; bác Thiết trạc trung niên.
 - **Người lạ** cố ý không gắn với vùng miền, tôn giáo hay nhóm người nào: quần áo đen thường, nón mê, mặt trống. Tránh áo choàng trùm kín (có thể gợi y phục tôn giáo).
 - Da là giấy để trống cho mọi nhân vật; khác biệt về tuổi và vóc dáng thể hiện bằng hình dáng, râu tóc, trang phục.
 
 ## Chưa dựng
 - **Năm người giữ sổ** (tập 12): dự kiến dùng ông Lành cộng thêm bốn biến thể "người lớn tuổi" (khác khăn, râu, màu áo).
-- Thêm tư thế (ngồi, chạy, vẫy tay, chỉ tay) khi storyboard đòi hỏi: thêm vào `cast.js`.
+- Thêm tư thế (chỉ tay, …) khi storyboard đòi hỏi: thêm vào `cast.js`. Đã thêm (tập 1): dáng ngồi của bác Thiết và của bốn bạn trong đội đưa tin; `drawCourier(id, k, cx, by, s, dir, pose)` vẽ bất kỳ người nào trong đội ở dáng `run|stand|wave|hips|hold|sit`; `cuBa` nhận thêm `k.opt = {stroke, scroll, open}` (vuốt râu, cuộn giấy trong tay, há miệng). Ảnh tham chiếu dáng mới: `brand/styles/dong-ho/cast-sheet-3.jpg` (chạy `sh brand/styles/dong-ho/demo/pages.sh`).

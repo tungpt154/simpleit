@@ -10,7 +10,7 @@
 1. (Hình) Một người giữ sổ bị vây kín giữa đám đông; bốn người giữ sổ khác ngồi quạt dưới gốc đa. VO: "Năm cuốn sổ. Một người ngập việc. Bốn người ngồi chơi."
 2. "Chia làm năm rồi — sao vẫn tắc?"
 3. "Xóm Chợ đông gấp mười. Và cuốn sổ của xóm ấy nghẹt thở."
-**Chọn:** #1 — đối lập hình ảnh rõ, gợi lại tập 2 (Tí ngập việc, bốn người ngồi chơi) nên người xem theo series nhận ra ngay; được giải thích ở nhịp 7–8.
+**Chọn:** #1 — đối lập hình ảnh rõ, gợi lại tập 2 (Cam ngập việc, bốn người ngồi chơi) nên người xem theo series nhận ra ngay; được giải thích ở nhịp 7–8.
 
 ## Kịch bản
 
@@ -46,7 +46,7 @@ Chọn shard key sao cho **công việc** chia đều chứ không chỉ dữ li
 - ⚠ Nhịp 11 (nuance bắt buộc của outline; v2: "hộ bà Hai" vì khoá là tên chủ hộ) — **suy luận** từ nguồn, không có câu nguyên văn: hash là hàm xác định nên cùng một khoá luôn vào cùng một shard; S4 — "Each unique shard key value can exist on no more than a single chunk at any given time"; khoá xuất hiện quá nhiều "can become a bottleneck". S5: mỗi partition DynamoDB có giới hạn throughput. S6 mô tả cách xử lý riêng cho khoá nóng (thêm hậu tố ngẫu nhiên/tính toán vào khoá) — đổi lại phải đọc mọi hậu tố rồi gộp. Không đi vào cách xử lý trong video.
 - Nhịp 10: S1 — hash "reduces the chance of hotspots" (giảm khả năng, không loại bỏ); VO dùng "rải đều hơn", không nói "luôn đều". S3: sau hash, khoá "gần nhau" hiếm khi nằm cùng shard nên truy vấn theo khoảng thường phải broadcast.
 - Nhịp 12: S1 — "With a standard hash function, such as hash(key) mod N, adding or removing a shard reassigns most keys… Consistent hashing reduces this impact". VO dùng "nếu chỉ chia lấy dư" để không nói sai về consistent hashing. Ẩn dụ bàn tính ở nhịp 6 cũng là "tính ra một số" — điểm khác với làng là tốc độ và chuyện thêm sổ.
-- Hình ảnh tiến hoá: năm sổ xóm (tập 14), hàng người dài (tập 1), Tí ngập việc / bốn người ngồi chơi (tập 2) — cùng một bài học "chia việc cho đều", giờ ở tầng dữ liệu.
+- Hình ảnh tiến hoá: năm sổ xóm (tập 14), hàng người dài (tập 1), Cam ngập việc / bốn người ngồi chơi (tập 2) — cùng một bài học "chia việc cho đều", giờ ở tầng dữ liệu.
 - Thuật ngữ theo `docs/glossary.md`: "mảnh nóng (hot partition)", "chia mảnh dữ liệu (sharding)".
 
 ## Lịch sử sửa

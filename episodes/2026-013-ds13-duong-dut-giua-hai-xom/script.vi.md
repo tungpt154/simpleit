@@ -17,8 +17,8 @@
 | # | Thời điểm | VO (lời đọc) | On-screen (chữ/code) | Visual gợi ý | Nhãn |
 |---|---|---|---|---|---|
 | 1 | 0–3s | Bán tiếp thì có thể bán gạo không có. Ngừng bán thì cả xóm đói. | **Bán tiếp — hay ngừng?** | Bà Hai đứng sau quầy, hàng người dài; sau lưng là con đường bị nước cắt. | ASSUMPTION |
-| 2 | 3–11s | Làng Đình Sinh, năm ấy có ba nghìn người. Kho gạo ở xóm Đông. Quầy bà Hai ở xóm Chợ. Bán bao nào, Tí chạy sang trừ sổ kho. | Cartouche: **Làng Đình Sinh · 3.000 người** · `Quầy bà Hai (xóm Chợ) ⇄ Sổ kho (xóm Đông)` | Bản đồ nhỏ hai xóm: kho lương ở xóm Đông, chợ ở xóm Chợ, nối bằng một con đường đất; Tí chạy qua lại với tờ giấy. | ASSUMPTION |
-| 3 | 11–15s | Một đêm mưa, nước cắt con đường duy nhất. | **Đường đứt** | Dòng nước xiết cắt ngang đường; Tí đứng bên này, bất lực. | ASSUMPTION |
+| 2 | 3–11s | Làng Đình Sinh, năm ấy có ba nghìn người. Kho gạo ở xóm Đông. Quầy bà Hai ở xóm Chợ. Bán bao nào, Cam chạy sang trừ sổ kho. | Cartouche: **Làng Đình Sinh · 3.000 người** · `Quầy bà Hai (xóm Chợ) ⇄ Sổ kho (xóm Đông)` | Bản đồ nhỏ hai xóm: kho lương ở xóm Đông, chợ ở xóm Chợ, nối bằng một con đường đất; Cam chạy qua lại với tờ giấy. | ASSUMPTION |
+| 3 | 11–15s | Một đêm mưa, nước cắt con đường duy nhất. | **Đường đứt** | Dòng nước xiết cắt ngang đường; Cam đứng bên này, bất lực. | ASSUMPTION |
 | 4 | 15–23s | Giờ đầu: bà Hai chờ. Buổi chiều: hàng người dài ra. Ngày thứ hai: có nhà hết gạo nấu. | **Giờ đầu: chờ · Chiều: đông · Ngày 2: hết gạo** | Ba khung nhỏ: bà Hai ngồi đợi; hàng người dài; nồi không trên bếp. | ASSUMPTION |
 | 5 | 23–29s | Bán tiếp, có khi kho chỉ còn mười bao mà quầy đã bán hai mươi. Ngừng bán thì sổ luôn đúng — nhưng dân phải chờ. | **Bán tiếp:** có thể bán quá · **Ngừng:** đúng, nhưng chờ | Khung chia đôi: bên trái chồng bao gạo "ma" vượt kho; bên phải cửa quầy đóng. | ASSUMPTION |
 | 6 | 29–44s | Cụ Bá quyết: tuỳ việc. Gạo cứu đói vẫn bán, mỗi nhà một đấu, đối chiếu sau. Còn giấy mua bán ruộng thì dừng, đợi thông đường. Cái giá: có nhà mua thiếu, có việc phải chờ. | **Gạo cứu đói:** bán · giới hạn 1 đấu/nhà · đối chiếu sau · **Giấy ruộng:** dừng · **Giá:** thiếu và chờ | Quầy bà Hai mở với biển "Mỗi nhà 1 đấu"; bên cạnh, bàn giấy ruộng úp sổ, biển "Đợi thông đường". | ASSUMPTION |
@@ -28,7 +28,7 @@
 | 10 | 62–70s | Câu "chọn 2 trong 3" dễ gây hiểu sai. Mạng đứt hay không, mình đâu được chọn. Và lúc đường thông, CAP không bắt mình bỏ C hay A — dù có hệ thống vẫn nới C cho nhanh. | ✕ *"chọn 2 trong 3"* · partition: không phải lựa chọn · bình thường: CAP không ép phải chọn · nhãn nhỏ dưới ô P: `P` = chịu được mạng chia cắt (partition tolerance) | Ba ô C–A–P, chữ "chọn 2" bị gạch; ô P đổi thành biểu tượng con nước "tự đến". | FACT [S1][S2] |
 | 11 | 70–76s | Mỗi việc có thể chọn khác nhau: mở có giới hạn, hoặc dừng hẳn. Đường thông thì đối chiếu, bù sai sót. | chọn theo từng thao tác · giới hạn · khôi phục & bù | Hai biểu tượng: bao gạo (A, có giới hạn) và giấy ruộng (C, dừng); mũi tên "đối chiếu" khi đường nối lại. | FACT [S1] |
 | 12 | 76–81s | Khác với làng ở chỗ: máy không thấy con nước, chỉ thấy bên kia chậm trả lời — và tự định chậm bao lâu thì coi là đứt. | **Khác với làng:** không thấy đường đứt — chỉ thấy chậm, rồi tự đặt hạn | Đồng hồ đếm bên cạnh một mũi tên chờ mãi chưa có trả lời. | FACT [S1] |
-| 13 | 81–86s | Khi đường đứt, không thể vừa luôn đúng vừa luôn mở cửa. | Cartouche đỏ son: *"Khi đường đứt, không thể vừa luôn đúng vừa luôn mở cửa."* | Quay về mặt trước tờ tranh: nước rút, Tí chạy qua đường với sổ đối chiếu; con dấu đỏ đóng góc tranh. | OPINION (câu kết của series, đúng về kỹ thuật) |
+| 13 | 81–86s | Khi đường đứt, không thể vừa luôn đúng vừa luôn mở cửa. | Cartouche đỏ son: *"Khi đường đứt, không thể vừa luôn đúng vừa luôn mở cửa."* | Quay về mặt trước tờ tranh: nước rút, Cam chạy qua đường với sổ đối chiếu; con dấu đỏ đóng góc tranh. | OPINION (câu kết của series, đúng về kỹ thuật) |
 | 14 | 86–90s | Nhưng rồi… làng năm nghìn người, ghi một dòng vào sổ phải chờ nửa buổi. | **Tập sau:** Cuốn sổ dày quá | Người giữ sổ đình lật cuốn sổ dày như cái gối, hàng người chờ trước nhà; mặt trời đã lên đỉnh đầu. | ASSUMPTION |
 
 Nhãn: `FACT [S#]` · `OPINION` · `EXPERIENCE` · `ASSUMPTION` (hư cấu / minh hoạ)
@@ -50,7 +50,7 @@ CAP chỉ ép bạn chọn khi mạng đứt: lúc ấy, với từng loại vi�
 - (v2) Quầy bà Hai đặt ở **xóm Chợ** (bible: quầy bà Hai ở chợ; tập 15: chợ ở xóm Chợ). Đường đứt giữa xóm Đông (kho) và xóm Chợ (quầy). Outline ghi "quầy gạo xóm Đoài" — đổi xóm, không đổi bài học.
 - (v2) Teaser: "tra một tên phải chờ nửa buổi" thay cho "cuốn sổ dày đến mức tra một tên mất nửa buổi", để khớp tập 14 v2 (nguyên nhân là một người giữ sổ không gánh xuể, không phải độ dày của sổ). Giữ ý mầm của outline.
 - Thuật ngữ theo `docs/glossary.md`: "phân mảnh mạng (network partition)".
-- Hình ảnh tiến hoá: Tí chạy thư (tập 1–8) giờ chạy sổ; giờ hẹn (tập 5).
+- Hình ảnh tiến hoá: Cam chạy thư (tập 1–8) giờ chạy sổ; giờ hẹn (tập 5).
 
 ## Lịch sử sửa
 - **v2 (2026-10-26)** — theo `fact-check.md` v1 (failed, 1 major · 3 minor) và quyết định của lead: **major** nhịp 10 đổi câu tuyệt đối thành "lúc đường thông, CAP không bắt mình bỏ C hay A — dù có hệ thống vẫn nới C cho nhanh" (on-screen: "bình thường: CAP không ép phải chọn"). Minor: quầy bà Hai chuyển về xóm Chợ; "phân mảnh mạng" theo glossary; thêm nhãn `P` = partition tolerance; teaser khớp tập 14 v2; dồn mốc thời gian để kết thúc ≤ 90s.

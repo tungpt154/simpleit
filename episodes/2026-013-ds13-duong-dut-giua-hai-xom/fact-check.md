@@ -11,7 +11,7 @@ Phương pháp: tải lại S1 (Brewer 2012, PDF UCSB), S2 (Kleppmann 2015), S3 
 
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
-| 1 | 3.000 người; kho gạo xóm Đông, **quầy bà Hai ở xóm Đoài**; Tí chạy trừ sổ kho; đường đứt; giờ đầu/chiều/ngày 2; bán quá 10/20 bao; cụ Bá quyết tuỳ việc; mỗi nhà một đấu; giấy ruộng dừng | VO nhịp 2–6 | ASSUMPTION | — | hư cấu; mapping khớp ví dụ ATM của Brewer (partition mode giới hạn thao tác, đối chiếu sau). **Nhất quán thế giới:** bible đặt quầy bà Hai ở **chợ**, và tập 15 nói chợ nằm ở **xóm Chợ** ("Ai buôn bán cũng dọn về gần chợ — xóm Chợ"); đặt quầy ở xóm Đoài mâu thuẫn. | minor | Đổi "Quầy bà Hai ở xóm Đoài" → "Quầy bà Hai ở xóm Chợ" (nhịp 2, on-screen `Quầy xóm Chợ ⇄ Sổ kho xóm Đông`), và sửa visual teaser tập 12 tương ứng (đường giữa xóm Đông và xóm Chợ). |
+| 1 | 3.000 người; kho gạo xóm Đông, **quầy bà Hai ở xóm Đoài**; Cam chạy trừ sổ kho; đường đứt; giờ đầu/chiều/ngày 2; bán quá 10/20 bao; cụ Bá quyết tuỳ việc; mỗi nhà một đấu; giấy ruộng dừng | VO nhịp 2–6 | ASSUMPTION | — | hư cấu; mapping khớp ví dụ ATM của Brewer (partition mode giới hạn thao tác, đối chiếu sau). **Nhất quán thế giới:** bible đặt quầy bà Hai ở **chợ**, và tập 15 nói chợ nằm ở **xóm Chợ** ("Ai buôn bán cũng dọn về gần chợ — xóm Chợ"); đặt quầy ở xóm Đoài mâu thuẫn. | minor | Đổi "Quầy bà Hai ở xóm Đoài" → "Quầy bà Hai ở xóm Chợ" (nhịp 2, on-screen `Quầy xóm Chợ ⇄ Sổ kho xóm Đông`), và sửa visual teaser tập 12 tương ứng (đường giữa xóm Đông và xóm Chợ). |
 | 2 | "đường đứt giữa hai nhóm máy gọi là network partition — mạng bị chia cắt" | VO + on-screen nhịp 7 | FACT | S1, S2 | verified. Glossary dự án ghi "phân mảnh mạng (network partition)" — script dùng "mạng bị chia cắt" (dễ hiểu hơn nhưng lệch glossary). | minor | Chọn một: sửa script thành "phân mảnh mạng", hoặc (khuyến nghị) cập nhật glossary sang "mạng bị chia cắt" — quyết định ở glossary trước, rồi dùng nhất quán tập 12–13. |
 | 3 | "Định lý CAP nói: khi đang có partition, không thể vừa luôn trả lời — availability — vừa luôn đúng như chỉ có một bản dữ liệu — consistency." | VO + on-screen nhịp 8 | FACT | S3, S2 | verified (G&L "In a network subject to communication failures, it is impossible… atomic read/write shared memory that guarantees a response to every request"; S2 C = linearizability, A = mọi node không hỏng đều trả lời). "Như chỉ có một bản dữ liệu" là cách nói gọn đúng của linearizability. **Giới hạn "chỉ khi có partition" được nói đúng** (sắc thái ⚠ outline). | — | — |
 | 4 | "Bên nào vẫn nhận ghi, hai bên sẽ lệch nhau. Muốn không lệch, một bên phải tạm từ chối." | VO + on-screen nhịp 9 | FACT | S1 | verified (nguyên văn: "Allowing at least one node to update state will cause the nodes to become inconsistent, thus forfeiting C… one side of the partition must act as if it is unavailable, thus forfeiting A") | — | — |
@@ -35,7 +35,7 @@ Phương pháp: tải lại S1 (Brewer 2012, PDF UCSB), S2 (Kleppmann 2015), S3 
 - "Đường đứt giữa hai xóm"; hook "Bán tiếp thì có thể bán gạo không có. Ngừng bán thì cả xóm đói." được chứng minh ở nhịp 5–6 và 8–11.
 
 ## Nhất quán series
-- Nhân vật (bà Hai, Tí, cụ Bá) nhất quán; vị trí quầy bà Hai lệch (#1). Teaser khớp outline tập 14. Không tục ngữ bịa.
+- Nhân vật (bà Hai, Cam, cụ Bá) nhất quán; vị trí quầy bà Hai lệch (#1). Teaser khớp outline tập 14. Không tục ngữ bịa.
 - Quan sát (không tính lỗi): kết thúc 95s, vượt khung 70–90s.
 
 ## Bảo mật, PII, ẩn danh

@@ -22,7 +22,7 @@ Phương pháp: tải lại toàn bộ S1–S8 và đối chiếu nguyên văn (
 | 9 | "Nhưng rồi… lụt về, nhà ông Lành ngập." | teaser nhịp 14 | ASSUMPTION | outline tập 11 | khớp outline ("Lụt, nhà ông Lành ngập") | — | — |
 
 ## Ẩn dụ
-- **Replication lag**: Tí chép không kịp khi đông việc → bản đình cũ hơn. Đúng bản chất (lag tăng khi tải tăng). Chính vì ẩn dụ đúng ở điểm này mà câu "Khác với làng" hiện tại (#7) làm yếu bài học — xem đề xuất.
+- **Replication lag**: Cam chép không kịp khi đông việc → bản đình cũ hơn. Đúng bản chất (lag tăng khi tải tăng). Chính vì ẩn dụ đúng ở điểm này mà câu "Khác với làng" hiện tại (#7) làm yếu bài học — xem đề xuất.
 - **Leader–follower**: "chỉ sổ chính được ghi, hai bản kia chỉ để tra" — khớp chính xác single-leader. Nhịp 5 (người khác ghi thẳng vào sổ đình → ba sổ lệch thật) minh hoạ đúng vì sao cần một nơi nhận ghi, và phân biệt được "lệch do trễ" với "lệch do ghi nhiều nơi".
 - **Read-your-writes**: "ai vừa trả nợ thì tra ngay ở sổ chính" → khớp chuẩn kỹ thuật "đọc dữ liệu mình vừa sửa từ leader". Cái giá (hàng người trước nhà ông Lành dài ra) cũng đúng: đọc dồn về leader làm leader thêm tải.
 - Kết luận: ẩn dụ dẫn tới hiểu đúng; chỉ nhịp 12 cần sửa.

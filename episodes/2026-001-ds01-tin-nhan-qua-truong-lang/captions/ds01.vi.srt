@@ -1,0 +1,115 @@
+1
+00:00:00,000 --> 00:00:02,450
+Cả làng xếp hàng… chỉ để nhắn một câu.
+
+2
+00:00:02,460 --> 00:00:04,950
+Làng Đình Sinh, năm ấy có năm mươi người.
+
+3
+00:00:05,000 --> 00:00:07,300
+Luật làng có một điều: muốn nhắn ai câu gì,
+
+4
+00:00:07,300 --> 00:00:09,480
+phải nhờ cụ Bá — trưởng làng — chuyển giúp.
+
+5
+00:00:09,480 --> 00:00:11,322
+Lúc năm mươi người: không vấn đề gì.
+
+6
+00:00:11,322 --> 00:00:13,351
+Cụ vừa chuyển tin, vừa uống trà.
+
+7
+00:00:13,380 --> 00:00:16,390
+Lúc hai trăm người: cụ không làm gì khác ngoài chuyển tin.
+
+8
+00:00:16,390 --> 00:00:17,840
+Việc làng đành để đấy.
+
+9
+00:00:17,920 --> 00:00:19,940
+Lúc một nghìn người: cả làng chờ cụ.
+
+10
+00:00:19,940 --> 00:00:23,190
+Bà Hai muốn hỏi bác Thiết một câu, đứng đợi từ sáng tới trưa.
+
+11
+00:00:23,190 --> 00:00:25,540
+Bác Thiết rảnh tay — chỉ là tin chưa tới.
+
+12
+00:00:25,580 --> 00:00:28,490
+Cụ Bá vuốt râu: "Việc chuyển tin, giao cho người khác."
+
+13
+00:00:28,490 --> 00:00:31,540
+Làng lập một đội đưa tin — năm người, chạy cùng lúc.
+
+14
+00:00:31,540 --> 00:00:33,140
+Cụ chỉ giữ lại việc quyết định.
+
+15
+00:00:33,160 --> 00:00:36,740
+Trong phần mềm, cụ Bá có tên: bottleneck — nút thắt cổ chai.
+
+16
+00:00:36,900 --> 00:00:39,740
+Khi mọi yêu cầu phải đi qua một chỗ — điều phối tập trung —
+
+17
+00:00:39,740 --> 00:00:42,140
+cả hệ thống chỉ chạy nhanh bằng chỗ đó.
+
+18
+00:00:42,240 --> 00:00:45,090
+Số việc xong mỗi giờ — throughput — bị chặn lại.
+
+19
+00:00:45,090 --> 00:00:48,040
+Việc đến nhiều hơn sức xử lý thì phải xếp hàng,
+
+20
+00:00:48,040 --> 00:00:49,740
+nên thời gian chờ — latency — tăng lên.
+
+21
+00:00:49,820 --> 00:00:52,590
+Ai cũng phải đứng đợi tin đi rồi về mới làm tiếp —
+
+22
+00:00:52,590 --> 00:00:54,390
+gọi là giao tiếp đồng bộ.
+
+23
+00:00:54,440 --> 00:00:57,240
+Cách làng làm gọi là scale out: thêm người làm song song,
+
+24
+00:00:57,240 --> 00:00:59,140
+thay vì bắt một người làm nhanh hơn.
+
+25
+00:00:59,220 --> 00:01:02,090
+Khác với làng ở chỗ: máy không biết mệt như cụ Bá.
+
+26
+00:01:02,090 --> 00:01:04,590
+Nhưng mỗi máy vẫn chỉ xử lý được chừng ấy việc mỗi giây —
+
+27
+00:01:04,590 --> 00:01:07,540
+quá mức đó, việc phải xếp hàng, hoặc bị bỏ.
+
+28
+00:01:07,600 --> 00:01:12,400
+Hệ thống không chậm vì người trong làng làm việc chậm. Nó chậm vì tất cả đều phải đi qua cùng một người.
+
+29
+00:01:12,700 --> 00:01:15,240
+Nhưng rồi… năm người đưa tin — ai nhận thư nào?

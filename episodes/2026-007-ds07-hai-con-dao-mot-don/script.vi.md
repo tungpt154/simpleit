@@ -17,7 +17,7 @@
 | # | Thời điểm | VO (lời đọc) | On-screen (chữ/code) | Visual gợi ý | Nhãn |
 |---|---|---|---|---|---|
 | 1 | 0–3s | Một đơn hàng. Hai con dao. | **1 đơn hàng — 2 con dao** | Hai con dao giống hệt nhau trên đe; một tờ đơn ở giữa. | ASSUMPTION |
-| 2 | 3–10s | Làng Đình Sinh, năm ấy có một nghìn người. Luật làng: quá giờ không thấy biên nhận thì gửi lại. | Cartouche: **Làng Đình Sinh · 1.000 người** · `không thấy biên nhận → gửi lại` | Biên nhận đóng dấu đỏ (từ tập 6); Tí mang lá thư thứ hai đi. | ASSUMPTION |
+| 2 | 3–10s | Làng Đình Sinh, năm ấy có một nghìn người. Luật làng: quá giờ không thấy biên nhận thì gửi lại. | Cartouche: **Làng Đình Sinh · 1.000 người** · `không thấy biên nhận → gửi lại` | Biên nhận đóng dấu đỏ (từ tập 6); Cam mang lá thư thứ hai đi. | ASSUMPTION |
 | 3 | 10–16s | Lần đầu: bà Hai đặt một con dao. Thư gửi lại, bác Thiết rèn hai. | **Gửi lại một lần — rèn hai lần** | Bác Thiết đưa hai con dao; bà Hai giơ một ngón tay. | ASSUMPTION |
 | 4 | 16–22s | Rồi kho lương nhận hai thư "xuất mười bao gạo". Chú Tào xuất cả hai. | **Kho xuất gạo hai lần** | Chú Tào khuân bao gạo ra hai xe; sổ kho bị trừ hai dòng. | ASSUMPTION |
 | 5 | 22–28s | Mùa mưa, thư gửi lại càng nhiều, đồ làm trùng chất đầy góc lò. | **Mùa mưa — đồ làm trùng chất đống** | Góc lò rèn chất đầy dao, cuốc trùng nhau; mưa ngoài hiên. | ASSUMPTION |

@@ -47,8 +47,8 @@ Làng Đình Sinh là **hư cấu**, phi thời gian (không gắn với triều
 | Nhân vật | Vai trong làng | Tính cách / dấu hiệu nhận biết | Xuất hiện chính |
 |---|---|---|---|
 | **Cụ Bá** — trưởng làng | Người quyết định | Điềm đạm, râu bạc, khăn xếp, hay vuốt râu khi nghĩ | 1, 12, 27–28, 30 |
-| **Tí** — người đưa tin đầu tiên | Chạy thư | Nhỏ, nhanh, chân đất, túi thư vải chàm | 1–8 |
-| Đội đưa tin: **Tèo, Bống, Mít, Na** | Chạy thư (từ tập 2) | Mỗi người một màu khăn | 2–8 |
+| **Cam** — người đưa tin đầu tiên | Chạy thư | Nhỏ, nhanh, chân đất, túi thư vải chàm | 1–8 |
+| Đội đưa tin: **Quýt, Dừa, Mít, Na** | Chạy thư (từ tập 1, nhịp 6) | Mỗi người một màu khăn | 1–8 |
 | **Bà Hai** — bán gạo ở chợ | "Người dùng" của hệ thống | Tinh, tính nhẩm nhanh, nói thẳng | 5–7, 10, 13, 16–18 |
 | **Bác Thiết** — thợ rèn | Làm theo đơn | Khoẻ, cục tính, thật thà | 3, 6–7, 20–23 |
 | **Ông Lành** — thủ bạ | Giữ sổ sách | Cẩn thận, đeo kính, bút lông | 9–15 |
@@ -135,7 +135,7 @@ VO tối đa **~330 âm tiết** (≈ 90s ở ~220 âm tiết/phút — ước l
 - **Chưa có chuyên gia kiểm tra** bảng màu và chất liệu. Hai điều chưa xác minh được từ nguồn: thứ tự in (nét trước hay màu trước) và việc mảng màu hoàn toàn phẳng với nét dày — xem `CHANGES.md`.
 - Mô-típ làng Bắc Bộ dùng trong khung mẫu: đình (mái cong, cột đỏ), cây đa, luỹ tre, chiếu, ấm trà. Còn lại để dùng sau: cổng làng, giếng, ao, ruộng lúa, đò, đê.
 - **Không** sao chép bất kỳ bức tranh Đông Hồ nổi tiếng cụ thể nào (bố cục, nhân vật) — chỉ mượn **ngữ pháp** hình ảnh.
-- **Bộ nhân vật cố định đã dựng** (cụ Bá, Tí, Tèo, Bống, Mít, Na, bà Hai, bác Thiết, ông Lành, chú Tào, ông Cổng, anh Tuần, thầy Phúc, người lạ và dân làng): xem [cast.md](cast.md) và hai tờ mẫu `cast-sheet-1.jpg`, `cast-sheet-2.jpg` trong `brand/styles/dong-ho/`. Mã: `brand/styles/dong-ho/demo/cast.js`.
+- **Bộ nhân vật cố định đã dựng** (cụ Bá, Cam, Quýt, Dừa, Mít, Na, bà Hai, bác Thiết, ông Lành, chú Tào, ông Cổng, anh Tuần, thầy Phúc, người lạ và dân làng): xem [cast.md](cast.md) và hai tờ mẫu `cast-sheet-1.jpg`, `cast-sheet-2.jpg` trong `brand/styles/dong-ho/`. Mã: `brand/styles/dong-ho/demo/cast.js`.
 
 **Phần Engineering** *(đã có khung hình mẫu `engineering-frame.jpg`, ví dụ bằng "bottleneck" của tập 1)*: "lật mặt sau" tờ tranh — giấy dó trơn (không có điệp, ấm hơn, sợi dài), hình tờ trước **mờ mờ xuyên qua** (soi ngược); sơ đồ nét đen và xanh, khối đơn giản, nhãn ngắn, **một điểm nhấn đỏ** cho thứ quan trọng nhất (tập 1: hộp "điểm nghẽn"); các hình làng (trưởng làng, hòm thư…) thu nhỏ thành biểu tượng cạnh nhãn kỹ thuật, để người xem thấy rõ "cái này là cái kia". Thuật ngữ tiếng Anh viết đúng chính tả gốc.
 

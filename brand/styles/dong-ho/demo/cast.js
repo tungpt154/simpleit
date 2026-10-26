@@ -66,9 +66,17 @@ def('cuBa', 'Cụ Bá', 'trưởng làng', 'khăn xếp đen · râu bạc dài 
     for (let i = 0; i < 4; i++) { cut(ROBE, q([-60 + i * 4, -170 + i * 28], [-38, -162 + i * 28], [-24, -170 + i * 28], 4), 2.6); cut(ROBE, q([60 - i * 4, -170 + i * 28], [38, -162 + i * 28], [24, -170 + i * 28], 4), 2.6); }
     foot(-30, -10); foot(32, -10);
     // near arm hangs; far arm lifts to stroke the beard
+    // optional props/poses via k.opt (default: none): stroke 0|1|2 = where the hand sits on the beard (cycle it for a stroking motion), scroll = a rolled paper in the near hand, open = open mouth
+    const o = k.opt || {}, sp = o.stroke || 0;
     limb([[-58, -232], [-86, -180], [-70, -130]], [44, 40, 34], ROBE); hand(-66, -124, 15);
-    limb([[58, -232], [92, -196], [34, -228]], [44, 40, 30], ROBE); hand(26, -232, 14);
-    elderHead(k, 0, -300, 62, { beard: 'long' });
+    if (o.scroll) {   // rolled sheet across the near hand: wave pattern (no lettering), red ribbon
+      shape([[-112, -146], [-34, -146], [-34, -112], [-112, -112]], null, { w: LT + 1, sharp: true });
+      shape(ell(-112, -129, 7, 17, 8), null, { w: LT }); shape(ell(-34, -129, 7, 17, 8), null, { w: LT });
+      stroke(q([-104, -128], [-92, -142], [-80, -128], 6), LT - 1); stroke(q([-80, -128], [-68, -114], [-56, -128], 6), LT - 1);
+      shape([[-74, -148], [-62, -148], [-62, -110], [-74, -110]], 'R', { w: LT - 1, sharp: true }); hand(-66, -112, 14);
+    }
+    limb([[58, -232], [92, -196 + 6 * sp], [34 + 5 * sp, -228 + 24 * sp]], [44, 40, 30], ROBE); hand(26 + 5 * sp, -232 + 24 * sp, 14);
+    elderHead(k, 0, -300, 62, { beard: 'long', open: !!o.open });
   });
 });
 // seated version (same drawing as the style frame), anchored at (700, 1296) of that composition
@@ -92,10 +100,15 @@ def('cuBaSeated', 'Cụ Bá (ngồi)', 'trưởng làng', 'ngồi xếp bằng, 
 function courier(k, cx, by, s, dir, o) {
   const { shape, stroke, cut, dot, cutDot, face, hand, letter, limb } = k;
   const sc = s * (o.size || .8);
-  k.at(cx, by, sc, dir, () => {
+  const sit = o.pose === 'sit';   // sitting cross-legged on the ground: the whole body drops 84 units so the hips rest on the ground line
+  k.at(cx, by + (sit ? 84 * sc : 0), sc, dir, () => {
     const run = o.pose === 'run', st = run ? 22 : 0;
     // legs (rolled-up trousers, bare calves) and feet
-    if (run) {
+    if (sit) {
+      shape([[-90, -98], [-40, -118], [40, -118], [90, -98], [100, -86], [42, -80], [-42, -80], [-100, -86]], o.pants ?? null, { w: LT + 2, sharp: true });
+      stroke([[-26, -112], [-34, -84]], LT); stroke([[26, -112], [34, -84]], LT);
+      k.foot(-64, -88); k.foot(64, -88);
+    } else if (run) {
       limb([[-6, -128], [-34, -78], [-52, -22]], [30, 26, 22], o.pants ?? null); limb([[8, -128], [34, -86], [46, -22]], [30, 26, 22], o.pants ?? null);
       k.foot(-56, -10); k.foot(52, -10);
     } else { legs(k, { col: o.pants ?? null, rolled: true }); bareFeet(k); }
@@ -109,8 +122,8 @@ function courier(k, cx, by, s, dir, o) {
     cut(o.bag, [[30, -134], [72, -130]], 2.6);
     shape([[34, -166], [50, -168], [52, -148], [36, -146]], null, { w: LT, sharp: true }); dot('R', 43, -157, 4);
     // arms by pose
-    const far = { run: [[48, -232], [86, -214], [102, -262]], stand: [[48, -232], [70, -190], [64, -146]], wave: [[48, -232], [86, -250], [90, -310]], hips: [[48, -232], [84, -196], [56, -150]], hold: [[48, -232], [62, -200], [20, -176]] }[o.pose || 'stand'];
-    const near = { run: [[-52, -232], [-84, -196], [-92, -146]], stand: [[-52, -232], [-72, -190], [-60, -140]], wave: [[-52, -232], [-72, -190], [-60, -140]], hips: [[-52, -232], [-88, -196], [-58, -150]], hold: [[-52, -232], [-70, -196], [-14, -170]] }[o.pose || 'stand'];
+    const far = { run: [[48, -232], [86, -214], [102, -262]], stand: [[48, -232], [70, -190], [64, -146]], wave: [[48, -232], [86, -250], [90, -310]], hips: [[48, -232], [84, -196], [56, -150]], hold: [[48, -232], [62, -200], [20, -176]], sit: [[48, -232], [84, -186], [64, -124]] }[o.pose || 'stand'];
+    const near = { run: [[-52, -232], [-84, -196], [-92, -146]], stand: [[-52, -232], [-72, -190], [-60, -140]], wave: [[-52, -232], [-72, -190], [-60, -140]], hips: [[-52, -232], [-88, -196], [-58, -150]], hold: [[-52, -232], [-70, -196], [-14, -170]], sit: [[-52, -232], [-84, -186], [-64, -124]] }[o.pose || 'stand'];
     limb(near, [32, 28, 22], o.jacket); hand(near[2][0], near[2][1], 13);
     limb(far, [32, 28, 22], o.jacket); hand(far[2][0], far[2][1], 13);
     if (o.pose === 'run' || o.pose === 'stand' || o.pose === 'hold') letter(far[2][0] + 14, far[2][1] - 14, 1);
@@ -125,11 +138,25 @@ function courier(k, cx, by, s, dir, o) {
     shape([[-58, -322], [-84, -334], [-74, -312]], o.scarf, { w: LT, sharp: true }); shape([[-58, -314], [-88, -304], [-72, -296]], o.scarf, { w: LT, sharp: true });
   });
 }
-def('ti', 'Tí', 'người đưa tin đầu tiên', 'khăn đỏ · chạy · túi vải', 350, (k, cx, by, s, d = 1) => courier(k, cx, by, s, d, { scarf: 'R', jacket: ROBE, bag: 'Y', hair: 'crop', pose: 'run', size: .82 }));
-def('teo', 'Tèo', 'đội đưa tin', 'khăn vàng · áo nâu · chống nạnh', 350, (k, cx, by, s, d = 1) => courier(k, cx, by, s, d, { scarf: 'Y', jacket: 'K', bag: 'G', hair: 'crop', pose: 'hips', size: .86, open: true }));
-def('bong', 'Bống', 'đội đưa tin', 'khăn xanh · bím tóc · áo đỏ', 340, (k, cx, by, s, d = 1) => courier(k, cx, by, s, d, { scarf: 'G', jacket: 'R', bag: 'Y', hair: 'braid', pose: 'wave', size: .8 }));
-def('mit', 'Mít', 'đội đưa tin', 'khăn đen · áo vàng · mập tròn', 360, (k, cx, by, s, d = 1) => courier(k, cx, by, s, d, { scarf: 'K', jacket: 'Y', bag: 'G', hair: 'crop', pose: 'hold', size: .9 }));
-def('na', 'Na', 'đội đưa tin', 'khăn trắng · tóc đuôi gà', 340, (k, cx, by, s, d = 1) => courier(k, cx, by, s, d, { scarf: null, jacket: ROBE, bag: 'Y', hair: 'tail', pose: 'stand', size: .78 }));
+// every courier's fixed look; `drawCourier(id, k, cx, by, s, dir, pose)` draws any of them in another pose ('run' | 'stand' | 'wave' | 'hips' | 'hold' | 'sit')
+export const COURIER = {
+  cam: { scarf: 'R', jacket: ROBE, bag: 'Y', hair: 'crop', pose: 'run', size: .82 },
+  quyt: { scarf: 'Y', jacket: 'K', bag: 'G', hair: 'crop', pose: 'hips', size: .86, open: true },
+  dua: { scarf: 'G', jacket: 'R', bag: 'Y', hair: 'braid', pose: 'wave', size: .8 },
+  mit: { scarf: 'K', jacket: 'Y', bag: 'G', hair: 'crop', pose: 'hold', size: .9 },
+  na: { scarf: null, jacket: ROBE, bag: 'Y', hair: 'tail', pose: 'stand', size: .78 },
+};
+export const drawCourier = (id, k, cx, by, s, d = 1, pose) => courier(k, cx, by, s, d, { ...COURIER[id], ...(pose ? { pose } : {}) });
+def('cam', 'Cam', 'người đưa tin đầu tiên', 'khăn đỏ · chạy · túi vải', 350, (k, cx, by, s, d = 1) => drawCourier('cam', k, cx, by, s, d));
+def('quyt', 'Quýt', 'đội đưa tin', 'khăn vàng · áo nâu · chống nạnh', 350, (k, cx, by, s, d = 1) => drawCourier('quyt', k, cx, by, s, d));
+def('dua', 'Dừa', 'đội đưa tin', 'khăn xanh · bím tóc · áo đỏ', 340, (k, cx, by, s, d = 1) => drawCourier('dua', k, cx, by, s, d));
+def('mit', 'Mít', 'đội đưa tin', 'khăn đen · áo vàng · mập tròn', 360, (k, cx, by, s, d = 1) => drawCourier('mit', k, cx, by, s, d));
+def('na', 'Na', 'đội đưa tin', 'khăn trắng · tóc đuôi gà', 340, (k, cx, by, s, d = 1) => drawCourier('na', k, cx, by, s, d));
+// sitting versions (episode 1, beat 14: the four others rest under the banyan). Same marks as the standing ones; nothing about the face or scarf changes.
+def('quytSit', 'Quýt (ngồi)', 'đội đưa tin', 'khăn vàng · áo nâu · ngồi xếp bằng', 270, (k, cx, by, s, d = 1) => drawCourier('quyt', k, cx, by, s, d, 'sit'));
+def('duaSit', 'Dừa (ngồi)', 'đội đưa tin', 'khăn xanh · bím tóc · ngồi xếp bằng', 260, (k, cx, by, s, d = 1) => drawCourier('dua', k, cx, by, s, d, 'sit'));
+def('mitSit', 'Mít (ngồi)', 'đội đưa tin', 'khăn đen · áo vàng · ngồi xếp bằng', 280, (k, cx, by, s, d = 1) => drawCourier('mit', k, cx, by, s, d, 'sit'));
+def('naSit', 'Na (ngồi)', 'đội đưa tin', 'khăn trắng · tóc đuôi gà · ngồi xếp bằng', 260, (k, cx, by, s, d = 1) => drawCourier('na', k, cx, by, s, d, 'sit'));
 
 // —— Bà Hai — rice seller: black beaked head-cloth (khăn mỏ quạ), red bib, black skirt, basket of rice, one finger up (she counts fast) ——
 def('baHai', 'Bà Hai', 'bán gạo ở chợ', 'khăn mỏ quạ · thúng gạo · ngón tay tính nhẩm', 430, (k, cx, by, s, dir = 1) => {
@@ -174,6 +201,34 @@ def('bacThiet', 'Bác Thiết', 'thợ rèn', 'khăn đỏ · tạp dề da · b
     shape([[106, -306], [120, -306], [118, -372], [108, -372]], 'Y', { w: LT + 1, sharp: true });
     shape([[74, -400], [154, -400], [154, -366], [74, -366]], 'K', { w: LW - 2, sharp: true }); cut('K', [[86, -390], [142, -390]], 3);
     face(0, -306, 56, 1, { brow: 1.7 });
+    shape([[-56, -322], [56, -322], [56, -304], [-56, -304]], 'R', { w: LT + 1, sharp: true }); shape([[-58, -320], [-86, -334], [-74, -310]], 'R', { w: LT, sharp: true });
+    shape([[-54, -322], [-44, -358], [0, -368], [44, -358], [54, -322]], 'K', { w: LW - 3 });
+    dot('K', -20, -286, 2); dot('K', -6, -282, 2); dot('K', 8, -284, 2);
+    stroke(q([-48, -310], [-52, -292], [-46, -286], 4), LT - 1);
+  });
+});
+
+// —— Bác Thiết, seated on a low stool with his arms folded (the forge is cold): same jacket, apron, headband and brows as the standing figure ——
+def('bacThietSit', 'Bác Thiết (ngồi)', 'thợ rèn', 'khăn đỏ · tạp dề da · ngồi ghế đẩu khoanh tay', 400, (k, cx, by, s, dir = 1) => {
+  const { shape, stroke, cut, dot, face, hand, foot, limb } = k;
+  k.at(cx, by, s, dir, () => {
+    // stool legs, then dark trousers and bare feet
+    stroke([[-70, -112], [-80, -4]], LW - 1); stroke([[70, -112], [80, -4]], LW - 1); stroke([[-76, -50], [76, -50]], LT + 1);
+    shape([[-48, -112], [-6, -112], [-12, -16], [-50, -16]], 'K', { w: LT + 2 }); shape([[6, -112], [48, -112], [50, -16], [12, -16]], 'K', { w: LT + 2 });
+    cut('K', [[-46, -64], [-10, -64]], 3); cut('K', [[10, -64], [46, -64]], 3);
+    foot(-30, -8, 1.1); foot(32, -8, 1.1);
+    // seat plank; the body hides its middle
+    shape([[-92, -128], [92, -128], [92, -106], [-92, -106]], 'Y', { w: LW - 2, sharp: true }); for (let i = 0; i < 7; i++) cut('Y', [[-80 + i * 26, -126], [-80 + i * 26, -108]], 2.4);
+    // jacket, open at the neck; shorter leather apron
+    shape([[-86, -240], [-78, -112], [78, -112], [88, -240], [40, -262], [-40, -262]], ROBE, { w: LW });
+    shape([[-24, -260], [24, -260], [0, -208]], null, { w: LT + 1 });
+    shape([[-34, -208], [34, -208], [46, -96], [-46, -96]], 'Y', { w: LW - 1 }); cut('Y', [[-26, -160], [26, -160]], 3);
+    stroke([[-30, -208], [-56, -250]], LT + 2); stroke([[30, -208], [56, -250]], LT + 2);
+    // arms folded across the chest: rolled sleeves outside, bare forearms crossing, hands tucked
+    limb([[-80, -238], [-102, -200], [-98, -176]], [48, 42, 38], ROBE); limb([[80, -238], [104, -200], [100, -176]], [48, 42, 38], ROBE);
+    limb([[-98, -184], [-30, -178], [58, -196]], [38, 34, 30], null); hand(62, -198, 16);
+    limb([[100, -168], [30, -166], [-56, -184]], [38, 34, 30], null); hand(-60, -186, 16);
+    face(0, -306, 56, 1, { brow: 1.7, mouth: true });
     shape([[-56, -322], [56, -322], [56, -304], [-56, -304]], 'R', { w: LT + 1, sharp: true }); shape([[-58, -320], [-86, -334], [-74, -310]], 'R', { w: LT, sharp: true });
     shape([[-54, -322], [-44, -358], [0, -368], [44, -358], [54, -322]], 'K', { w: LW - 3 });
     dot('K', -20, -286, 2); dot('K', -6, -282, 2); dot('K', 8, -284, 2);

@@ -12,7 +12,7 @@ Phương pháp: tải lại S1–S6; Raft PDF trích bằng `pdftotext` (bản k
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
 | 1 | "Một cuốn sổ, hai người chủ. Bác Thiết nợ bao nhiêu? Không ai biết." | hook nhịp 1 | ASSUMPTION | — | Câu hỏi của hook ("nợ bao nhiêu?") **không được trả lời**: tập chỉ chỉ cách ngăn hai chủ về sau, không nói số nợ đã lệch trong 10 ngày được giải quyết thế nào. Nghịch lý "hai chủ" thì được chứng minh. | minor | Thêm nửa câu vào nhịp 6 (hoặc visual nhịp 14): "…Món nợ đã lệch thì ông Lành và đình ngồi đối chiếu lại, từng dòng." Hoặc đổi hook sang phương án #2: "Ông Lành về nhà, cầm bút lên — và làng có hai sổ chính." |
-| 2 | Ông Lành về ghi tiếp sổ cũ, "không ai báo"; ngày 1/3/10; bác Thiết trả một nơi vay một nơi; năm bô lão; luật 3/5; "Khoá 2"; Tí trả trang "Khoá 1" | VO nhịp 2–6 | ASSUMPTION | — | hư cấu; "không ai báo cho chủ cũ" khớp đúng S5 (PG: phải có cơ chế báo primary cũ, nếu không "both systems think they are the primary"). | — | — |
+| 2 | Ông Lành về ghi tiếp sổ cũ, "không ai báo"; ngày 1/3/10; bác Thiết trả một nơi vay một nơi; năm bô lão; luật 3/5; "Khoá 2"; Cam trả trang "Khoá 1" | VO nhịp 2–6 | ASSUMPTION | — | hư cấu; "không ai báo cho chủ cũ" khớp đúng S5 (PG: phải có cơ chế báo primary cũ, nếu không "both systems think they are the primary"). | — | — |
 | 3 | "hai nơi cùng nhận là chủ gọi là split brain — não chia đôi" · on-screen *hay xảy ra khi mạng bị chia cắt* | VO + on-screen nhịp 7 | FACT | S6, S5 | verified (S6 "prevent split-brain scenarios that can happen when there's a partition in the network… both subsets… try to own the workload and write to the same disk") | minor | Glossary dự án giữ nguyên "split brain", không dịch; "não chia đôi" không phải thuật ngữ. VO: "…gọi là **split brain** — hai nơi cùng tưởng mình là chính." |
 | 4 | "Cách chống: quorum — phải được quá nửa số phiếu. Năm phiếu thì cần ba." | VO + on-screen nhịp 8 | FACT | S2, S1 | verified cho **majority quorum** ("For a cluster of n nodes, the quorum is n / 2 + 1… five nodes, we need a quorum of 3"). Nói "quorum = quá nửa" là đánh đồng quorum nói chung với majority quorum (glossary: "thường là quá nửa"). | minor | VO: "Cách chống: **quorum** — ở đây là phải được quá nửa số phiếu. Năm phiếu thì cần ba." |
 | 5 | "Hai nhóm quá nửa luôn có ít nhất một người chung. Mỗi người chỉ bầu một lần mỗi khoá — nên mỗi khoá có nhiều nhất một chủ." | VO + on-screen nhịp 9 | FACT | S1 | verified (Raft: "Each server will vote for at most one candidate in a given term… The majority rule ensures that at most one candidate can win the election for a particular term"; Election Safety). Lập luận giao nhau đúng toán học (3+3>5). Lõi của tập — **chính xác**. | — | — |
@@ -24,7 +24,7 @@ Phương pháp: tải lại S1–S6; Raft PDF trích bằng `pdftotext` (bản k
 | 11 | "Nhưng rồi… con đường duy nhất giữa hai xóm bị nước cắt." | teaser | ASSUMPTION | outline tập 13 | khớp outline | — | — |
 
 ## Ẩn dụ — đánh giá chung
-- Quorum, giao nhau của hai đa số, một chủ mỗi khoá, số khoá tăng dần, từ chối trang khoá cũ (Tí trả về): **đúng và rất trực quan**.
+- Quorum, giao nhau của hai đa số, một chủ mỗi khoá, số khoá tăng dần, từ chối trang khoá cũ (Cam trả về): **đúng và rất trực quan**.
 - Chỗ gây hiểu sai: năm bô lão đứng ngoài + gắn tên Raft (#6). Sửa bằng cách dùng đúng nhịp "Khác với làng" để chỉ ra, như bible §7.5 yêu cầu.
 
 ## Code
@@ -34,7 +34,7 @@ Phương pháp: tải lại S1–S6; Raft PDF trích bằng `pdftotext` (bản k
 - "Hai cuốn sổ cùng làm chủ": được chứng minh. Hook hỏi "nợ bao nhiêu?" chưa được trả lời (#1, minor).
 
 ## Nhất quán series
-- Năm bô lão xuất hiện đúng tập 12 theo bible; cụ Bá, ông Lành, bác Thiết, Tí nhất quán. Dân số 2.000 nối tập 11. Teaser khớp outline tập 13. Không tục ngữ bịa.
+- Năm bô lão xuất hiện đúng tập 12 theo bible; cụ Bá, ông Lành, bác Thiết, Cam nhất quán. Dân số 2.000 nối tập 11. Teaser khớp outline tập 13. Không tục ngữ bịa.
 - Lưu ý cho tập 13: visual teaser đặt đường đứt giữa xóm Đông và xóm Đoài — xem fact-check tập 13 (vị trí quầy bà Hai).
 - Quan sát (không tính lỗi): kết thúc 95s, vượt khung 70–90s.
 
