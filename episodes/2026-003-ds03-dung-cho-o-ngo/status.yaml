@@ -3,10 +3,10 @@ title: "Người đưa tin đứng chờ ở ngõ"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi, en]
-stage: fact-check          # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: production          # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: passed # pending|failed|passed
-  qa: pending
+  fact_check: passed # pending|failed|passed (re-check v3 2026-10-26)
+  qa: passed # vòng 2 2026-10-26: nhịp 7 đã khớp (phụ đề = VO = script v3); còn phần cần người nghe, xem qa.md
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
 updated: 2026-10-26

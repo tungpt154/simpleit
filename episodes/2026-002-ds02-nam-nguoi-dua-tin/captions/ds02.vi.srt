@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:03,200
+Năm người đưa tin. Một người ngập thư, bốn người ngồi chơi.
+
+2
+00:00:03,340 --> 00:00:05,670
+Làng Đình Sinh, năm ấy có một nghìn người,
+
+3
+00:00:05,670 --> 00:00:09,050
+và một đội đưa tin năm người. Ai gửi thư thì tự tìm một người.
+
+4
+00:00:09,240 --> 00:00:12,050
+Lúc thư còn ít: không sao. Ai rảnh thì chạy.
+
+5
+00:00:12,180 --> 00:00:14,770
+Lúc thư nhiều: dân quen ai thì tìm người đó.
+
+6
+00:00:14,770 --> 00:00:16,270
+Mà cả làng đều quen Cam.
+
+7
+00:00:16,270 --> 00:00:18,550
+Cam chạy không xuể, bốn người kia ngồi gốc đa.
+
+8
+00:00:18,720 --> 00:00:21,690
+Rồi Quýt ốm. Không ai biết, vẫn dúi thư cho Quýt.
+
+9
+00:00:21,690 --> 00:00:23,100
+Thư nằm im ba ngày.
+
+10
+00:00:23,100 --> 00:00:25,470
+Cụ Bá cho đặt một bàn phân thư ở sân đình.
+
+11
+00:00:25,470 --> 00:00:28,060
+Lúc đầu, bàn chia lần lượt: người này rồi người kế.
+
+12
+00:00:28,060 --> 00:00:30,170
+Sau, bàn giao cho ai đang cầm ít thư nhất.
+
+13
+00:00:30,170 --> 00:00:31,810
+Ai ốm thì tạm không giao.
+
+14
+00:00:31,810 --> 00:00:34,060
+Có điều: giờ lá thư nào cũng phải qua cái bàn ấy.
+
+15
+00:00:34,360 --> 00:00:37,930
+Trong hệ thống, cái bàn ấy là load balancer — bộ cân bằng tải.
+
+16
+00:00:37,930 --> 00:00:40,920
+Nó nhận request rồi chia cho nhiều server phía sau.
+
+17
+00:00:41,060 --> 00:00:43,520
+Chia lần lượt gọi là round robin. Đơn giản,
+
+18
+00:00:43,520 --> 00:00:46,220
+nhưng việc nặng nhẹ khác nhau thì máy vẫn có thể lệch tải.
+
+19
+00:00:46,400 --> 00:00:49,590
+Giao cho người ít thư nhất gọi là least connections:
+
+20
+00:00:49,590 --> 00:00:52,270
+request đi tới server đang có ít kết nối nhất.
+
+21
+00:00:52,460 --> 00:00:53,890
+Bỏ qua người ốm là health check:
+
+22
+00:00:53,890 --> 00:00:56,790
+server bị coi là không khoẻ thì tạm không nhận request,
+
+23
+00:00:56,790 --> 00:00:58,270
+khoẻ lại mới được giao việc tiếp.
+
+24
+00:00:58,520 --> 00:01:01,520
+Cái giá: mọi request đều qua load balancer,
+
+25
+00:01:01,520 --> 00:01:03,720
+nên chính nó cũng cần có bản dự phòng.
+
+26
+00:01:03,860 --> 00:01:06,770
+Khác với làng ở chỗ: ở làng, ghé hỏi là biết ai ốm.
+
+27
+00:01:06,770 --> 00:01:08,920
+Máy hỏng thì thường không nói được gì.
+
+28
+00:01:09,050 --> 00:01:12,320
+Load balancer phải tự dò — gửi yêu cầu kiểm tra định kỳ,
+
+29
+00:01:12,320 --> 00:01:14,070
+hoặc đếm những lần gửi bị hỏng.
+
+30
+00:01:14,120 --> 00:01:16,770
+Thêm người chưa đủ. Phải chia việc cho đều.
+
+31
+00:01:16,780 --> 00:01:20,120
+Nhưng rồi… người đưa tin lại phải đứng chờ người nhận viết thư trả lời.

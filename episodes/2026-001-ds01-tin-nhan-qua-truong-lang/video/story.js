@@ -54,7 +54,7 @@ export const SUBS = [
   sub('sub_b6a', 6, 25.34, 28.25, 'Cụ Bá vuốt râu: "Việc chuyển tin, giao cho người khác."'),
   sub('sub_b6b', 6, 28.25, 31.30, 'Làng lập một đội đưa tin — năm người, chạy cùng lúc.'),
   sub('sub_b6c', 6, 31.30, 32.90, 'Cụ chỉ giữ lại việc quyết định.'),
-  sub('sub_b7', 7, 32.92, 36.50, 'Trong phần mềm, cụ Bá có tên: bottleneck — nút thắt cổ chai.'),
+  sub('sub_b7', 7, 32.92, 36.50, 'Trong hệ thống, cụ Bá có tên: bottleneck — nút thắt cổ chai.'),
   sub('sub_b8a', 8, 36.66, 39.50, 'Khi mọi yêu cầu phải đi qua một chỗ — điều phối tập trung —'),
   sub('sub_b8b', 8, 39.50, 41.90, 'cả hệ thống chỉ chạy nhanh bằng chỗ đó.'),
   sub('sub_b9a', 9, 42.00, 44.85, 'Số việc xong mỗi giờ — throughput — bị chặn lại.'),

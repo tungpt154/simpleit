@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 79.58,
+  "total": 79.9,
   "beats": [
     {
       "beat": 1,
@@ -38,33 +38,33 @@
     {
       "beat": 5,
       "planned": "24–32s",
-      "text": "Rồi Dừa ốm. Không ai biết, vẫn dúi thư cho Dừa. Thư nằm im ba ngày.",
-      "tts_text": "Rồi Dừa ốm. Không ai biết, vẫn dúi thư cho Dừa. Thư nằm im ba ngày.",
+      "text": "Rồi Quýt ốm. Không ai biết, vẫn dúi thư cho Quýt. Thư nằm im ba ngày.",
+      "tts_text": "Rồi Quýt ốm. Không ai biết, vẫn dúi thư cho Quýt. Thư nằm im ba ngày.",
       "start": 18.72,
-      "duration": 3.92
+      "duration": 4.08
     },
     {
       "beat": 6,
       "planned": "32–48s",
       "text": "Cụ Bá cho đặt một bàn phân thư ở sân đình. Lúc đầu, bàn chia lần lượt: người này rồi người kế. Sau, bàn giao cho ai đang cầm ít thư nhất. Ai ốm thì tạm không giao. Có điều: giờ lá thư nào cũng phải qua cái bàn ấy.",
       "tts_text": "Cụ Bá cho đặt một bàn phân thư ở sân đình. Lúc đầu, bàn chia lần lượt: người này rồi người kế. Sau, bàn giao cho ai đang cầm ít thư nhất. Ai ốm thì tạm không giao. Có điều: giờ lá thư nào cũng phải qua cái bàn ấy.",
-      "start": 22.94,
+      "start": 23.1,
       "duration": 10.96
     },
     {
       "beat": 7,
       "planned": "48–54s",
-      "text": "Trong phần mềm, cái bàn ấy là load balancer — bộ cân bằng tải. Nó nhận request rồi chia cho nhiều server phía sau.",
-      "tts_text": "Trong phần mềm, cái bàn ấy là load balancer — bộ cân bằng tải. Nó nhận request rồi chia cho nhiều server phía sau.",
-      "start": 34.2,
-      "duration": 6.24
+      "text": "Trong hệ thống, cái bàn ấy là load balancer — bộ cân bằng tải. Nó nhận request rồi chia cho nhiều server phía sau.",
+      "tts_text": "Trong hệ thống, cái bàn ấy là load balancer — bộ cân bằng tải. Nó nhận request rồi chia cho nhiều server phía sau.",
+      "start": 34.36,
+      "duration": 6.4
     },
     {
       "beat": 8,
       "planned": "54–61s",
       "text": "Chia lần lượt gọi là round robin. Đơn giản, nhưng việc nặng nhẹ khác nhau thì máy vẫn có thể lệch tải.",
       "tts_text": "Chia lần lượt gọi là round robin. Đơn giản, nhưng việc nặng nhẹ khác nhau thì máy vẫn có thể lệch tải.",
-      "start": 40.74,
+      "start": 41.06,
       "duration": 5.04
     },
     {
@@ -72,7 +72,7 @@
       "planned": "61–66s",
       "text": "Giao cho người ít thư nhất gọi là least connections: request đi tới server đang có ít kết nối nhất.",
       "tts_text": "Giao cho người ít thư nhất gọi là least connections: request đi tới server đang có ít kết nối nhất.",
-      "start": 46.08,
+      "start": 46.4,
       "duration": 5.76
     },
     {
@@ -80,7 +80,7 @@
       "planned": "66–73s",
       "text": "Bỏ qua người ốm là health check: server bị coi là không khoẻ thì tạm không nhận request, khoẻ lại mới được giao việc tiếp.",
       "tts_text": "Bỏ qua người ốm là health check: server bị coi là không khoẻ thì tạm không nhận request, khoẻ lại mới được giao việc tiếp.",
-      "start": 52.14,
+      "start": 52.46,
       "duration": 5.76
     },
     {
@@ -88,7 +88,7 @@
       "planned": "73–78s",
       "text": "Cái giá: mọi request đều qua load balancer, nên chính nó cũng cần có bản dự phòng.",
       "tts_text": "Cái giá: mọi request đều qua load balancer, nên chính nó cũng cần có bản dự phòng.",
-      "start": 58.2,
+      "start": 58.52,
       "duration": 5.04
     },
     {
@@ -96,7 +96,7 @@
       "planned": "78–84s",
       "text": "Khác với làng ở chỗ: ở làng, ghé hỏi là biết ai ốm. Máy hỏng thì thường không nói được gì. Load balancer phải tự dò — gửi yêu cầu kiểm tra định kỳ, hoặc đếm những lần gửi bị hỏng.",
       "tts_text": "Khác với làng ở chỗ: ở làng, ghé hỏi là biết ai ốm. Máy hỏng thì thường không nói được gì. Load balancer phải tự dò — gửi yêu cầu kiểm tra định kỳ, hoặc đếm những lần gửi bị hỏng.",
-      "start": 63.54,
+      "start": 63.86,
       "duration": 10.08
     },
     {
@@ -104,7 +104,7 @@
       "planned": "84–88s",
       "text": "Thêm người chưa đủ. Phải chia việc cho đều.",
       "tts_text": "Thêm người chưa đủ. Phải chia việc cho đều.",
-      "start": 73.92,
+      "start": 74.24,
       "duration": 2.24
     },
     {
@@ -112,7 +112,7 @@
       "planned": "88–92s",
       "text": "Nhưng rồi… người đưa tin lại phải đứng chờ người nhận viết thư trả lời.",
       "tts_text": "Nhưng rồi… người đưa tin lại phải đứng chờ người nhận viết thư trả lời.",
-      "start": 76.46,
+      "start": 76.78,
       "duration": 3.12
     }
   ]

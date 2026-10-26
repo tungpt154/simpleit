@@ -56,7 +56,7 @@ Cụ chỉ giữ lại việc quyết định.
 
 15
 00:00:33,160 --> 00:00:36,740
-Trong phần mềm, cụ Bá có tên: bottleneck — nút thắt cổ chai.
+Trong hệ thống, cụ Bá có tên: bottleneck — nút thắt cổ chai.
 
 16
 00:00:36,900 --> 00:00:39,740

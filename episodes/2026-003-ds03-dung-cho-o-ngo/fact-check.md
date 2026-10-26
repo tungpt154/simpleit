@@ -52,3 +52,13 @@ Cách đối chiếu: S1–S4 (Azure Architecture Center) tải lại trực ti�
 **Nhất quán:** Tập 1 (v2) giờ chỉ nói "đồng bộ = đợi xong mới làm tiếp", còn tập 3 tách riêng ý blocking. Chuỗi giữa hai tập đã liền mạch. Teaser dẫn đúng sang tập 4 (hòm thư kho lương, chú Tào).
 
 **Verdict:** Blocker 0 · Major 0 · Minor 0 → **passed**.
+
+## Re-check (v3) — 2026-10-26
+
+**Thay đổi so với v2:** chỉ nhịp 7, "Trong phần mềm, đứng chờ ở ngõ là gọi synchronous…" → "Trong hệ thống, đứng chờ ở ngõ là gọi synchronous…" (script.vi.md dòng 25; khớp "Lịch sử sửa" v3). Đã đọc lại toàn bộ script v3: nhịp 1–6, 8–14 (VO, on-screen, nhãn) giữ nguyên đúng phần đã kiểm ở v2, gồm nhịp 8 dạng có điều kiện. Không có thay đổi nào khác.
+
+**Nhịp 7:** phần còn lại của câu không đổi: "…là gọi **synchronous** — đồng bộ: bên gọi phải chờ việc xong rồi mới đi tiếp." Từ "hệ thống" vẫn đúng với S3 ("the application logic must wait for each task to complete before it continues") và S4 ("synchronous request-reply"): cả hai mô tả bên gọi (client/application) chờ việc xong rồi mới đi tiếp, nghĩa này áp dụng cho mọi hệ thống phân tán/dịch vụ, rộng hơn "phần mềm" nhưng không sai. Nhãn FACT [S3][S4] giữ nguyên. Không làm lệch nhịp 8 và 12 (vẫn tách synchronous khỏi blocking).
+
+**Lỗi mới:** không có. Blocker 0 · Major 0 · Minor 0 → **passed**.
+
+**Việc còn lại (ngoài phạm vi fact-check):** `beat_07.wav` phải tạo lại và dựng lại để VO/sub khớp "hệ thống" (qa.md đang `failed` vì lệch này).

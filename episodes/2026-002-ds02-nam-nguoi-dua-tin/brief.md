@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Đã xem (hoặc không cần xem) tập 1.
 
 ## Ví dụ thực tế mở đầu
-Năm người đưa tin: Cam bị vây kín thư, bốn người kia ngồi chơi dưới gốc đa; Dừa ốm vẫn bị dúi thư.
+Năm người đưa tin: Cam bị vây kín thư, bốn người kia ngồi chơi dưới gốc đa; Quýt ốm vẫn bị dúi thư.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Load balancer nhận request và chia cho nhiều server phía sau.

@@ -136,7 +136,7 @@ Nguyên văn lấy từ `vo.json`, không sửa. Mốc ≈ ước theo âm tiế
 | `sub_b6a` | 25.34–28.2 | Cụ Bá vuốt râu: "Việc chuyển tin, giao cho người khác." |
 | `sub_b6b` | 28.2–30.9 | Làng lập một đội đưa tin — năm người, chạy cùng lúc. |
 | `sub_b6c` | 30.9–32.9 | Cụ chỉ giữ lại việc quyết định. |
-| `sub_b7` | 32.92–36.5 | Trong phần mềm, cụ Bá có tên: bottleneck — nút thắt cổ chai. |
+| `sub_b7` | 32.92–36.5 | Trong hệ thống, cụ Bá có tên: bottleneck — nút thắt cổ chai. |
 | `sub_b8a` | 36.66–39.6 | Khi mọi yêu cầu phải đi qua một chỗ — điều phối tập trung — |
 | `sub_b8b` | 39.6–41.9 | cả hệ thống chỉ chạy nhanh bằng chỗ đó. |
 | `sub_b9a` | 42.00–44.7 | Số việc xong mỗi giờ — throughput — bị chặn lại. |

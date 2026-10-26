@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:01,280
+Năm người đưa tin.
+
+2
+00:00:01,280 --> 00:00:03,340
+Cả năm đang đứng chờ trước cửa nhà người khác.
+
+3
+00:00:03,420 --> 00:00:05,600
+Làng Đình Sinh, năm ấy có một nghìn người.
+
+4
+00:00:05,600 --> 00:00:07,820
+Thư đã chia đều. Nhưng luật cũ vẫn còn:
+
+5
+00:00:07,820 --> 00:00:09,800
+đưa thư xong, phải đứng chờ thư trả lời.
+
+6
+00:00:09,880 --> 00:00:12,950
+Thư hỏi ngắn: không sao. Người nhận trả lời ngay.
+
+7
+00:00:13,060 --> 00:00:14,320
+Thư đặt sắt tới lò rèn.
+
+8
+00:00:14,320 --> 00:00:16,850
+Bác Thiết đang dở mẻ sắt: "Đợi rèn xong đã."
+
+9
+00:00:16,850 --> 00:00:18,450
+Cam đứng ở ngõ suốt buổi.
+
+10
+00:00:18,560 --> 00:00:19,650
+Rồi cả đội cùng thế.
+
+11
+00:00:19,650 --> 00:00:21,900
+Quýt chờ ngoài ruộng, Na chờ ở bến.
+
+12
+00:00:21,900 --> 00:00:24,900
+Ở đình, thư mới chất đầy — không ai rảnh mà chạy.
+
+13
+00:00:24,940 --> 00:00:26,670
+Cụ Bá cho mỗi nhà đóng một hòm thư.
+
+14
+00:00:26,670 --> 00:00:28,680
+Người đưa tin bỏ thư vào hòm rồi đi luôn.
+
+15
+00:00:28,680 --> 00:00:30,020
+Bác Thiết rèn xong mới đọc;
+
+16
+00:00:30,020 --> 00:00:31,750
+thư trả lời, chuyến sau mang về.
+
+17
+00:00:31,750 --> 00:00:34,300
+Có điều: người gửi không còn biết kết quả ngay.
+
+18
+00:00:34,360 --> 00:00:35,950
+Trong hệ thống, đứng chờ ở ngõ là gọi
+
+19
+00:00:35,950 --> 00:00:37,780
+synchronous — đồng bộ:
+
+20
+00:00:37,780 --> 00:00:40,150
+bên gọi phải chờ việc xong rồi mới đi tiếp.
+
+21
+00:00:40,260 --> 00:00:43,000
+Nếu chờ kiểu đứng im như Cam, bên gọi bị chặn —
+
+22
+00:00:43,000 --> 00:00:45,000
+blocking — không làm được việc khác.
+
+23
+00:00:45,120 --> 00:00:47,200
+Hòm thư là message queue — hàng đợi tin nhắn.
+
+24
+00:00:47,200 --> 00:00:49,100
+Bên gửi bỏ message vào rồi đi tiếp.
+
+25
+00:00:49,100 --> 00:00:50,970
+Hàng đợi giữ nó tới khi bên nhận lấy ra.
+
+26
+00:00:50,970 --> 00:00:53,300
+Đó là asynchronous — bất đồng bộ.
+
+27
+00:00:53,500 --> 00:00:55,080
+Hai bên không cần sẵn sàng cùng lúc —
+
+28
+00:00:55,080 --> 00:00:57,200
+gọi là decoupling, tách rời.
+
+29
+00:00:57,200 --> 00:00:59,750
+Bác Thiết bận, thư vẫn nằm chờ trong hòm.
+
+30
+00:00:59,880 --> 00:01:01,690
+Cái giá: hàng đợi chỉ chuyển tin một chiều.
+
+31
+00:01:01,690 --> 00:01:04,100
+Muốn biết kết quả, phải có đường trả lời riêng.
+
+32
+00:01:04,260 --> 00:01:06,420
+Khác với làng ở chỗ: máy có thể gửi đi,
+
+33
+00:01:06,420 --> 00:01:08,210
+rồi làm việc khác trong lúc đợi trả lời —
+
+34
+00:01:08,210 --> 00:01:09,800
+không phải đứng không như Cam.
+
+35
+00:01:09,920 --> 00:01:14,300
+Đứng chờ không làm việc xong nhanh hơn. Nó chỉ làm người chờ không làm được việc gì khác.
+
+36
+00:01:14,300 --> 00:01:16,700
+Nhưng rồi… hòm thư nhà kho lương bắt đầu tràn.

@@ -64,7 +64,7 @@ Giữ nhân vật **thiện lương**; kẻ gian (tập 27–28) là "người l
 
 Dùng **nhất quán** giữa các tập. Muốn đổi → sửa ở đây trước.
 
-| Trong làng | Trong phần mềm |
+| Trong làng | Trong hệ thống |
 |---|---|
 | Người dân gửi/nhận tin | client / service gửi request |
 | Trưởng làng chuyển mọi tin | server/điều phối tập trung |
@@ -98,7 +98,7 @@ Dùng **nhất quán** giữa các tập. Muốn đổi → sửa ở đây trư
 - Kể bằng **nhịp tăng dần**: "Lúc 50 người: không sao. Lúc 200 người: … Lúc 1.000 người: …".
 - Nhân vật nói **ít**, câu thoại ngắn, đời thường.
 - Không bịa ca dao, tục ngữ rồi gọi là "ông bà ta nói". Nếu dùng ca dao/tục ngữ thật → phải có nguồn và đúng nghĩa. Câu kết của mỗi tập là **câu của series**, không phải tục ngữ.
-- Phần Engineering chuyển giọng sang **giải thích thẳng**: "Trong phần mềm, chuyện này gọi là…". Vẫn câu ngắn, không thuật ngữ thừa.
+- Phần Engineering chuyển giọng sang **giải thích thẳng**: "Trong hệ thống, chuyện này gọi là…". Vẫn câu ngắn, không thuật ngữ thừa.
 
 ## 6. Cấu trúc một tập (70–90 giây)
 

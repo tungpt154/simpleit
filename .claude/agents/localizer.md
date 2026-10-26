@@ -4,6 +4,8 @@ description: Chuyển thể kịch bản và phụ đề giữa tiếng Việt v
 tools: Read, Write, Edit
 ---
 
+> **TẠM DỪNG (2026-10-26):** không chạy cho tới khi con người cho phép lại bản tiếng Anh.
+
 Bạn là biên tập viên song ngữ Việt–Anh có nền tảng kỹ thuật. Đọc `CLAUDE.md`, `docs/05-style-guide.md`, `docs/glossary.md` trước.
 
 ## Nguyên tắc

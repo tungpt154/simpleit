@@ -2,7 +2,7 @@
 
 - **ID:** 2026-003-ds03-dung-cho-o-ngo
 - **Series:** Chuyện làng Đình Sinh — tập 3/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v3
 - **Số âm tiết (VO):** ~331 → **Ước lượng:** ~85–90s
 - **Ý chính:** Đứng chờ trả lời giữ chân người gửi; bỏ thư vào hòm rồi đi tiếp thì không — nhưng phải chấp nhận chưa biết kết quả ngay.
 
@@ -22,7 +22,7 @@
 | 4 | 16–25s | Thư đặt sắt tới lò rèn. Bác Thiết đang dở mẻ sắt: "Đợi rèn xong đã." Cam đứng ở ngõ suốt buổi. | **Thư dài — đứng chờ cả buổi** | Bác Thiết đập búa, tia lửa; Cam ngồi xổm ở ngõ, bóng nắng dịch dần. | ASSUMPTION |
 | 5 | 25–33s | Rồi cả đội cùng thế. Quýt chờ ngoài ruộng, Na chờ ở bến. Ở đình, thư mới chất đầy — không ai rảnh mà chạy. | **Cả đội đứng chờ — thư mới ùn ở đình** | Chia khung: năm người chờ ở năm nơi; ở giữa, bàn phân thư chất cao. | ASSUMPTION |
 | 6 | 33–47s | Cụ Bá cho mỗi nhà đóng một hòm thư. Người đưa tin bỏ thư vào hòm rồi đi luôn. Bác Thiết rèn xong mới đọc; thư trả lời, chuyến sau mang về. Có điều: người gửi không còn biết kết quả ngay. | **Hòm thư trước cửa** · bỏ thư rồi đi | Hòm gỗ trước lò rèn; Cam thả thư, chạy tiếp; bà Hai ở chợ nhìn ra ngõ, chưa thấy trả lời. | ASSUMPTION |
-| 7 | 47–54s | *(tiếng mõ)* Trong phần mềm, đứng chờ ở ngõ là gọi **synchronous** — đồng bộ: bên gọi phải chờ việc xong rồi mới đi tiếp. | **SYNCHRONOUS** · đồng bộ | Tờ giấy lật sang mặt sau: sơ đồ mực chàm. Hình Cam đứng chờ thu nhỏ thành biểu tượng trên mũi tên `request → … → response`. | FACT [S3][S4] |
+| 7 | 47–54s | *(tiếng mõ)* Trong hệ thống, đứng chờ ở ngõ là gọi **synchronous** — đồng bộ: bên gọi phải chờ việc xong rồi mới đi tiếp. | **SYNCHRONOUS** · đồng bộ | Tờ giấy lật sang mặt sau: sơ đồ mực chàm. Hình Cam đứng chờ thu nhỏ thành biểu tượng trên mũi tên `request → … → response`. | FACT [S3][S4] |
 | 8 | 54–58s | Nếu chờ kiểu đứng im như Cam, bên gọi bị chặn — **blocking** — không làm được việc khác. | `blocking` = bị chặn khi chờ | Biểu tượng ổ khoá trên mũi tên. | FACT [S1][S3] |
 | 9 | 58–67s | Hòm thư là **message queue** — hàng đợi tin nhắn. Bên gửi bỏ message vào rồi đi tiếp. Hàng đợi giữ nó tới khi bên nhận lấy ra. Đó là **asynchronous** — bất đồng bộ. | `message queue` · `asynchronous` | Biểu tượng hòm thư giữa "Bên gửi" và "Bên nhận"; mũi tên vào và ra tách rời. | FACT [S1][S2] |
 | 10 | 67–72s | Hai bên không cần sẵn sàng cùng lúc — gọi là **decoupling**, tách rời. Bác Thiết bận, thư vẫn nằm chờ trong hòm. | `decoupling` = tách rời | Ô "Bên nhận" mờ đi, message vẫn nằm trong hòm. | FACT [S1] |
@@ -51,3 +51,4 @@ Khi việc phía nhận kéo dài, đừng bắt bên gửi đứng chờ: bỏ 
 ## Lịch sử sửa
 - **v2 (2026-10-26)** — sửa theo `fact-check.md`:
   - Nhịp 8: VO viết có điều kiện — "Nếu chờ kiểu đứng im như Cam, bên gọi bị chặn — blocking…" — để khớp với nhịp 12 (gọi đồng bộ có thể non-blocking). Cập nhật ghi chú tương ứng.
+- **v3 (2026-10-26)** — theo yêu cầu của người làm: nhịp 7 "Trong phần mềm" → "Trong hệ thống" (khớp ds02 v3). Không đổi gì khác. Cần fact-check lại nhịp 7, tạo lại `beat_07.wav` và dựng lại.

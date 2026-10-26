@@ -27,10 +27,10 @@ flowchart LR
 | 2 | research | `researcher` | `brief.md` | `research/sources.md`, `research/notes.md`, `research/code/` | Mọi khẳng định dự kiến có ≥1 nguồn chính thống |
 | 3 | script | `scriptwriter` | brief + research | `script.<lang>.md` | Đạt checklist cuối `01-editorial-principles.md` |
 | 4 | **fact-check** | `fact-checker` | script + sources | `fact-check.md` | `status.yaml: fact_check: passed` |
-| 5 | storyboard | `storyboarder` | script đã pass | `storyboard.md` | Mỗi beat có visual, text overlay, thời lượng; chọn công cụ |
+| 5 | storyboard | `storyboarder` | script đã pass | `storyboard.md` | Mỗi beat có visual, text overlay, thời lượng; chọn công cụ; có mục **Metadata đăng bài (nháp)**: tiêu đề, mô tả, hashtag |
 | 6 | production | `motion-producer` | storyboard | `video/`, `exports/<slug>.<lang>.mp4` | Render thành công đúng spec |
 | 7 | **QA** | `qa-reviewer` | export + script | `qa.md` | `status.yaml: qa: passed` |
-| 8 | localize | `localizer` | script + video | `script.<lang2>.md`, `captions/*.srt` | Bản dịch qua lại fact-check nhẹ (thuật ngữ, số liệu) |
+| 8 | localize *(TẠM DỪNG — bỏ qua cho mọi tập tới khi con người cho phép lại)* | `localizer` | script + video | `script.<lang2>.md`, `captions/*.srt` | Bản dịch qua lại fact-check nhẹ (thuật ngữ, số liệu) |
 | 9 | publish-ready | `publisher-prep` | tất cả | `publish.md` | Caption, tiêu đề, hashtag cho từng nền tảng |
 | 10 | publish | **con người** | `publish.md` + exports | link bài đăng ghi vào `status.yaml` | — |
 
@@ -63,6 +63,8 @@ published:
 ```
 
 ## Song ngữ
+
+> **Tạm dừng (2026-10-26):** chưa làm bản tiếng Anh cho bất kỳ tập nào cho tới khi con người cho phép lại. Chỉ sản xuất `vi`; bước localize được bỏ qua, và `publish.md` chỉ cần phần `vi`.
 
 Mặc định: viết và fact-check bản **tiếng Việt** trước, sau đó `localizer` chuyển thể sang tiếng Anh (chuyển thể — không dịch máy móc; hook và ví dụ có thể đổi cho phù hợp văn hoá, **nội dung kỹ thuật thì không đổi**). Một tập có thể làm ngược lại nếu brief ghi `primary_language: en`.
 

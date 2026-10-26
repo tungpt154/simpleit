@@ -27,3 +27,9 @@ Narration is generated with text-to-speech (TTS).
 | TikTok | **Chưa xác minh** điều kiện bắt buộc. Cho tới khi kiểm tra trang trợ giúp: **bật** nhãn AI-generated (lựa chọn an toàn) | — |
 
 Chính sách các nền tảng thay đổi thường xuyên. Hãy kiểm tra lại trước tập 1 và cập nhật `docs/04-platform-specs.md`.
+
+
+## Cập nhật 2026-10-26 (xác nhận của người làm)
+- Licence TTS VieNeu v3 Turbo: **được phép** dùng.
+- Cả ba nền tảng **cho phép** nội dung AI; vẫn bật khai báo AI như bảng trên và giữ dòng TTS trong mô tả.
+- Tạm chỉ đăng bản tiếng Việt (bản EN tạm dừng).

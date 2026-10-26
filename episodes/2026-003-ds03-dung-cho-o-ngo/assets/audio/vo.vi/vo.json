@@ -54,8 +54,8 @@
     {
       "beat": 7,
       "planned": "47–54s",
-      "text": "Trong phần mềm, đứng chờ ở ngõ là gọi synchronous — đồng bộ: bên gọi phải chờ việc xong rồi mới đi tiếp.",
-      "tts_text": "Trong phần mềm, đứng chờ ở ngõ là gọi synchronous — đồng bộ: bên gọi phải chờ việc xong rồi mới đi tiếp.",
+      "text": "Trong hệ thống, đứng chờ ở ngõ là gọi synchronous — đồng bộ: bên gọi phải chờ việc xong rồi mới đi tiếp.",
+      "tts_text": "Trong hệ thống, đứng chờ ở ngõ là gọi synchronous — đồng bộ: bên gọi phải chờ việc xong rồi mới đi tiếp.",
       "start": 34.36,
       "duration": 5.6
     },

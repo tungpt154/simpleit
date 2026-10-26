@@ -75,7 +75,8 @@ def('cuBa', 'Cụ Bá', 'trưởng làng', 'khăn xếp đen · râu bạc dài 
       stroke(q([-104, -128], [-92, -142], [-80, -128], 6), LT - 1); stroke(q([-80, -128], [-68, -114], [-56, -128], 6), LT - 1);
       shape([[-74, -148], [-62, -148], [-62, -110], [-74, -110]], 'R', { w: LT - 1, sharp: true }); hand(-66, -112, 14);
     }
-    limb([[58, -232], [92, -196 + 6 * sp], [34 + 5 * sp, -228 + 24 * sp]], [44, 40, 30], ROBE); hand(26 + 5 * sp, -232 + 24 * sp, 14);
+    if (o.point) { limb([[58, -232], [116, -236], [176, -250]], [44, 38, 28], ROBE); hand(184, -252, 14); shape([[190, -258], [226, -262], [228, -250], [192, -246]], null, { w: LT, sharp: true }); }   // ds02: arm out, one finger pointing
+    else { limb([[58, -232], [92, -196 + 6 * sp], [34 + 5 * sp, -228 + 24 * sp]], [44, 40, 30], ROBE); hand(26 + 5 * sp, -232 + 24 * sp, 14); }
     elderHead(k, 0, -300, 62, { beard: 'long', open: !!o.open });
   });
 });
@@ -95,6 +96,24 @@ def('cuBaSeated', 'Cụ Bá (ngồi)', 'trưởng làng', 'ngồi xếp bằng, 
     elderHead(k, 700, 988, 70, { beard: 'long' });
   }, 700, 1296);
 });
+
+// —— ds02: an ill courier. Eyes shut: two short downward arcs, nose, a flat mouth, the two red cheek dots (the face outline is drawn by k.face(..., { blank: true }) first).
+// (hx, hy) = head centre, head radius 56; the numbers are the ones the seated Dừa of ds02 v1/v2 used (hx = 0, hy = -296), so that look does not change.
+function closedFace(k, hx, hy) {
+  const { stroke, dot } = k, sh = 6.7;
+  [-1, 1].forEach(sd => stroke(q([hx + sd * 16.8 + sh - 8, hy - 3], [hx + sd * 16.8 + sh, hy + 5], [hx + sd * 16.8 + sh + 8, hy - 3], 4), LT + 1.5, { taper: [.2, .2] }));
+  stroke(q([hx + sh * 1.2, hy + 1], [hx + sh * 1.2 + 5.6, hy + 15], [hx + sh * 1.2 - 1.7, hy + 17], 4), LT);
+  stroke([[hx + sh * .9 - 8, hy + 29], [hx + sh * .9 + 8, hy + 29]], LT, { taper: [.2, .2] });
+  [-1, 1].forEach(sd => dot('R', hx + sd * 30.8 + sh * .5, hy + 16, 7.3));
+}
+
+// bamboo bed (chõng): slatted top y0..y0+34, two legs down to y1, a cross rail
+export function chongShape(k, x0, y0, x1, y1) {
+  k.rect(x0, y0, x1, y0 + 34, 'Y', { w: LW });
+  for (let x = x0 + 20; x < x1 - 8; x += 22) k.cut('Y', [[x, y0 + 5], [x, y0 + 29]], 2.8);
+  [x0 + 18, x1 - 46].forEach(x => k.rect(x, y0 + 34, x + 28, y1, 'Y', { w: LT + 2 }));
+  k.rect(x0 + 46, y0 + 90, x1 - 46, y0 + 106, 'Y', { w: LT + 1 });
+}
 
 // —— the couriers (đội đưa tin): a cloth bag across the chest, bare feet, and a scarf colour that never changes ——
 function courier(k, cx, by, s, dir, o) {
@@ -125,17 +144,21 @@ function courier(k, cx, by, s, dir, o) {
     const far = { run: [[48, -232], [86, -214], [102, -262]], stand: [[48, -232], [70, -190], [64, -146]], wave: [[48, -232], [86, -250], [90, -310]], hips: [[48, -232], [84, -196], [56, -150]], hold: [[48, -232], [62, -200], [20, -176]], sit: [[48, -232], [84, -186], [64, -124]] }[o.pose || 'stand'];
     const near = { run: [[-52, -232], [-84, -196], [-92, -146]], stand: [[-52, -232], [-72, -190], [-60, -140]], wave: [[-52, -232], [-72, -190], [-60, -140]], hips: [[-52, -232], [-88, -196], [-58, -150]], hold: [[-52, -232], [-70, -196], [-14, -170]], sit: [[-52, -232], [-84, -186], [-64, -124]] }[o.pose || 'stand'];
     limb(near, [32, 28, 22], o.jacket); hand(near[2][0], near[2][1], 13);
-    limb(far, [32, 28, 22], o.jacket); hand(far[2][0], far[2][1], 13);
-    if (o.pose === 'run' || o.pose === 'stand' || o.pose === 'hold') letter(far[2][0] + 14, far[2][1] - 14, 1);
+    if (!o.yawn) { limb(far, [32, 28, 22], o.jacket); hand(far[2][0], far[2][1], 13); }   // ds03: yawning = the far arm is drawn last, over the face
+    if (o.yawn) letter(near[2][0] - 4, near[2][1] + 28, 1);   // the letter dangles from the near hand
+    else if (o.pose === 'run' || o.pose === 'stand' || o.pose === 'hold') letter(far[2][0] + 14, far[2][1] - 14, 1);
     if (o.pose === 'wave') stroke([[88, -330], [92, -346]], LT);
     // head: round, large; hair; scarf
-    face(0, -296, 56, 1, { brow: 1, open: o.open });
+    face(0, -296, 56, 1, { brow: 1, open: o.open, blank: !!o.closed });
+    if (o.closed) closedFace(k, 0, -296);   // eyes shut (ds02: an ill courier)
+    if (o.yawn) shape(ell(6.7, -265, 11, 15, 10), 'R', { w: LT });   // ds03: a wide open mouth (eyes shut, see `closed`)
     if (o.hair === 'crop') shape([[-52, -312], [-40, -346], [0, -358], [40, -346], [52, -312], [30, -330], [0, -334], [-30, -330]], 'K', { w: LW - 3 });
     if (o.hair === 'braid') { shape([[-54, -310], [-44, -348], [0, -360], [44, -348], [54, -310], [30, -332], [0, -336], [-30, -332]], 'K', { w: LW - 3 }); shape(ell(-62, -270, 12, 26, 10, .25), 'K', { w: LT + 1 }); shape(ell(-66, -236, 11, 22, 10, .25), 'K', { w: LT + 1 }); }
     if (o.hair === 'tail') { shape([[-54, -310], [-44, -350], [0, -362], [44, -350], [54, -310], [32, -336], [0, -340], [-32, -336]], 'K', { w: LW - 3 }); shape(q([-50, -330], [-84, -330], [-80, -270], 8).concat(q([-72, -272], [-96, -326], [-48, -318], 8)), 'K', { w: LT + 1 }); }
     // scarf tied around the head (colour = identity)
     shape([[-56, -324], [56, -324], [56, -308], [-56, -308]], o.scarf, { w: LT + 1, sharp: true });
     shape([[-58, -322], [-84, -334], [-74, -312]], o.scarf, { w: LT, sharp: true }); shape([[-58, -314], [-88, -304], [-72, -296]], o.scarf, { w: LT, sharp: true });
+    if (o.yawn) { const yf = [[48, -232], [90, -262], [34, -262]]; limb(yf, [32, 28, 22], o.jacket); hand(24, -262, 14); }   // ds03: the hand covers the yawning mouth
   });
 }
 // every courier's fixed look; `drawCourier(id, k, cx, by, s, dir, pose)` draws any of them in another pose ('run' | 'stand' | 'wave' | 'hips' | 'hold' | 'sit')
@@ -146,17 +169,44 @@ export const COURIER = {
   mit: { scarf: 'K', jacket: 'Y', bag: 'G', hair: 'crop', pose: 'hold', size: .9 },
   na: { scarf: null, jacket: ROBE, bag: 'Y', hair: 'tail', pose: 'stand', size: .78 },
 };
-export const drawCourier = (id, k, cx, by, s, d = 1, pose) => courier(k, cx, by, s, d, { ...COURIER[id], ...(pose ? { pose } : {}) });
+export const drawCourier = (id, k, cx, by, s, d = 1, pose, extra) => courier(k, cx, by, s, d, { ...COURIER[id], ...(pose ? { pose } : {}), ...(extra || {}) });   // extra: e.g. { closed: true } (eyes shut)
 def('cam', 'Cam', 'người đưa tin đầu tiên', 'khăn đỏ · chạy · túi vải', 350, (k, cx, by, s, d = 1) => drawCourier('cam', k, cx, by, s, d));
-def('quyt', 'Quýt', 'đội đưa tin', 'khăn vàng · áo nâu · chống nạnh', 350, (k, cx, by, s, d = 1) => drawCourier('quyt', k, cx, by, s, d));
+def('quyt', 'Quýt', 'đội đưa tin', 'khăn vàng · áo đen · chống nạnh', 350, (k, cx, by, s, d = 1) => drawCourier('quyt', k, cx, by, s, d));
 def('dua', 'Dừa', 'đội đưa tin', 'khăn xanh · bím tóc · áo đỏ', 340, (k, cx, by, s, d = 1) => drawCourier('dua', k, cx, by, s, d));
 def('mit', 'Mít', 'đội đưa tin', 'khăn đen · áo vàng · mập tròn', 360, (k, cx, by, s, d = 1) => drawCourier('mit', k, cx, by, s, d));
 def('na', 'Na', 'đội đưa tin', 'khăn trắng · tóc đuôi gà', 340, (k, cx, by, s, d = 1) => drawCourier('na', k, cx, by, s, d));
 // sitting versions (episode 1, beat 14: the four others rest under the banyan). Same marks as the standing ones; nothing about the face or scarf changes.
-def('quytSit', 'Quýt (ngồi)', 'đội đưa tin', 'khăn vàng · áo nâu · ngồi xếp bằng', 270, (k, cx, by, s, d = 1) => drawCourier('quyt', k, cx, by, s, d, 'sit'));
+def('quytSit', 'Quýt (ngồi)', 'đội đưa tin', 'khăn vàng · áo đen · ngồi xếp bằng', 270, (k, cx, by, s, d = 1) => drawCourier('quyt', k, cx, by, s, d, 'sit'));
 def('duaSit', 'Dừa (ngồi)', 'đội đưa tin', 'khăn xanh · bím tóc · ngồi xếp bằng', 260, (k, cx, by, s, d = 1) => drawCourier('dua', k, cx, by, s, d, 'sit'));
+def('quytLie', 'Quýt (nằm ốm)', 'đội đưa tin, tập 2', 'khăn vàng · áo đen · nằm trên chõng, đắp chăn hoa thoi, nhắm mắt', 470, (k, cx, by, s, d = 1) => drawQuytLie(k, cx, by, s, d, { bed: true, sweat: 1 }));
 def('mitSit', 'Mít (ngồi)', 'đội đưa tin', 'khăn đen · áo vàng · ngồi xếp bằng', 280, (k, cx, by, s, d = 1) => drawCourier('mit', k, cx, by, s, d, 'sit'));
 def('naSit', 'Na (ngồi)', 'đội đưa tin', 'khăn trắng · tóc đuôi gà · ngồi xếp bằng', 260, (k, cx, by, s, d = 1) => drawCourier('na', k, cx, by, s, d, 'sit'));
+
+// —— ds02: Quýt lying ill (dáng nằm ốm): head on a pillow, eyes shut, a lozenge-patterned blanket up to the chest, one black sleeve and hand resting on it.
+// Local frame like every pose: x 0 = centre, y 0 = the surface he lies on (the bed top), head at the left (dir = -1 mirrors). Same marks as standing Quýt:
+// yellow scarf, black jacket (sleeve), black cropped hair. o: { sweat: 0..3 (a drop of sweat), blanket: true, bed: false (draw the chõng under him) }.
+// Cast-size: drawn at s * COURIER.quyt.size like the other poses of the same person. About 480 x 160 local units.
+export function drawQuytLie(k, cx, by, s, d = 1, o = {}) {
+  const { shape, stroke, cut, hand, limb, face } = k, c = COURIER.quyt, sc = s * c.size, hx = -150, hy = -88;
+  k.at(cx, by, sc, d, () => {
+    if (o.bed) chongShape(k, -262, 0, 270, 110);
+    shape(ell(-150, -18, 80, 25, 14), null, { w: LT + 2 });                             // pillow
+    face(hx, hy, 56, 1, { brow: 1, blank: true }); closedFace(k, hx, hy);                // head, eyes shut
+    shape([[hx - 52, hy - 16], [hx - 40, hy - 50], [hx, hy - 62], [hx + 40, hy - 50], [hx + 52, hy - 16], [hx + 30, hy - 34], [hx, hy - 38], [hx - 30, hy - 34]], c.hair === 'crop' ? 'K' : null, { w: LW - 3 });
+    shape([[hx - 56, hy - 28], [hx + 56, hy - 28], [hx + 56, hy - 12], [hx - 56, hy - 12]], c.scarf, { w: LT + 1, sharp: true });   // the yellow scarf
+    shape([[hx - 58, hy - 26], [hx - 84, hy - 38], [hx - 74, hy - 16]], c.scarf, { w: LT, sharp: true }); shape([[hx - 58, hy - 18], [hx - 88, hy - 8], [hx - 72, hy]], c.scarf, { w: LT, sharp: true });
+    if (o.sweat) { const dy = [0, 8, 16][(o.sweat - 1) % 3]; shape([[hx + 78, hy - 12 + dy], [hx + 86, hy + 4 + dy], [hx + 78, hy + 18 + dy], [hx + 70, hy + 4 + dy]], null, { w: LT, sharp: true }); }
+    if (o.blanket !== false) {
+      shape([[-100, -56], [-60, -78], [0, -86], [70, -84], [130, -76], [190, -82], [232, -60], [240, -20], [240, 0], [-100, 0]], 'G', { w: LW - 1 });
+      for (let r = 0; r < 2; r++) for (let i = 0; i < 6; i++) {
+        const x = -40 + i * 44 + (r % 2) * 22, y = -58 + r * 28; if (x > 214) continue;
+        cut('G', [[x, y - 12], [x + 16, y], [x, y + 12], [x - 16, y]], 2.8, true);
+      }
+      shape([[-100, -56], [-70, -74], [-46, -72], [-50, -46], [-100, -36]], 'Y', { w: LT, sharp: true });   // folded edge near the chin
+      limb([[-74, -70], [-44, -66], [-10, -74]], [30, 26, 22], c.jacket); hand(0, -74, 13);                 // black sleeve + hand on top of the blanket
+    }
+  });
+}
 
 // —— Bà Hai — rice seller: black beaked head-cloth (khăn mỏ quạ), red bib, black skirt, basket of rice, one finger up (she counts fast) ——
 def('baHai', 'Bà Hai', 'bán gạo ở chợ', 'khăn mỏ quạ · thúng gạo · ngón tay tính nhẩm', 430, (k, cx, by, s, dir = 1) => {
@@ -173,7 +223,8 @@ def('baHai', 'Bà Hai', 'bán gạo ở chợ', 'khăn mỏ quạ · thúng gạ
     shape(q([-112, -132], [-76, -176], [-40, -132], 8), null, { w: LT + 1 }); for (let i = 0; i < 5; i++) k.dot('K', -98 + i * 11, -140 + (i % 2) * 6, 2.4);
     limb([[-54, -230], [-90, -186], [-64, -138]], [32, 28, 22], ROBE); hand(-62, -134, 14);
     // far arm up, one finger raised
-    limb([[56, -232], [98, -214], [92, -290]], [32, 28, 22], ROBE); hand(92, -298, 14); shape([[86, -312], [98, -312], [97, -342], [87, -342]], null, { w: LT, sharp: true });
+    if ((k.opt || {}).shade) { limb([[56, -232], [112, -262], [58, -346]], [32, 28, 22], ROBE); hand(46, -352, 14); }   // ds03: a hand shading her eyes (k.opt.shade)
+    else { limb([[56, -232], [98, -214], [92, -290]], [32, 28, 22], ROBE); hand(92, -298, 14); shape([[86, -312], [98, -312], [97, -342], [87, -342]], null, { w: LT, sharp: true }); }
     face(0, -292, 50, 1, { brow: 1.2, open: true });
     // khăn mỏ quạ: black cloth wound over the head with a beak at the front
     shape([[-54, -300], [-52, -346], [-14, -378], [34, -372], [66, -346], [104, -362], [84, -330], [58, -318], [40, -332], [0, -340], [-34, -332]], 'K', { w: LW - 2 });

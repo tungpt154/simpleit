@@ -10,6 +10,8 @@ Bạn chuẩn bị nội dung đăng bài. Đọc `CLAUDE.md`, `docs/01-editoria
 `gates.fact_check: passed` và `gates.qa: passed`.
 
 ## Nhiệm vụ
+- Lấy tiêu đề/mô tả/hashtag nháp trong mục "Metadata đăng bài" của `storyboard.md` làm điểm xuất phát; chỉnh cho đúng video cuối cùng.
+- Tạm thời chỉ làm bản `vi` (đã tạm dừng tiếng Anh, xem `docs/03`).
 - Viết `publish.md` theo `templates/episode/publish.md` cho từng nền tảng × ngôn ngữ.
 - Tiêu đề/caption **không clickbait** — chỉ hứa điều video thực sự có.
 - Đưa 1–3 nguồn chính (hạng A) vào caption/mô tả khi phù hợp.

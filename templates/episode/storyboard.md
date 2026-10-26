@@ -19,5 +19,11 @@ flowchart LR
   Client --> Server
 ```
 
+## Metadata đăng bài (nháp)
+> Viết ngay sau khi xong beats; `publisher-prep` hoàn thiện thành `publish.md`. Không clickbait, chỉ hứa điều video có.
+- **Tiêu đề:** …
+- **Mô tả:** … (2–4 dòng; kèm chân mô tả bắt buộc của series nếu có)
+- **Hashtag:** #… #… (5–8 thẻ)
+
 ## Ghi chú cho motion-producer
 - …

@@ -8,7 +8,7 @@ import { CAST } from './cast.js';
 const SHEETS = {
   cast1: { title: 'BỘ NHÂN VẬT', sub: 'Tờ 1/2', ids: ['cuBa', 'cam', 'quyt', 'dua', 'mit', 'na', 'baHai', 'bacThiet', 'ongLanh'] },
   cast2: { title: 'BỘ NHÂN VẬT', sub: 'Tờ 2/2', ids: ['chuTao', 'ongCong', 'anhTuan', 'thayPhuc', 'nguoiLa', 'danNonLa', 'danQuaiThao', 'beHaiBui', 'cuBaSeated'] },
-  cast3: { title: 'DÁNG NGỒI', sub: 'Tờ phụ (tập 1)', ids: ['bacThietSit', 'quytSit', 'duaSit', 'mitSit', 'naSit'] },
+  cast3: { title: 'DÁNG NGỒI', sub: 'Tờ phụ (tập 1–2)', ids: ['bacThietSit', 'quytSit', 'duaSit', 'mitSit', 'naSit', 'quytLie'] },
 };
 const COLX = [205, 540, 875], ROWY = [560, 1060, 1560];
 function sheetLayers(id) {
