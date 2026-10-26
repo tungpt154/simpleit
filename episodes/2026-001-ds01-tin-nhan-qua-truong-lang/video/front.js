@@ -217,7 +217,6 @@ export const lanes = {
       CAST.cuBa.draw(k, 125, 1010, .68, 1);
       k.opt = {};
       const w = Math.floor(t * 2) % 4;
-      person(k, NL, 110 + w * 6, 800, .26, 1, 0, P);
       person(k, QT, 990 - w * 6, 850, .26, -1, 1, P);
       person(k, BH, 640, 780 + (P ? 1 : 0), .3, 1, 2, P);
       IDS.forEach((id, i) => { const y = 930 + (i % 2) * 36; drawCourier(id, k, laneX(i, y), y + bob(i, P), .5, XT[i] < 540 ? 1 : -1, 'stand'); });

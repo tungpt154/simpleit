@@ -106,10 +106,7 @@ part({
     CELLY.forEach((y, i) => { const x = u < .5 ? lerp(272, 410 + 20, u / .5) : lerp(640 + 20, 800, (u - .5) / .5); if (u > .45 && u < .55) return; letterBox(k, x, y - 0, 0, .55); });
   },
 });
-part({
-  id: 'chiefSmall', bbox: bb(690, 940, 880, 1050), t: [Q.boxSplit[1], Q.boxSplit[1] + .3], out: [Q.clear12[0], Q.clear12[1]],
-  draw(k) { k.rect(700, 950, 870, 1034, null, { w: LW - 1 }); CAST.cuBa.draw(k, 785, 1030, .19, 1); },
-});
+// (v3: the small elder beside the cells was removed at the user's request: it overlapped the fifth cell)
 
 // ── B12: the elder (tired) versus the machine; the limit bar; the letters that wait, and those that are dropped ──
 const SX0 = 520, SX1 = 740;
