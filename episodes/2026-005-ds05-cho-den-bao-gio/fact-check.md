@@ -1,6 +1,6 @@
 # Fact-check — 2026-005-ds05-cho-den-bao-gio
 
-- **Script đã kiểm:** script.vi.md (v1)
+- **Script đã kiểm:** script.vi.md (v1 → re-check v2, v3)
 - **Người/agent kiểm:** fact-checker
 - **Ngày:** 2026-10-26
 - **Kết quả:** passed
@@ -57,3 +57,25 @@ Tự mở lại S1 (AWS Builders' Library, Timeouts, retries and backoff with ji
 **Nhất quán:** Teaser dẫn đúng sang tập 6. Lò rèn ở xóm Bến khớp teaser tập 4.
 
 **Verdict:** Blocker 0 · Major 0 · Minor 0 → **passed**.
+
+## Re-check (v3) — 2026-10-26
+
+**Phạm vi thay đổi** (kiểm bằng `git diff script.vi.md`): chỉ một chữ ở nhịp 7, "Trong phần mềm" → "Trong hệ thống" (bible §5, quy định series). Thêm nhịp outro cố định ở đuôi, nằm trong `assets/audio/vo.vi/vo.json` (beat 14, `kind: "outro"`), không nằm trong bảng nhịp của script.
+
+- **Nhịp 7:** "Trong hệ thống, giờ Ngọ ấy là timeout: thời gian tối đa bên gọi chịu chờ một request." Định nghĩa vẫn khớp S1: "Timeouts are the maximum amount of time that a client waits for a request to complete." "Hệ thống" là cách nói rộng hơn "phần mềm" nhưng không sai nghĩa, đúng thuật ngữ. Verified.
+- **Outro:** "Follow kênh và ấn thích để không bỏ lỡ video mới!" là lời kêu gọi của kênh. Khớp nguyên văn `series/dinh-sinh/outro.vi.txt` và `vo.json` (`text` = `tts_text`). Không có phát biểu kỹ thuật, không có số liệu hay nguồn cần đối chiếu. Bible §5 quy định không gắn nhãn FACT/OPINION. Không có PII hay nội dung bảo mật.
+- **Nhịp 1–13:** nguyên văn không đổi so với v2. Kết quả đối chiếu S1/S2 của vòng v2 vẫn giữ nguyên, và S1/S2 đã được mở trực tiếp ở các vòng trước. Không có phát biểu kỹ thuật mới.
+- **Ghi chú không chặn gate (cho QA):** tiêu đề script ghi VO ~302 âm tiết, kết thúc 91s. Outro thêm khoảng 2,3 giây (`vo.json`: start 76,44s, duration 2,32s, theo timeline TTS thực tế). QA cần kiểm tra tổng độ dài và safe zone, không thuộc phạm vi fact-check.
+
+**Lỗi mới:** không có. Blocker 0 · Major 0 · Minor 0 → **passed**.
+
+## Re-check (v4) — 2026-10-26
+
+**Phạm vi thay đổi** (so với v3, đã xác nhận bằng `git diff`; phần diff nhịp 7 "Trong hệ thống" là của v3, đã duyệt): chỉ nhịp 6, "bán việc khác" → "bán thứ khác". `vo.json` nhịp 6 (`text`) khớp script. Lời đọc đã TTS lại. Từ "timeout" chỉ đổi cách phát âm TTS, chữ trên hình vẫn "timeout".
+
+- **Nghĩa:** "bán thứ khác" (bán hàng khác) tự nhiên hơn và khớp bối cảnh bà Hai là người bán hàng ở chợ. "Bán việc khác" là cách nói không chuẩn. Không đổi logic: sau giờ Ngọ thì thôi, chuyển sang việc khác, mai tính.
+- **Kỹ thuật:** nhịp 6 là ASSUMPTION (ẩn dụ), không có phát biểu kỹ thuật và không cần nguồn. Định nghĩa timeout ở nhịp 7 không đổi, vẫn khớp S1.
+- **Bible/voice:** không có ràng buộc nào về cụm này (grep bible.md, voice.md). Không có PII hay nội dung bảo mật.
+- **Phát âm "timeout":** chỉ ảnh hưởng audio, không đổi thuật ngữ. Đề nghị QA nghe lại để chắc phát âm không gây hiểu sai.
+
+**Lỗi mới:** không có. Blocker 0 · Major 0 · Minor 0 → **passed**.

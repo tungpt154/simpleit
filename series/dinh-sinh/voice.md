@@ -26,6 +26,10 @@
 
 Lời đọc cả tập: **74,9 giây** (nhịp nghỉ 0,3 giây giữa các nhịp), nhanh hơn nhiều so với mốc thời gian ước lượng trong script (tới 94 giây). Thời lượng thật từng nhịp nằm ở `episodes/<id>/assets/audio/vo.vi/vo.json`. **Storyboard phải dùng file này làm mốc**, không dùng cột thời gian trong script (chỉ là giả định). Ví dụ nhịp 12 ("Khác với làng") đọc mất 8,1 giây trong khi script dành 4 giây; các nhịp 7 và 3 thì ngắn hơn dự kiến.
 
+## Câu outro cố định (từ ds05)
+
+`render.py` thêm một nhịp cuối `kind: "outro"` từ [outro.vi.txt](outro.vi.txt) (cách nhịp trước 0,6 giây, `--outro-gap`) cho mọi tập ds≥05; `--no-outro` để tắt. Nhịp này nằm trong `vo.json` và `vo.vi.wav`, nên storyboard/phụ đề phải tính nó vào thời lượng và hiện trên hình cùng `disclaimer_fiction`/`disclaimer_tts`.
+
 ## Tính lặp lại
 
 Mô hình lấy mẫu ngẫu nhiên. `scripts/tts/lib.py` cố định hạt giống theo nội dung văn bản: cùng văn bản + cùng giọng → cùng âm thanh, nên sửa một câu không làm các câu khác đổi giọng đọc. Muốn thử cách đọc khác cho một câu, đổi văn bản (hoặc từ điển phát âm) hoặc truyền `seed`.

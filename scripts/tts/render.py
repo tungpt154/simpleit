@@ -7,8 +7,12 @@ Kết quả trong <tập>/assets/audio/vo.vi/:
   vo.vi.wav     ghép các nhịp, cách nhau --gap giây (wav không commit — xem .gitignore)
   vo.vi.mp3     bản nghe thử
   vo.json       từng nhịp: chữ gốc, chữ đưa cho TTS, độ dài, mốc bắt đầu — dùng cho phụ đề và storyboard
+
+Từ tập 5 (ds05) trở đi, sau nhịp cuối có thêm nhịp "outro" (`kind: "outro"`): câu chốt cố định của series trong
+series/dinh-sinh/outro.vi.txt, đọc lúc hiện disclaimer_fiction + disclaimer_tts. Cách nhịp cuối --outro-gap giây.
+Tắt bằng --no-outro; ép bật bằng --outro.
 """
-import argparse, json, subprocess, sys
+import argparse, json, re, subprocess, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -20,7 +24,17 @@ ap = argparse.ArgumentParser()
 ap.add_argument("episode", type=Path)
 ap.add_argument("--voice", default=lib.VOICE)
 ap.add_argument("--gap", type=float, default=0.3, help="giây im lặng giữa các nhịp")
+ap.add_argument("--verify", type=int, default=0, metavar="N",
+                help="thử tối đa N hạt giống cho mỗi nhịp, giữ bản mà nhận dạng giọng nói (Whisper) nghe ra khớp chữ nhất (so từ có dấu)")
+ap.add_argument("--outro-gap", type=float, default=0.6, help="giây im lặng trước câu outro")
+ap.add_argument("--outro", dest="outro", action="store_true", default=None)
+ap.add_argument("--no-outro", dest="outro", action="store_false")
 args = ap.parse_args()
+OUTRO_FILE = lib.SERIES / "outro.vi.txt"
+OUTRO_FROM = 5  # outro áp dụng từ tập ds05
+if args.outro is None:
+    m = re.search(r"-ds(\d+)-", args.episode.resolve().name)
+    args.outro = bool(m) and int(m.group(1)) >= OUTRO_FROM
 
 script = args.episode / "script.vi.md"
 beats = lib.read_vo_beats(script)
@@ -30,18 +44,54 @@ out.mkdir(parents=True, exist_ok=True)
 
 items, chunks, t = [], [], 0.0
 sr = None
+
+
+def synth_best(text):
+    """Đọc `text`; với --verify N thì thử tới N hạt giống, giữ bản ít từ nghe sai nhất. Trả (wav, sr, seed, diffs)."""
+    if not args.verify:
+        w, r = lib.synth(text, args.voice)
+        return w, r, None, None
+    best = None
+    for sd in range(args.verify):
+        w, r = lib.synth(text, args.voice, seed=sd)
+        d = lib.word_diffs(text, lib.transcribe(w, r))
+        if best is None or len(d) < len(best[3]):
+            best = (w, r, sd, d)
+        if not d:
+            break
+    return best
+
 for b in beats:
     if not b["vo"]:
         continue
     text = lib.apply_lexicon(b["vo"], pairs)
-    wav, sr = lib.synth(text, args.voice)
+    wav, sr, seed, diffs = synth_best(text)
     dur = len(wav) / sr
     sf.write(out / f"beat_{b['beat']:02d}.wav", wav, sr)
     items.append({"beat": b["beat"], "planned": b["time"], "text": b["vo"], "tts_text": text,
                   "start": round(t, 2), "duration": round(dur, 2)})
+    if seed is not None:
+        items[-1].update({"seed": seed, "asr_diffs": diffs})
+        print(f"   seed {seed}, còn lệch: {diffs}", flush=True)
     chunks += [wav, np.zeros(int(args.gap * sr), dtype="float32")]
     t += dur + args.gap
     print(f"beat {b['beat']:>2}  {dur:5.1f}s  (kế hoạch {b['time']})", flush=True)
+
+if args.outro:
+    otext = OUTRO_FILE.read_text(encoding="utf-8").strip()
+    ttext = lib.apply_lexicon(otext, pairs)
+    wav, sr, seed, diffs = synth_best(ttext)
+    dur = len(wav) / sr
+    n = items[-1]["beat"] + 1
+    sf.write(out / f"beat_{n:02d}.wav", wav, sr)
+    chunks[-1] = np.zeros(int(args.outro_gap * sr), dtype="float32")  # thay khoảng lặng cuối bằng outro-gap
+    t = t - args.gap + args.outro_gap
+    items.append({"beat": n, "kind": "outro", "planned": "outro", "text": otext, "tts_text": ttext,
+                  "start": round(t, 2), "duration": round(dur, 2)})
+    if seed is not None:
+        items[-1].update({"seed": seed, "asr_diffs": diffs})
+    chunks += [wav, np.zeros(int(args.gap * sr), dtype="float32")]
+    print(f"outro   {dur:5.1f}s  bắt đầu {t:.2f}s", flush=True)
 
 full = np.concatenate(chunks)[: -int(args.gap * sr)]
 sf.write(out / "vo.vi.wav", full, sr)

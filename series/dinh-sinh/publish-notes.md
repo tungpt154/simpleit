@@ -33,3 +33,6 @@ Chính sách các nền tảng thay đổi thường xuyên. Hãy kiểm tra l�
 - Licence TTS VieNeu v3 Turbo: **được phép** dùng.
 - Cả ba nền tảng **cho phép** nội dung AI; vẫn bật khai báo AI như bảng trên và giữ dòng TTS trong mô tả.
 - Tạm chỉ đăng bản tiếng Việt (bản EN tạm dừng).
+
+## Câu chốt kênh trong video (2026-10-26)
+Từ ds05, đuôi mỗi tập có câu thoại cố định "Follow kênh và ấn thích để không bỏ lỡ video mới!" (file [outro.vi.txt](outro.vi.txt)), đọc lúc hiện `disclaimer_fiction` + `disclaimer_tts`. Phụ đề/SRT phải có câu này. Chân mô tả bắt buộc ở trên vẫn giữ nguyên.

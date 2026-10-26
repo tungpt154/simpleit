@@ -1,0 +1,131 @@
+1
+00:00:00,000 --> 00:00:02,860
+Bà Hai chờ một lá thư. Khách của bà chờ bà.
+
+2
+00:00:02,940 --> 00:00:05,120
+Làng Đình Sinh, năm ấy có một nghìn người.
+
+3
+00:00:05,260 --> 00:00:06,300
+Khách hỏi mua dao,
+
+4
+00:00:06,380 --> 00:00:09,120
+bà Hai gửi thư sang lò rèn bên xóm Bến hỏi giá.
+
+5
+00:00:09,300 --> 00:00:11,860
+Phải có trả lời, bà mới báo được cho khách.
+
+6
+00:00:11,960 --> 00:00:14,540
+Chờ một khắc: bình thường. Cam đi rồi về.
+
+7
+00:00:14,660 --> 00:00:16,200
+Chờ nửa buổi: khách bỏ đi.
+
+8
+00:00:16,400 --> 00:00:18,520
+Bà vẫn ngồi, vì biết đâu Cam sắp về.
+
+9
+00:00:18,620 --> 00:00:20,100
+Gạo không bán, quầy không dọn.
+
+10
+00:00:20,240 --> 00:00:22,360
+Trời tối: Cam kẹt ở bến đò, đò hỏng.
+
+11
+00:00:22,500 --> 00:00:25,600
+Không ai báo về. Bà Hai không biết nên chờ tiếp hay thôi.
+
+12
+00:00:25,820 --> 00:00:28,600
+Từ đó bà đặt lệ: quá giờ Ngọ chưa có tin thì thôi,
+
+13
+00:00:28,680 --> 00:00:30,060
+bán thứ khác, mai tính.
+
+14
+00:00:30,300 --> 00:00:32,000
+Nhưng có hôm bà đặt giờ sớm quá.
+
+15
+00:00:32,380 --> 00:00:35,060
+Bà vừa dẹp đơn, Cam về tới nơi — bỏ cuộc oan.
+
+16
+00:00:35,240 --> 00:00:37,100
+Trong hệ thống, giờ Ngọ ấy là timeout:
+
+17
+00:00:37,300 --> 00:00:40,140
+thời gian tối đa bên gọi chịu chờ một request.
+
+18
+00:00:40,260 --> 00:00:42,460
+Không có timeout, request có thể treo mãi,
+
+19
+00:00:42,540 --> 00:00:43,620
+giữ chặt tài nguyên.
+
+20
+00:00:43,780 --> 00:00:46,700
+Nhiều request treo cùng lúc, máy có thể cạn tài nguyên.
+
+21
+00:00:46,880 --> 00:00:49,860
+Chọn giá trị là chuyện khó. Dài quá thì timeout mất tác dụng.
+
+22
+00:00:50,220 --> 00:00:53,300
+Ngắn quá thì báo lỗi oan, rồi bị gửi lại, càng thêm tải.
+
+23
+00:00:53,500 --> 00:00:56,060
+Một cách hay dùng: đo thời gian phản hồi thường ngày,
+
+24
+00:00:56,200 --> 00:00:58,740
+rồi chọn mức mà chỉ rất ít request bị cắt oan —
+
+25
+00:00:58,900 --> 00:01:00,660
+ví dụ 0,1%.
+
+26
+00:01:00,760 --> 00:01:03,300
+Khác với làng ở chỗ: bà Hai dẹp đơn là xong chuyện.
+
+27
+00:01:03,440 --> 00:01:06,440
+Máy hết giờ chỉ là thôi chờ — request không tự bị huỷ.
+
+28
+00:01:06,580 --> 00:01:09,260
+Bên kia có thể vẫn đang làm, hoặc đã làm xong.
+
+29
+00:01:09,460 --> 00:01:12,400
+Không có giờ hẹn, chờ đợi có thể không có hồi kết.
+
+30
+00:01:12,480 --> 00:01:15,820
+Nhưng rồi… quá giờ rồi — thư đã tới lò rèn hay chưa?
+
+31
+00:01:16,120 --> 00:01:19,040
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+32
+00:01:16,120 --> 00:01:20,607
+Làng Đình Sinh là làng hư cấu.
+
+33
+00:01:16,120 --> 00:01:20,607
+Giọng đọc được tạo bằng TTS.

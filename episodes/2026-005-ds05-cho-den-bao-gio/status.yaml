@@ -3,10 +3,10 @@ title: "Chờ đến bao giờ?"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi, en]
-stage: fact-check          # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: publish-ready               # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: passed # pending|failed|passed
-  qa: pending
+  fact_check: passed # re-check v4 2026-10-26: nhịp 6 "bán việc khác" -> "bán thứ khác", không đổi nghĩa/kỹ thuật
+  qa: passed # 2026-10-26 vong 2: 0 blocker, 0 major, 4 minor (xem qa.md); cho nghe VO + xem chay lien
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
 updated: 2026-10-26

@@ -172,3 +172,30 @@ def heard(term: str, transcript: str, threshold: float = 0.85) -> bool:
             if difflib.SequenceMatcher(None, t, cand).ratio() >= threshold:
                 return True
     return False
+
+
+def _canon_word(w: str) -> str:
+    """Chuẩn hoá một từ để so khớp chữ-chữ: NFC, chữ thường, bỏ dấu câu, thống nhất vị trí dấu thanh kiểu cũ/mới (huỷ = hủy)."""
+    w = unicodedata.normalize("NFC", w.lower())
+    w = re.sub(r"[^\w]", "", w)
+    for old, new in (("oà", "òa"), ("oá", "óa"), ("oả", "ỏa"), ("oã", "õa"), ("oạ", "ọa"),
+                     ("oè", "òe"), ("oé", "óe"), ("oẻ", "ỏe"), ("oẽ", "õe"), ("oẹ", "ọe"),
+                     ("uỳ", "ùy"), ("uý", "úy"), ("uỷ", "ủy"), ("uỹ", "ũy"), ("uỵ", "ụy")):
+        w = w.replace(old, new)
+    return w
+
+
+def word_diffs(expected: str, heard_text: str) -> list[tuple[str, str]]:
+    """Các chỗ khác nhau (từ mong đợi, từ nghe ra) giữa hai chuỗi, so khớp CHÍNH XÁC theo từ có dấu.
+    Bỏ qua chỗ khác chỉ do chữ số/cách đọc số (ASR chép số khác văn bản) và gạch nối."""
+    a = [x for x in (_canon_word(w) for w in expected.replace("-", " ").split()) if x]
+    b = [x for x in (_canon_word(w) for w in heard_text.replace("-", " ").split()) if x]
+    out = []
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if tag == "equal":
+            continue
+        ea, hb = " ".join(a[i1:i2]), " ".join(b[j1:j2])
+        if any(c.isdigit() for c in ea + hb):
+            continue
+        out.append((ea, hb))
+    return out
