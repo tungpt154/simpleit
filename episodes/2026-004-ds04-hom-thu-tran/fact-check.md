@@ -1,6 +1,6 @@
 # Fact-check — 2026-004-ds04-hom-thu-tran
 
-- **Script đã kiểm:** script.vi.md (v1)
+- **Script đã kiểm:** script.vi.md (v1; re-check v2, v3)
 - **Người/agent kiểm:** fact-checker
 - **Ngày:** 2026-10-26
 - **Kết quả:** passed
@@ -53,5 +53,16 @@ Tự mở lại S3 (Google SRE ch.22) bằng curl. Câu "Usually, if the queue i
 **Lỗi mới:** không có. VO 328 âm tiết, kết thúc 92s.
 
 **Nhất quán:** Teaser "Cam đi xóm Bến, trời tối mà chưa về" dẫn đúng sang tập 5 (Cam kẹt ở bến đò khi sang lò rèn xóm Bến).
+
+**Verdict:** Blocker 0 · Major 0 · Minor 0 → **passed**.
+
+## Re-check (v3) — 2026-10-26
+
+Phạm vi: chỉ thay đổi nhịp 7, "Trong phần mềm" → "Trong hệ thống, hòm thư là hàng đợi."
+
+- **Nhịp 7 còn đúng với S1/S2:** Có. Phần còn lại của câu giữ nguyên. S1 mô tả queue như buffer giữ message cho tới khi service lấy ra. S2 có "the message debt can accumulate into a large backlog". "Hệ thống" bao quát hơn "phần mềm" nhưng không đổi nghĩa kỹ thuật, và cả hai nguồn đều nói về hệ thống phân tán/dịch vụ. Không có khẳng định mới nào.
+- **Khớp quy định series:** Bible §5 ghi câu dẫn cố định là "Trong hệ thống, …", cấm "Trong phần mềm".
+- **Quét "phần mềm"/"software" trong script.vi.md:** VO, on-screen và visual không còn cụm nào. Cụm duy nhất còn lại nằm ở mục Lịch sửa v3, là ghi chú thay đổi chứ không phải nội dung video. Nhịp 12 dùng "trong máy", nhịp 7 là câu dẫn duy nhất. Không có chỗ nào không nhất quán.
+- **Các nhịp khác:** không đổi so với v2 đã pass, và không phát sinh lỗi mới.
 
 **Verdict:** Blocker 0 · Major 0 · Minor 0 → **passed**.

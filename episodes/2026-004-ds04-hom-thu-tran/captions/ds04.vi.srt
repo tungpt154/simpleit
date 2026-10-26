@@ -1,0 +1,127 @@
+1
+00:00:00,000 --> 00:00:01,450
+Hòm thư kho lương đầy ứ.
+
+2
+00:00:01,450 --> 00:00:03,100
+Thư rơi xuống đất, ướt mưa.
+
+3
+00:00:03,180 --> 00:00:05,480
+Làng Đình Sinh, năm ấy có một nghìn người.
+
+4
+00:00:05,480 --> 00:00:06,950
+Nhà nào cũng có hòm thư.
+
+5
+00:00:06,950 --> 00:00:10,150
+Thư xin gạo, đổi thóc của cả làng đều bỏ vào hòm kho lương.
+
+6
+00:00:10,150 --> 00:00:11,520
+Một mình chú Tào đọc.
+
+7
+00:00:11,560 --> 00:00:14,460
+Ngày thường: thư đến bao nhiêu, chú đọc hết bấy nhiêu.
+
+8
+00:00:14,500 --> 00:00:16,700
+Mùa giáp hạt: thư đến nhanh hơn chú đọc.
+
+9
+00:00:16,700 --> 00:00:19,780
+Hòm đầy dần. Sáng nay vẫn còn thư từ hôm kia.
+
+10
+00:00:19,840 --> 00:00:21,600
+Phiên chợ: hòm tràn.
+
+11
+00:00:21,600 --> 00:00:23,350
+Thư rơi xuống đất, mưa làm nhoè mực.
+
+12
+00:00:23,350 --> 00:00:26,000
+Có lá, đến lượt đọc thì người gửi đã thôi cần.
+
+13
+00:00:26,060 --> 00:00:29,080
+Làng đóng hòm có ngăn đếm: đầy rồi thì treo biển "khoan đã",
+
+14
+00:00:29,080 --> 00:00:30,900
+người gửi giữ thư lại mai gửi.
+
+15
+00:00:30,900 --> 00:00:32,900
+Kho gọi thêm hai người cùng chú Tào đọc thư.
+
+16
+00:00:32,900 --> 00:00:36,150
+Cái giá: người gửi phải chậm lại, và kho tốn thêm người.
+
+17
+00:00:36,280 --> 00:00:38,080
+Trong hệ thống, hòm thư là hàng đợi.
+
+18
+00:00:38,080 --> 00:00:41,100
+Thư dồn trong hòm là queue backlog — phần việc tồn đọng.
+
+19
+00:00:41,220 --> 00:00:42,460
+Hàng đợi chỉ là chỗ chờ.
+
+20
+00:00:42,460 --> 00:00:44,710
+Nếu việc đến nhanh hơn việc được xử lý mãi,
+
+21
+00:00:44,710 --> 00:00:47,610
+backlog cứ dài ra, và thời gian chờ tăng theo.
+
+22
+00:00:47,760 --> 00:00:49,710
+Hòm có giới hạn là bounded queue:
+
+23
+00:00:49,710 --> 00:00:53,110
+đầy thì thường từ chối việc mới, thay vì để tồn đọng mãi.
+
+24
+00:00:53,180 --> 00:00:55,910
+Biển "khoan đã" là backpressure: bên nhận đẩy ngược lại,
+
+25
+00:00:55,910 --> 00:00:58,210
+để bên gửi chậm lại hoặc bị từ chối bớt.
+
+26
+00:00:58,280 --> 00:01:00,850
+Người gửi là producer, người đọc là consumer.
+
+27
+00:01:00,850 --> 00:01:04,130
+Thêm consumer cùng đọc một hàng đợi thì xử lý nhanh hơn —
+
+28
+00:01:04,130 --> 00:01:06,000
+miễn là chỗ phía sau chịu nổi.
+
+29
+00:01:06,020 --> 00:01:08,580
+Khác với làng ở chỗ: hàng đợi trong máy không ướt mưa.
+
+30
+00:01:08,580 --> 00:01:12,310
+Nhưng nếu không được lưu bền, máy sập vẫn có thể làm mất message.
+
+31
+00:01:12,400 --> 00:01:16,110
+Hòm thư không làm việc thay ai. Nó chỉ cho việc một chỗ để chờ.
+
+32
+00:01:16,140 --> 00:01:19,060
+Nhưng rồi… Cam đi xóm Bến, trời tối mà chưa về.

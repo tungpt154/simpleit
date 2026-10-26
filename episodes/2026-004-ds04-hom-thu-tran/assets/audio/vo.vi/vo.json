@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 78.7,
+  "total": 78.86,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "47–53s",
-      "text": "Trong phần mềm, hòm thư là hàng đợi. Thư dồn trong hòm là queue backlog — phần việc tồn đọng.",
-      "tts_text": "Trong phần mềm, hòm thư là hàng đợi. Thư dồn trong hòm là kiu bách-lốc — phần việc tồn đọng.",
+      "text": "Trong hệ thống, hòm thư là hàng đợi. Thư dồn trong hòm là queue backlog — phần việc tồn đọng.",
+      "tts_text": "Trong hệ thống, hòm thư là hàng đợi. Thư dồn trong hòm là kiu bách-lốc — phần việc tồn đọng.",
       "start": 36.28,
-      "duration": 4.48
+      "duration": 4.64
     },
     {
       "beat": 8,
       "planned": "53–61s",
       "text": "Hàng đợi chỉ là chỗ chờ. Nếu việc đến nhanh hơn việc được xử lý mãi, backlog cứ dài ra, và thời gian chờ tăng theo.",
       "tts_text": "Hàng đợi chỉ là chỗ chờ. Nếu việc đến nhanh hơn việc được xử lý mãi, bách-lốc cứ dài ra, và thời gian chờ tăng theo.",
-      "start": 41.06,
+      "start": 41.22,
       "duration": 6.24
     },
     {
@@ -72,7 +72,7 @@
       "planned": "61–67s",
       "text": "Hòm có giới hạn là bounded queue: đầy thì thường từ chối việc mới, thay vì để tồn đọng mãi.",
       "tts_text": "Hòm có giới hạn là bounded kiu: đầy thì thường từ chối việc mới, thay vì để tồn đọng mãi.",
-      "start": 47.6,
+      "start": 47.76,
       "duration": 5.12
     },
     {
@@ -80,7 +80,7 @@
       "planned": "67–72s",
       "text": "Biển \"khoan đã\" là backpressure: bên nhận đẩy ngược lại, để bên gửi chậm lại hoặc bị từ chối bớt.",
       "tts_text": "Biển \"khoan đã\" là backpressure: bên nhận đẩy ngược lại, để bên gửi chậm lại hoặc bị từ chối bớt.",
-      "start": 53.02,
+      "start": 53.18,
       "duration": 4.8
     },
     {
@@ -88,7 +88,7 @@
       "planned": "72–79s",
       "text": "Người gửi là producer, người đọc là consumer. Thêm consumer cùng đọc một hàng đợi thì xử lý nhanh hơn — miễn là chỗ phía sau chịu nổi.",
       "tts_text": "Người gửi là producer, người đọc là consumer. Thêm consumer cùng đọc một hàng đợi thì xử lý nhanh hơn — miễn là chỗ phía sau chịu nổi.",
-      "start": 58.12,
+      "start": 58.28,
       "duration": 7.44
     },
     {
@@ -96,7 +96,7 @@
       "planned": "79–84s",
       "text": "Khác với làng ở chỗ: hàng đợi trong máy không ướt mưa. Nhưng nếu không được lưu bền, máy sập vẫn có thể làm mất message.",
       "tts_text": "Khác với làng ở chỗ: hàng đợi trong máy không ướt mưa. Nhưng nếu không được lưu bền, máy sập vẫn có thể làm mất message.",
-      "start": 65.86,
+      "start": 66.02,
       "duration": 6.08
     },
     {
@@ -104,7 +104,7 @@
       "planned": "84–89s",
       "text": "Hòm thư không làm việc thay ai. Nó chỉ cho việc một chỗ để chờ.",
       "tts_text": "Hòm thư không làm việc thay ai. Nó chỉ cho việc một chỗ để chờ.",
-      "start": 72.24,
+      "start": 72.4,
       "duration": 3.44
     },
     {
@@ -112,7 +112,7 @@
       "planned": "89–92s",
       "text": "Nhưng rồi… Cam đi xóm Bến, trời tối mà chưa về.",
       "tts_text": "Nhưng rồi… Cam đi xóm Bến, trời tối mà chưa về.",
-      "start": 75.98,
+      "start": 76.14,
       "duration": 2.72
     }
   ]

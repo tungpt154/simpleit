@@ -3,10 +3,10 @@ title: "Hòm thư tràn"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi, en]
-stage: fact-check          # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: publish-ready       # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: passed # pending|failed|passed
-  qa: pending
+  fact_check: passed # re-check v3 (nhịp 7 "Trong hệ thống") 2026-10-26
+  qa: passed # vòng 4 2026-10-26 (B14 làm lại: Cam ở bến đò, trăng khuyết, đuôi); còn phần cần người nghe VO/mix, xem qa.md
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
 updated: 2026-10-26

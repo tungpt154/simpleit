@@ -98,6 +98,7 @@ Dùng **nhất quán** giữa các tập. Muốn đổi → sửa ở đây trư
 - Kể bằng **nhịp tăng dần**: "Lúc 50 người: không sao. Lúc 200 người: … Lúc 1.000 người: …".
 - Nhân vật nói **ít**, câu thoại ngắn, đời thường.
 - Không bịa ca dao, tục ngữ rồi gọi là "ông bà ta nói". Nếu dùng ca dao/tục ngữ thật → phải có nguồn và đúng nghĩa. Câu kết của mỗi tập là **câu của series**, không phải tục ngữ.
+- **Câu dẫn cố định: "Trong hệ thống, …" — KHÔNG dùng "Trong phần mềm" (quy định 2026-10-26, áp dụng mọi tập; ds01–03 đã dựng trước quy định này).**
 - Phần Engineering chuyển giọng sang **giải thích thẳng**: "Trong hệ thống, chuyện này gọi là…". Vẫn câu ngắn, không thuật ngữ thừa.
 
 ## 6. Cấu trúc một tập (70–90 giây)
