@@ -64,3 +64,15 @@ Phương pháp: tải lại từng URL trong `research/sources.md` (curl → tr�
 **Nhất quán:** teaser tập 8 ("cuốn sổ duy nhất của làng") dẫn đúng vào hook tập 9; teaser tập 9 dẫn đúng vào tập 10. Nhân vật, ẩn dụ (cuốn sổ = database, bản chép = replica) đúng bible.
 
 **Verdict:** **passed** — 0 blocker · 0 major · 0 minor mới.
+
+## Re-check (v3) — 2026-10-27
+
+**1. Diff v2→v3** (`git diff script.vi.md`). Chỉ 3 thay đổi: số phiên bản (v3), VO nhịp 7 "Trong phần mềm" → "Trong hệ thống", và dòng lịch sử v3. On-screen, visual, nhãn nguồn không đổi. "Hệ thống" ở đây là hệ thống phần mềm (database, máy chủ), nên không đổi nghĩa kỹ thuật. Khớp bible §5 (câu dẫn cố định "Trong hệ thống, …") và cách dùng "cả hệ thống" ở nhịp 8. Nhãn FACT [S1][S4] giữ nguyên, không cần mở lại nguồn. Các nhịp còn lại không bị đụng tới.
+
+**2. Khớp VO.** Đã so bằng script: `text` và `tts_text` của nhịp 1–15 trong `assets/audio/vo.vi/vo.json` khớp từng ký tự với cột VO của script v3 (bỏ "(tiếng mõ)" và dấu **). Nhịp 7 trong vo.json có "Trong hệ thống". Nhịp 16 (outro) khớp từng ký tự `series/dinh-sinh/outro.vi.txt`: "Follow kênh và ấn thích để không bỏ lỡ video mới!". Tổng cộng 15 nhịp + outro = 16 mục.
+
+**3. Thuật ngữ TTS** (`pronunciation.tsv`; không nghe audio). Thuật ngữ nói trong VO: `single point of failure`, `redundancy`, `replication`, `replica`, `availability` đều có dòng, trạng thái `ok`. `primary` không có dòng, nhưng cũng không nằm trong VO (chỉ xuất hiện on-screen nhịp 10 là `primary → replica`, và tsv chỉ áp lên lời đọc). Vì vậy không phải lỗi. Nếu sau này đọc to "primary" thì cần thêm dòng. `database` và `SPOF` không có dòng nhưng không phải thuật ngữ trong yêu cầu; nên nghe thử khi QA.
+
+**4. Thời lượng.** Tổng vo.json = **80,96s** (voice Thanh Bình, gap 0,3s). Nhịp 15 kết thúc ở 78,04s, outro 78,64–80,96s. Ngắn hơn khung ~88–90s trong script, không phải lỗi nội dung. Storyboard/QA cần canh lại timeline theo `start`/`duration` thật.
+
+**Verdict v3:** Blocker 0 · Major 0 · Minor 0 mới → **passed**.

@@ -1,0 +1,132 @@
+1
+00:00:00,000 --> 00:00:02,560
+Sáng trả nợ rồi. Chiều, sổ vẫn bảo còn nợ.
+
+2
+00:00:02,780 --> 00:00:04,940
+Làng Đình Sinh, năm ấy có một nghìn người.
+
+3
+00:00:05,140 --> 00:00:08,300
+Sổ nợ giờ có ba bản: nhà ông Lành, ở đình, và nhà cụ Bá.
+
+4
+00:00:08,520 --> 00:00:10,660
+Lúc ít việc: tối nào Cam cũng chép kịp.
+
+5
+00:00:10,760 --> 00:00:12,440
+Sáng ra, ba bản như một.
+
+6
+00:00:12,660 --> 00:00:14,980
+Lúc một nghìn người: trang mới chất thành chồng.
+
+7
+00:00:15,140 --> 00:00:17,460
+Bản ở đình chậm nửa ngày, có hôm cả ngày.
+
+8
+00:00:17,680 --> 00:00:19,140
+Bà Hai trả nợ ở nhà ông Lành.
+
+9
+00:00:19,280 --> 00:00:20,980
+Chiều ra đình tra: vẫn còn nợ.
+
+10
+00:00:21,060 --> 00:00:23,200
+Người khác thấy thế, ghi luôn vào bản ở đình.
+
+11
+00:00:23,280 --> 00:00:24,720
+Thế là ba cuốn lệch nhau thật.
+
+12
+00:00:24,940 --> 00:00:27,180
+Ông Lành ra luật: chỉ sổ chính nhà ông được ghi.
+
+13
+00:00:27,280 --> 00:00:28,980
+Hai bản kia chép theo, chỉ để tra.
+
+14
+00:00:29,080 --> 00:00:31,040
+Ai vừa trả nợ thì tra ngay ở sổ chính.
+
+15
+00:00:31,140 --> 00:00:33,580
+Cái giá: trước nhà ông Lành, hàng người lại dài ra.
+
+16
+00:00:33,800 --> 00:00:36,140
+Trong hệ thống, khoảng chậm của bản ở đình gọi là
+
+17
+00:00:36,220 --> 00:00:38,520
+replication lag — độ trễ sao chép.
+
+18
+00:00:38,740 --> 00:00:41,130
+Luật của ông Lành có tên: leader–follower.
+
+19
+00:00:41,480 --> 00:00:42,980
+Một máy chính nhận mọi lệnh ghi.
+
+20
+00:00:43,080 --> 00:00:45,460
+Các máy theo chép lại, và trả lời câu hỏi đọc.
+
+21
+00:00:45,680 --> 00:00:47,580
+Đọc ở máy theo có thể ra số cũ.
+
+22
+00:00:47,900 --> 00:00:50,630
+Nhưng nếu thôi ghi mới, sớm muộn mọi bản sẽ khớp:
+
+23
+00:00:50,730 --> 00:00:53,440
+nhất quán sau cùng — eventual consistency.
+
+24
+00:00:53,660 --> 00:00:55,880
+Còn ai vừa ghi thì phải thấy ngay điều mình ghi:
+
+25
+00:00:55,960 --> 00:00:58,980
+read-your-writes. Cách đơn giản: đọc lại ở máy chính.
+
+26
+00:00:59,160 --> 00:01:01,640
+Cái giá: mọi lệnh ghi vẫn dồn vào một máy.
+
+27
+00:01:01,860 --> 00:01:04,400
+Khác với làng ở chỗ: máy chép tự động, thường rất nhanh.
+
+28
+00:01:05,020 --> 00:01:07,580
+Nhưng máy theo mà yếu hay quá tải thì vẫn tụt lại xa —
+
+29
+00:01:07,700 --> 00:01:09,540
+và nhanh đến mấy cũng chưa phải ngay lập tức.
+
+30
+00:01:09,980 --> 00:01:13,400
+Chép nhiều bản thì dễ. Làm cho mọi bản nói cùng một điều mới khó.
+
+31
+00:01:13,580 --> 00:01:15,820
+Nhưng rồi… lụt về, nhà ông Lành ngập.
+
+32
+00:01:16,340 --> 00:01:18,760
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+33
+00:01:18,800 --> 00:01:20,857
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

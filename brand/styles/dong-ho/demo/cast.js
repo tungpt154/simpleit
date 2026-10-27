@@ -291,15 +291,19 @@ def('bacThietSit', 'Bác Thiết (ngồi)', 'thợ rèn', 'khăn đỏ · tạp 
 def('ongLanh', 'Ông Lành', 'thủ bạ giữ sổ', 'kính tròn · râu dê · sổ + bút lông', 440, (k, cx, by, s, dir = 1) => {
   const { shape, stroke, cut, cutDot, hand, foot, limb, dot } = k;
   k.at(cx, by, s, dir, () => {
-    shape([[-50, -238], [-56, -120], [-66, -22], [66, -22], [58, -120], [52, -238], [24, -254], [-24, -254]], ROBE, { w: LW });
+    const RB = (k.opt || {}).robe !== undefined ? k.opt.robe : ROBE, SL = (k.opt || {}).sleeve !== undefined ? k.opt.sleeve : RB;   // ds09 (additive): k.opt.robe = body colour (null = paper), k.opt.sleeve = sleeve colour; defaults leave ds01–08 unchanged
+    shape([[-50, -238], [-56, -120], [-66, -22], [66, -22], [58, -120], [52, -238], [24, -254], [-24, -254]], RB, { w: LW });
     shape([[-10, -250], [10, -250], [14, -22], [-14, -22]], 'Y', { w: LT + 1 }); for (let i = 0; i < 5; i++) cutDot('Y', 0, -220 + i * 38, 4);
     foot(-24, -10); foot(26, -10);
-    // ledger held at the chest in the near arm
-    limb([[-46, -230], [-76, -184], [-24, -170]], [36, 32, 26], ROBE); hand(-18, -170, 14);
+    // ledger held at the chest in the near arm. ds09 (additive, off by default): k.opt = { noLedger: true } leaves the arm hanging at his side and draws no small ledger (the big ledger lies on a desk)
+    if ((k.opt || {}).noLedger) { limb([[-46, -230], [-72, -184], [-64, -136]], [36, 32, 26], SL); hand(-62, -130, 14); }
+    else {
+    limb([[-46, -230], [-76, -184], [-24, -170]], [36, 32, 26], SL); hand(-18, -170, 14);
     shape([[-60, -208], [4, -208], [4, -138], [-60, -138]], 'Y', { w: LW - 2, sharp: true }); shape([[-62, -210], [-50, -210], [-50, -136], [-62, -136]], 'R', { w: LT, sharp: true });
     for (let i = 0; i < 4; i++) cut('Y', [[-40, -192 + i * 16], [-4, -192 + i * 16]], 2.4);
+    }
     // brush in the far hand
-    limb([[48, -230], [86, -196], [66, -158]], [34, 30, 24], ROBE); hand(64, -154, 14);
+    limb([[48, -230], [86, -196], [66, -158]], [34, 30, 24], SL); hand(64, -154, 14);
     stroke([[56, -140], [96, -250]], LT + 2, { taper: [.2, .5] }); shape([[86, -248], [100, -252], [106, -278], [92, -274]], 'K', { w: LT, sharp: true });
     elderHead(k, 0, -296, 54, { beard: 'goat', glasses: true });
   });

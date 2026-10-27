@@ -1,0 +1,132 @@
+1
+00:00:00,000 --> 00:00:02,460
+Một ngọn đèn đổ… và cả chợ ngừng bán chịu.
+
+2
+00:00:02,540 --> 00:00:04,800
+Làng Đình Sinh, năm ấy đã có một nghìn người.
+
+3
+00:00:04,880 --> 00:00:07,300
+Ai nợ ai, ai đã trả, đều nằm trong một cuốn sổ —
+
+4
+00:00:07,380 --> 00:00:08,600
+của ông Lành, thủ bạ.
+
+5
+00:00:08,680 --> 00:00:11,300
+Lúc năm mươi người: ông Lành nhớ hết trong đầu.
+
+6
+00:00:11,380 --> 00:00:12,740
+Sổ chỉ để cho chắc.
+
+7
+00:00:12,820 --> 00:00:14,400
+Lúc năm trăm người: sổ dày lên.
+
+8
+00:00:14,480 --> 00:00:17,440
+Bà Hai cho ai mua chịu cũng sai người sang hỏi ông Lành.
+
+9
+00:00:17,520 --> 00:00:20,200
+Lúc một nghìn người: cả chợ bán chịu nhờ cuốn sổ ấy.
+
+10
+00:00:20,300 --> 00:00:23,300
+Rồi một đêm, đèn dầu đổ. Sổ cháy sém. Ông Lành lại ốm.
+
+11
+00:00:23,380 --> 00:00:25,840
+Ba ngày liền, không ai tra được, chợ ngừng bán chịu.
+
+12
+00:00:26,060 --> 00:00:27,400
+Cụ Bá cho chép thêm hai bản:
+
+13
+00:00:27,480 --> 00:00:29,100
+một để ở đình, một ở nhà cụ.
+
+14
+00:00:29,180 --> 00:00:30,900
+Tối nào Cam cũng chép trang mới sang.
+
+15
+00:00:31,000 --> 00:00:33,720
+Tốn công hơn — và ba bản phải luôn giống nhau.
+
+16
+00:00:33,800 --> 00:00:35,780
+Trong hệ thống, cuốn sổ duy nhất ấy là
+
+17
+00:00:35,860 --> 00:00:38,600
+single point of failure — điểm lỗi duy nhất.
+
+18
+00:00:38,740 --> 00:00:40,500
+Một chỗ mà hỏng thì cả hệ thống dừng —
+
+19
+00:00:40,580 --> 00:00:43,440
+ví dụ một database chỉ chạy trên đúng một máy.
+
+20
+00:00:43,520 --> 00:00:46,000
+Cách làng làm gọi là redundancy — dự phòng:
+
+21
+00:00:46,080 --> 00:00:48,380
+có nhiều bản giống nhau của cùng một thành phần.
+
+22
+00:00:48,460 --> 00:00:51,100
+Với dữ liệu, đó là sao chép — replication.
+
+23
+00:00:51,180 --> 00:00:54,200
+Mỗi bản trên máy khác là một bản sao — replica.
+
+24
+00:00:54,280 --> 00:00:57,600
+Một máy hỏng, vẫn còn bản khác để tra, và có thể thay thế.
+
+25
+00:00:57,900 --> 00:00:59,400
+Hệ thống vẫn có thể phục vụ —
+
+26
+00:00:59,480 --> 00:01:01,860
+gọi là availability, độ sẵn sàng.
+
+27
+00:01:01,940 --> 00:01:05,440
+Cái giá: thêm máy, thêm tiền, và phải giữ các bản khớp nhau.
+
+28
+00:01:05,520 --> 00:01:08,620
+Khác với làng ở chỗ: máy chép tự động, gần như liên tục.
+
+29
+00:01:08,700 --> 00:01:11,900
+Nhưng thường vẫn trễ một chút, nên có lúc các bản chưa khớp.
+
+30
+00:01:12,300 --> 00:01:15,240
+Thứ gì chỉ có một, ngày nó hỏng, cả làng dừng lại.
+
+31
+00:01:15,320 --> 00:01:18,200
+Nhưng rồi… bản ở đình và bản nhà ông Lành ghi khác nhau.
+
+32
+00:01:18,640 --> 00:01:21,560
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+33
+00:01:21,600 --> 00:01:23,148
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

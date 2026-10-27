@@ -2,7 +2,7 @@
 
 - **ID:** 2026-009-ds09-mot-cuon-so
 - **Series:** Chuyện làng Đình Sinh — tập 9/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v3
 - **Số âm tiết (VO):** ~330 → **Ước lượng:** ~88–90s
 - **Ý chính:** Thứ gì chỉ có một bản là điểm lỗi duy nhất (SPOF); có thêm bản dự phòng thì một bản hỏng, hệ thống vẫn phục vụ được — nhưng tốn hơn và phải giữ các bản khớp nhau.
 
@@ -22,7 +22,7 @@
 | 4 | 16–24s | Lúc năm trăm người: sổ dày lên. Bà Hai cho ai mua chịu cũng sai người sang hỏi ông Lành. | **500 người — mọi câu hỏi về một cuốn sổ** | Người đưa tin khăn màu chạy từ chợ tới nhà ông Lành; mũi tên từ mọi ngõ dồn về một cuốn sổ. | ASSUMPTION |
 | 5 | 24–36s | Lúc một nghìn người: cả chợ bán chịu nhờ cuốn sổ ấy. Rồi một đêm, đèn dầu đổ. Sổ cháy sém. Ông Lành lại ốm. Ba ngày liền, không ai tra được, chợ ngừng bán chịu. | **1.000 người — sổ hỏng, chợ dừng** | Trang sổ cháy đen mép; ông Lành đắp chăn; hòm thư trước nhà tràn thư hỏi không ai trả lời; quầy bà Hai treo biển "Không bán chịu". | ASSUMPTION |
 | 6 | 36–48s | Cụ Bá cho chép thêm hai bản: một để ở đình, một ở nhà cụ. Tối nào Cam cũng chép trang mới sang. Tốn công hơn — và ba bản phải luôn giống nhau. | **3 bản sổ — ở 3 nơi** · nhãn nhỏ: *tốn công · phải giữ cho khớp* | Ba cuốn sổ ở ba mái nhà: nhà ông Lành, đình, nhà cụ Bá; Cam chạy giữa ba nơi với trang giấy mới. | ASSUMPTION |
-| 7 | 48–53s | *(tiếng mõ)* Trong phần mềm, cuốn sổ duy nhất ấy là **single point of failure** — điểm lỗi duy nhất. | **SINGLE POINT OF FAILURE** · điểm lỗi duy nhất (SPOF) | Tờ giấy lật sang mặt sau: sơ đồ mực chàm. Cuốn sổ thu nhỏ thành biểu tượng cạnh một ô `Database` duy nhất. | FACT [S1][S4] |
+| 7 | 48–53s | *(tiếng mõ)* Trong hệ thống, cuốn sổ duy nhất ấy là **single point of failure** — điểm lỗi duy nhất. | **SINGLE POINT OF FAILURE** · điểm lỗi duy nhất (SPOF) | Tờ giấy lật sang mặt sau: sơ đồ mực chàm. Cuốn sổ thu nhỏ thành biểu tượng cạnh một ô `Database` duy nhất. | FACT [S1][S4] |
 | 8 | 53–57s | Một chỗ mà hỏng thì cả hệ thống dừng — ví dụ một database chỉ chạy trên đúng một máy. | `1 database · 1 máy` → ✕ → cả hệ thống dừng | Mọi mũi tên dồn vào một ô; ô gạch chéo, các mũi tên tắt theo. | FACT [S1][S4] |
 | 9 | 57–63s | Cách làng làm gọi là **redundancy** — dự phòng: có nhiều bản giống nhau của cùng một thành phần. | `redundancy` = nhiều bản giống nhau | Một ô nhân thành ba ô giống hệt; biểu tượng ba cuốn sổ cạnh nhãn. | FACT [S2] |
 | 10 | 63–69s | Với dữ liệu, đó là sao chép — **replication**. Mỗi bản trên máy khác là một bản sao — **replica**. | sao chép = `replication` · bản sao = `replica` · `primary → replica` | Mũi tên chép từ ô `Primary` sang hai ô `Replica`; biểu tượng Cam cầm trang giấy trên mũi tên. | FACT [S5][S1] |
@@ -51,3 +51,4 @@ Thứ gì chỉ có một bản là điểm lỗi duy nhất; thêm bản dự p
 
 ## Lịch sử sửa
 - **v2 (2026-10-26)** — theo `fact-check.md` v1 (passed, 3 minor): hook đổi "ngừng bán" → "ngừng bán chịu" cho khớp nhịp 5 (VO, on-screen, visual); "điểm hỏng duy nhất" → "điểm lỗi duy nhất (SPOF)" theo glossary; nhịp 10 dùng "sao chép / bản sao" theo glossary; nhịp 11 nói "có thể thay thế", "vẫn có thể phục vụ" và định nghĩa `availability` = độ sẵn sàng; dồn mốc thời gian để kết thúc ≤ 90s.
+- **v3 (2026-10-27)** — theo bible §5: câu dẫn nhịp 7 "Trong phần mềm" → "Trong hệ thống" (không đổi nội dung kỹ thuật). VO cần TTS lại; fact-check cần re-check phần thay đổi.

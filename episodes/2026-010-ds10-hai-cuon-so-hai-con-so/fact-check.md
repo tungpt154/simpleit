@@ -34,7 +34,7 @@ Phương pháp: tải lại toàn bộ S1–S8 và đối chiếu nguyên văn (
 - "Hai cuốn sổ, hai con số" và hook "Sáng trả nợ rồi. Chiều, sổ vẫn bảo còn nợ." được chứng minh ở nhịp 4–7. Không clickbait.
 
 ## Nhất quán series
-- Nhân vật/địa điểm nhất quán bible; dân số 1.500 hợp mốc; hình ảnh tiến hoá (biên nhận tập 6, hàng người tập 1) đúng.
+- Nhân vật/địa điểm nhất quán bible; dân số 1.000 hợp mốc; hình ảnh tiến hoá (biên nhận tập 6, hàng người tập 1) đúng.
 - Teaser khớp outline tập 11. Không có tục ngữ bịa.
 - Quan sát (không tính lỗi): kết thúc ở 94s, vượt khung 70–90s.
 
@@ -62,3 +62,27 @@ Phương pháp: tải lại toàn bộ S1–S8 và đối chiếu nguyên văn (
 **Nhất quán:** nối tập 9 (ba bản sổ ở nhà ông Lành, đình, nhà cụ Bá) đúng; teaser dẫn vào tập 11.
 
 **Verdict:** **passed** — 0 blocker · 0 major · 0 minor mới.
+
+## Re-check (v2.1) — 2026-10-27
+
+- **Phạm vi:** chỉ thay đổi v2 → v2.1.
+- (1) `git diff script.vi.md`: chỉ 2 hunk — nhịp 7 ("Trong phần mềm" → "Trong hệ thống") và dòng lịch sử sửa v2.1. Nhịp 1–6, 8–14, on-screen, visual, nhãn giữ nguyên v2. Bible §5 (dòng 67, 101) xác nhận "Trong hệ thống" là câu dẫn cố định.
+- (2) Khẳng định kỹ thuật nhịp 7 (replication lag = độ trễ sao chép, FACT [S2][S1]) không đổi nghĩa; chỉ đổi cụm dẫn.
+- (3) `vo.json`: 14 nhịp đầu khớp từng chữ với cột VO script v2.1 (so bằng script, cả `text` và `tts_text`; bỏ ghi chú "(tiếng mõ)" và dấu in đậm). Nhịp 15 (outro) = "Follow kênh và ấn thích để không bỏ lỡ video mới!", khớp nguyên văn `series/dinh-sinh/outro.vi.txt`.
+- **Quan sát (nit, không chặn):** tiêu đề script vẫn ghi "Phiên bản: v2" trong khi lịch sử có v2.1; nên đồng bộ.
+- **Lỗi mới:** không có. **Verdict:** **passed** — 0 blocker · 0 major · 0 minor.
+
+## Re-check (v2.2) — 2026-10-27
+
+- **Phạm vi:** chỉ thay đổi v2.1 → v2.2 (dân số hư cấu 1.500 → 1.000). Dòng #1 ở bảng khẳng định phía trên (vòng 1) còn ghi "1.500 người" là lịch sử vòng 1, không phải script hiện hành.
+- (1) `git diff script.vi.md`: nhịp 2 và nhịp 4 đổi "một nghìn rưỡi người" → "một nghìn người" (VO) và "1.500 người" → "1.000 người" (on-screen cartouche nhịp 2, nhịp 4); ghi chú fact-checker "mốc 1.000 người ... minh hoạ"; tiêu đề "Phiên bản: v2.2" (nit v2.1 đã được đồng bộ); dòng lịch sử v2.2. Hunk nhịp 7 ("Trong hệ thống") là v2.1, đã duyệt. Nhịp 1, 3, 5, 6, 8–14, nhãn, visual: không đổi. Mọi nhịp FACT (7–13) nguyên văn y như v2.1 → khẳng định FACT không đổi.
+- (2) Bible §2 (dòng 41): tập 9–19 ~1.000 → ~5.000, "mọi con số là minh hoạ, gắn nhãn ASSUMPTION". 1.000 hợp mốc (đầu khoảng; sau tập 8 đã ~1.000). Nhịp 2, 4 đều nhãn ASSUMPTION; ghi chú fact-checker xác nhận là minh hoạ; không có số liệu thật nào bị ảnh hưởng.
+- (3) `vo.json` 15 nhịp: chạy script so sánh với cột VO script v2.2 (bỏ "(tiếng mõ)" và in đậm): nhịp 1–14 khớp từng chữ cả `text` và `tts_text` (nhịp 2 "một nghìn người", nhịp 4 "Lúc một nghìn người"). Nhịp 15 = "Follow kênh và ấn thích để không bỏ lỡ video mới!", bằng nguyên văn `series/dinh-sinh/outro.vi.txt`. Tổng 78.66s.
+- **Còn sót "1.500 / nghìn rưỡi" ở file khác (không thuộc phạm vi fact-check; cần người phụ trách sửa, tôi không sửa):**
+  - `storyboard.md`: dòng 76, 124, 126, 203 (`sub_b2a`), 207 (`sub_b4a`), 245 (`village_head`), 248 (`head_busy`), 320 ("một nghìn rưỡi"), 346 và 357 (caption/ghi chú). Ngoài ra thời điểm B2/B4 trong storyboard (vd. 12.98) lệch với vo.json mới (nhịp 4 bắt đầu 12.66) — cần đồng bộ lại.
+  - `publish.md`: dòng 48, 70, 74, 108 ("một nghìn rưỡi người").
+  - `qa.md`: dòng 20, 22 ("1.500"); QA cần chạy lại sau khi video render lại.
+  - `video/story.js`: dòng 30, 34 (sub), 67 (`village_head`), 70 (`head_busy`), comment 115, 121; `video/words.json`: dòng 65, 283; `exports/_build/cues.json` (text nhịp 2, 4) — đều là bản VO/timing cũ, cần tạo lại theo VO mới.
+  - `captions/ds10.vi.srt`: dòng 7, 23 ("một nghìn rưỡi người").
+  - (Các khớp "1500" trong `props4.js`, `mix.py` là toạ độ/tần số, không liên quan.)
+- **Lỗi mới trong script/VO:** không có. **Verdict (script v2.2 + vo.json):** **passed** — 0 blocker · 0 major · 0 minor. Video/captions/publish hiện chưa khớp script cho tới khi sửa các file nêu trên (không phải lỗi script).
