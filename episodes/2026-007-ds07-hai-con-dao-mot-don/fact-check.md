@@ -56,3 +56,17 @@ Cách đối chiếu: S1–S5 tải lại trực tiếp ngày 2026-10-26, so kh�
 **Nhất quán:** Bible §4 dành "số hiệu" riêng cho idempotency key, và tập này dùng đúng như vậy. Teaser dẫn đúng sang tập 8 (cầu sang xóm Chợ).
 
 **Verdict:** Blocker 0 · Major 0 · Minor 1 → **passed**.
+
+## Re-check (v3) — 2026-10-27
+
+**Thay đổi so với v2:** `git diff HEAD` script.vi.md chỉ có: (a) header "v2" → "v3"; (b) bảng nhịp 7 "Trong phần mềm, việc này gọi là…" → "Trong hệ thống, việc này gọi là…"; (c) ghi chú fact-checker: "trong phần mềm, cách khuyến nghị là mã ngẫu nhiên…" → "trong hệ thống, …" (chỉ đổi cụm dẫn); (d) thêm dòng v3 vào lịch sử sửa. Không có thay đổi nào khác: VO, on-screen, nhãn nguồn, nhịp 8 (Idempotency-Key minh hoạ), nhịp 11 (không hứa exactly-once) giống v2 đã kiểm.
+
+**Đánh giá:**
+- Về sự thật: định nghĩa ở nhịp 7 ("làm một lần hay nhiều lần, tác dụng như nhau") vẫn khớp S1 (RFC 9110 §9.2.2: intended effect của nhiều request giống hệt = của một request) và S2 (idempotency để retry an toàn mà không làm cùng thao tác hai lần). Idempotency là thuộc tính của thao tác trong hệ thống phân tán/API nói chung (S4, S5 cũng dùng), nên "hệ thống" bao phủ đúng, không thu hẹp hay làm sai nghĩa. Nhãn FACT [S1][S2] vẫn đúng.
+- Về quy định series: bible §5 yêu cầu câu dẫn cố định "Trong hệ thống, …" và cấm "Trong phần mềm" → v3 tuân thủ. Số âm tiết không đổi ("phần mềm" 3 → "hệ thống" 3), thời lượng nhịp 7 giữ nguyên.
+- Không có số liệu, code, PII, nội dung bảo mật mới.
+- Ngoài phạm vi: VO nhịp 7 cần TTS lại cho khớp câu mới (bước production, không phải lỗi nội dung).
+
+**Lỗi mới:** không có. N1 (minor, thời lượng) từ v2 vẫn còn: đọc to và bấm giờ ở bước production.
+
+**Verdict:** Blocker 0 · Major 0 · Minor 1 (N1, không chặn) → **passed**.

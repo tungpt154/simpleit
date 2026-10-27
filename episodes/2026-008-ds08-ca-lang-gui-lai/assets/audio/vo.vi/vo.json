@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 74.56,
+  "total": 78.6,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "46–53s",
-      "text": "Trong phần mềm, cảnh ấy là retry storm: retry dồn dập làm một dịch vụ đang hồi phục lại quá tải lần nữa.",
-      "tts_text": "Trong phần mềm, cảnh ấy là retry storm: retry dồn dập làm một dịch vụ đang hồi phục lại quá tải lần nữa.",
+      "text": "Trong hệ thống, cảnh ấy là retry storm: retry dồn dập làm một dịch vụ đang hồi phục lại quá tải lần nữa.",
+      "tts_text": "Trong hệ thống, cảnh ấy là retry storm: retry dồn dập làm một dịch vụ đang hồi phục lại quá tải lần nữa.",
       "start": 31.96,
-      "duration": 5.52
+      "duration": 6.08
     },
     {
       "beat": 8,
       "planned": "53–59s",
       "text": "Chờ lâu gấp bội sau mỗi lần — ví dụ gấp đôi — là exponential backoff. Thường có một mức trần, để không chờ quá lâu.",
       "tts_text": "Chờ lâu gấp bội sau mỗi lần — ví dụ gấp đôi — là exponential backoff. Thường có một mức trần, để không chờ quá lâu.",
-      "start": 37.78,
+      "start": 38.34,
       "duration": 6.88
     },
     {
@@ -72,31 +72,31 @@
       "planned": "59–67s",
       "text": "Nhưng nếu ai cũng chờ đúng bằng nhau, họ lại cùng tới một lúc. Thêm một khoảng ngẫu nhiên — jitter — để rải các lần thử ra.",
       "tts_text": "Nhưng nếu ai cũng chờ đúng bằng nhau, họ lại cùng tới một lúc. Thêm một khoảng ngẫu nhiên — jitter — để rải các lần thử ra.",
-      "start": 44.96,
+      "start": 45.52,
       "duration": 6.24
     },
     {
       "beat": 10,
       "planned": "67–75s",
       "text": "Và phải có giới hạn: mỗi request chỉ thử lại vài lần. Cả hệ thống cũng nên có retry budget — hết ngân sách thì báo lỗi, không thử nữa.",
-      "tts_text": "Và phải có giới hạn: mỗi request chỉ thử lại vài lần. Cả hệ thống cũng nên có retry budget — hết ngân sách thì báo lỗi, không thử nữa.",
-      "start": 51.5,
-      "duration": 7.28
+      "tts_text": "Và phải có giới hạn: mỗi request chỉ thử lại vài lần. Cả hệ thống cũng nên có retry  budget — hết ngân sách thì báo lỗi, không thử nữa.",
+      "start": 52.06,
+      "duration": 7.76
     },
     {
       "beat": 11,
       "planned": "75–83s",
-      "text": "Khác với làng ở chỗ: trong phần mềm, một yêu cầu có thể được thử lại ở nhiều tầng. Mỗi tầng thử bốn lần, ba tầng chồng lên nhau có thể thành sáu mươi tư lần.",
-      "tts_text": "Khác với làng ở chỗ: trong phần mềm, một yêu cầu có thể được thử lại ở nhiều tầng. Mỗi tầng thử bốn lần, ba tầng chồng lên nhau có thể thành sáu mươi tư lần.",
-      "start": 59.08,
-      "duration": 8.0
+      "text": "Khác với làng ở chỗ: trong hệ thống, một yêu cầu có thể được thử lại ở nhiều tầng. Mỗi tầng thử bốn lần, ba tầng chồng lên nhau có thể thành sáu mươi tư lần.",
+      "tts_text": "Khác với làng ở chỗ: trong hệ thống, một yêu cầu có thể được thử lại ở nhiều tầng. Mỗi tầng thử bốn lần, ba tầng chồng lên nhau có thể thành sáu mươi tư lần.",
+      "start": 60.12,
+      "duration": 8.08
     },
     {
       "beat": 12,
       "planned": "83–88s",
       "text": "Ai cũng thử lại ngay thì không ai qua được. Chờ một chút là giúp cả làng.",
       "tts_text": "Ai cũng thử lại ngay thì không ai qua được. Chờ một chút là giúp cả làng.",
-      "start": 67.38,
+      "start": 68.5,
       "duration": 3.52
     },
     {
@@ -104,8 +104,17 @@
       "planned": "88–92s",
       "text": "Nhưng rồi… chuyện lớn nhất năm ấy lại nằm ở cuốn sổ duy nhất của làng.",
       "tts_text": "Nhưng rồi… chuyện lớn nhất năm ấy lại nằm ở cuốn sổ duy nhất của làng.",
-      "start": 71.2,
+      "start": 72.32,
       "duration": 3.36
+    },
+    {
+      "beat": 14,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 76.28,
+      "duration": 2.32
     }
   ]
 }

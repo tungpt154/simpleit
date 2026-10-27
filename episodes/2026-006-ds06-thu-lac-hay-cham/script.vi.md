@@ -2,7 +2,7 @@
 
 - **ID:** 2026-006-ds06-thu-lac-hay-cham
 - **Series:** Chuyện làng Đình Sinh — tập 6/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v3
 - **Số âm tiết (VO):** ~301 → **Ước lượng:** ~80–85s
 - **Ý chính:** Quá giờ mà chưa có biên nhận không có nghĩa là thư đã lạc — chỉ là mình chưa biết.
 
@@ -21,7 +21,7 @@
 | 3 | 11–23s | Có khi thư lạc dọc đường. Có khi thư tới, bác đã rèn xong, chỉ là tin trả lời về chậm. Có khi bác đang rèn dở. | **Ba chuyện có thể đã xảy ra** | Ba ô tranh: thư rơi xuống sông; bác Thiết rèn xong, người mang tin trả lời còn ở bến; bác Thiết đang đập búa. | ASSUMPTION |
 | 4 | 23–29s | Nhìn từ quầy gạo, cả ba chuyện trông giống hệt nhau: im lặng. | **Nhìn từ chợ: chỉ thấy im lặng** | Ba ô tranh mờ đi, chỉ còn bà Hai và con đường vắng. | ASSUMPTION |
 | 5 | 29–45s | Làng đặt lệ biên nhận: thư tới nơi, người nhận đóng dấu, gửi biên nhận về. Quá giờ không thấy biên nhận, người gửi gửi lại. Cái giá: có hôm lá thư đầu vẫn tới — bác Thiết cầm hai lá thư giống hệt nhau. | **Biên nhận đóng dấu** · không thấy biên nhận → gửi lại | Bác Thiết đóng dấu đỏ lên mảnh giấy, Na mang về. Cảnh sau: bác Thiết cầm hai lá thư giống nhau, gãi đầu. | ASSUMPTION |
-| 6 | 45–51s | *(tiếng mõ)* Trong phần mềm, biên nhận là **acknowledgement** — gọi tắt là ack: bên nhận báo đã nhận, hoặc đã xử lý xong. | **ACK** · acknowledgement · biên nhận | Tờ giấy lật sang mặt sau: sơ đồ mực chàm. Biên nhận đóng dấu thu nhỏ thành biểu tượng trên mũi tên đi ngược `consumer → producer`. | FACT [S3][S4] |
+| 6 | 45–51s | *(tiếng mõ)* Trong hệ thống, biên nhận là **acknowledgement** — gọi tắt là ack: bên nhận báo đã nhận, hoặc đã xử lý xong. | **ACK** · acknowledgement · biên nhận | Tờ giấy lật sang mặt sau: sơ đồ mực chàm. Biên nhận đóng dấu thu nhỏ thành biểu tượng trên mũi tên đi ngược `consumer → producer`. | FACT [S3][S4] |
 | 7 | 51–58s | Gửi lại khi chưa thấy ack là **retry**. Nhiều lỗi chỉ thoáng qua: thử lại sau một lúc thường được. Nhưng phải có giới hạn số lần — hết lượt thì báo lỗi, không âm thầm bỏ. | `retry` = thử lại · có giới hạn | Mũi tên thứ hai nét đứt nối tiếp mũi tên đầu; bộ đếm "lần 1, 2, 3 — dừng". | FACT [S1] |
 | 8 | 58–66s | Điều quan trọng: hết giờ không có nghĩa là thất bại. Request có thể đã xử lý xong, chỉ là câu trả lời bị mất. | ⚠ `timeout` ≠ thất bại | Mũi tên request tới đích, đích chuyển màu "xong"; mũi tên trả lời đứt giữa đường. | FACT [S1][S2][S5] |
 | 9 | 66–74s | Cứ gửi lại tới khi có ack thì message tới nơi ít nhất một lần — **at-least-once delivery**. Đổi lại, nó có thể tới hai lần. | `at-least-once` = ít nhất một lần — có thể trùng | Hai bản message giống nhau xếp hàng trước ô "Bên nhận". | FACT [S3][S4][S6] |
@@ -46,5 +46,6 @@ Hết giờ mà chưa có ack thì chỉ là "chưa biết": retry giúp message
 - Nhịp 10: S1 — retries "could cause the operation to be executed more than once"; S3 — "Duplicate processing can cause erroneous transactions, like duplicate orders or double billing." Cách giải quyết (idempotency) để dành tập 7, đúng mầm của outline.
 
 ## Lịch sử sửa
+- **v3 (2026-10-27)** — nhịp 6: "Trong phần mềm" → "Trong hệ thống" (bible §5); fact-check re-check v3 passed.
 - **v2 (2026-10-26)** — sửa theo `fact-check.md`:
   - Nhịp 7: thêm vế "hết lượt thì báo lỗi, không âm thầm bỏ" để nối ý giới hạn số lần (nhịp 7) với at-least-once (nhịp 9).

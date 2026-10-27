@@ -51,3 +51,17 @@ Cách đối chiếu: S1–S6 tải lại trực tiếp ngày 2026-10-26, so kh�
 **Nhất quán:** Mở đầu nối đúng tập 5 (giờ Ngọ). Teaser dẫn đúng sang tập 7. Biên nhận đóng dấu = ack, đúng bible §4.
 
 **Verdict:** Blocker 0 · Major 0 · Minor 0 → **passed**.
+
+## Re-check (v3) — 2026-10-27
+
+**Thay đổi so với v2:** `git diff` script.vi.md chỉ có 1 hunk, nhịp 6: "Trong phần mềm, biên nhận là…" → "Trong hệ thống, biên nhận là…". Mọi dòng/nhịp khác (kể cả vế "hết lượt thì báo lỗi, không âm thầm bỏ" ở nhịp 7) giống v2 đã kiểm.
+
+**Đánh giá:**
+- Về sự thật: "ack" là khái niệm của hệ thống phân tán/messaging nói chung; "hệ thống" bao phủ đúng và rộng hơn "phần mềm". Định nghĩa ack (đã nhận / đã xử lý) vẫn được S3, S4 hỗ trợ như dòng #2. Không thành sai do đơn giản hoá.
+- Về quy định series: bible §5 yêu cầu câu dẫn cố định "Trong hệ thống, …", cấm "Trong phần mềm" → v3 tuân thủ. Số âm tiết không đổi (2 → 2), thời lượng nhịp 6 không đổi.
+- Nhãn FACT [S3][S4] vẫn đúng; không có số liệu/code/PII mới.
+- Lưu ý ngoài phạm vi: `assets/audio/vo.vi/vo.json` đang modified, cần render lại/đồng bộ TTS với câu mới ở bước production (không phải lỗi nội dung).
+
+**Lỗi mới:** không có.
+
+**Verdict:** Blocker 0 · Major 0 · Minor 0 → **passed**.

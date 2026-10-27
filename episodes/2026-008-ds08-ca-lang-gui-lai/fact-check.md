@@ -58,3 +58,13 @@ Tự mở lại S4 (Google SRE ch.22) bằng curl. Có nguyên văn: "a single u
 **Nhất quán:** Teaser dẫn sang tập 9 (ông Lành đeo kính, đúng bible). VO 313 âm tiết, kết thúc 92s.
 
 **Verdict:** Blocker 0 · Major 0 · Minor 1 → **passed**.
+
+## Re-check (v3) — 2026-10-27
+
+**1. Diff v2→v3.** Chỉ 3 thay đổi: số phiên bản, nhịp 7 và nhịp 11 ("Trong phần mềm" → "Trong hệ thống"), cộng dòng lịch sửa. On-screen, visual, nhãn không đổi. "Hệ thống" ở đây chỉ hệ thống phần mềm phân tán gồm dịch vụ và các tầng gọi nhau, nên không đổi nghĩa kỹ thuật. Nó còn khớp S1/S3/S4 (system/service) và cách dùng "Cả hệ thống" ở nhịp 10. Nhãn FACT [S1][S3] / [S4] giữ nguyên, không cần mở lại nguồn.
+
+**2. Khớp VO.** Đã so bằng script: `text` và `tts_text` của nhịp 1–13 trong vo.json khớp từng ký tự với cột VO của script v3 (bỏ chú thích "(tiếng mõ)" và dấu in đậm). Outro (nhịp 14) khớp từng ký tự `series/dinh-sinh/outro.vi.txt`: "Follow kênh và ấn thích để không bỏ lỡ video mới!". Tổng thời lượng 78,12s, trong khung ~82–92s của script (nhanh hơn ước lượng, không phải lỗi nội dung).
+
+**3. Thuật ngữ TTS (pronunciation.tsv, không nghe audio).** `retry storm`, `exponential backoff`, `jitter`, `retry budget`, `backoff`, `retry` đều ở trạng thái `ok`. `budget` là `ear-ok`, người dùng đã chọn giữ nguyên (2026-10-26). `request` ở nhịp 10 không có dòng trong tsv, ghi chú để nghe thử khi QA. Cụm "hệ thống" là từ Việt thường nên không rủi ro.
+
+**Verdict v3:** Blocker 0 · Major 0 · Minor 0 mới (minor cũ giữ nguyên trạng thái ở v2) → **passed**.

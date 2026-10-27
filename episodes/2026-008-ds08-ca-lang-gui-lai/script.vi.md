@@ -2,7 +2,7 @@
 
 - **ID:** 2026-008-ds08-ca-lang-gui-lai
 - **Series:** Chuyện làng Đình Sinh — tập 8/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v3
 - **Số âm tiết (VO):** ~313 → **Ước lượng:** ~82–88s
 - **Ý chính:** Ai cũng thử lại ngay thì hệ thống không hồi phục được; chờ tăng dần, lệch nhau một chút, và biết lúc dừng.
 
@@ -22,11 +22,11 @@
 | 4 | 16–23s | Ai cũng gửi lại. Rồi gửi lại nữa. Đầu cầu, người đưa tin đứng chen kín. | **Ai cũng gửi lại — liên tục** | Đầu cầu đông dần theo từng khung; bà Hai, chú Tào cùng dúi thư mới. | ASSUMPTION |
 | 5 | 23–31s | Trưa, cầu sửa xong. Cả đám đông cùng dồn lên một lúc. Cầu lại quá tải, lại phải đóng. | **Sửa xong — dồn lên — lại đóng** | Thợ vừa buộc nút lạt cuối; đám đông ùa lên; tấm biển "đóng cầu" treo lại. | ASSUMPTION |
 | 6 | 31–46s | Cụ Bá đặt lệ mới: mỗi lần gửi lại, chờ lâu gấp đôi lần trước. Cộng thêm một khoảng bốc thăm, để không ai trùng giờ ai. Quá năm lần thì thôi, báo lại cho người gửi. Cái giá: thư đến chậm hơn. | **Chờ gấp đôi · bốc thăm thêm · tối đa 5 lần** | Bảng lệ ở sân đình; ống thăm giấy cuộn để bốc thăm; người đưa tin qua cầu thưa, đều. | ASSUMPTION |
-| 7 | 46–53s | *(tiếng mõ)* Trong phần mềm, cảnh ấy là **retry storm**: retry dồn dập làm một dịch vụ đang hồi phục lại quá tải lần nữa. | **RETRY STORM** · bão thử lại | Tờ giấy lật sang mặt sau: sơ đồ mực chàm. Cây cầu thu nhỏ thành biểu tượng "Service"; vô số mũi tên dồn vào. | FACT [S1][S3] |
+| 7 | 46–53s | *(tiếng mõ)* Trong hệ thống, cảnh ấy là **retry storm**: retry dồn dập làm một dịch vụ đang hồi phục lại quá tải lần nữa. | **RETRY STORM** · bão thử lại | Tờ giấy lật sang mặt sau: sơ đồ mực chàm. Cây cầu thu nhỏ thành biểu tượng "Service"; vô số mũi tên dồn vào. | FACT [S1][S3] |
 | 8 | 53–59s | Chờ lâu gấp bội sau mỗi lần — ví dụ gấp đôi — là **exponential backoff**. Thường có một mức trần, để không chờ quá lâu. | `exponential backoff` · 1 → 2 → 4 → 8 … (có trần) | Các khoảng chờ dài dần trên trục thời gian, chạm vạch "trần". | FACT [S1][S2][S5] |
 | 9 | 59–67s | Nhưng nếu ai cũng chờ đúng bằng nhau, họ lại cùng tới một lúc. Thêm một khoảng ngẫu nhiên — **jitter** — để rải các lần thử ra. | `jitter` = thêm ngẫu nhiên | Hai trục thời gian: trên, các lần thử dồn thành cụm; dưới, rải đều. | FACT [S1][S2] |
 | 10 | 67–75s | Và phải có giới hạn: mỗi request chỉ thử lại vài lần. Cả hệ thống cũng nên có **retry budget** — hết ngân sách thì báo lỗi, không thử nữa. | `retry limit` · `retry budget` | Bộ đếm "lần thử" dừng ở mức tối đa; một nắm hạt gạo "ngân sách" trên bảng luật vơi dần. | FACT [S1][S3][S4] |
-| 11 | 75–83s | Khác với làng ở chỗ: trong phần mềm, một yêu cầu có thể được thử lại ở nhiều tầng. Mỗi tầng thử bốn lần, ba tầng chồng lên nhau có thể thành sáu mươi tư lần. | **Khác với làng:** nhiều tầng cùng thử → tới 4 × 4 × 4 = 64 | Ba tầng ô chàm xếp chồng; mỗi tầng nhân bốn mũi tên. Chú thích nhỏ: "Nguồn: Google SRE Book". | FACT [S4] |
+| 11 | 75–83s | Khác với làng ở chỗ: trong hệ thống, một yêu cầu có thể được thử lại ở nhiều tầng. Mỗi tầng thử bốn lần, ba tầng chồng lên nhau có thể thành sáu mươi tư lần. | **Khác với làng:** nhiều tầng cùng thử → tới 4 × 4 × 4 = 64 | Ba tầng ô chàm xếp chồng; mỗi tầng nhân bốn mũi tên. Chú thích nhỏ: "Nguồn: Google SRE Book". | FACT [S4] |
 | 12 | 83–88s | Ai cũng thử lại ngay thì không ai qua được. Chờ một chút là giúp cả làng. | Cartouche đỏ son: *"Ai cũng thử lại ngay thì không ai qua được. Chờ một chút là giúp cả làng."* | Quay về mặt trước: người đưa tin qua cầu thưa thớt, nhịp nhàng; con dấu đỏ ở góc tranh. | OPINION (câu kết của series, đúng về kỹ thuật) |
 | 13 | 88–92s | Nhưng rồi… chuyện lớn nhất năm ấy lại nằm ở cuốn sổ duy nhất của làng. | **Tập sau:** Một cuốn sổ, một ngọn đèn dầu | Ông Lành đeo kính, bên ngọn đèn dầu, ôm cuốn sổ dày duy nhất. | ASSUMPTION |
 
@@ -56,3 +56,4 @@ Khi thử lại: chờ tăng dần, thêm một chút ngẫu nhiên, đặt gi�
   - Nhịp 11: "là sáu mươi tư lần" → "có thể thành sáu mươi tư lần"; on-screen "→ tới 4 × 4 × 4 = 64" (S4: "may create").
   - Cập nhật ghi chú cho fact-checker.
 - v2.1 (2026-10-26, lead) — theo re-check: visual retry budget đổi thành "hạt gạo trên bảng luật" cho khớp bible §4.
+- **v3 (2026-10-27)** — theo bible §5: câu dẫn nhịp 7 và nhịp 11 "Trong phần mềm" → "Trong hệ thống" (không đổi nội dung kỹ thuật). VO cần TTS lại; fact-check cần re-check phần thay đổi.

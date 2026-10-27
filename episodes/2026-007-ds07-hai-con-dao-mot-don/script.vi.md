@@ -2,7 +2,7 @@
 
 - **ID:** 2026-007-ds07-hai-con-dao-mot-don
 - **Series:** Chuyện làng Đình Sinh — tập 7/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v3
 - **Số âm tiết (VO):** ~330 → **Ước lượng:** ~85–90s
 - **Ý chính:** Gửi lại thì được; làm lại mới nguy hiểm — nên mỗi đơn cần một số hiệu để không làm hai lần.
 
@@ -22,7 +22,7 @@
 | 4 | 16–22s | Rồi kho lương nhận hai thư "xuất mười bao gạo". Chú Tào xuất cả hai. | **Kho xuất gạo hai lần** | Chú Tào khuân bao gạo ra hai xe; sổ kho bị trừ hai dòng. | ASSUMPTION |
 | 5 | 22–28s | Mùa mưa, thư gửi lại càng nhiều, đồ làm trùng chất đầy góc lò. | **Mùa mưa — đồ làm trùng chất đống** | Góc lò rèn chất đầy dao, cuốc trùng nhau; mưa ngoài hiên. | ASSUMPTION |
 | 6 | 28–44s | Cụ Bá đặt lệ: mỗi đơn một số hiệu, kèm tên người gửi, không trùng đơn nào. Bác Thiết ghi sổ những số đã làm. Thư tới, bác lật sổ: số mới thì làm, số cũ thì chỉ gửi lại biên nhận. Cái giá: thêm một cuốn sổ, lần nào cũng phải lật. | **Mỗi đơn một số hiệu — không trùng** · số đã có → chỉ gửi lại biên nhận | Tờ đơn có số hiệu "Hai-73" viết to (tên bà Hai + số đơn); bác Thiết dò ngón tay trên sổ, đánh dấu. | ASSUMPTION |
-| 7 | 44–51s | *(tiếng mõ)* Trong phần mềm, việc này gọi là **idempotency**: làm một lần hay nhiều lần, tác dụng như nhau. | **IDEMPOTENCY** · làm 1 lần = làm nhiều lần | Tờ giấy lật sang mặt sau: sơ đồ mực chàm. Con dao thu nhỏ thành biểu tượng: `×1 = ×2 = ×3`. | FACT [S1][S2] |
+| 7 | 44–51s | *(tiếng mõ)* Trong hệ thống, việc này gọi là **idempotency**: làm một lần hay nhiều lần, tác dụng như nhau. | **IDEMPOTENCY** · làm 1 lần = làm nhiều lần | Tờ giấy lật sang mặt sau: sơ đồ mực chàm. Con dao thu nhỏ thành biểu tượng: `×1 = ×2 = ×3`. | FACT [S1][S2] |
 | 8 | 51–60s | Số hiệu đơn là **idempotency key**: bên gửi tạo một mã duy nhất, gửi lại dùng đúng mã cũ. Bên nhận thấy mã đã gặp thì trả lại kết quả lần trước. | `Idempotency-Key: 7f3a9c…` → lần 2: trả kết quả cũ · nhãn nhỏ: *minh hoạ — thực tế dùng mã ngẫu nhiên, không trùng (vd. UUID)* | Biểu tượng tờ đơn có số đi qua hai lần; lần hai bị chặn ở cuốn sổ, quay về kèm biên nhận cũ. | FACT [S2][S3] |
 | 9 | 60–67s | Lật sổ để bỏ bản trùng là **deduplication** — khử trùng lặp. Nên ghi số hiệu cùng lúc với làm việc, kẻo làm xong chưa kịp ghi. | `deduplication` · ghi số + làm việc = một bước | Biểu tượng cuốn sổ cạnh ô "Bên nhận"; hai thao tác gộp trong một khung. | FACT [S4] |
 | 10 | 67–73s | Có việc tự nó đã idempotent: "ghi nợ là mười đồng" gửi mấy lần cũng thế. "Cộng thêm mười đồng" thì không. | `= 10` ✓ · `+ 10` ✗ | Hai dòng sổ nợ: dòng "= 10" giữ nguyên qua ba lần; dòng "+10" thành 30. | FACT [S4] |
@@ -40,7 +40,7 @@ Không có code chạy được. `Idempotency-Key: 7f3a9c…` ở nhịp 8 là *
 Retry là chuyện thường, nên mọi thao tác có tác dụng phụ cần idempotent: gắn một idempotency key, ghi lại khoá đã xử lý, và gặp lại thì trả kết quả cũ thay vì làm lần nữa.
 
 ## Ghi chú cho fact-checker
-- Mốc 1.000 người, "mười bao gạo", số hiệu "Hai-73" là **minh hoạ**. Số hiệu trong truyện ghi kèm tên người gửi để thể hiện ý **duy nhất trên toàn làng** (bà Hai và chú Tào không thể cùng có đơn "73"); trong phần mềm, cách khuyến nghị là mã ngẫu nhiên đủ dài (S2), không phải tên + số thứ tự. Nhịp tăng dần dựa trên số lần trùng (một con dao → kho gạo → mùa mưa).
+- Mốc 1.000 người, "mười bao gạo", số hiệu "Hai-73" là **minh hoạ**. Số hiệu trong truyện ghi kèm tên người gửi để thể hiện ý **duy nhất trên toàn làng** (bà Hai và chú Tào không thể cùng có đơn "73"); trong hệ thống, cách khuyến nghị là mã ngẫu nhiên đủ dài (S2), không phải tên + số thứ tự. Nhịp tăng dần dựa trên số lần trùng (một con dao → kho gạo → mùa mưa).
 - ⚠ Sắc thái bắt buộc (outline): nhịp 11 không hứa "exactly-once". S4: "It's impractical to guarantee exactly-once delivery across a distributed system… When you combine at-least-once delivery with a consumer that ignores duplicates, you achieve effectively-once processing."
 - Nhịp 7: định nghĩa gọn theo S1 (RFC 9110 định nghĩa cho HTTP method: "intended effect on the server of multiple identical requests" giống như một request). VO dùng "tác dụng" (không dùng "kết quả") vì RFC 9110 nói về "intended effect" lên server; phản hồi trả về cho từng lần có thể khác.
 - Nhịp 8: theo S2/S3 — client tạo khoá duy nhất, retry dùng cùng khoá, server trả lại kết quả đã lưu ("Retries with the same key return the saved response" — mô tả của Stripe API v1). Không khẳng định mọi API đều hành xử như Stripe.
@@ -57,3 +57,4 @@ Retry là chuyện thường, nên mọi thao tác có tác dụng phụ cần i
   - Nhịp 9: "Cuốn sổ là deduplication" → "Lật sổ để bỏ bản trùng là deduplication" (dedup là việc lọc, cuốn sổ là nơi lưu khoá).
   - Cập nhật ghi chú cho fact-checker.
   - Rút gọn vài câu VO (không đổi nội dung) để giữ ≤ ~330 âm tiết sau khi sửa.
+- **v3 (2026-10-27)** — theo bible §5: câu dẫn nhịp 7 "Trong phần mềm" → "Trong hệ thống" (không đổi nội dung kỹ thuật). VO cần TTS lại.

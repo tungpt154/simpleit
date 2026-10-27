@@ -39,6 +39,11 @@ if args.outro is None:
 script = args.episode / "script.vi.md"
 beats = lib.read_vo_beats(script)
 pairs = lib.load_lexicon()
+# Từ điển riêng của tập (tuỳ chọn): <tập>/pronunciation.tsv, cùng định dạng, ghi đè từ điển chung chỉ cho tập này.
+_local = lib.load_lexicon(args.episode / "pronunciation.tsv")
+if _local:
+    _lt = {t.lower() for t, _ in _local}
+    pairs = sorted(_local + [p for p in pairs if p[0].lower() not in _lt], key=lambda p: -len(p[0]))
 out = args.episode / "assets" / "audio" / "vo.vi"
 out.mkdir(parents=True, exist_ok=True)
 

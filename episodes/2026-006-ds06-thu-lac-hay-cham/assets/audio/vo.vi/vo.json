@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 76.02,
+  "total": 77.26,
   "beats": [
     {
       "beat": 1,
@@ -9,7 +9,14 @@
       "text": "Quá giờ Ngọ. Thư đã tới… hay đã lạc?",
       "tts_text": "Quá giờ Ngọ. Thư đã tới… hay đã lạc?",
       "start": 0.0,
-      "duration": 2.8
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "giờ ngọ",
+          "dở ngọt"
+        ]
+      ]
     },
     {
       "beat": 2,
@@ -17,87 +24,159 @@
       "text": "Làng Đình Sinh, năm ấy có một nghìn người. Bà Hai đã có giờ hẹn: quá giờ thì thôi chờ. Nhưng bà vẫn không biết bác Thiết đã nhận thư chưa.",
       "tts_text": "Làng Đình Sinh, năm ấy có một nghìn người. Bà Hai đã có giờ hẹn: quá giờ thì thôi chờ. Nhưng bà vẫn không biết bác Thiết đã nhận thư chưa.",
       "start": 3.1,
-      "duration": 7.36
+      "duration": 7.12,
+      "seed": 1,
+      "asr_diffs": []
     },
     {
       "beat": 3,
       "planned": "11–23s",
       "text": "Có khi thư lạc dọc đường. Có khi thư tới, bác đã rèn xong, chỉ là tin trả lời về chậm. Có khi bác đang rèn dở.",
       "tts_text": "Có khi thư lạc dọc đường. Có khi thư tới, bác đã rèn xong, chỉ là tin trả lời về chậm. Có khi bác đang rèn dở.",
-      "start": 10.76,
-      "duration": 6.24
+      "start": 10.52,
+      "duration": 6.24,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "dở",
+          "giờ"
+        ]
+      ]
     },
     {
       "beat": 4,
       "planned": "23–29s",
       "text": "Nhìn từ quầy gạo, cả ba chuyện trông giống hệt nhau: im lặng.",
       "tts_text": "Nhìn từ quầy gạo, cả ba chuyện trông giống hệt nhau: im lặng.",
-      "start": 17.3,
-      "duration": 3.28
+      "start": 17.06,
+      "duration": 3.28,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nhìn từ quầy",
+          "niên tôi quay"
+        ]
+      ]
     },
     {
       "beat": 5,
       "planned": "29–45s",
       "text": "Làng đặt lệ biên nhận: thư tới nơi, người nhận đóng dấu, gửi biên nhận về. Quá giờ không thấy biên nhận, người gửi gửi lại. Cái giá: có hôm lá thư đầu vẫn tới — bác Thiết cầm hai lá thư giống hệt nhau.",
       "tts_text": "Làng đặt lệ biên nhận: thư tới nơi, người nhận đóng dấu, gửi biên nhận về. Quá giờ không thấy biên nhận, người gửi gửi lại. Cái giá: có hôm lá thư đầu vẫn tới — bác Thiết cầm hai lá thư giống hệt nhau.",
-      "start": 20.88,
-      "duration": 10.4
+      "start": 20.64,
+      "duration": 10.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "làng",
+          "lăng"
+        ]
+      ]
     },
     {
       "beat": 6,
       "planned": "45–51s",
-      "text": "Trong phần mềm, biên nhận là acknowledgement — gọi tắt là ack: bên nhận báo đã nhận, hoặc đã xử lý xong.",
-      "tts_text": "Trong phần mềm, biên nhận là acknowledgement — gọi tắt là ack: bên nhận báo đã nhận, hoặc đã xử lý xong.",
-      "start": 31.58,
-      "duration": 5.92
+      "text": "Trong hệ thống, biên nhận là acknowledgement — gọi tắt là ack: bên nhận báo đã nhận, hoặc đã xử lý xong.",
+      "tts_text": "Trong hệ thống, biên nhận là acknowledgement — gọi tắt là ack: bên nhận báo đã nhận, hoặc đã xử lý xong.",
+      "start": 31.34,
+      "duration": 5.6,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "ack bên",
+          "act biên"
+        ]
+      ]
     },
     {
       "beat": 7,
       "planned": "51–58s",
       "text": "Gửi lại khi chưa thấy ack là retry. Nhiều lỗi chỉ thoáng qua: thử lại sau một lúc thường được. Nhưng phải có giới hạn số lần — hết lượt thì báo lỗi, không âm thầm bỏ.",
       "tts_text": "Gửi lại khi chưa thấy ack là retry. Nhiều lỗi chỉ thoáng qua: thử lại sau một lúc thường được. Nhưng phải có giới hạn số lần — hết lượt thì báo lỗi, không âm thầm bỏ.",
-      "start": 37.8,
-      "duration": 8.88
+      "start": 37.24,
+      "duration": 8.08,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "ack",
+          "act"
+        ],
+        [
+          "âm",
+          "ngâm"
+        ]
+      ]
     },
     {
       "beat": 8,
       "planned": "58–66s",
       "text": "Điều quan trọng: hết giờ không có nghĩa là thất bại. Request có thể đã xử lý xong, chỉ là câu trả lời bị mất.",
       "tts_text": "Điều quan trọng: hết giờ không có nghĩa là thất bại. Request có thể đã xử lý xong, chỉ là câu trả lời bị mất.",
-      "start": 46.98,
-      "duration": 6.0
+      "start": 45.62,
+      "duration": 6.08,
+      "seed": 1,
+      "asr_diffs": []
     },
     {
       "beat": 9,
       "planned": "66–74s",
       "text": "Cứ gửi lại tới khi có ack thì message tới nơi ít nhất một lần — at-least-once delivery. Đổi lại, nó có thể tới hai lần.",
       "tts_text": "Cứ gửi lại tới khi có ack thì message tới nơi ít nhất một lần — at-least-once delivery. Đổi lại, nó có thể tới hai lần.",
-      "start": 53.28,
-      "duration": 7.68
+      "start": 52.0,
+      "duration": 7.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ack",
+          "ác"
+        ]
+      ]
     },
     {
       "beat": 10,
       "planned": "74–82s",
       "text": "Khác với làng ở chỗ: bác Thiết nhìn là biết hai lá thư giống nhau. Máy thì không. Không được thiết kế để nhận ra bản trùng, nó sẽ làm cả hai lần.",
       "tts_text": "Khác với làng ở chỗ: bác Thiết nhìn là biết hai lá thư giống nhau. Máy thì không. Không được thiết kế để nhận ra bản trùng, nó sẽ làm cả hai lần.",
-      "start": 61.26,
-      "duration": 7.6
+      "start": 59.98,
+      "duration": 7.2,
+      "seed": 2,
+      "asr_diffs": []
     },
     {
       "beat": 11,
       "planned": "82–87s",
       "text": "Im lặng không có nghĩa là thất bại. Nó chỉ có nghĩa là mình chưa biết.",
       "tts_text": "Im lặng không có nghĩa là thất bại. Nó chỉ có nghĩa là mình chưa biết.",
-      "start": 69.16,
-      "duration": 4.0
+      "start": 67.48,
+      "duration": 4.0,
+      "seed": 0,
+      "asr_diffs": []
     },
     {
       "beat": 12,
       "planned": "87–91s",
       "text": "Nhưng rồi… bác Thiết nhận hai lá thư giống hệt nhau.",
       "tts_text": "Nhưng rồi… bác Thiết nhận hai lá thư giống hệt nhau.",
-      "start": 73.46,
-      "duration": 2.56
+      "start": 71.78,
+      "duration": 2.56,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nhưng rồi bác thiết",
+          "và kiếp"
+        ]
+      ]
+    },
+    {
+      "beat": 13,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 74.94,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
     }
   ]
 }

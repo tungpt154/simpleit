@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:01,840
+Một đơn hàng. Hai con dao.
+
+2
+00:00:01,900 --> 00:00:04,120
+Làng Đình Sinh, năm ấy có một nghìn người.
+
+3
+00:00:04,200 --> 00:00:06,840
+Luật làng: quá giờ không thấy biên nhận thì gửi lại.
+
+4
+00:00:06,920 --> 00:00:08,840
+Lần đầu: bà Hai đặt một con dao.
+
+5
+00:00:08,920 --> 00:00:10,700
+Thư gửi lại, bác Thiết rèn hai.
+
+6
+00:00:10,820 --> 00:00:13,400
+Rồi kho lương nhận hai thư "xuất mười bao gạo".
+
+7
+00:00:13,460 --> 00:00:14,600
+Chú Tào xuất cả hai.
+
+8
+00:00:14,720 --> 00:00:18,100
+Mùa mưa, thư gửi lại càng nhiều, đồ làm trùng chất đầy góc lò.
+
+9
+00:00:18,300 --> 00:00:20,300
+Cụ Bá đặt lệ: mỗi đơn một số hiệu,
+
+10
+00:00:20,340 --> 00:00:22,440
+kèm tên người gửi, không trùng đơn nào.
+
+11
+00:00:22,520 --> 00:00:24,300
+Bác Thiết ghi sổ những số đã làm.
+
+12
+00:00:24,340 --> 00:00:26,740
+Thư tới, bác lật sổ: số mới thì làm,
+
+13
+00:00:26,780 --> 00:00:28,460
+số cũ thì chỉ gửi lại biên nhận.
+
+14
+00:00:28,520 --> 00:00:31,400
+Cái giá: thêm một cuốn sổ, lần nào cũng phải lật.
+
+15
+00:00:31,640 --> 00:00:34,360
+Trong hệ thống, việc này gọi là idempotency:
+
+16
+00:00:34,400 --> 00:00:36,800
+làm một lần hay nhiều lần, tác dụng như nhau.
+
+17
+00:00:36,980 --> 00:00:38,620
+Số hiệu đơn là idempotency key:
+
+18
+00:00:38,700 --> 00:00:41,740
+bên gửi tạo một mã duy nhất, gửi lại dùng đúng mã cũ.
+
+19
+00:00:41,800 --> 00:00:44,700
+Bên nhận thấy mã đã gặp thì trả lại kết quả lần trước.
+
+20
+00:00:44,880 --> 00:00:48,200
+Lật sổ để bỏ bản trùng là deduplication — khử trùng lặp.
+
+21
+00:00:48,500 --> 00:00:51,700
+Nên ghi số hiệu cùng lúc với làm việc, kẻo làm xong chưa kịp ghi.
+
+22
+00:00:51,900 --> 00:00:53,600
+Có việc tự nó đã idempotent:
+
+23
+00:00:53,640 --> 00:00:55,720
+"ghi nợ là mười đồng" gửi mấy lần cũng thế.
+
+24
+00:00:55,800 --> 00:00:57,100
+"Cộng thêm mười đồng" thì không.
+
+25
+00:00:57,320 --> 00:00:58,960
+Không có "đúng một lần" miễn phí.
+
+26
+00:00:59,020 --> 00:01:00,900
+Message vẫn có thể tới nhiều lần;
+
+27
+00:01:00,980 --> 00:01:03,440
+bên nhận bỏ qua bản trùng thì kết quả như một lần.
+
+28
+00:01:03,620 --> 00:01:06,040
+Khác với làng ở chỗ: bác Thiết giữ sổ được mãi.
+
+29
+00:01:06,380 --> 00:01:08,120
+Máy thường chỉ nhớ số hiệu một thời gian;
+
+30
+00:01:08,160 --> 00:01:10,920
+xoá sớm quá, bản trùng đến muộn lại bị làm lần nữa.
+
+31
+00:01:11,280 --> 00:01:14,220
+Gửi lại là chuyện thường. Làm lại mới là chuyện nguy hiểm.
+
+32
+00:01:14,380 --> 00:01:16,520
+Nhưng rồi… cầu sang xóm Chợ gãy nửa buổi.
+
+33
+00:01:16,580 --> 00:01:18,660
+Sửa xong, cả làng gửi lại cùng một lúc.
+
+34
+00:01:19,140 --> 00:01:22,060
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+35
+00:01:19,140 --> 00:01:23,648
+Làng Đình Sinh là làng hư cấu.
+
+36
+00:01:19,140 --> 00:01:23,648
+Giọng đọc được tạo bằng TTS.

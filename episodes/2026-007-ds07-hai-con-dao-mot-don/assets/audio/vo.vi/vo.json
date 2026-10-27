@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 78.06,
+  "total": 81.46,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "44–51s",
-      "text": "Trong phần mềm, việc này gọi là idempotency: làm một lần hay nhiều lần, tác dụng như nhau.",
-      "tts_text": "Trong phần mềm, việc này gọi là idempotency: làm một lần hay nhiều lần, tác dụng như nhau.",
+      "text": "Trong hệ thống, việc này gọi là idempotency: làm một lần hay nhiều lần, tác dụng như nhau.",
+      "tts_text": "Trong hệ thống, việc này gọi là idempotency: làm một lần hay nhiều lần, tác dụng như nhau.",
       "start": 31.64,
-      "duration": 4.56
+      "duration": 5.04
     },
     {
       "beat": 8,
       "planned": "51–60s",
       "text": "Số hiệu đơn là idempotency key: bên gửi tạo một mã duy nhất, gửi lại dùng đúng mã cũ. Bên nhận thấy mã đã gặp thì trả lại kết quả lần trước.",
       "tts_text": "Số hiệu đơn là idempotency key: bên gửi tạo một mã duy nhất, gửi lại dùng đúng mã cũ. Bên nhận thấy mã đã gặp thì trả lại kết quả lần trước.",
-      "start": 36.5,
+      "start": 36.98,
       "duration": 7.6
     },
     {
@@ -72,7 +72,7 @@
       "planned": "60–67s",
       "text": "Lật sổ để bỏ bản trùng là deduplication — khử trùng lặp. Nên ghi số hiệu cùng lúc với làm việc, kẻo làm xong chưa kịp ghi.",
       "tts_text": "Lật sổ để bỏ bản trùng là deduplication — khử trùng lặp. Nên ghi số hiệu cùng lúc với làm việc, kẻo làm xong chưa kịp ghi.",
-      "start": 44.4,
+      "start": 44.88,
       "duration": 6.72
     },
     {
@@ -80,7 +80,7 @@
       "planned": "67–73s",
       "text": "Có việc tự nó đã idempotent: \"ghi nợ là mười đồng\" gửi mấy lần cũng thế. \"Cộng thêm mười đồng\" thì không.",
       "tts_text": "Có việc tự nó đã idempotent: \"ghi nợ là mười đồng\" gửi mấy lần cũng thế. \"Cộng thêm mười đồng\" thì không.",
-      "start": 51.42,
+      "start": 51.9,
       "duration": 5.12
     },
     {
@@ -88,7 +88,7 @@
       "planned": "73–80s",
       "text": "Không có \"đúng một lần\" miễn phí. Message vẫn có thể tới nhiều lần; bên nhận bỏ qua bản trùng thì kết quả như một lần.",
       "tts_text": "Không có \"đúng một lần\" miễn phí. Message vẫn có thể tới nhiều lần; bên nhận bỏ qua bản trùng thì kết quả như một lần.",
-      "start": 56.84,
+      "start": 57.32,
       "duration": 6.0
     },
     {
@@ -96,7 +96,7 @@
       "planned": "80–85s",
       "text": "Khác với làng ở chỗ: bác Thiết giữ sổ được mãi. Máy thường chỉ nhớ số hiệu một thời gian; xoá sớm quá, bản trùng đến muộn lại bị làm lần nữa.",
       "tts_text": "Khác với làng ở chỗ: bác Thiết giữ sổ được mãi. Máy thường chỉ nhớ số hiệu một thời gian; xoá sớm quá, bản trùng đến muộn lại bị làm lần nữa.",
-      "start": 63.14,
+      "start": 63.62,
       "duration": 7.2
     },
     {
@@ -104,7 +104,7 @@
       "planned": "85–89s",
       "text": "Gửi lại là chuyện thường. Làm lại mới là chuyện nguy hiểm.",
       "tts_text": "Gửi lại là chuyện thường. Làm lại mới là chuyện nguy hiểm.",
-      "start": 70.64,
+      "start": 71.12,
       "duration": 2.96
     },
     {
@@ -112,8 +112,17 @@
       "planned": "89–93s",
       "text": "Nhưng rồi… cầu sang xóm Chợ gãy nửa buổi. Sửa xong, cả làng gửi lại cùng một lúc.",
       "tts_text": "Nhưng rồi… cầu sang xóm Chợ gãy nửa buổi. Sửa xong, cả làng gửi lại cùng một lúc.",
-      "start": 73.9,
+      "start": 74.38,
       "duration": 4.16
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 79.14,
+      "duration": 2.32
     }
   ]
 }

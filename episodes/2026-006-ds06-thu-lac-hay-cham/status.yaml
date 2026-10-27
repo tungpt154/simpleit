@@ -3,13 +3,13 @@ title: "Thư lạc hay chỉ đến chậm?"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi, en]
-stage: fact-check          # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: publish-ready       # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: passed # pending|failed|passed
-  qa: pending
+  fact_check: passed # pending|failed|passed — v3 re-check 2026-10-27: nhịp 6 "Trong hệ thống" (bible §5) OK
+  qa: passed # pending|failed|passed — QA 2026-10-27 vòng 1: 0 blocker, 0 major, 5 minor; cần người nghe VO (đặc biệt "Ngọ" ở hook), xem qa.md
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-10-26
+updated: 2026-10-27
 published:
   tiktok: ""
   youtube_shorts: ""

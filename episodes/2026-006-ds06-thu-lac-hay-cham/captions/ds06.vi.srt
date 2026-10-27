@@ -1,0 +1,127 @@
+1
+00:00:00,000 --> 00:00:02,860
+Quá giờ Ngọ. Thư đã tới… hay đã lạc?
+
+2
+00:00:03,100 --> 00:00:05,400
+Làng Đình Sinh, năm ấy có một nghìn người.
+
+3
+00:00:05,480 --> 00:00:08,100
+Bà Hai đã có giờ hẹn: quá giờ thì thôi chờ.
+
+4
+00:00:08,180 --> 00:00:10,440
+Nhưng bà vẫn không biết bác Thiết đã nhận thư chưa.
+
+5
+00:00:10,520 --> 00:00:11,880
+Có khi thư lạc dọc đường.
+
+6
+00:00:11,960 --> 00:00:15,080
+Có khi thư tới, bác đã rèn xong, chỉ là tin trả lời về chậm.
+
+7
+00:00:15,500 --> 00:00:16,980
+Có khi bác đang rèn dở.
+
+8
+00:00:17,060 --> 00:00:20,550
+Nhìn từ quầy gạo, cả ba chuyện trông giống hệt nhau: im lặng.
+
+9
+00:00:20,640 --> 00:00:22,380
+Làng đặt lệ biên nhận: thư tới nơi,
+
+10
+00:00:22,440 --> 00:00:24,620
+người nhận đóng dấu, gửi biên nhận về.
+
+11
+00:00:24,720 --> 00:00:26,860
+Quá giờ không thấy biên nhận, người gửi gửi lại.
+
+12
+00:00:26,920 --> 00:00:28,800
+Cái giá: có hôm lá thư đầu vẫn tới —
+
+13
+00:00:28,880 --> 00:00:31,200
+bác Thiết cầm hai lá thư giống hệt nhau.
+
+14
+00:00:31,340 --> 00:00:33,620
+Trong hệ thống, biên nhận là acknowledgement —
+
+15
+00:00:33,700 --> 00:00:37,160
+gọi tắt là ack: bên nhận báo đã nhận, hoặc đã xử lý xong.
+
+16
+00:00:37,240 --> 00:00:39,360
+Gửi lại khi chưa thấy ack là retry.
+
+17
+00:00:39,440 --> 00:00:41,960
+Nhiều lỗi chỉ thoáng qua: thử lại sau một lúc thường được.
+
+18
+00:00:42,060 --> 00:00:43,420
+Nhưng phải có giới hạn số lần —
+
+19
+00:00:43,500 --> 00:00:45,540
+hết lượt thì báo lỗi, không âm thầm bỏ.
+
+20
+00:00:45,620 --> 00:00:48,200
+Điều quan trọng: hết giờ không có nghĩa là thất bại.
+
+21
+00:00:48,480 --> 00:00:51,900
+Request có thể đã xử lý xong, chỉ là câu trả lời bị mất.
+
+22
+00:00:52,000 --> 00:00:55,420
+Cứ gửi lại tới khi có ack thì message tới nơi ít nhất một lần —
+
+23
+00:00:55,520 --> 00:00:57,720
+at-least-once delivery.
+
+24
+00:00:57,820 --> 00:00:59,900
+Đổi lại, nó có thể tới hai lần.
+
+25
+00:00:59,980 --> 00:01:03,260
+Khác với làng ở chỗ: bác Thiết nhìn là biết hai lá thư giống nhau.
+
+26
+00:01:03,340 --> 00:01:05,960
+Máy thì không. Không được thiết kế để nhận ra bản trùng,
+
+27
+00:01:06,020 --> 00:01:07,300
+nó sẽ làm cả hai lần.
+
+28
+00:01:07,620 --> 00:01:11,700
+Im lặng không có nghĩa là thất bại. Nó chỉ có nghĩa là mình chưa biết.
+
+29
+00:01:11,780 --> 00:01:14,620
+Nhưng rồi… bác Thiết nhận hai lá thư giống hệt nhau.
+
+30
+00:01:14,940 --> 00:01:17,860
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+31
+00:01:14,940 --> 00:01:19,440
+Làng Đình Sinh là làng hư cấu.
+
+32
+00:01:14,940 --> 00:01:19,440
+Giọng đọc được tạo bằng TTS.
