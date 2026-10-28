@@ -1,0 +1,145 @@
+1
+00:00:00,000 --> 00:00:02,700
+Năm nghìn người. Một cuốn sổ. Một người ghi.
+
+2
+00:00:02,940 --> 00:00:05,280
+Làng Đình Sinh, năm ấy đã có năm nghìn người.
+
+3
+00:00:05,360 --> 00:00:07,060
+Các bản chép đỡ được việc tra,
+
+4
+00:00:07,100 --> 00:00:10,120
+nhưng mọi việc ghi vẫn dồn về một sổ chính, một người giữ.
+
+5
+00:00:10,360 --> 00:00:11,400
+Lúc một nghìn người:
+
+6
+00:00:11,440 --> 00:00:13,560
+dăm chục việc mỗi ngày, xong trước trưa.
+
+7
+00:00:13,780 --> 00:00:16,580
+Lúc ba nghìn người: việc ghi, việc tra nối nhau tới tối.
+
+8
+00:00:16,800 --> 00:00:19,200
+Lúc năm nghìn người: ghi một dòng phải chờ nửa buổi.
+
+9
+00:00:19,280 --> 00:00:20,520
+Không phải vì sổ dày —
+
+10
+00:00:20,580 --> 00:00:22,480
+mà vì một người phải ghi việc của cả làng.
+
+11
+00:00:22,700 --> 00:00:25,520
+Ông Lành tách sổ: mỗi xóm một cuốn, một người giữ.
+
+12
+00:00:25,580 --> 00:00:28,060
+Xóm Đông, xóm Đoài, xóm Chợ, xóm Bến, xóm Thượng.
+
+13
+00:00:28,160 --> 00:00:30,220
+Biết hộ ấy ở xóm nào là biết tìm sổ nào.
+
+14
+00:00:30,680 --> 00:00:32,840
+Cái giá: hỏi "cả làng còn nợ bao nhiêu?"
+
+15
+00:00:32,920 --> 00:00:34,700
+thì phải chạy hỏi đủ năm xóm.
+
+16
+00:00:34,920 --> 00:00:37,800
+Trong hệ thống, đó là sharding — chia mảnh dữ liệu:
+
+17
+00:00:37,900 --> 00:00:39,960
+khi dữ liệu và việc đã quá sức một máy,
+
+18
+00:00:40,040 --> 00:00:42,360
+chia ra nhiều phần, mỗi phần một máy giữ.
+
+19
+00:00:42,580 --> 00:00:44,460
+Mỗi phần là một shard: cùng kiểu sổ,
+
+20
+00:00:44,500 --> 00:00:45,980
+nhưng giữ những dòng khác nhau.
+
+21
+00:00:46,160 --> 00:00:47,840
+Thứ quyết định dòng nào vào shard nào
+
+22
+00:00:47,880 --> 00:00:49,120
+gọi là partition key —
+
+23
+00:00:49,180 --> 00:00:51,980
+ở làng, đó là tên xóm. Biết khoá là biết hỏi máy nào.
+
+24
+00:00:52,220 --> 00:00:53,980
+Mỗi shard chỉ gánh một phần việc.
+
+25
+00:00:54,120 --> 00:00:56,040
+Cần thêm sức thì thêm shard, thêm máy —
+
+26
+00:00:56,100 --> 00:00:57,980
+miễn là khoá còn chia nhỏ được.
+
+27
+00:00:58,200 --> 00:01:00,980
+Cái giá: câu hỏi cho cả làng là cross-shard query —
+
+28
+00:01:01,080 --> 00:01:02,740
+phải hỏi mọi shard rồi gộp lại.
+
+29
+00:01:03,060 --> 00:01:05,080
+Và nhanh nhất cũng chỉ bằng shard chậm nhất.
+
+30
+00:01:05,300 --> 00:01:07,540
+Khác với làng ở chỗ: shard không phải bản sao.
+
+31
+00:01:07,640 --> 00:01:09,040
+Mỗi shard giữ phần riêng —
+
+32
+00:01:09,080 --> 00:01:11,220
+nên mỗi shard vẫn cần bản sao của chính nó.
+
+33
+00:01:11,500 --> 00:01:15,500
+Không ai đọc nhanh được một cuốn sổ quá dày.
+Nhưng năm người đọc được năm cuốn mỏng.
+
+34
+00:01:15,820 --> 00:01:18,540
+Nhưng rồi… xóm Chợ đông gấp mười các xóm khác.
+
+35
+00:01:19,060 --> 00:01:21,480
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+36
+00:01:19,060 --> 00:01:23,690
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

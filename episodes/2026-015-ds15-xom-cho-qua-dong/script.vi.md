@@ -2,7 +2,7 @@
 
 - **ID:** 2026-015-ds15-xom-cho-qua-dong
 - **Series:** Chuyện làng Đình Sinh — tập 15/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.2
 - **Số âm tiết (VO):** ~328 → **Ước lượng:** ~88–90s
 - **Ý chính:** Chia đều số cuốn sổ chưa chắc chia đều công việc; rải hộ theo một quy tắc trộn đều giúp cân tải, nhưng hỏi theo nhóm khó hơn, và một hộ quá đông việc vẫn dồn vào một cuốn.
 
@@ -22,7 +22,7 @@
 | 4 | 14–24s | Xóm Chợ: hàng trăm. Ai buôn bán cũng dọn về gần chợ — xóm ấy đông gấp mười các xóm khác. | **Xóm Chợ: hàng trăm — đông gấp 10** | Nhà cửa mọc dày quanh chợ; cuốn sổ xóm Chợ phồng dày, người giữ sổ đổ mồ hôi. | ASSUMPTION |
 | 5 | 24–29s | Cả làng lại chờ — chờ đúng một người. | **4 sổ rảnh · 1 sổ nghẹt** | Hàng người dài trước một nhà duy nhất — gợi lại hàng người ở tập 1. | ASSUMPTION |
 | 6 | 29–43s | Ông Lành đổi cách chia: lấy tên chủ hộ, tính theo một quy tắc cố định ra một số, từ một đến năm. Số nào vào sổ ấy. Cái giá: muốn tra "cả xóm Chợ" phải lật đủ năm cuốn. | **Tên chủ hộ → quy tắc cố định → sổ số 1–5** · **Giá:** tra "cả xóm Chợ" = lật cả 5 cuốn | Ông Lành gảy bàn tính bên một cái tên, ra số "3"; hộ của xóm Chợ toả đều ra năm cuốn sổ. | ASSUMPTION |
-| 7 | 43–48s | *(tiếng mõ)* Trong phần mềm, một shard bị dồn việc hơn hẳn các shard khác gọi là **hot partition** — mảnh nóng. | **HOT PARTITION** · mảnh nóng | Tờ giấy lật sang mặt sau. Năm ô shard, một ô đỏ rực, mũi tên dồn vào; biểu tượng sổ xóm Chợ cạnh ô đó. | FACT [S2] |
+| 7 | 43–48s | *(tiếng mõ)* Trong hệ thống, một shard bị dồn việc hơn hẳn các shard khác gọi là **hot partition** — mảnh nóng. | **HOT PARTITION** · mảnh nóng | Tờ giấy lật sang mặt sau. Năm ô shard, một ô đỏ rực, mũi tên dồn vào; biểu tượng sổ xóm Chợ cạnh ô đó. | FACT [S2] |
 | 8 | 48–54s | Gốc rễ là phân bố lệch — **data skew** — vì **shard key** chia không đều: xóm thì đông người, đông việc; xóm thì vắng. | `data skew` = dữ liệu hoặc lượt hỏi dồn về một chỗ · `shard key` (= `partition key`, tập 14) = tên xóm → lệch | Năm cột cao thấp khác nhau, một cột vượt hẳn. | FACT [S1][S2] |
 | 9 | 54–62s | Chia theo xóm là chia theo một danh sách giá trị: xóm nào sổ nấy. Còn **range partitioning** chia theo khoảng khoá liền nhau, như tên vần A đến E một sổ: hỏi theo khoảng thì nhanh. Cả hai đều dễ lệch. | theo danh sách giá trị (xóm → sổ) · `range partitioning` = theo khoảng (A–E, F–K…) · + hỏi theo khoảng nhanh · − cả hai dễ lệch | Khung chia đôi: bên trái năm nhãn xóm, mỗi nhãn một mũi tên vào một sổ; bên phải dải khoá A–Z cắt thành từng khúc liền nhau, một khúc đông nghịt. | FACT [S1] |
 | 10 | 62–69s | Cách mới là **hash partitioning**: tính một con số từ khoá, rồi chia theo số đó. Tải rải đều hơn. Nhưng hộ cùng xóm nằm rải rác — hỏi cả xóm phải hỏi mọi shard. | `hash(key) → shard` · + tải đều hơn · − hỏi theo nhóm/khoảng phải hỏi mọi shard | Các khoá đi qua một "cối xay" `hash`, rơi đều vào năm ô; câu hỏi "cả xóm Chợ" toả ra cả năm ô. | FACT [S1][S3] |
@@ -52,3 +52,4 @@ Chọn shard key sao cho **công việc** chia đều chứ không chỉ dữ li
 ## Lịch sử sửa
 - **v2 (2026-10-26)** — theo `fact-check.md` v1 (failed, 1 major · 3 minor) và quyết định của lead: **major** nhịp 9 tách rõ "chia theo danh sách giá trị (xóm)" với `range partitioning` (theo khoảng khoá liền nhau, ưu điểm là hỏi theo khoảng); không gộp nhãn. Minor: "mảnh nóng" theo glossary; nhịp 8 "phân bố lệch" gồm cả lượt hỏi; nhịp 11 "hộ bà Hai" thay "quầy bà Hai" (khớp khoá tên chủ hộ); rút gọn nhịp 2, 3, 6, 10, 12; dồn mốc thời gian để kết thúc ≤ 90s.
 - v2.1 (2026-10-26, lead) — theo re-check N1: nối shard key với partition key của tập 14.
+- v2.2 (2026-10-28, lead) — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (chỉ đổi câu dẫn, không đổi nội dung kỹ thuật; không cần fact-check lại).

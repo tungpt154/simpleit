@@ -1,0 +1,161 @@
+1
+00:00:00,000 --> 00:00:01,880
+Năm cuốn sổ. Một người ngập việc.
+
+2
+00:00:01,980 --> 00:00:03,060
+Bốn người ngồi chơi.
+
+3
+00:00:03,340 --> 00:00:05,300
+Làng Đình Sinh, hơn năm nghìn người.
+
+4
+00:00:05,380 --> 00:00:07,620
+Sổ chia theo xóm, mỗi xóm một người giữ.
+
+5
+00:00:07,800 --> 00:00:10,460
+Xóm Thượng: dăm người. Xóm Bến: vài chục.
+
+6
+00:00:10,660 --> 00:00:13,540
+Xóm Chợ: hàng trăm. Ai buôn bán cũng dọn về gần chợ —
+
+7
+00:00:13,620 --> 00:00:15,340
+xóm ấy đông gấp mười các xóm khác.
+
+8
+00:00:15,600 --> 00:00:17,540
+Cả làng lại chờ — chờ đúng một người.
+
+9
+00:00:17,740 --> 00:00:18,720
+Ông Lành đổi cách chia:
+
+10
+00:00:18,800 --> 00:00:21,420
+lấy tên chủ hộ, tính theo một quy tắc cố định ra một số,
+
+11
+00:00:21,520 --> 00:00:23,740
+từ một đến năm. Số nào vào sổ ấy.
+
+12
+00:00:23,860 --> 00:00:26,940
+Cái giá: muốn tra "cả xóm Chợ" phải lật đủ năm cuốn.
+
+13
+00:00:27,160 --> 00:00:28,920
+Trong hệ thống, một shard bị dồn việc hơn hẳn
+
+14
+00:00:29,000 --> 00:00:31,040
+các shard khác gọi là hot partition —
+
+15
+00:00:31,120 --> 00:00:31,940
+mảnh nóng.
+
+16
+00:00:32,100 --> 00:00:34,240
+Gốc rễ là phân bố lệch — data skew —
+
+17
+00:00:34,320 --> 00:00:35,780
+vì shard key chia không đều:
+
+18
+00:00:35,860 --> 00:00:38,260
+xóm thì đông người, đông việc; xóm thì vắng.
+
+19
+00:00:38,480 --> 00:00:40,300
+Chia theo xóm là chia theo một danh sách giá trị:
+
+20
+00:00:40,400 --> 00:00:41,820
+xóm nào sổ nấy.
+
+21
+00:00:41,920 --> 00:00:44,640
+Còn range partitioning chia theo khoảng khoá liền nhau,
+
+22
+00:00:44,740 --> 00:00:47,720
+như tên vần A đến E một sổ: hỏi theo khoảng thì nhanh.
+
+23
+00:00:48,500 --> 00:00:49,800
+Cả hai đều dễ lệch.
+
+24
+00:00:49,980 --> 00:00:51,660
+Cách mới là hash partitioning:
+
+25
+00:00:51,780 --> 00:00:53,220
+tính một con số từ khoá,
+
+26
+00:00:53,300 --> 00:00:55,380
+rồi chia theo số đó. Tải rải đều hơn.
+
+27
+00:00:55,500 --> 00:00:56,960
+Nhưng hộ cùng xóm nằm rải rác —
+
+28
+00:00:57,040 --> 00:00:58,740
+hỏi cả xóm phải hỏi mọi shard.
+
+29
+00:00:58,920 --> 00:01:00,580
+Và hash không cứu được một khoá quá nóng:
+
+30
+00:01:00,680 --> 00:01:02,340
+cùng một khoá luôn ra cùng một số.
+
+31
+00:01:02,580 --> 00:01:04,780
+Hộ bà Hai buôn gạo, ngày ghi cả trăm dòng —
+
+32
+00:01:04,860 --> 00:01:06,300
+vẫn dồn vào đúng một cuốn.
+
+33
+00:01:06,500 --> 00:01:09,240
+Khác với làng ở chỗ: máy tính hash trong nháy mắt.
+
+34
+00:01:09,520 --> 00:01:10,800
+Nhưng nếu chỉ chia lấy dư,
+
+35
+00:01:10,880 --> 00:01:12,980
+thêm shard là phần lớn khoá đổi chỗ.
+
+36
+00:01:13,250 --> 00:01:15,980
+Chia đều số cuốn sổ chưa đủ.
+Phải chia đều công việc.
+
+37
+00:01:16,300 --> 00:01:18,220
+Nhưng rồi… cả chợ ngày nào cũng hỏi kho:
+
+38
+00:01:18,360 --> 00:01:19,720
+"Giá gạo hôm nay bao nhiêu?"
+
+39
+00:01:20,180 --> 00:01:22,620
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+40
+00:01:20,180 --> 00:01:24,940
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

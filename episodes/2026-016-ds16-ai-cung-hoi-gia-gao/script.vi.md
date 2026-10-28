@@ -2,7 +2,7 @@
 
 - **ID:** 2026-016-ds16-ai-cung-hoi-gia-gao
 - **Series:** Chuyện làng Đình Sinh — tập 16/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~328 → **Ước lượng:** ~85–90s
 - **Ý chính:** Câu hỏi lặp đi lặp lại thì giữ sẵn câu trả lời ở chỗ gần — nhanh hơn, đỡ việc cho kho, nhưng có thể cũ.
 
@@ -22,12 +22,12 @@
 | 4 | 17–26s | Lúc chợ đông: ai mua bán cũng chạy vào kho. "Giá gạo hôm nay bao nhiêu?" Cùng một câu, cùng một con số, trả lời trăm lần. | **Chợ đông — một câu, trăm lần** | Bong bóng thoại nhân lên; vạch đếm trên cột kho dày đặc. | ASSUMPTION |
 | 5 | 26–36s | Bà Hai chạy đi chạy về, khách đứng chờ ở quầy. Trong kho, gạo cần xuất thì nằm đó — chú Tào còn bận trả lời. | **Ai cũng chờ — kho đứng việc** | Chia đôi khung: quầy bà Hai có khách chờ; trong kho bao gạo xếp chờ xuất, chú Tào quay lưng với chúng. | ASSUMPTION |
 | 6 | 36–48s | Chú Tào nghĩ ra một cách: viết giá lên tấm bảng ở cổng chợ. Ai cần thì nhìn bảng. Bảng chưa có thứ mình cần thì mới vào kho hỏi, rồi chép lên cho người sau. Cái giá phải trả: bảng chỉ đúng khi giá chưa đổi. | **Bảng giá ở cổng chợ** · *cái giá: bảng có thể sai* | Tấm bảng gỗ ở cổng chợ, phấn trắng: "Gạo tẻ: …". Dân đứng nhìn bảng rồi quay đi; một người chép thêm dòng "Gạo nếp". | ASSUMPTION |
-| 7 | 48–53s | *(tiếng mõ)* Trong phần mềm, tấm bảng ấy gọi là **cache** — bộ nhớ đệm. | **CACHE** · bộ nhớ đệm | Tờ giấy lật sang mặt sau, sơ đồ mực chàm: ô "App" → ô "Cache" (biểu tượng bảng giá) → ô "Database" (biểu tượng kho lương). | FACT [S1] |
+| 7 | 48–53s | *(tiếng mõ)* Trong hệ thống, tấm bảng ấy gọi là **cache** — bộ nhớ đệm. | **CACHE** · bộ nhớ đệm | Tờ giấy lật sang mặt sau, sơ đồ mực chàm: ô "App", ô "Cache" (biểu tượng bảng giá), ô "Database" (biểu tượng kho lương); App hỏi Cache trước, rồi mới hỏi Database. | FACT [S1] |
 | 8 | 53–61s | Cache giữ tạm bản sao của dữ liệu hay được hỏi, ở chỗ gần hơn nơi gốc. Nhờ vậy trả lời nhanh hơn — **latency** giảm — và nơi gốc đỡ phải gánh. | `latency` ↓ · tải lên database ↓ | Mũi tên ngắn từ App sang Cache; mũi tên tới Database mảnh dần. | FACT [S1][S3] |
-| 9 | 61–69s | Nhìn bảng thấy ngay: **cache hit**. Bảng chưa có: **cache miss** — phải vào kho, rồi ghi lên bảng cho lần sau. | `cache hit` ✓ · `cache miss` → database → ghi vào cache | Hai nhánh: dấu ✓ cạnh biểu tượng bảng; nhánh miss đi vòng vào kho rồi quay về bảng. | FACT [S2][S4] |
+| 9 | 61–69s | Nhìn bảng thấy ngay: **cache hit**. Bảng chưa có: **cache miss** — phải vào kho, rồi ghi lên bảng cho lần sau. | `cache hit` ✓ · `cache miss` → database → ghi vào cache | Hai nhánh: dấu ✓ cạnh biểu tượng bảng; nhánh miss: App hỏi bảng trước, rồi mới vào kho, rồi ghi lên bảng. | FACT [S2][S4] |
 | 10 | 69–77s | Cache hợp với dữ liệu đọc nhiều, ít đổi — **read-heavy** — như giá gạo. Nếu hầu như lần nào cũng miss, cái bảng chỉ thêm việc. | `read-heavy` · đọc ≫ ghi | Cán cân: bên "đọc" nặng trĩu, bên "ghi" nhẹ tênh. | FACT [S1][S2] |
 | 11 | 77–81s | Và vì là bản sao, dữ liệu trong cache có thể cũ hơn nơi gốc. | **Bản sao có thể cũ** | Con số trên bảng nhạt dần so với con số trong kho. | FACT [S2][S3] |
-| 12 | 81–86s | Khác với làng ở chỗ: chỗ trong cache có hạn, thường nhỏ hơn nơi gốc. Đầy rồi thì phải xoá bớt — thường là thứ lâu rồi không ai hỏi. | **Khác với làng:** cache có chỗ hạn chế — đầy thì xoá bớt thứ lâu không ai hỏi | Tấm bảng nhỏ lại; dòng lâu không ai nhìn bị xoá phấn. | FACT [S2] |
+| 12 | 81–86s | Khác với làng ở chỗ: chỗ trong cache có hạn, thường nhỏ hơn nơi gốc. Đầy rồi thì phải xoá bớt — thường là thứ lâu rồi không ai hỏi. | **Khác với làng:** cache có chỗ hạn chế — đầy thì xoá bớt, thường là thứ lâu không ai hỏi | Tấm bảng nhỏ lại; dòng lâu không ai nhìn bị xoá phấn. | FACT [S2] |
 | 13 | 86–90s | Câu hỏi giống nhau không cần đi tận kho để trả lời. | Cartouche đỏ son: *"Câu hỏi giống nhau không cần đi tận kho để trả lời."* | Mặt trước tờ tranh: cổng chợ thông thoáng, chú Tào yên tâm xuất gạo; dấu đỏ góc tranh. | OPINION (câu kết của series, đúng về kỹ thuật) |
 | 14 | 90–93s | Nhưng rồi… giá gạo tăng sáng nay, bảng vẫn ghi giá cũ. | **Tập sau:** Bảng giá nói dối | Trong kho, chú Tào sửa con số; ngoài cổng, bảng vẫn con số cũ. | ASSUMPTION |
 
@@ -50,3 +50,5 @@ Dữ liệu được hỏi nhiều mà ít đổi thì giữ sẵn một bản s
 
 ## Lịch sử sửa
 - **v2 (2026-10-26)** — theo `fact-check.md` (minor #11): nhịp 12 bỏ "nhỏ hơn nơi gốc **nhiều**" → "chỗ trong cache có hạn, thường nhỏ hơn nơi gốc"; "thứ ít dùng" → "thứ lâu rồi không ai hỏi" (sát nghĩa LRU hơn). Cập nhật on-screen/visual nhịp 12 và ghi chú fact-checker tương ứng.
+- **v2.1 (2026-10-28)** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro).
+- v2.1 (2026-10-28, lead) — đồng bộ cột Visual nhịp 7/9 và on-screen nhịp 12 với storyboard sau re-check; VO không đổi.

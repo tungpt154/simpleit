@@ -1,0 +1,149 @@
+1
+00:00:00,000 --> 00:00:02,620
+Một câu hỏi. Chú Tào trả lời từ sáng đến tối.
+
+2
+00:00:02,780 --> 00:00:04,940
+Làng Đình Sinh, năm ấy có năm nghìn người.
+
+3
+00:00:05,020 --> 00:00:06,360
+Sổ đã chia về từng xóm.
+
+4
+00:00:06,420 --> 00:00:08,500
+Nhưng giá gạo hôm nay thì chỉ kho lương biết.
+
+5
+00:00:08,600 --> 00:00:10,460
+Lúc chợ vắng: vài người ghé hỏi.
+
+6
+00:00:10,560 --> 00:00:12,100
+Chú Tào vừa đong gạo vừa trả lời.
+
+7
+00:00:12,340 --> 00:00:14,660
+Lúc chợ đông: ai mua bán cũng chạy vào kho.
+
+8
+00:00:14,800 --> 00:00:16,120
+"Giá gạo hôm nay bao nhiêu?"
+
+9
+00:00:16,220 --> 00:00:18,600
+Cùng một câu, cùng một con số, trả lời trăm lần.
+
+10
+00:00:18,960 --> 00:00:21,400
+Bà Hai chạy đi chạy về, khách đứng chờ ở quầy.
+
+11
+00:00:21,500 --> 00:00:23,180
+Trong kho, gạo cần xuất thì nằm đó —
+
+12
+00:00:23,260 --> 00:00:24,400
+chú Tào còn bận trả lời.
+
+13
+00:00:24,700 --> 00:00:27,660
+Chú Tào nghĩ ra một cách: viết giá lên tấm bảng ở cổng chợ.
+
+14
+00:00:28,240 --> 00:00:29,220
+Ai cần thì nhìn bảng.
+
+15
+00:00:29,460 --> 00:00:31,520
+Bảng chưa có thứ mình cần thì mới vào kho hỏi,
+
+16
+00:00:31,600 --> 00:00:32,860
+rồi chép lên cho người sau.
+
+17
+00:00:33,040 --> 00:00:35,500
+Cái giá phải trả: bảng chỉ đúng khi giá chưa đổi.
+
+18
+00:00:35,880 --> 00:00:38,840
+Trong hệ thống, tấm bảng ấy gọi là cache — bộ nhớ đệm.
+
+19
+00:00:39,060 --> 00:00:41,560
+Cache giữ tạm bản sao của dữ liệu hay được hỏi,
+
+20
+00:00:41,640 --> 00:00:42,940
+ở chỗ gần hơn nơi gốc.
+
+21
+00:00:43,020 --> 00:00:45,260
+Nhờ vậy trả lời nhanh hơn — latency giảm —
+
+22
+00:00:45,340 --> 00:00:46,740
+và nơi gốc đỡ phải gánh.
+
+23
+00:00:46,960 --> 00:00:48,600
+Nhìn bảng thấy ngay: cache hit.
+
+24
+00:00:48,680 --> 00:00:50,900
+Bảng chưa có: cache miss — phải vào kho,
+
+25
+00:00:50,980 --> 00:00:52,480
+rồi ghi lên bảng cho lần sau.
+
+26
+00:00:52,700 --> 00:00:54,840
+Cache hợp với dữ liệu đọc nhiều, ít đổi —
+
+27
+00:00:54,900 --> 00:00:56,520
+read-heavy — như giá gạo.
+
+28
+00:00:56,600 --> 00:00:59,260
+Nếu hầu như lần nào cũng miss, cái bảng chỉ thêm việc.
+
+29
+00:00:59,480 --> 00:01:02,840
+Và vì là bản sao, dữ liệu trong cache có thể cũ hơn nơi gốc.
+
+30
+00:01:03,060 --> 00:01:05,160
+Khác với làng ở chỗ: chỗ trong cache có hạn,
+
+31
+00:01:05,240 --> 00:01:06,400
+thường nhỏ hơn nơi gốc.
+
+32
+00:01:06,720 --> 00:01:07,900
+Đầy rồi thì phải xoá bớt —
+
+33
+00:01:07,980 --> 00:01:09,520
+thường là thứ lâu rồi không ai hỏi.
+
+34
+00:01:09,800 --> 00:01:12,460
+Câu hỏi giống nhau không cần
+đi tận kho để trả lời.
+
+35
+00:01:12,780 --> 00:01:15,580
+Nhưng rồi… giá gạo tăng sáng nay, bảng vẫn ghi giá cũ.
+
+36
+00:01:16,100 --> 00:01:18,520
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+37
+00:01:16,100 --> 00:01:20,940
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

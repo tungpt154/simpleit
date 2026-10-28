@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 78.22,
+  "total": 81.38,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "46–52s",
-      "text": "Trong phần mềm, đó là sharding — chia mảnh dữ liệu: khi dữ liệu và việc đã quá sức một máy, chia ra nhiều phần, mỗi phần một máy giữ.",
-      "tts_text": "Trong phần mềm, đó là sharding — chia mảnh dữ liệu: khi dữ liệu và việc đã quá sức một máy, chia ra nhiều phần, mỗi phần một máy giữ.",
+      "text": "Trong hệ thống, đó là sharding — chia mảnh dữ liệu: khi dữ liệu và việc đã quá sức một máy, chia ra nhiều phần, mỗi phần một máy giữ.",
+      "tts_text": "Trong hệ thống, đó là sharding — chia mảnh dữ liệu: khi dữ liệu và việc đã quá sức một máy, chia ra nhiều phần, mỗi phần một máy giữ.",
       "start": 34.92,
-      "duration": 7.12
+      "duration": 7.36
     },
     {
       "beat": 8,
       "planned": "52–57s",
       "text": "Mỗi phần là một shard: cùng kiểu sổ, nhưng giữ những dòng khác nhau.",
       "tts_text": "Mỗi phần là một shard: cùng kiểu sổ, nhưng giữ những dòng khác nhau.",
-      "start": 42.34,
+      "start": 42.58,
       "duration": 3.28
     },
     {
@@ -72,7 +72,7 @@
       "planned": "57–63s",
       "text": "Thứ quyết định dòng nào vào shard nào gọi là partition key — ở làng, đó là tên xóm. Biết khoá là biết hỏi máy nào.",
       "tts_text": "Thứ quyết định dòng nào vào shard nào gọi là partition key — ở làng, đó là tên xóm. Biết khoá là biết hỏi máy nào.",
-      "start": 45.92,
+      "start": 46.16,
       "duration": 5.76
     },
     {
@@ -80,7 +80,7 @@
       "planned": "63–70s",
       "text": "Mỗi shard chỉ gánh một phần việc. Cần thêm sức thì thêm shard, thêm máy — miễn là khoá còn chia nhỏ được.",
       "tts_text": "Mỗi shard chỉ gánh một phần việc. Cần thêm sức thì thêm shard, thêm máy — miễn là khoá còn chia nhỏ được.",
-      "start": 51.98,
+      "start": 52.22,
       "duration": 5.68
     },
     {
@@ -88,7 +88,7 @@
       "planned": "70–77s",
       "text": "Cái giá: câu hỏi cho cả làng là cross-shard query — phải hỏi mọi shard rồi gộp lại. Và nhanh nhất cũng chỉ bằng shard chậm nhất.",
       "tts_text": "Cái giá: câu hỏi cho cả làng là cross-shard query — phải hỏi mọi shard rồi gộp lại. Và nhanh nhất cũng chỉ bằng shard chậm nhất.",
-      "start": 57.96,
+      "start": 58.2,
       "duration": 6.8
     },
     {
@@ -96,7 +96,7 @@
       "planned": "77–83s",
       "text": "Khác với làng ở chỗ: shard không phải bản sao. Mỗi shard giữ phần riêng — nên mỗi shard vẫn cần bản sao của chính nó.",
       "tts_text": "Khác với làng ở chỗ: shard không phải bản sao. Mỗi shard giữ phần riêng — nên mỗi shard vẫn cần bản sao của chính nó.",
-      "start": 65.06,
+      "start": 65.3,
       "duration": 5.84
     },
     {
@@ -104,7 +104,7 @@
       "planned": "83–88s",
       "text": "Không ai đọc nhanh được một cuốn sổ quá dày. Nhưng năm người đọc được năm cuốn mỏng.",
       "tts_text": "Không ai đọc nhanh được một cuốn sổ quá dày. Nhưng năm người đọc được năm cuốn mỏng.",
-      "start": 71.2,
+      "start": 71.44,
       "duration": 4.08
     },
     {
@@ -112,8 +112,17 @@
       "planned": "88–90s",
       "text": "Nhưng rồi… xóm Chợ đông gấp mười các xóm khác.",
       "tts_text": "Nhưng rồi… xóm Chợ đông gấp mười các xóm khác.",
-      "start": 75.58,
+      "start": 75.82,
       "duration": 2.64
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 79.06,
+      "duration": 2.32
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 75.66,
+  "total": 78.42,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "48–53s",
-      "text": "Trong phần mềm, tấm bảng ấy gọi là cache — bộ nhớ đệm.",
-      "tts_text": "Trong phần mềm, tấm bảng ấy gọi là cache — bộ nhớ đệm.",
+      "text": "Trong hệ thống, tấm bảng ấy gọi là cache — bộ nhớ đệm.",
+      "tts_text": "Trong hệ thống, tấm bảng ấy gọi là cache — bộ nhớ đệm.",
       "start": 35.88,
-      "duration": 3.04
+      "duration": 2.88
     },
     {
       "beat": 8,
       "planned": "53–61s",
       "text": "Cache giữ tạm bản sao của dữ liệu hay được hỏi, ở chỗ gần hơn nơi gốc. Nhờ vậy trả lời nhanh hơn — latency giảm — và nơi gốc đỡ phải gánh.",
       "tts_text": "Cache giữ tạm bản sao của dữ liệu hay được hỏi, ở chỗ gần hơn nơi gốc. Nhờ vậy trả lời nhanh hơn — latency giảm — và nơi gốc đỡ phải gánh.",
-      "start": 39.22,
+      "start": 39.06,
       "duration": 7.6
     },
     {
@@ -72,7 +72,7 @@
       "planned": "61–69s",
       "text": "Nhìn bảng thấy ngay: cache hit. Bảng chưa có: cache miss — phải vào kho, rồi ghi lên bảng cho lần sau.",
       "tts_text": "Nhìn bảng thấy ngay: cache hit. Bảng chưa có: cache miss — phải vào kho, rồi ghi lên bảng cho lần sau.",
-      "start": 47.12,
+      "start": 46.96,
       "duration": 5.44
     },
     {
@@ -80,7 +80,7 @@
       "planned": "69–77s",
       "text": "Cache hợp với dữ liệu đọc nhiều, ít đổi — read-heavy — như giá gạo. Nếu hầu như lần nào cũng miss, cái bảng chỉ thêm việc.",
       "tts_text": "Cache hợp với dữ liệu đọc nhiều, ít đổi — read-heavy — như giá gạo. Nếu hầu như lần nào cũng miss, cái bảng chỉ thêm việc.",
-      "start": 52.86,
+      "start": 52.7,
       "duration": 6.48
     },
     {
@@ -88,7 +88,7 @@
       "planned": "77–81s",
       "text": "Và vì là bản sao, dữ liệu trong cache có thể cũ hơn nơi gốc.",
       "tts_text": "Và vì là bản sao, dữ liệu trong cache có thể cũ hơn nơi gốc.",
-      "start": 59.64,
+      "start": 59.48,
       "duration": 3.28
     },
     {
@@ -96,7 +96,7 @@
       "planned": "81–86s",
       "text": "Khác với làng ở chỗ: chỗ trong cache có hạn, thường nhỏ hơn nơi gốc. Đầy rồi thì phải xoá bớt — thường là thứ lâu rồi không ai hỏi.",
       "tts_text": "Khác với làng ở chỗ: chỗ trong cache có hạn, thường nhỏ hơn nơi gốc. Đầy rồi thì phải xoá bớt — thường là thứ lâu rồi không ai hỏi.",
-      "start": 63.22,
+      "start": 63.06,
       "duration": 6.4
     },
     {
@@ -104,7 +104,7 @@
       "planned": "86–90s",
       "text": "Câu hỏi giống nhau không cần đi tận kho để trả lời.",
       "tts_text": "Câu hỏi giống nhau không cần đi tận kho để trả lời.",
-      "start": 69.92,
+      "start": 69.76,
       "duration": 2.72
     },
     {
@@ -112,8 +112,17 @@
       "planned": "90–93s",
       "text": "Nhưng rồi… giá gạo tăng sáng nay, bảng vẫn ghi giá cũ.",
       "tts_text": "Nhưng rồi… giá gạo tăng sáng nay, bảng vẫn ghi giá cũ.",
-      "start": 72.94,
+      "start": 72.78,
       "duration": 2.72
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 76.1,
+      "duration": 2.32
     }
   ]
 }

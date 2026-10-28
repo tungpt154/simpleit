@@ -83,3 +83,13 @@ Phương pháp: tải lại S1 (Azure Sharding pattern), S2 (Azure WAF partition
 | N5 | Header "Ý chính" | Còn cụm "việc ghi và tra của cả làng" (không phải VO). | nit | Đổi thành "việc ghi của cả làng" cho đồng bộ. |
 
 **Verdict:** **passed** — 0 blocker · 0 major · 0 minor mở (3 nit tuỳ chọn).
+
+## Re-check (v2.3) — 2026-10-28
+
+- **Script đã kiểm:** script.vi.md (v2.3). `git diff HEAD -- script.vi.md` chỉ có 3 hunk: số phiên bản, nhịp 7 VO "Trong phần mềm" → "Trong hệ thống", dòng lịch sử v2.3. Không đổi on-screen, nhãn, visual hay khẳng định kỹ thuật nào khác.
+- **Câu dẫn:** "Trong hệ thống, …" khớp bible §5 (câu dẫn cố định). Đổi cách dẫn, không đổi nghĩa; nhãn FACT [S1][S2] của nhịp 7 vẫn đúng.
+- **VO vs script:** so sánh bằng chương trình `assets/audio/vo.vi/vo.json` (15 nhịp) với cột VO của script, bỏ ghi chú *(tiếng mõ)* và dấu `**`. Nhịp 1–14 khớp từng ký tự (14/14). Nhịp 15 (outro) khớp từng ký tự `series/dinh-sinh/outro.vi.txt`: "Follow kênh và ấn thích để không bỏ lỡ video mới!". Tổng VO 81,38s (voice Thanh Bình, gap 0,3s), nằm trong khung ≤ 90s.
+- **Nguồn:** tải lại S1–S4 ngày 2026-10-28, tìm đúng nguyên văn. S1 (6/6 câu), S3 (2/2), S4 (1/1) khớp. S2: "Replicate each partition to provide added protection against failure" khớp; định nghĩa Horizontal partitioning khớp nội dung, chỉ khác khoảng trắng trong HTML ("shard ,"). Không có nguồn nào đổi.
+- **Bảo mật / PII / ẩn danh / opinion:** không đổi so với bản đã passed (nhịp 13 vẫn gắn OPINION).
+
+**Verdict:** **passed** — 0 blocker · 0 major · 0 minor mở (N3, N5 đã được sửa ở v2.2; N4 là nit tuỳ chọn, giữ nguyên).
