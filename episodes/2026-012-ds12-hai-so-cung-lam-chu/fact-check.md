@@ -83,3 +83,10 @@ Phương pháp: tải lại S1–S6; Raft PDF trích bằng `pdftotext` (bản k
 **Ghi chú (nit, không chặn):** sổ ông Lành có 10 ngày ghi riêng mà sổ đình không có; gọi nó "thiếu dòng hơn" là đơn giản hoá — Raft so term của entry cuối trước (entry ghi theo khoá cũ thua entry theo khoá mới), không đếm dòng. Ghi chú cho fact-checker đã nêu điều này; chấp nhận được ở mức beginner. Dòng "Số âm tiết (VO): ~321" ở đầu script nên cập nhật thành ~322 (không ảnh hưởng nội dung).
 
 **Verdict:** **passed** — 0 blocker · 0 major · 0 minor mở.
+
+## Re-check (v2.2) — 2026-10-28
+
+- Thay đổi duy nhất: nhịp 7 "Trong phần mềm" → "Trong hệ thống" (câu dẫn cố định, bible §5). Khẳng định kỹ thuật (split brain = hai nơi cùng tưởng mình là chính) không đổi; nguồn [S6][S5] vẫn áp dụng. Các nhịp khác khớp từng chữ với v2.1.
+- Ghi chú VO: ASR không nghe ra cụm "Khác với làng ở chỗ" ở nhịp 13 (trong file đánh số 13) → QA phải nghe lại bằng tai.
+
+**Verdict:** **passed** (không đổi).

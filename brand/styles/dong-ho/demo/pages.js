@@ -9,6 +9,7 @@ const SHEETS = {
   cast1: { title: 'BỘ NHÂN VẬT', sub: 'Tờ 1/2', ids: ['cuBa', 'cam', 'quyt', 'dua', 'mit', 'na', 'baHai', 'bacThiet', 'ongLanh'] },
   cast2: { title: 'BỘ NHÂN VẬT', sub: 'Tờ 2/2', ids: ['chuTao', 'ongCong', 'anhTuan', 'thayPhuc', 'nguoiLa', 'danNonLa', 'danQuaiThao', 'beHaiBui', 'cuBaSeated'] },
   cast3: { title: 'DÁNG NGỒI', sub: 'Tờ phụ (tập 1–2)', ids: ['bacThietSit', 'quytSit', 'duaSit', 'mitSit', 'naSit', 'quytLie'] },
+  cast4: { title: 'NGƯỜI GIỮ SỔ', sub: 'Tờ phụ (tập 12)', ids: ['ongLanh', 'giuSoDinh', 'giuSoBa', 'giuSoHai', 'giuSoNam'], opt: { ongLanh: { robe: 'R', sleeve: 'K', book: 'teal' } } },
 };
 const COLX = [205, 540, 875], ROWY = [560, 1060, 1560];
 function sheetLayers(id) {
@@ -19,7 +20,8 @@ function sheetLayers(id) {
       // ground: a short wavy line and two tufts
       stroke(q([cx - 120, by + 4], [cx, by - 6], [cx + 120, by + 4], 10), LT + 1, { taper: [.2, .2] });
       [-84, 92].forEach(dx => { for (let t = -1; t <= 1; t++) stroke(q([cx + dx, by + 2], [cx + dx + t * 8, by - 12], [cx + dx + t * 14, by - 26 + Math.abs(t) * 8], 4), LT - 1, { taper: [0, .6] }); });
-      c.draw(k, cx, by - 4, s, 1);
+      k.opt = (SHEETS[id].opt || {})[cid] || {};   // ds12: per-sheet options (ông Lành in his red robe with the teal book)
+      c.draw(k, cx, by - 4, s, 1); k.opt = {};
     });
   };
 }
@@ -50,6 +52,7 @@ export const PAGES = {
   cast1: { paper: 'front', layers: sheetLayers('cast1'), overlay: sheetOverlay('cast1') },
   cast2: { paper: 'front', layers: sheetLayers('cast2'), overlay: sheetOverlay('cast2') },
   cast3: { paper: 'front', layers: sheetLayers('cast3'), overlay: sheetOverlay('cast3') },
+  cast4: { paper: 'front', layers: sheetLayers('cast4'), overlay: sheetOverlay('cast4') },
 };
 
 // ───────── Engineering: the back of the sheet ─────────

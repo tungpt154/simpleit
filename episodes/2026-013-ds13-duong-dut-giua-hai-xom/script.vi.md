@@ -2,7 +2,7 @@
 
 - **ID:** 2026-013-ds13-duong-dut-giua-hai-xom
 - **Series:** Chuyện làng Đình Sinh — tập 13/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.3
 - **Số âm tiết (VO):** ~328 → **Ước lượng:** ~88–90s
 - **Ý chính:** Khi đường giữa hai nơi bị cắt, không thể vừa luôn trả lời vừa luôn đúng — phải chọn, và có thể chọn khác nhau cho từng việc.
 
@@ -22,7 +22,7 @@
 | 4 | 15–23s | Giờ đầu: bà Hai chờ. Buổi chiều: hàng người dài ra. Ngày thứ hai: có nhà hết gạo nấu. | **Giờ đầu: chờ · Chiều: đông · Ngày 2: hết gạo** | Ba khung nhỏ: bà Hai ngồi đợi; hàng người dài; nồi không trên bếp. | ASSUMPTION |
 | 5 | 23–29s | Bán tiếp, có khi kho chỉ còn mười bao mà quầy đã bán hai mươi. Ngừng bán thì sổ luôn đúng — nhưng dân phải chờ. | **Bán tiếp:** có thể bán quá · **Ngừng:** đúng, nhưng chờ | Khung chia đôi: bên trái chồng bao gạo "ma" vượt kho; bên phải cửa quầy đóng. | ASSUMPTION |
 | 6 | 29–44s | Cụ Bá quyết: tuỳ việc. Gạo cứu đói vẫn bán, mỗi nhà một đấu, đối chiếu sau. Còn giấy mua bán ruộng thì dừng, đợi thông đường. Cái giá: có nhà mua thiếu, có việc phải chờ. | **Gạo cứu đói:** bán · giới hạn 1 đấu/nhà · đối chiếu sau · **Giấy ruộng:** dừng · **Giá:** thiếu và chờ | Quầy bà Hai mở với biển "Mỗi nhà 1 đấu"; bên cạnh, bàn giấy ruộng úp sổ, biển "Đợi thông đường". | ASSUMPTION |
-| 7 | 44–48s | *(tiếng mõ)* Trong phần mềm, đường đứt giữa hai nhóm máy gọi là **network partition** — phân mảnh mạng: mạng bị chia cắt. | **NETWORK PARTITION** · phân mảnh mạng | Tờ giấy lật sang mặt sau. Hai cụm máy, dây nối giữa đứt; biểu tượng con nước giữa hai cụm. | FACT [S1][S2] |
+| 7 | 44–48s | *(tiếng mõ)* Trong hệ thống, đường đứt giữa hai nhóm máy gọi là **network partition** — phân mảnh mạng: mạng bị chia cắt. | **NETWORK PARTITION** · phân mảnh mạng | Tờ giấy lật sang mặt sau. Hai cụm máy, dây nối giữa đứt; biểu tượng con nước giữa hai cụm. | FACT [S1][S2] |
 | 8 | 48–56s | Định lý **CAP** nói: khi đang có partition, không thể vừa luôn trả lời — **availability** — vừa luôn đúng như chỉ có một bản dữ liệu — **consistency**. | `CAP` · khi có partition: `C` hay `A` | Một cái cân: đĩa `C` và đĩa `A`; nhãn "chỉ khi đường đứt". | FACT [S3][S2] |
 | 9 | 56–62s | Bên nào vẫn nhận ghi, hai bên sẽ lệch nhau. Muốn không lệch, một bên phải tạm từ chối. | nhận ghi → lệch · giữ đúng → một bên từ chối | Hai cụm máy: một cụm ghi số mới, cụm kia số cũ; hoặc một cụm treo biển "tạm đóng". | FACT [S1] |
 | 10 | 62–70s | Câu "chọn 2 trong 3" dễ gây hiểu sai. Mạng đứt hay không, mình đâu được chọn. Và lúc đường thông, CAP không bắt mình bỏ C hay A — dù có hệ thống vẫn nới C cho nhanh. | ✕ *"chọn 2 trong 3"* · partition: không phải lựa chọn · bình thường: CAP không ép phải chọn · nhãn nhỏ dưới ô P: `P` = chịu được mạng chia cắt (partition tolerance) | Ba ô C–A–P, chữ "chọn 2" bị gạch; ô P đổi thành biểu tượng con nước "tự đến". | FACT [S1][S2] |
@@ -55,3 +55,4 @@ CAP chỉ ép bạn chọn khi mạng đứt: lúc ấy, với từng loại vi�
 ## Lịch sử sửa
 - **v2 (2026-10-26)** — theo `fact-check.md` v1 (failed, 1 major · 3 minor) và quyết định của lead: **major** nhịp 10 đổi câu tuyệt đối thành "lúc đường thông, CAP không bắt mình bỏ C hay A — dù có hệ thống vẫn nới C cho nhanh" (on-screen: "bình thường: CAP không ép phải chọn"). Minor: quầy bà Hai chuyển về xóm Chợ; "phân mảnh mạng" theo glossary; thêm nhãn `P` = partition tolerance; teaser khớp tập 14 v2; dồn mốc thời gian để kết thúc ≤ 90s.
 - v2.2 (2026-10-26, lead) — teaser đổi "tra một tên" → "ghi một dòng vào sổ" cho khớp tập 14 v2.2.
+- **v2.3 (2026-10-28)** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro).

@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 76.38,
+  "total": 80.26,
   "beats": [
     {
       "beat": 1,
@@ -9,7 +9,9 @@
       "text": "Có sẵn sổ dự phòng. Vậy mà bác Thiết vẫn bị đòi nợ lần nữa.",
       "tts_text": "Có sẵn sổ dự phòng. Vậy mà bác Thiết vẫn bị đòi nợ lần nữa.",
       "start": 0.0,
-      "duration": 3.36
+      "duration": 3.36,
+      "seed": 0,
+      "asr_diffs": []
     },
     {
       "beat": 2,
@@ -17,7 +19,18 @@
       "text": "Làng Đình Sinh, năm ấy có hai nghìn người. Sổ chính ở nhà ông Lành; bản đình chép theo.",
       "tts_text": "Làng Đình Sinh, năm ấy có hai nghìn người. Sổ chính ở nhà ông Lành; bản đình chép theo.",
       "start": 3.66,
-      "duration": 4.24
+      "duration": 4.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "làng",
+          "đàng"
+        ],
+        [
+          "lành bản",
+          "lạnh và"
+        ]
+      ]
     },
     {
       "beat": 3,
@@ -25,7 +38,18 @@
       "text": "Lụt về, ngập ngõ nhà ông Lành.",
       "tts_text": "Lụt về, ngập ngõ nhà ông Lành.",
       "start": 8.2,
-      "duration": 1.76
+      "duration": 1.76,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "lụt về",
+          "thụt vy"
+        ],
+        [
+          "ngõ",
+          "ngó"
+        ]
+      ]
     },
     {
       "beat": 4,
@@ -33,87 +57,176 @@
       "text": "Ngày đầu: chợ chờ. Ngày thứ hai: không ai ghi được. Ngày thứ ba: cụ Bá cho lấy bản đình làm sổ chính.",
       "tts_text": "Ngày đầu: chợ chờ. Ngày thứ hai: không ai ghi được. Ngày thứ ba: cụ Bá cho lấy bản đình làm sổ chính.",
       "start": 10.26,
-      "duration": 5.44
+      "duration": 5.6,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "ngày đầu chợ chờ",
+          ""
+        ]
+      ]
     },
     {
       "beat": 5,
       "planned": "23–31s",
       "text": "Nhưng bản đình thiếu vài dòng chưa kịp chép — có dòng bác Thiết trả nợ hôm trước lũ.",
       "tts_text": "Nhưng bản đình thiếu vài dòng chưa kịp chép — có dòng bác Thiết trả nợ hôm trước lũ.",
-      "start": 16.0,
-      "duration": 3.76
+      "start": 16.16,
+      "duration": 4.08,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "đình",
+          "đánh"
+        ]
+      ]
     },
     {
       "beat": 6,
       "planned": "31–46s",
       "text": "Luật mới: ba buổi không có tin sổ chính thì coi như hỏng; chỉ cụ Bá được quyết đổi. Từ nay, ghi dòng nào vào sổ chính, Cam chép ngay sang một bản khác, có biên nhận mới báo \"đã ghi\". Cái giá: ghi chậm hơn.",
       "tts_text": "Luật mới: ba buổi không có tin sổ chính thì coi như hỏng; chỉ cụ Bá được quyết đổi. Từ nay, ghi dòng nào vào sổ chính, Cam chép ngay sang một bản khác, có biên nhận mới báo \"đã ghi\". Cái giá: ghi chậm hơn.",
-      "start": 20.06,
-      "duration": 10.4
+      "start": 20.54,
+      "duration": 10.4,
+      "seed": 1,
+      "asr_diffs": []
     },
     {
       "beat": 7,
       "planned": "46–51s",
-      "text": "Trong phần mềm, chuyển sang bản dự phòng khi bản chính hỏng gọi là failover — chuyển đổi dự phòng.",
-      "tts_text": "Trong phần mềm, chuyển sang bản dự phòng khi bản chính hỏng gọi là failover — chuyển đổi dự phòng.",
-      "start": 30.76,
-      "duration": 4.72
+      "text": "Trong hệ thống, chuyển sang bản dự phòng khi bản chính hỏng gọi là failover — chuyển đổi dự phòng.",
+      "tts_text": "Trong hệ thống, chuyển sang bản dự phòng khi bản chính hỏng gọi là failover — chuyển đổi dự phòng.",
+      "start": 31.24,
+      "duration": 4.8,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "failover",
+          "fileover"
+        ]
+      ]
     },
     {
       "beat": 8,
       "planned": "51–56s",
       "text": "Để biết máy chính còn sống, các máy gửi tín hiệu đều đặn — heartbeat. Quá hạn không thấy, coi như hỏng.",
       "tts_text": "Để biết máy chính còn sống, các máy gửi tín hiệu đều đặn — heartbeat. Quá hạn không thấy, coi như hỏng.",
-      "start": 35.78,
-      "duration": 5.04
+      "start": 36.34,
+      "duration": 5.44,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "để",
+          "về"
+        ],
+        [
+          "heartbeat",
+          "hạt bịt"
+        ]
+      ]
     },
     {
       "beat": 9,
       "planned": "56–65s",
       "text": "Nếu máy chính báo \"đã ghi\" trước, chép sau — asynchronous replication — thì lúc failover, những dòng chưa kịp chép có thể mất. Chép càng trễ, mất càng nhiều.",
       "tts_text": "Nếu máy chính báo \"đã ghi\" trước, chép sau — asynchronous replication — thì lúc failover, những dòng chưa kịp chép có thể mất. Chép càng trễ, mất càng nhiều.",
-      "start": 41.12,
-      "duration": 8.32
+      "start": 42.08,
+      "duration": 8.32,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chính",
+          "trinh"
+        ]
+      ]
     },
     {
       "beat": 10,
       "planned": "65–72s",
       "text": "Nếu chờ ít nhất một máy chép xác nhận rồi mới báo — synchronous replication — thì khi chuyển sang đúng máy ấy, dòng đã báo không mất chỉ vì máy chính hỏng.",
       "tts_text": "Nếu chờ ít nhất một máy chép xác nhận rồi mới báo — synchronous replication — thì khi chuyển sang đúng máy ấy, dòng đã báo không mất chỉ vì máy chính hỏng.",
-      "start": 49.74,
-      "duration": 7.68
+      "start": 50.7,
+      "duration": 7.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nếu chờ",
+          "kiểu chở"
+        ],
+        [
+          "xác",
+          "xăng"
+        ]
+      ]
     },
     {
       "beat": 11,
       "planned": "72–76s",
       "text": "Cái giá: mỗi lần ghi chờ thêm ít nhất một vòng đi về — và bản chép hỏng thì việc ghi có thể treo.",
       "tts_text": "Cái giá: mỗi lần ghi chờ thêm ít nhất một vòng đi về — và bản chép hỏng thì việc ghi có thể treo.",
-      "start": 57.72,
-      "duration": 4.96
+      "start": 58.68,
+      "duration": 4.96,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "cái giá",
+          ""
+        ],
+        [
+          "và bản",
+          "vào bàn"
+        ]
+      ]
     },
     {
       "beat": 12,
       "planned": "76–81s",
       "text": "Khác với làng ở chỗ: máy không thấy nước lụt, chỉ thấy heartbeat im lặng — mà im lặng có khi chỉ là chậm.",
       "tts_text": "Khác với làng ở chỗ: máy không thấy nước lụt, chỉ thấy heartbeat im lặng — mà im lặng có khi chỉ là chậm.",
-      "start": 62.98,
-      "duration": 5.36
+      "start": 63.94,
+      "duration": 5.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khác",
+          "các"
+        ],
+        [
+          "im",
+          "âm"
+        ]
+      ]
     },
     {
       "beat": 13,
       "planned": "81–86s",
       "text": "Có bản dự phòng chưa đủ. Phải biết khi nào, và ai, được chuyển sang nó.",
       "tts_text": "Có bản dự phòng chưa đủ. Phải biết khi nào, và ai, được chuyển sang nó.",
-      "start": 68.64,
-      "duration": 3.92
+      "start": 69.6,
+      "duration": 3.92,
+      "seed": 0,
+      "asr_diffs": []
     },
     {
       "beat": 14,
       "planned": "86–90s",
       "text": "Nhưng rồi… nước rút, ông Lành về, lại ghi tiếp vào sổ cũ.",
       "tts_text": "Nhưng rồi… nước rút, ông Lành về, lại ghi tiếp vào sổ cũ.",
-      "start": 72.86,
-      "duration": 3.52
+      "start": 73.82,
+      "duration": 3.52,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 77.94,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
     }
   ]
 }

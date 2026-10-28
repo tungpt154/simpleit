@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 81.5,
+  "total": 83.62,
   "beats": [
     {
       "beat": 1,
@@ -9,7 +9,9 @@
       "text": "Bán tiếp thì có thể bán gạo không có. Ngừng bán thì cả xóm đói.",
       "tts_text": "Bán tiếp thì có thể bán gạo không có. Ngừng bán thì cả xóm đói.",
       "start": 0.0,
-      "duration": 3.28
+      "duration": 3.28,
+      "seed": 0,
+      "asr_diffs": []
     },
     {
       "beat": 2,
@@ -17,103 +19,205 @@
       "text": "Làng Đình Sinh, năm ấy có ba nghìn người. Kho gạo ở xóm Đông. Quầy bà Hai ở xóm Chợ. Bán bao nào, Cam chạy sang trừ sổ kho.",
       "tts_text": "Làng Đình Sinh, năm ấy có ba nghìn người. Kho gạo ở xóm Đông. Quầy bà Hai ở xóm Chợ. Bán bao nào, Cam chạy sang trừ sổ kho.",
       "start": 3.58,
-      "duration": 7.28
+      "duration": 6.72,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "làng đình",
+          "cảm bình"
+        ],
+        [
+          "trừ",
+          "chư"
+        ]
+      ]
     },
     {
       "beat": 3,
       "planned": "11–15s",
       "text": "Một đêm mưa, nước cắt con đường duy nhất.",
       "tts_text": "Một đêm mưa, nước cắt con đường duy nhất.",
-      "start": 11.16,
-      "duration": 2.16
+      "start": 10.6,
+      "duration": 2.16,
+      "seed": 0,
+      "asr_diffs": []
     },
     {
       "beat": 4,
       "planned": "15–23s",
       "text": "Giờ đầu: bà Hai chờ. Buổi chiều: hàng người dài ra. Ngày thứ hai: có nhà hết gạo nấu.",
       "tts_text": "Giờ đầu: bà Hai chờ. Buổi chiều: hàng người dài ra. Ngày thứ hai: có nhà hết gạo nấu.",
-      "start": 13.62,
-      "duration": 4.64
+      "start": 13.06,
+      "duration": 4.72,
+      "seed": 1,
+      "asr_diffs": []
     },
     {
       "beat": 5,
       "planned": "23–29s",
       "text": "Bán tiếp, có khi kho chỉ còn mười bao mà quầy đã bán hai mươi. Ngừng bán thì sổ luôn đúng — nhưng dân phải chờ.",
       "tts_text": "Bán tiếp, có khi kho chỉ còn mười bao mà quầy đã bán hai mươi. Ngừng bán thì sổ luôn đúng — nhưng dân phải chờ.",
-      "start": 18.56,
-      "duration": 5.52
+      "start": 18.08,
+      "duration": 5.52,
+      "seed": 0,
+      "asr_diffs": []
     },
     {
       "beat": 6,
       "planned": "29–44s",
       "text": "Cụ Bá quyết: tuỳ việc. Gạo cứu đói vẫn bán, mỗi nhà một đấu, đối chiếu sau. Còn giấy mua bán ruộng thì dừng, đợi thông đường. Cái giá: có nhà mua thiếu, có việc phải chờ.",
       "tts_text": "Cụ Bá quyết: tuỳ việc. Gạo cứu đói vẫn bán, mỗi nhà một đấu, đối chiếu sau. Còn giấy mua bán ruộng thì dừng, đợi thông đường. Cái giá: có nhà mua thiếu, có việc phải chờ.",
-      "start": 24.38,
-      "duration": 8.96
+      "start": 23.9,
+      "duration": 8.96,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "gạo",
+          "gào"
+        ],
+        [
+          "một",
+          "mùa"
+        ]
+      ]
     },
     {
       "beat": 7,
       "planned": "44–48s",
-      "text": "Trong phần mềm, đường đứt giữa hai nhóm máy gọi là network partition — phân mảnh mạng: mạng bị chia cắt.",
-      "tts_text": "Trong phần mềm, đường đứt giữa hai nhóm máy gọi là network partition — phân mảnh mạng: mạng bị chia cắt.",
-      "start": 33.64,
-      "duration": 5.12
+      "text": "Trong hệ thống, đường đứt giữa hai nhóm máy gọi là network partition — phân mảnh mạng: mạng bị chia cắt.",
+      "tts_text": "Trong hệ thống, đường đứt giữa hai nhóm máy gọi là network partition — phân mảnh mạng: mạng bị chia cắt.",
+      "start": 33.16,
+      "duration": 5.44,
+      "seed": 1,
+      "asr_diffs": []
     },
     {
       "beat": 8,
       "planned": "48–56s",
       "text": "Định lý CAP nói: khi đang có partition, không thể vừa luôn trả lời — availability — vừa luôn đúng như chỉ có một bản dữ liệu — consistency.",
       "tts_text": "Định lý xi-ây-pi nói: khi đang có partition, không thể vừa luôn trả lời — availability — vừa luôn đúng như chỉ có một bản dữ liệu — consistency.",
-      "start": 39.06,
-      "duration": 8.32
+      "start": 38.9,
+      "duration": 8.32,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xi ây pi",
+          "cip"
+        ]
+      ]
     },
     {
       "beat": 9,
       "planned": "56–62s",
       "text": "Bên nào vẫn nhận ghi, hai bên sẽ lệch nhau. Muốn không lệch, một bên phải tạm từ chối.",
       "tts_text": "Bên nào vẫn nhận ghi, hai bên sẽ lệch nhau. Muốn không lệch, một bên phải tạm từ chối.",
-      "start": 47.68,
-      "duration": 4.96
+      "start": 47.52,
+      "duration": 4.32,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "bên",
+          "hết"
+        ]
+      ]
     },
     {
       "beat": 10,
       "planned": "62–70s",
       "text": "Câu \"chọn 2 trong 3\" dễ gây hiểu sai. Mạng đứt hay không, mình đâu được chọn. Và lúc đường thông, CAP không bắt mình bỏ C hay A — dù có hệ thống vẫn nới C cho nhanh.",
       "tts_text": "Câu \"chọn 2 trong 3\" dễ gây hiểu sai. Mạng đứt hay không, mình đâu được chọn. Và lúc đường thông, xi-ây-pi không bắt mình bỏ C hay A — dù có hệ thống vẫn nới C cho nhanh.",
-      "start": 52.94,
-      "duration": 9.84
+      "start": 52.14,
+      "duration": 9.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "",
+          "phải phải"
+        ],
+        [
+          "xi ây pi",
+          "cap"
+        ]
+      ]
     },
     {
       "beat": 11,
       "planned": "70–76s",
       "text": "Mỗi việc có thể chọn khác nhau: mở có giới hạn, hoặc dừng hẳn. Đường thông thì đối chiếu, bù sai sót.",
       "tts_text": "Mỗi việc có thể chọn khác nhau: mở có giới hạn, hoặc dừng hẳn. Đường thông thì đối chiếu, bù sai sót.",
-      "start": 63.08,
-      "duration": 5.68
+      "start": 62.28,
+      "duration": 5.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "có giới",
+          "con dây"
+        ],
+        [
+          "hẳn",
+          "hạn"
+        ],
+        [
+          "bù",
+          "mụ"
+        ]
+      ]
     },
     {
       "beat": 12,
       "planned": "76–81s",
       "text": "Khác với làng ở chỗ: máy không thấy con nước, chỉ thấy bên kia chậm trả lời — và tự định chậm bao lâu thì coi là đứt.",
       "tts_text": "Khác với làng ở chỗ: máy không thấy con nước, chỉ thấy bên kia chậm trả lời — và tự định chậm bao lâu thì coi là đứt.",
-      "start": 69.06,
-      "duration": 6.0
+      "start": 68.26,
+      "duration": 6.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khác",
+          "các"
+        ]
+      ]
     },
     {
       "beat": 13,
       "planned": "81–86s",
       "text": "Khi đường đứt, không thể vừa luôn đúng vừa luôn mở cửa.",
       "tts_text": "Khi đường đứt, không thể vừa luôn đúng vừa luôn mở cửa.",
-      "start": 75.36,
-      "duration": 2.64
+      "start": 74.56,
+      "duration": 2.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khi đường đứt",
+          ""
+        ]
+      ]
     },
     {
       "beat": 14,
       "planned": "86–90s",
       "text": "Nhưng rồi… làng năm nghìn người, ghi một dòng vào sổ phải chờ nửa buổi.",
       "tts_text": "Nhưng rồi… làng năm nghìn người, ghi một dòng vào sổ phải chờ nửa buổi.",
-      "start": 78.3,
-      "duration": 3.2
+      "start": 77.5,
+      "duration": 3.2,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "vào",
+          "và"
+        ]
+      ]
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 81.3,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
     }
   ]
 }

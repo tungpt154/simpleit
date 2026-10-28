@@ -2,7 +2,7 @@
 
 - **ID:** 2026-011-ds11-so-chinh-ngap-nuoc
 - **Series:** Chuyện làng Đình Sinh — tập 11/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~329 → **Ước lượng:** ~88–90s
 - **Ý chính:** Chuyển sang bản dự phòng khi bản chính hỏng là chuyện phải định trước; nếu báo "đã ghi" trước khi chép, lúc chuyển có thể mất những dòng vừa ghi.
 
@@ -22,7 +22,7 @@
 | 4 | 14–23s | Ngày đầu: chợ chờ. Ngày thứ hai: không ai ghi được. Ngày thứ ba: cụ Bá cho lấy bản đình làm sổ chính. | **Ngày 1: chờ · Ngày 2: không ghi được · Ngày 3: đổi sang bản đình** | Ba khung nhỏ nối nhau; cụ Bá vuốt râu, chỉ tay vào cuốn sổ ở đình. | ASSUMPTION |
 | 5 | 23–31s | Nhưng bản đình thiếu vài dòng chưa kịp chép — có dòng bác Thiết trả nợ hôm trước lũ. | **Bản đình thiếu những dòng chưa kịp chép** | Trang sổ đình có mấy dòng trống; mảnh giấy "Bác Thiết — đã trả" vẫn nằm trong túi Cam, ướt nước. | ASSUMPTION |
 | 6 | 31–46s | Luật mới: ba buổi không có tin sổ chính thì coi như hỏng; chỉ cụ Bá được quyết đổi. Từ nay, ghi dòng nào vào sổ chính, Cam chép ngay sang một bản khác, có biên nhận mới báo "đã ghi". Cái giá: ghi chậm hơn. | **Luật mới:** quá 3 buổi → coi như hỏng · cụ Bá quyết · *chép xong, có biên nhận → mới báo "đã ghi"* · **Giá:** ghi chậm hơn | Biển luật dán ở đình; Cam chạy giữa đình (sổ chính hiện tại) và nhà cụ Bá với biên nhận đóng dấu (như tập 6); dân đứng đợi lâu hơn **trước đình**. | ASSUMPTION |
-| 7 | 46–51s | *(tiếng mõ)* Trong phần mềm, chuyển sang bản dự phòng khi bản chính hỏng gọi là **failover** — chuyển đổi dự phòng. | **FAILOVER** · chuyển đổi dự phòng | Tờ giấy lật sang mặt sau. Ô `Primary` gạch chéo, mũi tên chuyển sang ô `Standby` → `Primary mới`; biểu tượng sổ đình cạnh nhãn. | FACT [S1][S7] |
+| 7 | 46–51s | *(tiếng mõ)* Trong hệ thống, chuyển sang bản dự phòng khi bản chính hỏng gọi là **failover** — chuyển đổi dự phòng. | **FAILOVER** · chuyển đổi dự phòng | Tờ giấy lật sang mặt sau. Ô `Primary` gạch chéo, mũi tên chuyển sang ô `Standby` → `Primary mới`; biểu tượng sổ đình cạnh nhãn. | FACT [S1][S7] |
 | 8 | 51–56s | Để biết máy chính còn sống, các máy gửi tín hiệu đều đặn — **heartbeat**. Quá hạn không thấy, coi như hỏng. | `heartbeat` · `timeout` | Nhịp tim nhỏ chạy giữa hai ô; nhịp tắt, đồng hồ đếm tới vạch "quá hạn". | FACT [S5][S1] |
 | 9 | 56–65s | Nếu máy chính báo "đã ghi" trước, chép sau — **asynchronous replication** — thì lúc failover, những dòng chưa kịp chép có thể mất. Chép càng trễ, mất càng nhiều. | `async`: báo "xong" → chép sau · ⚠ failover có thể mất dữ liệu | Dòng mực đi trên mũi tên chép bị cắt ngang khi ô `Primary` gạch chéo; dòng ấy rơi xuống nước. | FACT [S2][S3][S4] |
 | 10 | 65–72s | Nếu chờ ít nhất một máy chép xác nhận rồi mới báo — **synchronous replication** — thì khi chuyển sang đúng máy ấy, dòng đã báo không mất chỉ vì máy chính hỏng. | `sync`: chép xong + xác nhận → mới báo "xong" · *failover sang đúng bản đã xác nhận* | Biểu tượng biên nhận đóng dấu đi ngược từ `Standby` về `Primary`, rồi mới tới người dùng. | FACT [S2][S4][S6] |
@@ -53,3 +53,4 @@ Failover phải được định trước (bao lâu thì coi là hỏng, ai đư
 
 ## Lịch sử sửa
 - **v2 (2026-10-26)** — theo `fact-check.md` v1 (passed, 3 minor): sửa lệch dòng thời gian nhịp 6 (luật áp dụng cho sổ chính hiện tại; dân đợi trước đình; Cam chạy giữa đình và nhà cụ Bá); nhịp 10 thêm điều kiện "chuyển sang đúng máy ấy" (bản đã xác nhận); nhịp 11 thêm cái giá thứ hai: bản chép đồng bộ hỏng thì việc ghi có thể treo; nhịp 7 dùng "chuyển đổi dự phòng" theo glossary; rút gọn nhịp 2, 3, 5, 12; dồn mốc thời gian để kết thúc ≤ 90s.
+- **v2.1 (2026-10-28)** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro).

@@ -1,0 +1,141 @@
+1
+00:00:00,000 --> 00:00:01,340
+Có sẵn sổ dự phòng.
+
+2
+00:00:01,420 --> 00:00:03,440
+Vậy mà bác Thiết vẫn bị đòi nợ lần nữa.
+
+3
+00:00:03,660 --> 00:00:05,600
+Làng Đình Sinh, năm ấy có hai nghìn người.
+
+4
+00:00:05,680 --> 00:00:07,980
+Sổ chính ở nhà ông Lành; bản đình chép theo.
+
+5
+00:00:08,200 --> 00:00:10,040
+Lụt về, ngập ngõ nhà ông Lành.
+
+6
+00:00:10,260 --> 00:00:11,660
+Ngày đầu: chợ chờ.
+
+7
+00:00:11,720 --> 00:00:13,400
+Ngày thứ hai: không ai ghi được.
+
+8
+00:00:13,460 --> 00:00:15,940
+Ngày thứ ba: cụ Bá cho lấy bản đình làm sổ chính.
+
+9
+00:00:16,160 --> 00:00:18,300
+Nhưng bản đình thiếu vài dòng chưa kịp chép —
+
+10
+00:00:18,380 --> 00:00:20,320
+có dòng bác Thiết trả nợ hôm trước lũ.
+
+11
+00:00:20,540 --> 00:00:23,500
+Luật mới: ba buổi không có tin sổ chính thì coi như hỏng;
+
+12
+00:00:23,570 --> 00:00:25,020
+chỉ cụ Bá được quyết đổi.
+
+13
+00:00:25,080 --> 00:00:26,620
+Từ nay, ghi dòng nào vào sổ chính,
+
+14
+00:00:26,670 --> 00:00:28,080
+Cam chép ngay sang một bản khác,
+
+15
+00:00:28,130 --> 00:00:31,020
+có biên nhận mới báo "đã ghi". Cái giá: ghi chậm hơn.
+
+16
+00:00:31,240 --> 00:00:33,900
+Trong hệ thống, chuyển sang bản dự phòng khi bản chính hỏng
+
+17
+00:00:33,940 --> 00:00:36,120
+gọi là failover — chuyển đổi dự phòng.
+
+18
+00:00:36,340 --> 00:00:37,640
+Để biết máy chính còn sống,
+
+19
+00:00:37,700 --> 00:00:40,040
+các máy gửi tín hiệu đều đặn — heartbeat.
+
+20
+00:00:40,100 --> 00:00:41,860
+Quá hạn không thấy, coi như hỏng.
+
+21
+00:00:42,080 --> 00:00:44,240
+Nếu máy chính báo "đã ghi" trước, chép sau —
+
+22
+00:00:44,300 --> 00:00:46,900
+asynchronous replication — thì lúc failover,
+
+23
+00:00:46,960 --> 00:00:48,600
+những dòng chưa kịp chép có thể mất.
+
+24
+00:00:48,800 --> 00:00:50,480
+Chép càng trễ, mất càng nhiều.
+
+25
+00:00:50,700 --> 00:00:53,040
+Nếu chờ ít nhất một máy chép xác nhận rồi mới báo —
+
+26
+00:00:53,090 --> 00:00:56,500
+synchronous replication — thì khi chuyển sang đúng máy ấy,
+
+27
+00:00:56,540 --> 00:00:58,460
+dòng đã báo không mất chỉ vì máy chính hỏng.
+
+28
+00:00:58,680 --> 00:01:01,740
+Cái giá: mỗi lần ghi chờ thêm ít nhất một vòng đi về —
+
+29
+00:01:01,790 --> 00:01:03,720
+và bản chép hỏng thì việc ghi có thể treo.
+
+30
+00:01:03,940 --> 00:01:06,240
+Khác với làng ở chỗ: máy không thấy nước lụt,
+
+31
+00:01:06,330 --> 00:01:09,380
+chỉ thấy heartbeat im lặng — mà im lặng có khi chỉ là chậm.
+
+32
+00:01:09,840 --> 00:01:13,480
+Có bản dự phòng chưa đủ.
+Phải biết khi nào, và ai, được chuyển sang nó.
+
+33
+00:01:13,820 --> 00:01:17,420
+Nhưng rồi… nước rút, ông Lành về, lại ghi tiếp vào sổ cũ.
+
+34
+00:01:17,940 --> 00:01:20,360
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+35
+00:01:20,400 --> 00:01:22,440
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

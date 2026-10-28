@@ -63,3 +63,59 @@ Phương pháp: tải lại S1 (Brewer 2012, PDF UCSB), S2 (Kleppmann 2015), S3 
 **Nhất quán:** teaser v2 ("tra một tên phải chờ nửa buổi") khớp nhịp 5 tập 14 v2. (Quan sát, không tính lỗi: visual teaser vẫn vẽ "cuốn sổ dày như cái gối" — chấp nhận vì tên tập 14 vẫn là "Cuốn sổ dày quá" và tập 14 nói rõ "không phải vì sổ dày".)
 
 **Verdict:** **passed** — 0 blocker · 0 major · 0 minor mới.
+
+## Re-check (v2.3) — 2026-10-28
+
+- **Phạm vi:** script.vi.md v2 → v2.3, đối chiếu bằng `git diff script.vi.md` với bản đã pass.
+- **Diff:** đúng 3 chỗ — (1) tiêu đề "Phiên bản: v2" → "v2.3"; (2) nhịp 7 VO "Trong phần mềm" → "Trong hệ thống" (bible §5, câu dẫn cố định); (3) thêm dòng lịch sử v2.3. Cột on-screen, visual, nhãn nguồn `FACT [S1][S2]` của nhịp 7 không đổi. Không còn chuỗi "Trong phần mềm" trong script.
+- **Đánh giá:** khẳng định kỹ thuật nhịp 7 (network partition = phân mảnh mạng, đường đứt giữa hai nhóm máy) không đổi nghĩa. Nhịp 1–6, 8–14 giữ nguyên bản v2 (đã duyệt); không có thay đổi nội dung kỹ thuật khác. Ghi chú v2.3 nhắc "tạo lại VO (thêm nhịp outro)" — outro là dòng Follow cố định của series, không phải khẳng định kỹ thuật; chưa kiểm `vo.json` ở vòng này (ngoài phạm vi diff script).
+- **Lỗi mới:** không có. **Verdict:** **passed** — 0 blocker · 0 major · 0 minor. `status.yaml: gates.fact_check` giữ `passed`.
+
+## Re-check storyboard — 2026-10-28
+
+- **Phạm vi:** phần chữ/hình kỹ thuật của `storyboard.md` (chưa dựng), đối chiếu `script.vi.md` v2.3 và `research/sources.md` (S1–S3). Không kiểm render. Không sửa storyboard/script.
+- **Phương pháp:** mở lại S2 (Kleppmann) trực tiếp, xác nhận nguyên văn: "Consistency in CAP actually means linearizability… a very specific (and very strong) notion of consistency"; "has got nothing to do with the C in ACID"; Partition Tolerance "terribly mis-named"; "you don't really have any choice in this matter". S1/S3 đối chiếu theo trích dẫn đã kiểm ở vòng 1 và v2. Đọc toàn bộ bảng biến chữ, "Chữ/số được phép trên hình", sơ đồ B7–B12 và quy tắc vẽ.
+
+| # | Mục | Verdict | Mức độ | Đề xuất |
+|---|---|---|---|---|
+| 1 | `c_note` "C = consistency ≠ C của ACID" (B8) | Đúng về sự kiện (S2); **chữ chưa tối ưu** | minor | Xem chi tiết (a) |
+| 2 | Quả cân đỏ trên cái cân (B8) | Không gợi "chọn 2 trong 3"; **có rủi ro gợi thang liên tục** do nghiêng đòn; **biểu tượng ✓ ở đĩa A có thể đọc thành "đúng"** | minor | Xem chi tiết (b) |
+| 3 | `rule_head` "Cụ Bá quyết — tuỳ việc" (B6) | pass | — | Xem (c) |
+| 4 | Nhãn `p_label` và mọi chữ còn lại trên hình | pass (không CP/AP, không tên sản phẩm, không số ngoài script); 1 lỗi nhất quán hình vẽ B9 | minor | Xem (d) |
+
+### (a) `c_note`
+- **Sự kiện:** S2 xác nhận C trong CAP là linearizability và "nothing to do with the C in ACID". Script (ghi chú fact-checker nhịp 8) đã cho phép thêm chữ nhỏ này. Khẳng định không sai, không bịa.
+- **Rủi ro diễn đạt (minor):**
+  1. Chuỗi "A = B ≠ C" đọc mơ hồ. Người xem có thể hiểu "≠" là phủ nhận cả vế trước, hoặc "ACID sai". Ngoài ra ACID cũng có chữ C là "consistency", nên "consistency ≠ C của ACID" đọc như tự mâu thuẫn.
+  2. "ACID" chưa từng được giải thích. VO không nhắc, và khán giả ngoài ngành không biết (nguyên tắc 5: giải thích thuật ngữ khi bắt buộc dùng).
+  3. Thứ tự hiện: `c_note` vào ≈45.3 nhưng `lbl_c` ("consistency") vào ≈46.3, tức chú thích về C ra trước chính nhãn C. Giữ chỉ ~1.9s cho một câu có thuật ngữ lạ thì sát.
+- **Đề xuất chữ (thay bảng biến `c_note`):** `C ở đây không phải C của ACID` (29 ký tự, 1 dòng, không cần glyph ≠ nên cũng bỏ rủi ro thiếu font U+2260). Phương án ngắn hơn: `C của CAP ≠ C của ACID`. Nếu giữ glyph, không đặt `= consistency` cùng chuỗi, vì nhãn `lbl_c` đã có chữ đó.
+- **Mốc:** cho `lbl_c` hiện **trước hoặc cùng lúc** `c_note` (không muộn hơn). Nếu QA thấy không đọc kịp thì bỏ hẳn `c_note`, vì storyboard đã nêu như vậy ở "Điểm chưa chắc" #4 và nội dung chính không phụ thuộc.
+- **Không** nên thêm chữ "linearizability" lên hình: script/VO không dùng, người xem mục tiêu không cần.
+
+### (b) Quả cân đỏ (B8)
+- **Không gợi "chọn 2 trong 3":** cân chỉ có hai đĩa C và A, P không phải đĩa; ô P chỉ xuất hiện ở B10 như "nước tự đến". Đúng với S1/S2.
+- **Quả cân nằm một đĩa tại một thời điểm** khớp S1 ("one side of the partition must act as if it is unavailable"; "CAP prohibits only a tiny part of the design space") và S3. Cách dựng nhị phân (đặt vào C hoặc A) hợp với "khi đang có partition, không thể vừa A vừa C". Điểm đỏ duy nhất, đúng quy ước.
+- **Rủi ro 1 (minor): nghiêng đòn.** Đòn nghiêng ≤12° theo 3 pha, về phía có quả cân, gợi nghĩa "bên nặng hơn thắng / càng thêm A càng bớt C" tức thang liên tục. Mâu thuẫn với chính quy tắc của storyboard ("không vẽ thang điểm liên tục"). S1 tuy nói A và C có thể là các mức (continuous), nhưng script không trình bày hướng đó, và nghĩa của nhịp 8 là "không thể vừa cả hai".
+  - **Đề xuất:** giữ **đòn thẳng, bằng** suốt B8; khi quả cân đặt lên một đĩa, chỉ đĩa đó "chùng xuống" một nấc nhỏ hoặc sáng, còn đĩa kia hiện **hình bóng nét đứt trống** ("không đặt được cả hai"). Hoặc dùng phương án thận trọng đã ghi ở storyboard "Điểm chưa chắc" #6.
+- **Rủi ro 2 (minor): ✓ trong khung thoại ở đĩa A (`iconTraLoi13`).** A theo S2 là "mọi node không hỏng đều trả lời không lỗi", **không** phải "trả lời đúng". Dấu ✓ lại được dùng ở B5 để biểu thị "sổ luôn đúng" (= C). Người xem có thể đọc ✓ ở đĩa A là "trả lời đúng", trộn A với C, mà cặp A/C chính là chỗ dễ nhầm nhất.
+  - **Đề xuất:** thay ✓ bằng dấu hiệu "có hồi đáp" (khung thoại có mũi tên đi ra, hoặc khung thoại đầy đặn, hoặc "…" đã thành nét). Không dùng ✓ cho A. Cập nhật mô tả `iconTraLoi13` và nhãn "khung thoại ✓" ở sơ đồ ASCII/mermaid.
+- Gắn quả cân với từ khóa: quả cân rơi đĩa A lúc VO nói "không thể vừa luôn trả lời" rồi sang C lúc "vừa luôn đúng…" **đồng nghĩa "không cùng lúc"** chứ không phải "chọn dần dần"; ok với điều kiện giữ khung kết B8 cho thấy **không** có quả cân thứ hai. Thời điểm chuyển đĩa (≈42.0 và ≈44.3) cần căn lại từ audio như storyboard đã ghi.
+
+### (c) `rule_head` "Cụ Bá quyết — tuỳ việc"
+- pass. Là nguyên văn VO nhịp 6 ("Cụ Bá quyết: tuỳ việc."), chính tả "tuỳ" khớp script. Nội dung hư cấu (ASSUMPTION), không phải khẳng định kỹ thuật; không thêm ý mới. Tách ở " — " cho plaque "CỤ BÁ QUYẾT" + "tuỳ việc" không đổi nghĩa.
+- Ghi chú nhỏ (QA, không phải fact): plaque và phụ đề `sub_b6a` hiển thị cùng một câu cùng lúc (23.90–25.14); tuỳ QA có thấy thừa không.
+
+### (d) Nhãn P và toàn bộ chữ trên hình
+- **`p_label`** "P = chịu được mạng chia cắt (partition tolerance)": đúng như đã duyệt ở vòng 1/2 (#7). Phù hợp S2 (P = giao tiếp trên mạng không đồng bộ, "terribly mis-named"), và khớp visual "nước tự đến" + chip `p_choice` ("partition: không phải lựa chọn"). pass.
+- **Không CP/AP:** tìm trong storyboard, chỉ xuất hiện trong câu cấm vẽ ("không gắn CP/AP cho sản phẩm nào", "không ghi chữ CP, AP ở đâu cả"). Không có chuỗi nào trên hình. pass.
+- **Không tên sản phẩm/công ty:** không có trên hình hay trong metadata nháp. pass.
+- **Không số ngoài script:** số trên hình chỉ là `3.000`, `2`, `3` ("chọn 2 trong 3"), `1` ("1 đấu/nhà") và `2` trong "Ngày 2" — đều có trong script. Không có giây/ms/phần trăm/số máy. pass. Số vạch/bao/người là hình, không phải chữ số.
+- **Toàn bộ chuỗi trong "Chữ được phép trên hình"** đã đối chiếu với cột on-screen/Visual/VO của script v2.3: khớp, riêng `c_note` (mục a) và `rule_head` (mục c) nằm ngoài cột on-screen nhưng đã xử lý ở trên. `ACID` là thuật ngữ duy nhất không có trong script ngoài ghi chú fact-checker.
+- **Phạm vi CAP:** dải `only_cut` "chỉ khi đường đứt" + dây đứt nhỏ bắt buộc ở B8; "chọn 2 trong 3" bị ✕ và gạch đỏ; chip `normal_note` "bình thường: CAP không ép phải chọn"; ô C viền đứt (nới C cho nhanh), không vẽ A bị nới, không "partition hiếm". Khớp S1 và script v2. pass.
+- **Lỗi nhất quán hình vẽ (minor) — B9:** ghi chú vẽ nói "A +3, B +2" nhưng cũng nói "A n=5, B n=2 sau khi ghi" và "hiệu ≥ 3 vạch". Các số này không khớp nhau (cũng không khớp n 3 mỗi cụm ở B7). Nếu mỗi bên bắt đầu từ 3 vạch, +3/+2 cho 6 và 5, hiệu chỉ 1 vạch, và hình sẽ không thể hiện "hai bên lệch nhau" đủ rõ. **Đề xuất:** thống nhất lại số vạch đầu và vạch thêm (ví dụ cả hai bắt đầu từ 2 vạch, A thêm 4, B thêm 1, ra 6 và 3: hiệu 3). Chỉ là hình vẽ, không đổi khẳng định; storyboard sửa trước khi dựng.
+- **Quan sát B12 (không tính lỗi):** mũi tên trả lời nét đứt "không bao giờ tới" mạnh hơn "chậm trả lời" của script. Chấp nhận vì máy không biết là chậm hay đứt; nên giữ "…" nhấp để hiểu là đang chờ, chưa phải "chắc chắn mất".
+
+### Kết luận
+- Blocker: 0 · Major: 0 · Minor: 3 (đề xuất: `c_note` đổi chữ/mốc, B8 bỏ nghiêng đòn + thay ✓ ở đĩa A, B9 thống nhất số vạch). Không có lỗi sự kiện; không có CP/AP, tên sản phẩm, số liệu ngoài script, PII hay nội dung an ninh nhạy cảm.
+- **Verdict storyboard (phần kỹ thuật): pass có điều kiện minor.** `status.yaml: gates.fact_check` giữ `passed`. Storyboarder nên xử lý 3 đề xuất trên trước khi motion-producer dựng; không cần fact-check lại toàn bộ nếu chỉ đổi như đã nêu (chỉ cần kiểm lại chuỗi `c_note` mới và biểu tượng đĩa A).

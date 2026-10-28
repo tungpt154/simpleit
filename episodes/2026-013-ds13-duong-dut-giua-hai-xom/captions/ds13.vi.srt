@@ -1,0 +1,157 @@
+1
+00:00:00,000 --> 00:00:01,880
+Bán tiếp thì có thể bán gạo không có.
+
+2
+00:00:01,980 --> 00:00:03,360
+Ngừng bán thì cả xóm đói.
+
+3
+00:00:03,580 --> 00:00:05,450
+Làng Đình Sinh, năm ấy có ba nghìn người.
+
+4
+00:00:05,530 --> 00:00:07,820
+Kho gạo ở xóm Đông. Quầy bà Hai ở xóm Chợ.
+
+5
+00:00:08,100 --> 00:00:10,400
+Bán bao nào, Cam chạy sang trừ sổ kho.
+
+6
+00:00:10,600 --> 00:00:12,800
+Một đêm mưa, nước cắt con đường duy nhất.
+
+7
+00:00:13,060 --> 00:00:14,120
+Giờ đầu: bà Hai chờ.
+
+8
+00:00:14,200 --> 00:00:15,900
+Buổi chiều: hàng người dài ra.
+
+9
+00:00:16,000 --> 00:00:17,760
+Ngày thứ hai: có nhà hết gạo nấu.
+
+10
+00:00:18,080 --> 00:00:20,140
+Bán tiếp, có khi kho chỉ còn mười bao
+
+11
+00:00:20,220 --> 00:00:21,300
+mà quầy đã bán hai mươi.
+
+12
+00:00:21,400 --> 00:00:23,700
+Ngừng bán thì sổ luôn đúng — nhưng dân phải chờ.
+
+13
+00:00:23,900 --> 00:00:25,300
+Cụ Bá quyết: tuỳ việc.
+
+14
+00:00:25,620 --> 00:00:28,220
+Gạo cứu đói vẫn bán, mỗi nhà một đấu, đối chiếu sau.
+
+15
+00:00:28,300 --> 00:00:30,420
+Còn giấy mua bán ruộng thì dừng, đợi thông đường.
+
+16
+00:00:30,520 --> 00:00:32,780
+Cái giá: có nhà mua thiếu, có việc phải chờ.
+
+17
+00:00:33,160 --> 00:00:35,450
+Trong hệ thống, đường đứt giữa hai nhóm máy
+
+18
+00:00:35,530 --> 00:00:36,860
+gọi là network partition —
+
+19
+00:00:36,950 --> 00:00:38,620
+phân mảnh mạng: mạng bị chia cắt.
+
+20
+00:00:38,900 --> 00:00:41,600
+Định lý CAP nói: khi đang có partition,
+
+21
+00:00:41,700 --> 00:00:44,200
+không thể vừa luôn trả lời — availability —
+
+22
+00:00:44,280 --> 00:00:47,300
+vừa luôn đúng như chỉ có một bản dữ liệu — consistency.
+
+23
+00:00:47,520 --> 00:00:49,660
+Bên nào vẫn nhận ghi, hai bên sẽ lệch nhau.
+
+24
+00:00:49,800 --> 00:00:51,900
+Muốn không lệch, một bên phải tạm từ chối.
+
+25
+00:00:52,140 --> 00:00:54,400
+Câu "chọn 2 trong 3" dễ gây hiểu sai.
+
+26
+00:00:54,900 --> 00:00:56,640
+Mạng đứt hay không, mình đâu được chọn.
+
+27
+00:00:57,050 --> 00:01:00,050
+Và lúc đường thông, CAP không bắt mình bỏ C hay A —
+
+28
+00:01:00,260 --> 00:01:02,140
+dù có hệ thống vẫn nới C cho nhanh.
+
+29
+00:01:02,280 --> 00:01:03,780
+Mỗi việc có thể chọn khác nhau:
+
+30
+00:01:03,880 --> 00:01:05,620
+mở có giới hạn, hoặc dừng hẳn.
+
+31
+00:01:05,900 --> 00:01:07,980
+Đường thông thì đối chiếu, bù sai sót.
+
+32
+00:01:08,260 --> 00:01:10,380
+Khác với làng ở chỗ: máy không thấy con nước,
+
+33
+00:01:10,500 --> 00:01:12,020
+chỉ thấy bên kia chậm trả lời —
+
+34
+00:01:12,180 --> 00:01:14,340
+và tự định chậm bao lâu thì coi là đứt.
+
+35
+00:01:14,620 --> 00:01:17,180
+Khi đường đứt,
+không thể vừa luôn đúng vừa luôn mở cửa.
+
+36
+00:01:17,500 --> 00:01:18,980
+Nhưng rồi… làng năm nghìn người,
+
+37
+00:01:19,080 --> 00:01:20,720
+ghi một dòng vào sổ phải chờ nửa buổi.
+
+38
+00:01:21,300 --> 00:01:23,720
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+39
+00:01:21,300 --> 00:01:25,940
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

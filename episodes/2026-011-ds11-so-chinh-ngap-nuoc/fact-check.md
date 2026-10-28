@@ -1,6 +1,6 @@
 # Fact-check — 2026-011-ds11-so-chinh-ngap-nuoc
 
-- **Script đã kiểm:** script.vi.md (v1)
+- **Script đã kiểm:** script.vi.md (v1; re-check v2 và v2.1 ở cuối file)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-10-26
 - **Kết quả:** passed (0 blocker · 0 major · 3 minor — nên sửa minor trước storyboard)
@@ -62,3 +62,12 @@ Phương pháp: tải lại S1–S7, đối chiếu nguyên văn (MySQL qua WebF
 **Nhất quán:** teaser ("nước rút, ông Lành về, lại ghi tiếp vào sổ cũ") dẫn đúng hook tập 12.
 
 **Verdict:** **passed** — 0 blocker · 0 major · 0 minor mới.
+
+## Re-check (v2.1) — 2026-10-28
+
+- **Phạm vi:** (1) script v2 → v2.1; (2) video dựng lại nhịp 12 (B12).
+- (1) Script v2.1: chỉ nhịp 7 "Trong phần mềm" → "Trong hệ thống" (bible §5, câu dẫn cố định) và dòng lịch sử v2.1; tiêu đề đã ghi "v2.1". Khẳng định kỹ thuật nhịp 7 (failover = chuyển đổi dự phòng, FACT [S1][S7]) không đổi nghĩa. Nhịp 1–6, 8–14 giữ nguyên v2 (đã duyệt).
+- (2) `vo.json`: chạy script so cột VO script v2.1 (bỏ "(tiếng mõ)" và in đậm): nhịp 1–14 khớp từng chữ cả `text` và `tts_text`. Nhịp 7 = "Trong hệ thống, chuyển sang bản dự phòng…". Nhịp 15 (outro) = "Follow kênh và ấn thích để không bỏ lỡ video mới!" (đúng dòng cố định của series). Không có khẳng định kỹ thuật mới trong VO.
+- (3) Hình B12 mới (`video/back.js`, `video/main.js`, `video/story.js`, storyboard B12): hàng trên là hai ô `Primary` và `Standby` cùng đường heartbeat (đúng S1: heartbeat để kiểm tra "the viability of the primary"); sau đó heartbeat phẳng, `eyeIcon` gạch chéo (máy không thấy nước lụt). Hai khả năng tách thành hai cột bằng vạch dọc và chữ "hoặc" (`or_label`, chỉ là từ nối, không phải khẳng định): cột trái là MỘT ô `Primary` gạch chéo (máy chính hỏng); cột phải là MỘT ô `Primary` còn nguyên, nối bằng dây mạng lượn dài (`wavyCable`) sang ô `Standby`, xung đi chậm trên dây (chỉ chậm), dấu "?" đỏ ở giữa. Đối chiếu: khớp VO "im lặng có khi chỉ là chậm" và S1/S5 (kiểm tra sống/chết dựa trên tín hiệu định kỳ; interval phải lớn hơn thời gian đi–về, nên chậm dễ bị nhầm với hỏng). Mỗi cột chỉ có một Primary và hai cột là phương án loại trừ nhau (có "hoặc"), không có cảnh hai Primary cùng sống và cùng ghi; không vẽ witness/quorum/STONITH (thuộc tập 12). Chữ trên hình B12 chỉ gồm `Primary`, `Standby`, `hoặc`, "Khác với làng", "máy chỉ thấy im lặng — không thấy vì sao" (đều từ script/VO, trừ từ nối "hoặc" có trong cột Visual của nhịp 12). Không hiểu sai.
+- **Nit (không chặn):** (a) storyboard dòng 81 (danh sách chữ được phép trên hình) chưa liệt kê `hoặc`; nên thêm cho đồng bộ. (b) Script nhịp 12 cột Visual đã có "hoặc" giữa hai khả năng nên không cần sửa script. Tôi không sửa script/video/storyboard.
+- **Lỗi mới:** không có. **Verdict:** **passed** — 0 blocker · 0 major · 0 minor. `status.yaml: gates.fact_check` giữ nguyên `passed`.

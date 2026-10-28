@@ -22,6 +22,24 @@ function elderHead(k, hx, hy, r, o = {}) {
     stroke(m(q([676, 1036], [700, 1050], [724, 1036], 6)), LT, { taper: [.3, .3] });
     stroke(m([[694, 1052], [690, 1092]]), LT - 1, { taper: [0, .8] }); stroke(m([[706, 1052], [708, 1086]]), LT - 1, { taper: [0, .8] });
   }
+  // ds12 (additive): beard 'short' (short chin-strap beard), 'split' (long, two tufts)
+  if (o.beard === 'short') {
+    shape(m([[638, 1010], [660, 1040], [700, 1052], [740, 1040], [762, 1010], [752, 1060], [722, 1090], [700, 1096], [678, 1090], [648, 1060]]), null, { w: LW - 2 });
+    for (let i = 0; i < 6; i++) stroke(m([[668 + i * 13, 1062], [670 + i * 12, 1086]]), LT - 1.4, { taper: [.2, .6] });
+  } else if (o.beard === 'split') {
+    [-1, 1].forEach(sd => {
+      shape(m([[700 + sd * 8, 1040], [700 + sd * 40, 1036], [700 + sd * 44, 1090], [700 + sd * 30, 1150], [700 + sd * 14, 1172], [700 + sd * 6, 1110]]), null, { w: LW - 2 });
+      for (let i = 0; i < 3; i++) stroke(m([[700 + sd * (16 + i * 9), 1056], [700 + sd * (18 + i * 6), 1140 - i * 8]]), LT - 1.4, { taper: [.2, .6] });
+    });
+    shape(m([[660, 1038], [700, 1030], [740, 1038], [724, 1050], [700, 1044], [676, 1050]]), null, { w: LT + 1 });
+  }
+  if (o.turban === 'bald') {   // bald crown, two white tufts over the ears
+    [-1, 1].forEach(sd => { shape(m([[700 + sd * 64, 992], [700 + sd * 70, 966], [700 + sd * 62, 944], [700 + sd * 56, 970]]), null, { w: LT + 1 }); stroke(m([[700 + sd * 62, 986], [700 + sd * 64, 954]]), LT - 1.4, { taper: [.2, .5] }); });
+    stroke(m(q([660, 924], [700, 912], [740, 924], 6)), LT - 1, { taper: [.5, .5] });   // a sheen line on the scalp
+  } else if (o.turban === 'crop') {   // short white hair standing up
+    shape(m([[636, 948], [630, 918], [648, 892], [664, 868], [680, 890], [700, 862], [720, 890], [736, 868], [752, 892], [770, 918], [764, 948], [740, 934], [700, 928], [660, 934]]), null, { w: LW - 2, sharp: true });
+    for (let i = 0; i < 6; i++) stroke(m([[656 + i * 18, 930], [660 + i * 17, 894 - (i % 2) * 8]]), LT - 1.4, { taper: [.1, .5] });
+  }
   if (o.turban === 'khan' || o.turban === undefined) {
     shape(m([[624, 962], [616, 924], [638, 886], [700, 872], [762, 886], [784, 924], [776, 962], [742, 950], [700, 944], [658, 950]]), 'K', { w: LW - 2 });
     cut('K', m(q([640, 930], [700, 906], [762, 930], 8)), 3); cut('K', m(q([634, 946], [700, 920], [768, 946], 8)), 2.6); cut('K', m(q([660, 898], [700, 888], [740, 898], 6)), 2.4);
@@ -29,7 +47,7 @@ function elderHead(k, hx, hy, r, o = {}) {
     shape(m([[630, 958], [632, 922], [666, 902], [700, 898], [738, 904], [768, 924], [770, 958], [740, 946], [700, 940], [660, 946]]), null, { w: LW - 2 });
     for (let i = 0; i < 5; i++) stroke(m(q([650 + i * 25, 944], [656 + i * 24, 920], [670 + i * 20, 904], 5)), LT - 1, { taper: [.2, .5] });
     shape(m([[684, 880], [716, 880], [722, 906], [678, 906]]), null, { w: LW - 2 });
-    shape(m([[630, 952], [770, 952], [770, 966], [630, 966]]), 'G', { w: LT, sharp: true });
+    if (o.band !== false) shape(m([[630, 952], [770, 952], [770, 966], [630, 966]]), 'G', { w: LT, sharp: true });   // ds12: o.band === false leaves the bun without a band
   } else if (o.turban === 'nonme') {   // old flat hat (nón mê)
     shape(m(ell(700, 930, 150, 40, 18)), 'Y', { w: LW - 1 });
     cut('Y', m(ell(700, 930, 108, 26, 18)), 3, true); cut('Y', m(ell(700, 930, 62, 14, 14)), 2.6, true);
@@ -38,6 +56,9 @@ function elderHead(k, hx, hy, r, o = {}) {
   // heavier brows for old men
   if (o.turban !== 'nonme') {
     stroke(m(q([652, 974], [674, 962], [690, 972], 4)), LT + 3, { taper: [.1, .4] }); stroke(m(q([710, 972], [726, 962], [748, 974], 4)), LT + 3, { taper: [.4, .1] });
+  }
+  if (o.longBrow) {   // ds12: long white brows sweeping past the temples
+    stroke(m(q([688, 972], [650, 958], [616, 984], 6)), LT + 1, { taper: [.1, .6] }); stroke(m(q([712, 972], [750, 958], [784, 984], 6)), LT + 1, { taper: [.1, .6] });
   }
 }
 
@@ -299,15 +320,68 @@ def('ongLanh', 'Ông Lành', 'thủ bạ giữ sổ', 'kính tròn · râu dê �
     if ((k.opt || {}).noLedger) { limb([[-46, -230], [-72, -184], [-64, -136]], [36, 32, 26], SL); hand(-62, -130, 14); }
     else {
     limb([[-46, -230], [-76, -184], [-24, -170]], [36, 32, 26], SL); hand(-18, -170, 14);
-    shape([[-60, -208], [4, -208], [4, -138], [-60, -138]], 'Y', { w: LW - 2, sharp: true }); shape([[-62, -210], [-50, -210], [-50, -136], [-62, -136]], 'R', { w: LT, sharp: true });
-    for (let i = 0; i < 4; i++) cut('Y', [[-40, -192 + i * 16], [-4, -192 + i * 16]], 2.4);
+    const LB = (k.opt || {}).book === 'teal' ? 'G' : 'Y';   // ds12 (additive): a teal-covered old book instead of the yellow one
+    shape([[-60, -208], [4, -208], [4, -138], [-60, -138]], LB, { w: LW - 2, sharp: true }); shape([[-62, -210], [-50, -210], [-50, -136], [-62, -136]], 'R', { w: LT, sharp: true });
+    for (let i = 0; i < 4; i++) cut(LB, [[-40, -192 + i * 16], [-4, -192 + i * 16]], 2.4);
     }
-    // brush in the far hand
-    limb([[48, -230], [86, -196], [66, -158]], [34, 30, 24], SL); hand(64, -154, 14);
-    stroke([[56, -140], [96, -250]], LT + 2, { taper: [.2, .5] }); shape([[86, -248], [100, -252], [106, -278], [92, -274]], 'K', { w: LT, sharp: true });
-    elderHead(k, 0, -296, 54, { beard: 'goat', glasses: true });
+    // brush in the far hand. ds12 (additive): k.opt.pose = 'raise' lifts the far arm instead, open hand (no brush); k.opt.lean tips the head
+    if ((k.opt || {}).pose === 'raise') {
+      limb([[48, -230], [100, -248], [104, -330]], [34, 30, 24], SL); hand(104, -344, 16);
+      for (let i = -1; i <= 1; i++) stroke([[104 + i * 8, -358], [104 + i * 11, -378]], LT - .6, { taper: [.2, .4] });
+    } else {
+      limb([[48, -230], [86, -196], [66, -158]], [34, 30, 24], SL); hand(64, -154, 14);
+      stroke([[56, -140], [96, -250]], LT + 2, { taper: [.2, .5] }); shape([[86, -248], [100, -252], [106, -278], [92, -274]], 'K', { w: LT, sharp: true });
+    }
+    elderHead(k, ((k.opt || {}).lean || 0), -296, 54, { beard: 'goat', glasses: true });
   });
 });
+
+// —— ds12: the five book-keepers (người giữ sổ). Ông Lành (above) + four more old men on the same frame (elderHead + long áo dài), told apart by head, beard, robe colour and build,
+// never by a coloured head-cloth (the couriers own those). o: { robe, trim: 'collar'|'hem'|'buttons'|'none', head: elderHead opts, wide, tall, stoop, stick, bookAt: 'chest'|'hip' }.
+// k.opt = { pose: 'hold'|'raise'|'shake'|'down' } picks the far arm: hold (hanging), raise (open hand up), shake (waves "no", head turns with k.P), down (hanging, after a refusal).
+function giuSoBody(k, cx, by, s, dir, o) {
+  const { shape, stroke, cut, cutDot, dot, hand, foot, limb } = k, P = P_(k), pose = (k.opt || {}).pose || 'hold';
+  k.at(cx, by, s * (o.tall || 1), dir, () => {
+    const wx = o.wide || 1, X = a => a.map(([x, y]) => [x * wx, y]);
+    shape(X([[-50, -238], [-56, -120], [-66, -22], [66, -22], [58, -120], [52, -238], [24, -254], [-24, -254]]), o.robe, { w: LW });
+    if (o.trim === 'collar') { shape([[-22, -254], [0, -226], [22, -254], [14, -254], [0, -238], [-14, -254]], null, { w: LT, sharp: true }); for (let i = 0; i < 5; i++) cutDot('K', 0, -216 + i * 38, 4.5); }
+    else if (o.trim === 'hem') { shape(X([[-66, -50], [66, -50], [67, -22], [-67, -22]]), 'K', { w: LT, sharp: true }); shape([[-12, -252], [12, -252], [14, -22], [-14, -22]], 'K', { w: LT + 1 }); shape([[-24, -254], [0, -222], [24, -254]], 'K', { w: LT, sharp: true }); }
+    else if (o.trim === 'buttons') { for (let i = 0; i < 5; i++) dot('K', 0, -220 + i * 38, 5); stroke([[0, -250], [2, -22]], LT); }
+    else { shape([[-10, -250], [10, -250], [14, -22], [-14, -22]], 'Y', { w: LT + 1 }); }
+    if (o.robe === 'Y') for (let i = 0; i < 4; i++) { cut('Y', q([-40 * wx, -170 + i * 28], [-24, -164 + i * 28], [-12, -170 + i * 28], 4), 2.4); cut('Y', q([40 * wx, -170 + i * 28], [24, -164 + i * 28], [12, -170 + i * 28], 4), 2.4); }
+    foot(-24 * wx, -10); foot(26 * wx, -10);
+    // near arm: holds the ledger (teal cover, red spine) at the chest, or away at the hip
+    const NOBOOK = !!(k.opt || {}).noBook;   // the book lies on the mat instead (ds12 closing print)
+    if (NOBOOK) { limb([[-46 * wx, -230], [-76 * wx, -184], [-24 * wx, -170]], [36, 32, 26], o.robe === 'Y' ? null : o.robe); hand(-24 * wx, -166, 14); }
+    else if (o.bookAt === 'hip') {
+      limb([[-46 * wx, -230], [-92 * wx, -186], [-82 * wx, -140]], [36, 32, 26], o.robe === 'Y' ? null : o.robe); hand(-82 * wx, -134, 14);
+      shape([[-148 * wx, -176], [-92 * wx, -176], [-92 * wx, -108], [-148 * wx, -108]], 'G', { w: LW - 2, sharp: true }); shape([[-150 * wx, -178], [-138 * wx, -178], [-138 * wx, -106], [-150 * wx, -106]], 'R', { w: LT, sharp: true });
+      hand(-96 * wx, -142, 14);
+    } else {
+      limb([[-46 * wx, -230], [-76 * wx, -184], [-24 * wx, -170]], [36, 32, 26], o.robe === 'Y' ? null : o.robe);
+      shape([[-60 * wx, -210], [6 * wx, -210], [6 * wx, -138], [-60 * wx, -138]], 'G', { w: LW - 2, sharp: true }); shape([[-62 * wx, -212], [-50 * wx, -212], [-50 * wx, -136], [-62 * wx, -136]], 'R', { w: LT, sharp: true });
+      for (let i = 0; i < 3; i++) cut('G', [[-40 * wx, -190 + i * 18], [-2 * wx, -190 + i * 18]], 2.4);
+      hand(-18 * wx, -166, 14);
+    }
+    // far arm
+    const sl = o.robe === 'Y' ? null : o.robe;
+    if (pose === 'raise') { limb([[48 * wx, -230], [100 * wx, -248], [104 * wx, -330]], [34, 30, 24], sl); hand(104 * wx, -344, 16); for (let i = -1; i <= 1; i++) stroke([[104 * wx + i * 8, -358], [104 * wx + i * 11, -378]], LT - .6, { taper: [.2, .4] }); }
+    else if (pose === 'point') { limb([[48 * wx, -230], [104 * wx, -196], [134 * wx, -132]], [34, 30, 24], sl); hand(138 * wx, -124, 14); shape([[144 * wx, -118], [166 * wx, -92], [158 * wx, -86], [140 * wx, -108]], null, { w: LT, sharp: true }); }
+    else if (pose === 'shake') { const sw = [-14, 0, 14][P % 3]; limb([[48 * wx, -230], [92 * wx, -200], [(130 + sw) * wx, -210]], [34, 30, 24], sl); hand((134 + sw) * wx, -212, 14); }
+    else if (o.stick) { limb([[48 * wx, -230], [92 * wx, -190], [86 * wx, -150]], [34, 30, 24], sl); hand(86 * wx, -146, 14); stroke([[84 * wx, -300], [92 * wx, 0]], LT + 3, { taper: [.1, .1] }); stroke([[94 * wx, -300], [102 * wx, 0]], LT - 1, { taper: [.1, .1] }); }
+    else { limb([[48 * wx, -230], [86 * wx, -196], [68 * wx, -150]], [34, 30, 24], sl); hand(66 * wx, -146, 14); }
+    const hx = (o.stoop || 0) + (pose === 'shake' ? [-6, 0, 6][P % 3] : 0);
+    elderHead(k, hx, -296, 54, { mouth: true, ...o.head });
+  });
+}
+def('giuSoDinh', 'Người giữ sổ đình', 'thắng cử "Khoá 2" (tập 12); tái xuất tập 13–14', 'đầu hói, tóc mai bạc · râu quai nón ngắn · áo đen cổ trắng · sổ bìa xanh', 440,
+  (k, cx, by, s, dir = 1) => giuSoBody(k, cx, by, s, dir, { robe: 'K', trim: 'collar', head: { turban: 'bald', beard: 'short' } }));
+def('giuSoBa', 'Nhà cụ Bá', 'giữ một bản sổ (tập 12)', 'búi tó nhỏ không băng đầu · ria thưa · áo vàng nhạt · cao, gầy, hơi gù', 460,
+  (k, cx, by, s, dir = 1) => giuSoBody(k, cx, by, s, dir, { robe: 'Y', trim: 'none', tall: 1.05, stoop: 8, wide: .92, head: { turban: 'bun', band: false, beard: 'sparse' } }));
+def('giuSoHai', 'Nhà thứ tư', 'giữ một bản sổ (tập 12)', 'tóc bạc cắt ngắn dựng · râu dài chia hai chòm · áo trắng viền cổ và vạt đen', 440,
+  (k, cx, by, s, dir = 1) => giuSoBody(k, cx, by, s, dir, { robe: null, trim: 'hem', head: { turban: 'crop', beard: 'split' } }));
+def('giuSoNam', 'Nhà thứ năm', 'giữ một bản sổ (tập 12)', 'đầu tròn trọc · không râu · lông mày bạc dài · áo chàm nút đen · thấp, tròn, chống gậy tre', 400,
+  (k, cx, by, s, dir = 1) => giuSoBody(k, cx, by, s, dir, { robe: ROBE, trim: 'buttons', tall: .9, wide: 1.12, stick: true, bookAt: 'hip', head: { turban: 'none', beard: 'none', longBrow: true } }));
 
 // —— Chú Tào — storekeeper: round and busy, scratches his head (forgetful), keys at the belt, a sack of grain ——
 def('chuTao', 'Chú Tào', 'thủ kho lương', 'mập tròn · gãi đầu · chùm chìa khoá', 430, (k, cx, by, s, dir = 1) => {
