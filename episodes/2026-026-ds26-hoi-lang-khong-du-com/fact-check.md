@@ -61,3 +61,6 @@ Không có câu FACT nào thay đổi; nội dung kỹ thuật như vòng 1 (đ�
 **Nhất quán:** ống thẻ tre của ông Cổng (tập 25) đúng; teaser tập 25 ("hội làng còn đông hơn") dẫn đúng; teaser dẫn đúng tập 27, người lạ không mặt đúng bible §3.
 
 **Verdict:** **passed** — 0 blocker · 0 major · 1 minor mới (thời lượng).
+
+## Changelog script v2.1 — 2026-10-29
+- Script v2.1: nhịp 7 "Trong phần mềm" → "Trong hệ thống" (câu dẫn cố định, bible §5). Chỉ đổi cụm cố định, không đổi khẳng định kỹ thuật; `gates.fact_check` giữ `passed`.

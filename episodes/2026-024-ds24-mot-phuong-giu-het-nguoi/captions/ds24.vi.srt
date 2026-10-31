@@ -1,0 +1,181 @@
+1
+00:00:00,000 --> 00:00:02,340
+Hai mươi người khuân vác… mà kho gạo không còn ai.
+
+2
+00:00:02,700 --> 00:00:04,600
+Làng Đình Sinh, năm ấy có bảy nghìn rưỡi người.
+
+3
+00:00:05,240 --> 00:00:06,800
+Làng có một đội hai mươi người khuân vác,
+
+4
+00:00:06,900 --> 00:00:08,580
+dùng chung: phường nào cần thì gọi.
+
+5
+00:00:08,920 --> 00:00:09,960
+Ngày thường: không sao.
+
+6
+00:00:10,330 --> 00:00:11,320
+Ai gọi thì có người,
+
+7
+00:00:11,500 --> 00:00:12,800
+khiêng xong lại về gốc đa.
+
+8
+00:00:13,140 --> 00:00:14,220
+Hôm ấy lò than lại chậm.
+
+9
+00:00:14,660 --> 00:00:16,300
+Phường nào cần than cũng sai người sang khiêng.
+
+10
+00:00:16,820 --> 00:00:17,980
+Người đến, than chưa ra,
+
+11
+00:00:18,300 --> 00:00:19,140
+cứ thế đứng chờ.
+
+12
+00:00:19,520 --> 00:00:21,320
+Đến trưa, cả hai mươi người đều ở lò than.
+
+13
+00:00:21,640 --> 00:00:23,560
+Chú Tào cần chuyển gạo ra chợ: không còn ai.
+
+14
+00:00:23,760 --> 00:00:25,660
+Kho chẳng hỏng gì — chỉ là hết người.
+
+15
+00:00:26,060 --> 00:00:26,900
+Làng chia lại đội:
+
+16
+00:00:27,100 --> 00:00:28,220
+sáu người cho phường than,
+
+17
+00:00:28,400 --> 00:00:29,380
+tám người cho kho gạo,
+
+18
+00:00:29,520 --> 00:00:30,560
+sáu người cho phường rèn.
+
+19
+00:00:31,060 --> 00:00:32,900
+Như vách ngăn khoang thuyền: một khoang thủng,
+
+20
+00:00:33,040 --> 00:00:33,960
+các khoang khác vẫn nổi.
+
+21
+00:00:34,300 --> 00:00:35,300
+Cái giá: lúc rảnh,
+
+22
+00:00:35,620 --> 00:00:37,580
+nhóm này ngồi chơi, nhóm kia vẫn không mượn được.
+
+23
+00:00:38,040 --> 00:00:40,020
+Trong hệ thống, cách chia này gọi là bulkhead —
+
+24
+00:00:40,320 --> 00:00:41,000
+vách ngăn.
+
+25
+00:00:41,300 --> 00:00:43,620
+Bên gọi giữ tài nguyên trong lúc chờ một dịch vụ chậm,
+
+26
+00:00:44,240 --> 00:00:46,040
+ví dụ các kết nối trong connection pool.
+
+27
+00:00:46,620 --> 00:00:47,740
+Dịch vụ không trả lời,
+
+28
+00:00:47,900 --> 00:00:48,880
+kết nối cạn dần,
+
+29
+00:00:48,920 --> 00:00:50,500
+đến dịch vụ khác cũng không gọi được.
+
+30
+00:00:50,800 --> 00:00:52,520
+Bulkhead chia tài nguyên thành từng pool riêng —
+
+31
+00:00:52,740 --> 00:00:53,800
+mỗi dịch vụ một pool.
+
+32
+00:00:54,280 --> 00:00:56,180
+Dịch vụ nào hỏng thì chỉ cạn pool của nó.
+
+33
+00:00:56,620 --> 00:00:58,760
+Cái giá: dùng tài nguyên kém hiệu quả hơn,
+
+34
+00:00:58,940 --> 00:01:00,040
+và thêm việc phải quản lý.
+
+35
+00:01:00,580 --> 00:01:02,500
+Bulkhead nên dùng cùng circuit breaker.
+
+36
+00:01:02,920 --> 00:01:03,700
+Khác với làng ở chỗ:
+
+37
+00:01:04,020 --> 00:01:05,540
+vách ngăn trong phần mềm có nhiều cỡ —
+
+38
+00:01:05,580 --> 00:01:07,300
+một nhóm luồng riêng, một tiến trình,
+
+39
+00:01:07,660 --> 00:01:09,640
+một container, hay cả một máy riêng.
+
+40
+00:01:10,080 --> 00:01:12,000
+Cách ly càng chắc thì thường càng tốn kém.
+
+41
+00:01:12,500 --> 00:01:15,300
+Dùng chung thì tiết kiệm.
+Nhưng khi hỏng thì cũng hỏng chung.
+
+42
+00:01:15,600 --> 00:01:16,980
+Nhưng rồi… chợ phiên cuối năm,
+
+43
+00:01:17,180 --> 00:01:18,180
+khách mười làng kéo đến.
+
+44
+00:01:18,920 --> 00:01:21,340
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+45
+00:01:18,920 --> 00:01:23,690
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

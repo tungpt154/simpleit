@@ -2,7 +2,7 @@
 
 - **ID:** 2026-018-ds18-ca-cho-ua-vao-kho
 - **Series:** Chuyện làng Đình Sinh — tập 18/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~326 → **Ước lượng:** ~85–90s
 - **Ý chính:** Một mục cache được đọc nhiều vừa hết hạn có thể kéo cả đám đông về nguồn cùng lúc — phải gom, làm mới sớm, và cho hết hạn lệch giờ.
 
@@ -22,7 +22,7 @@
 | 4 | 17–27s | Hôm ấy chợ đông. Đúng giờ Thìn, bảng trắng trơn. Hai trăm người không thấy giá, cùng chạy vào kho — cùng hỏi đúng một câu. | **200 người · 1 câu hỏi** | Bảng trắng; dòng người chen ở cửa kho, bong bóng thoại "Giá gạo?" chồng lên nhau. | ASSUMPTION |
 | 5 | 27–36s | Năm xóm xoá cùng một giờ, nên cả năm xóm cùng kéo đến. Kho ngập người, gạo không xuất được. | **5 xóm · cùng một giờ** | Từ năm hướng, năm dòng người đổ về kho; chú Tào bị vây kín, bao gạo nằm im. | ASSUMPTION |
 | 6 | 36–50s | Cụ Bá ra ba lệ. Bảng trống thì chỉ một người đi hỏi, ai cũng đợi người ấy. Chép giá mới lên trước, rồi mới xoá giá cũ. Và mỗi xóm xoá lệch nhau một lúc. Cái giá: phải có người canh bảng, và có lúc phải đứng đợi. | **1. Một người đi hỏi · 2. Chép trước, xoá sau · 3. Mỗi bảng lệch giờ** · *cái giá: có người canh, có lúc phải đợi* | Ba ô tranh: một người chạy vào kho, đám đông ngồi chờ ở cổng chợ; tay viết giá mới đè lên trước khi xoá dòng cũ; năm cái mõ đánh ở năm thời điểm khác nhau. | ASSUMPTION |
-| 7 | 50–56s | *(tiếng mõ)* Trong phần mềm, chuyện này gọi là **cache stampede** — hay **thundering herd**. | **CACHE STAMPEDE** · thundering herd | Mặt sau tờ giấy: ô "Cache" (bảng giá) trống; rất nhiều mũi tên cùng lao vào ô "Database" (kho lương). | FACT [S1][S2][S3] |
+| 7 | 50–56s | *(tiếng mõ)* Trong hệ thống, chuyện này gọi là **cache stampede** — hay **thundering herd**. | **CACHE STAMPEDE** · thundering herd | Mặt sau tờ giấy: ô "Cache" (bảng giá) trống; rất nhiều mũi tên cùng lao vào ô "Database" (kho lương). | FACT [S1][S2][S3] |
 | 8 | 56–63s | Một mục được đọc nhiều vừa hết hạn: rất nhiều yêu cầu cùng miss, cùng đi hỏi nguồn. Nguồn chậm đi, yêu cầu lại dồn thêm. | `expire` → nhiều `miss` cùng lúc → database quá tải | Một ô cache chuyển trắng; mũi tên miss nhân lên; database đỏ dần. | FACT [S1][S3] |
 | 9 | 63–68s | Cách thứ nhất là **request coalescing**: cùng một câu hỏi, chỉ một yêu cầu đi lấy, những yêu cầu khác chờ kết quả đó. | `request coalescing` · nhiều yêu cầu → 1 lần đi lấy | Nhiều mũi tên gộp lại thành một trước khi vào database. | FACT [S2] |
 | 10 | 68–73s | Cách thứ hai: làm mới trước khi hết hạn — **refresh-ahead**. | `refresh-ahead` · làm mới trước hạn | Thanh thời gian TTL; vạch "làm mới" nằm trước vạch "hết hạn". | FACT [S1][S2][S4] |
@@ -51,3 +51,4 @@ Khi cache trống, đám đông dồn về nguồn; gom các yêu cầu giống 
 ## Lịch sử sửa
 - **v2 (2026-10-26)** — theo `fact-check.md` (minor #8): nhịp 12 sửa chỗ tự mâu thuẫn ("dân làng thấy đám đông thì tự đứng đợi" trái với nhịp 4–5) → "dân làng còn nhìn thấy đám đông, được dặn là biết đứng đợi. Các yêu cầu trong máy thì không thấy nhau…".
 - v2.1 (2026-10-26, lead) — theo re-check: sửa ghi chú về hình "bốc thăm" cho khớp visual thực tế.
+- v2.1 (2026-10-29) — quy tắc series (bible §5): nhịp 7 "Trong phần mềm" → "Trong hệ thống". Không đổi nội dung kỹ thuật nào khác.

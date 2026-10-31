@@ -64,3 +64,6 @@ Phương pháp: tải lại S1 (SRE ch.26), S2–S3 (AWS DR whitepaper), S4 (NIS
 **Nhất quán:** teaser tập 29 dẫn đúng; đoạn nhìn lại mùa dùng đúng hình của từng tập (bàn phân thư 2, hòm thư 3, sổ 9, sổ xóm 14, bảng giá 16, các phường 21, thẻ tre 25, con dấu 28, thầy Phúc 29, hòm sổ làng bên 30); mồi mùa 2 khớp outline. "Bản sao cất ở làng bên ↔ backup offsite" đúng bible §4.
 
 **Verdict:** **passed** — 0 blocker · 0 major · 0 minor mới.
+
+## Changelog v2.1 — 2026-10-29
+- Script v2.1 chỉ đổi câu dẫn nhịp 7 "Trong phần mềm" → "Trong hệ thống" (bible §5). Không đổi nội dung kỹ thuật/nguồn; verdict **passed** giữ nguyên.

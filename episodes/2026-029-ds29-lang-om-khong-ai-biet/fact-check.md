@@ -60,3 +60,7 @@ Phương pháp: tải lại S1–S3 (OpenTelemetry docs), S4 (SRE ch.6), S5 (Azu
 **Nhất quán:** anh Tuần (gậy tre, đèn lồng), thầy Phúc (bắt mạch, sổ) đúng bible; shallow check nối tập 2; teaser dẫn đúng tập 30.
 
 **Verdict:** **passed** — 0 blocker · 0 major · 0 minor mới.
+
+## Changelog script v2.1 — 2026-10-29
+
+- Script v2.1: nhịp 7 "Trong phần mềm" → "Trong hệ thống" (câu dẫn cố định, bible §5). Chỉ đổi cụm cố định, không đổi khẳng định kỹ thuật; `gates.fact_check` giữ `passed`.

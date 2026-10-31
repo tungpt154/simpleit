@@ -65,3 +65,6 @@ Phương pháp: tải lại S1 (Stripe blog), S2 (RFC 6585, bản .txt từ rfc-
 **Nhất quán:** "thẻ tre phát ở cổng chợ ↔ rate limit token" đúng bible §4 (tập 8 v2 đã bỏ thẻ tre khỏi jitter, nên không còn trùng). Ông Cổng đúng bible. Teaser dẫn đúng tập 26.
 
 **Verdict:** **passed** — 0 blocker · 0 major · 2 minor mới.
+
+## Changelog script v2.1 — 2026-10-29
+- Script v2.1: nhịp 7 "Trong phần mềm" → "Trong hệ thống" (câu dẫn cố định, bible §5). Chỉ đổi cụm cố định, không đổi khẳng định kỹ thuật; `gates.fact_check` giữ `passed`.

@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 77.58,
+  "total": 80.5,
   "beats": [
     {
       "beat": 1,
@@ -54,8 +54,8 @@
     {
       "beat": 7,
       "planned": "50–56s",
-      "text": "Trong phần mềm, chuyện này gọi là cache stampede — hay thundering herd.",
-      "tts_text": "Trong phần mềm, chuyện này gọi là cache stampede — hay thundering herd.",
+      "text": "Trong hệ thống, chuyện này gọi là cache stampede — hay thundering herd.",
+      "tts_text": "Trong hệ thống, chuyện này gọi là cache stampede — hay thundering herd.",
       "start": 36.84,
       "duration": 3.76
     },
@@ -114,6 +114,15 @@
       "tts_text": "Nhưng rồi… xóm Đông chuyển mười bao gạo sang xóm Đoài.",
       "start": 74.94,
       "duration": 2.64
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 78.18,
+      "duration": 2.32
     }
   ]
 }

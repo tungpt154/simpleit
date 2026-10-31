@@ -1,0 +1,153 @@
+1
+00:00:00,000 --> 00:00:02,360
+Hội làng đông gấp ba… mà bếp chỉ nấu đủ một.
+
+2
+00:00:02,700 --> 00:00:04,900
+Làng Đình Sinh, năm ấy có tám nghìn rưỡi người.
+
+3
+00:00:05,040 --> 00:00:07,180
+Hội làng năm nay, khách thập phương kéo về.
+
+4
+00:00:07,480 --> 00:00:08,800
+Làng đã phát thẻ ở cổng.
+
+5
+00:00:09,100 --> 00:00:11,100
+Nhưng hội làng thì không thể đuổi khách về mãi.
+
+6
+00:00:11,380 --> 00:00:13,600
+Khách đông gấp ba dự tính. Bếp nấu không kịp.
+
+7
+00:00:14,000 --> 00:00:16,600
+Mâm này chờ mâm kia, người già ngồi đói từ sáng.
+
+8
+00:00:16,880 --> 00:00:19,100
+Mượn thêm bếp, gọi người xóm khác sang nấu.
+
+9
+00:00:19,200 --> 00:00:22,020
+Nhưng nhóm lửa, vo gạo, cơm chín — mất cả canh giờ.
+
+10
+00:00:22,300 --> 00:00:25,050
+Trong lúc chờ, làng cắt món phụ: không giò, không nem.
+
+11
+00:00:25,150 --> 00:00:26,980
+Mâm nào cũng có cơm, có canh.
+
+12
+00:00:27,120 --> 00:00:28,800
+Người già, trẻ nhỏ được dọn trước.
+
+13
+00:00:28,950 --> 00:00:30,600
+Khách đến muộn, đành hẹn dịp sau.
+
+14
+00:00:30,800 --> 00:00:32,460
+Cái giá: không ai được ăn đủ món.
+
+15
+00:00:32,760 --> 00:00:35,800
+Trong hệ thống, việc này gọi là graceful degradation —
+
+16
+00:00:35,880 --> 00:00:37,100
+suy giảm có kiểm soát.
+
+17
+00:00:37,380 --> 00:00:39,380
+Thiếu sức, hệ thống tắt bớt chức năng
+
+18
+00:00:39,400 --> 00:00:41,050
+không thiết yếu để giữ chức năng cốt lõi.
+
+19
+00:00:41,400 --> 00:00:42,850
+Trả lời có thể kém đầy đủ,
+
+20
+00:00:42,980 --> 00:00:43,640
+nhưng vẫn chạy.
+
+21
+00:00:43,920 --> 00:00:46,400
+Khi gần quá tải, hệ thống còn chủ động bỏ bớt yêu cầu,
+
+22
+00:00:46,550 --> 00:00:47,750
+ưu tiên theo mức quan trọng.
+
+23
+00:00:48,250 --> 00:00:49,300
+Gọi là load shedding.
+
+24
+00:00:49,580 --> 00:00:51,220
+Để những yêu cầu được nhận vẫn nhanh.
+
+25
+00:00:51,500 --> 00:00:53,300
+Thêm máy tự động gọi là autoscaling.
+
+26
+00:00:53,650 --> 00:00:55,300
+Nhưng máy mới cần thời gian để khởi động,
+
+27
+00:00:55,420 --> 00:00:57,600
+và đợt đông có khi qua rồi máy mới sẵn sàng.
+
+28
+00:00:57,820 --> 00:00:59,250
+Nên vẫn phải tính trước sức chứa —
+
+29
+00:00:59,300 --> 00:01:00,720
+capacity planning.
+
+30
+00:01:01,000 --> 00:01:01,900
+Khác với làng ở chỗ:
+
+31
+00:01:02,000 --> 00:01:03,450
+máy không tự biết đâu là "cơm canh".
+
+32
+00:01:03,950 --> 00:01:06,000
+Người làm hệ thống phải chọn trước phần nào được cắt —
+
+33
+00:01:06,180 --> 00:01:07,340
+và thử trước khi có chuyện.
+
+34
+00:01:07,840 --> 00:01:10,560
+Khi không đủ cho tất cả,
+hãy giữ lại điều quan trọng nhất.
+
+35
+00:01:10,900 --> 00:01:12,980
+Nhưng rồi… hội đông, người lạ ra vào —
+
+36
+00:01:13,140 --> 00:01:14,580
+có người lạ vào được kho lương.
+
+37
+00:01:15,160 --> 00:01:17,580
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+38
+00:01:15,160 --> 00:01:19,940
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

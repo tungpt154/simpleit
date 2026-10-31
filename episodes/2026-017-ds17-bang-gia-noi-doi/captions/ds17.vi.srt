@@ -1,0 +1,169 @@
+1
+00:00:00,000 --> 00:00:02,520
+Bà Hai bán đúng giá trên bảng… mà vẫn lỗ.
+
+2
+00:00:02,700 --> 00:00:04,660
+Làng Đình Sinh, năm ấy có năm nghìn người.
+
+3
+00:00:05,020 --> 00:00:06,520
+Từ hôm có tấm bảng ở cổng chợ,
+
+4
+00:00:06,660 --> 00:00:08,300
+chẳng ai phải vào kho hỏi giá nữa.
+
+5
+00:00:08,520 --> 00:00:10,000
+Lúc giá cả tháng mới đổi một lần:
+
+6
+00:00:10,100 --> 00:00:11,580
+bảng sai cũng chẳng mấy khi.
+
+7
+00:00:11,780 --> 00:00:13,140
+Rồi giá đổi trong một buổi sáng.
+
+8
+00:00:13,340 --> 00:00:15,040
+Kho tăng giá gạo, sổ kho đã sửa.
+
+9
+00:00:15,380 --> 00:00:17,560
+Ngoài cổng chợ, bảng vẫn con số hôm qua.
+
+10
+00:00:17,760 --> 00:00:19,140
+Bà Hai lấy gạo ở kho, ghi nợ,
+
+11
+00:00:19,460 --> 00:00:20,400
+cuối tháng mới tính.
+
+12
+00:00:20,680 --> 00:00:21,840
+Bà bán theo giá bảng cũ.
+
+13
+00:00:21,920 --> 00:00:23,300
+Cuối tháng cộng sổ: lỗ.
+
+14
+00:00:23,500 --> 00:00:24,340
+Làng bàn ra hai cách.
+
+15
+00:00:24,760 --> 00:00:26,360
+Mỗi sáng xoá bảng, chép lại từ kho.
+
+16
+00:00:26,740 --> 00:00:29,040
+Kho đổi giá thì cử người chạy ra xoá dòng ấy ngay.
+
+17
+00:00:29,480 --> 00:00:31,280
+Góc bảng ghi thêm giờ chép cho người xem biết.
+
+18
+00:00:31,520 --> 00:00:33,500
+Bảng càng tươi, người càng phải chạy nhiều.
+
+19
+00:00:33,800 --> 00:00:35,940
+Trong hệ thống, đây là cache invalidation —
+
+20
+00:00:36,300 --> 00:00:38,700
+làm cho bản sao trong cache khỏi nói chuyện cũ.
+
+21
+00:00:38,900 --> 00:00:41,160
+Câu đùa nổi tiếng, thường được cho là của Phil Karlton,
+
+22
+00:00:41,320 --> 00:00:43,300
+xếp nó vào hai việc khó nhất của ngành.
+
+23
+00:00:43,520 --> 00:00:46,800
+Dữ liệu đã cũ mà vẫn được trả ra gọi là stale data.
+
+24
+00:00:47,020 --> 00:00:49,980
+Cách thứ nhất là TTL: hết hạn sau một khoảng thời gian.
+
+25
+00:00:50,260 --> 00:00:51,780
+Ngắn quá thì cứ phải vào kho;
+
+26
+00:00:51,840 --> 00:00:53,400
+dài quá thì bảng cũ lâu.
+
+27
+00:00:53,640 --> 00:00:55,120
+Cách thứ hai: ghi vào kho trước,
+
+28
+00:00:55,200 --> 00:00:56,460
+rồi xoá mục trong cache —
+
+29
+00:00:56,520 --> 00:00:57,640
+invalidate on write.
+
+30
+00:00:57,920 --> 00:00:59,940
+Nếu muốn ghi kho và sửa bảng trong cùng một lần,
+
+31
+00:01:00,100 --> 00:01:01,220
+đó là write-through:
+
+32
+00:01:01,300 --> 00:01:01,920
+tươi ngay,
+
+33
+00:01:02,020 --> 00:01:03,300
+nhưng ghi chậm hơn.
+
+34
+00:01:03,460 --> 00:01:04,320
+Khác với làng ở chỗ:
+
+35
+00:01:04,440 --> 00:01:05,740
+máy làm rất nhiều việc cùng lúc,
+
+36
+00:01:05,940 --> 00:01:07,140
+nên thứ tự cũng quan trọng.
+
+37
+00:01:07,560 --> 00:01:09,060
+Xoá bảng trước khi sửa kho,
+
+38
+00:01:09,140 --> 00:01:10,900
+giá cũ có thể bị chép lại ngay.
+
+39
+00:01:11,140 --> 00:01:14,060
+Bảng giá nhanh hơn kho.
+Nhưng kho mới là nơi nói thật.
+
+40
+00:01:14,380 --> 00:01:16,820
+Nhưng rồi… bảng bị xoá đúng lúc chợ đông nhất.
+
+41
+00:01:17,300 --> 00:01:19,720
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+42
+00:01:17,300 --> 00:01:22,148
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

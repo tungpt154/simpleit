@@ -1,0 +1,153 @@
+1
+00:00:00,000 --> 00:00:02,560
+Phiếu đặt hàng gửi đúng chỗ… mà vẫn bị trả về.
+
+2
+00:00:02,860 --> 00:00:04,800
+Làng Đình Sinh, năm ấy có bảy nghìn người.
+
+3
+00:00:05,130 --> 00:00:07,760
+Đặt phường rèn phải điền phiếu: số hiệu, món, cỡ.
+
+4
+00:00:08,040 --> 00:00:10,220
+Phường rèn thấy ô "cỡ" mơ hồ, bèn bỏ đi,
+
+5
+00:00:10,570 --> 00:00:11,580
+thay bằng "dài" và "rộng".
+
+6
+00:00:11,860 --> 00:00:14,000
+Lúc vài khách quen: chạy sang dặn là xong.
+
+7
+00:00:14,160 --> 00:00:16,760
+Giờ các phường khác, cả năm xóm vẫn giữ phiếu cũ.
+
+8
+00:00:17,040 --> 00:00:19,800
+Phiếu cũ đến: bị trả lại, hoặc đoán bừa mà rèn.
+
+9
+00:00:20,240 --> 00:00:21,540
+Bà Hai đặt con dao cỡ vừa,
+
+10
+00:00:21,610 --> 00:00:23,060
+nhận về con dao dài như kiếm.
+
+11
+00:00:23,340 --> 00:00:26,340
+Cụ Bá ra lệ: chỉ thêm ô mới; bỏ trống thì làm như cũ.
+
+12
+00:00:26,530 --> 00:00:28,000
+Không xoá, không đổi nghĩa ô cũ.
+
+13
+00:00:28,540 --> 00:00:30,700
+Đổi lớn thì in mẫu hai, nhận cả hai mẫu ít lâu,
+
+14
+00:00:31,000 --> 00:00:32,400
+đóng dấu "sắp bỏ" lên mẫu cũ,
+
+15
+00:00:32,580 --> 00:00:33,600
+treo bảng báo ngày thôi nhận.
+
+16
+00:00:34,130 --> 00:00:35,460
+Cái giá: phải đọc cả hai mẫu.
+
+17
+00:00:35,880 --> 00:00:38,300
+Trong hệ thống, mẫu phiếu ấy là API contract —
+
+18
+00:00:38,300 --> 00:00:40,560
+giao ước giữa service và những bên gọi nó.
+
+19
+00:00:40,820 --> 00:00:43,600
+Giữ được giao ước gọi là backward compatibility:
+
+20
+00:00:43,950 --> 00:00:46,300
+bên gọi cũ vẫn chạy khi bên kia lên bản mới.
+
+21
+00:00:46,560 --> 00:00:47,800
+Thêm trường mới thường an toàn —
+
+22
+00:00:48,160 --> 00:00:49,060
+miễn là không bắt buộc,
+
+23
+00:00:49,600 --> 00:00:51,240
+và thiếu nó thì mọi việc như cũ.
+
+24
+00:00:51,500 --> 00:00:52,560
+Xoá trường, đổi tên,
+
+25
+00:00:52,970 --> 00:00:54,800
+hay đổi nghĩa một trường là breaking change —
+
+26
+00:00:55,090 --> 00:00:56,260
+làm hỏng bên gọi cũ.
+
+27
+00:00:56,520 --> 00:00:58,120
+Buộc phải phá vỡ thì ra phiên bản mới,
+
+28
+00:00:58,390 --> 00:01:00,400
+giữ bản cũ chạy song song, đánh dấu sắp bỏ —
+
+29
+00:01:00,770 --> 00:01:03,200
+deprecation — và báo trước ngày tắt hẳn.
+
+30
+00:01:03,460 --> 00:01:04,330
+Khác với làng ở chỗ:
+
+31
+00:01:04,570 --> 00:01:05,960
+người đọc phiếu lạ còn biết hỏi lại.
+
+32
+00:01:06,420 --> 00:01:08,640
+Phần mềm thì không — như Protocol Buffers,
+
+33
+00:01:08,750 --> 00:01:10,620
+bản cũ gặp trường lạ thì lặng lẽ bỏ qua.
+
+34
+00:01:11,300 --> 00:01:14,300
+Đổi luật thì dễ.
+Bắt cả làng đổi theo cùng một lúc thì không.
+
+35
+00:01:14,460 --> 00:01:15,800
+Nhưng rồi… lò than chậm,
+
+36
+00:01:15,980 --> 00:01:17,950
+phường rèn ngồi chờ, kéo theo cả làng.
+
+37
+00:01:18,500 --> 00:01:20,920
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+38
+00:01:18,500 --> 00:01:23,273
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

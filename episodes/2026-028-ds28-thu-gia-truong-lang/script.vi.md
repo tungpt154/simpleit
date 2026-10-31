@@ -2,7 +2,7 @@
 
 - **ID:** 2026-028-ds28-thu-gia-truong-lang
 - **Series:** Chuyện làng Đình Sinh — tập 28/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~331 → **Ước lượng:** ~85–90s
 - **Ý chính:** Nét chữ bắt chước được; thứ cần là bằng chứng gắn với chính lá thư mà chỉ người giữ khoá mới làm ra — và bằng chứng ấy không giấu nội dung.
 
@@ -22,7 +22,7 @@
 | 4 | 17–24s | Nét chữ giống hệt. Chú Tào làm theo; năm mươi bao gạo ra khỏi làng. | **50 bao gạo ra khỏi làng** | Xe bò chở gạo khuất sau luỹ tre; chú Tào yên tâm ghi sổ. | ASSUMPTION |
 | 5 | 24–31s | Cụ Bá chưa từng viết lá thư ấy. Nhìn chữ, không ai phân biệt được. | **Nhìn chữ — không phân biệt được** | Cụ Bá cầm lá thư, nhíu mày, vuốt râu. | ASSUMPTION |
 | 6 | 31–45s | Từ đó, cụ Bá có một con dấu riêng, chỉ cụ giữ. Mẫu dấu treo ở đình, ai cũng đối chiếu. Dấu không khớp mẫu: không làm. Cái giá: dấu thật vẫn có thể bị khắc giả. | **Con dấu: chỉ cụ giữ** · **Mẫu dấu: treo ở đình** | Con dấu đỏ son trong hộp gỗ của cụ; bảng mẫu dấu dưới mái đình; chú Tào cầm thư đối chiếu. | ASSUMPTION |
-| 7 | 45–51s | *(tiếng mõ)* Trong phần mềm, con dấu ấy là **digital signature** — chữ ký số. | **DIGITAL SIGNATURE** · chữ ký số | Tờ giấy lật sang mặt sau: lá thư mực chàm với một dải ký hiệu ở cuối. | FACT [S1] |
+| 7 | 45–51s | *(tiếng mõ)* Trong hệ thống, con dấu ấy là **digital signature** — chữ ký số. | **DIGITAL SIGNATURE** · chữ ký số | Tờ giấy lật sang mặt sau: lá thư mực chàm với một dải ký hiệu ở cuối. | FACT [S1] |
 | 8 | 51–60s | Người ký có một cặp khoá. **Khoá bí mật** để ký — chỉ người ấy giữ, như con dấu của cụ. **Khoá công khai** để kiểm — ai cũng có, nhưng phải chắc đó đúng là khoá của cụ, như mẫu dấu treo ở chính đình làng. | `private key` → ký · `public key` → kiểm · *phải lấy từ nơi tin cậy* | Con dấu thu nhỏ cạnh ô `private key`; bảng mẫu dấu dưới mái đình cạnh ô `public key`, có dấu tích "nguồn tin cậy"; bên cạnh, một "mẫu dấu" lạ do người lạ tự mang tới bị gạch chéo. | FACT [S1][S4] |
 | 9 | 60–67s | Chữ ký tính từ chính nội dung thư, thường qua một bản tóm tắt. Kiểm khớp là thư không bị sửa — **integrity** — và đúng người giữ khoá ấy đã ký — **authenticity**. | `hash(thư)` → ký · `integrity` · `authenticity` | Lá thư được "nén" thành một dải mã ngắn, rồi mũi tên tới ô ký. | FACT [S1][S3] |
 | 10 | 67–74s | Thuật toán được thiết kế để không có khoá bí mật thì không tạo được chữ ký hợp lệ. Nhưng khoá lộ, kẻ gian ký như thật. | **Được thiết kế để không giả được — không phải tuyệt đối** · khoá lộ = mất hết | Ổ khoá nặng; bên cạnh, một chiếc khoá bị đánh rơi — dấu cảnh báo đỏ. | FACT [S1][S4] |
@@ -58,3 +58,4 @@ Chữ ký số chứng minh lá thư đúng của người ký và chưa bị s�
   - Nhịp 9: "thường qua một bản tóm tắt" (S1: hash "is often used"; EdDSA không hash trước).
   - Nhịp 12: thêm nguồn S4 (digitized signature "can be appended to other electronic data").
   - Cắt vài chữ ở nhịp 2, 4, 5, 6, 12 để giữ VO ≤ ~330.
+- **v2.1 (2026-10-29)** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro).

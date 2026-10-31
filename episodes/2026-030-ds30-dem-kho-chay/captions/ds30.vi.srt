@@ -1,0 +1,181 @@
+1
+00:00:00,100 --> 00:00:01,600
+Làng có hai cuốn sổ kho…
+
+2
+00:00:01,900 --> 00:00:03,300
+và cả hai cháy trong một đêm.
+
+3
+00:00:03,620 --> 00:00:05,720
+Làng Đình Sinh, năm ấy có mười nghìn người.
+
+4
+00:00:06,020 --> 00:00:07,200
+Sổ kho có một bản chép,
+
+5
+00:00:07,280 --> 00:00:08,800
+cất ở gian đình, cạnh kho.
+
+6
+00:00:09,080 --> 00:00:10,400
+Ngày thường: rách một trang,
+
+7
+00:00:10,560 --> 00:00:11,740
+mở bản chép là xong.
+
+8
+00:00:12,020 --> 00:00:13,920
+Đêm ấy, kho cháy, lửa bén sang gian đình.
+
+9
+00:00:14,300 --> 00:00:16,400
+Sổ chính, bản chép — cháy cả.
+
+10
+00:00:16,720 --> 00:00:18,860
+Sáng ra, không ai biết kho còn bao nhiêu,
+
+11
+00:00:18,980 --> 00:00:19,860
+ai đã nhận gạo.
+
+12
+00:00:20,140 --> 00:00:22,380
+Cụ Bá lập lệ: mười ngày chép một bản sao,
+
+13
+00:00:22,500 --> 00:00:23,300
+cất ở làng bên.
+
+14
+00:00:23,720 --> 00:00:26,000
+Mất tối đa mười ngày ghi chép; ba ngày phải mở lại kho.
+
+15
+00:00:26,280 --> 00:00:27,800
+Mỗi mùa, thử dựng lại sổ.
+
+16
+00:00:28,020 --> 00:00:29,640
+Cái giá: tốn công, tốn đường —
+
+17
+00:00:29,760 --> 00:00:31,200
+mười ngày cuối vẫn có thể mất.
+
+18
+00:00:31,620 --> 00:00:32,920
+Trong hệ thống, đây là backup
+
+19
+00:00:33,000 --> 00:00:34,520
+và disaster recovery —
+
+20
+00:00:34,600 --> 00:00:36,800
+sao lưu, và khôi phục sau thảm hoạ.
+
+21
+00:00:37,060 --> 00:00:39,840
+Bản chép chạy theo sổ chính là replica — không phải backup.
+
+22
+00:00:40,120 --> 00:00:41,340
+Ghi nhầm, xoá nhầm,
+
+23
+00:00:41,460 --> 00:00:43,080
+sớm muộn replica cũng chép theo,
+
+24
+00:00:43,200 --> 00:00:44,600
+thường trước khi kịp phát hiện.
+
+25
+00:00:44,820 --> 00:00:46,300
+Để cùng chỗ thì hỏng cùng lúc.
+
+26
+00:00:46,560 --> 00:00:48,200
+Backup là bản sao theo từng thời điểm,
+
+27
+00:00:48,400 --> 00:00:50,280
+cất đủ xa để không chung một tai hoạ.
+
+28
+00:00:50,540 --> 00:00:52,800
+RPO: được phép mất tối đa bao nhiêu dữ liệu,
+
+29
+00:00:53,080 --> 00:00:54,100
+tính từ bản sao cuối.
+
+30
+00:00:54,420 --> 00:00:55,980
+RTO: ngừng tối đa bao lâu.
+
+31
+00:00:56,100 --> 00:00:58,400
+Sao lưu càng thưa, càng khó giữ RPO nhỏ.
+
+32
+00:00:58,680 --> 00:00:59,600
+Phải thử khôi phục thật.
+
+33
+00:01:00,060 --> 00:01:01,100
+Không ai cần bản sao —
+
+34
+00:01:01,240 --> 00:01:02,400
+người ta cần mở lại được.
+
+35
+00:01:02,660 --> 00:01:03,460
+Khác với làng ở chỗ:
+
+36
+00:01:03,880 --> 00:01:05,460
+máy có thể sao lưu gần như liên tục.
+
+37
+00:01:05,900 --> 00:01:07,560
+Nhưng dữ liệu hỏng hay xoá nhầm thì vẫn phải lùi về
+
+38
+00:01:07,780 --> 00:01:09,760
+một mốc trước lúc hỏng —
+
+39
+00:01:10,180 --> 00:01:11,720
+và dựng lại luôn tốn thời gian.
+
+40
+00:01:12,300 --> 00:01:15,520
+Bản sao chưa từng được thử mở lại
+chỉ là một niềm hy vọng.
+
+41
+00:01:15,840 --> 00:01:17,100
+Từ năm mươi đến mười nghìn người:
+
+42
+00:01:17,200 --> 00:01:18,900
+mỗi lần làng lớn, một chuyện mới.
+
+43
+00:01:19,280 --> 00:01:21,820
+Nhưng rồi… làng bắt đầu buôn bán với các làng khác…
+
+44
+00:01:22,400 --> 00:01:24,800
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+45
+00:01:22,400 --> 00:01:26,940
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

@@ -1,0 +1,169 @@
+1
+00:00:00,000 --> 00:00:02,080
+Một cái đinh… đi qua bảy phường.
+
+2
+00:00:02,140 --> 00:00:04,100
+Làng Đình Sinh, năm ấy có bảy nghìn người.
+
+3
+00:00:04,300 --> 00:00:05,640
+Cả làng thi nhau tách phường.
+
+4
+00:00:05,880 --> 00:00:07,160
+Cái đinh có bảy công đoạn —
+
+5
+00:00:07,360 --> 00:00:08,660
+mỗi công đoạn thành một phường.
+
+6
+00:00:08,900 --> 00:00:10,980
+Lúc hai phường: thêm một lá thư, không sao.
+
+7
+00:00:11,500 --> 00:00:13,360
+Bảy phường: mỗi lần chuyển là một lá thư,
+
+8
+00:00:13,440 --> 00:00:15,200
+một lần chờ, một tờ biên nhận.
+
+9
+00:00:15,440 --> 00:00:16,520
+Hôm phường tôi thép nghỉ,
+
+10
+00:00:16,700 --> 00:00:17,800
+sáu phường kia đứng chờ.
+
+11
+00:00:17,980 --> 00:00:19,820
+Bà Hai đặt một cái đinh, chờ hai ngày.
+
+12
+00:00:20,060 --> 00:00:21,900
+Cụ Bá họp làng: công đoạn nào luôn đi cùng nhau
+
+13
+00:00:21,900 --> 00:00:22,860
+thì gộp về phường rèn,
+
+14
+00:00:23,060 --> 00:00:23,980
+làm trọn cái đinh.
+
+15
+00:00:24,200 --> 00:00:25,240
+Chỉ tách những việc độc lập:
+
+16
+00:00:25,340 --> 00:00:27,600
+than cho cả làng, rèn, nồi, sửa xe.
+
+17
+00:00:28,300 --> 00:00:30,240
+Cái giá: các phường vẫn phải đặt hàng nhau —
+
+18
+00:00:30,340 --> 00:00:31,900
+rèn cần than, xe cần đinh.
+
+19
+00:00:32,120 --> 00:00:34,960
+Trong hệ thống, mỗi phường ấy là một microservice:
+
+20
+00:00:35,040 --> 00:00:36,540
+service nhỏ, chạy riêng,
+
+21
+00:00:36,640 --> 00:00:38,360
+nói chuyện qua mạng, triển khai độc lập.
+
+22
+00:00:38,580 --> 00:00:40,640
+Nhưng gọi qua mạng đắt hơn gọi trong cùng một chỗ.
+
+23
+00:00:40,860 --> 00:00:43,060
+Chuỗi A gọi B, B gọi C càng dài,
+
+24
+00:00:43,180 --> 00:00:44,420
+độ trễ càng cộng dồn.
+
+25
+00:00:44,640 --> 00:00:45,920
+Lời gọi nào cũng có thể hỏng
+
+26
+00:00:45,920 --> 00:00:47,080
+vì bên kia không sẵn sàng —
+
+27
+00:00:47,340 --> 00:00:48,300
+partial failure.
+
+28
+00:00:48,800 --> 00:00:50,720
+Hệ thống phải được thiết kế để chịu được.
+
+29
+00:00:50,940 --> 00:00:52,740
+Mỗi service thêm là thêm việc triển khai,
+
+30
+00:00:52,960 --> 00:00:54,220
+theo dõi, xử lý lỗi —
+
+31
+00:00:54,300 --> 00:00:55,660
+operational overhead.
+
+32
+00:00:55,880 --> 00:00:58,260
+Tách theo công đoạn thì các service phải đổi cùng nhau,
+
+33
+00:00:58,540 --> 00:00:59,300
+gọi nhau liên tục —
+
+34
+00:00:59,460 --> 00:01:00,880
+dấu hiệu chúng nên là một.
+
+35
+00:01:01,140 --> 00:01:02,860
+Hãy tách theo năng lực nghiệp vụ độc lập.
+
+36
+00:01:03,060 --> 00:01:03,980
+Khác với làng ở chỗ:
+
+37
+00:01:04,200 --> 00:01:05,740
+mạng nhanh hơn người đưa tin rất nhiều.
+
+38
+00:01:06,180 --> 00:01:08,520
+Nhưng một yêu cầu có thể đi qua rất nhiều lời gọi.
+
+39
+00:01:08,940 --> 00:01:12,540
+Tách ra không tự làm việc đơn giản hơn.
+Nó chuyển một phần cái phức tạp ra đường làng.
+
+40
+00:01:12,860 --> 00:01:15,080
+Nhưng rồi… phường rèn đổi mẫu phiếu đặt hàng.
+
+41
+00:01:15,620 --> 00:01:18,040
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+42
+00:01:15,620 --> 00:01:20,440
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

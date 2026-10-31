@@ -62,3 +62,6 @@
 **Nhất quán:** Teaser dẫn đúng sang tập 18. VO 322 âm tiết, kết thúc 92s.
 
 **Verdict:** Blocker 0 · Major 0 · Minor 1 → **passed**.
+
+## Changelog
+- **2026-10-29 · script v2.1** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" (cụm cố định của series, bible §5). Không đổi nội dung kỹ thuật; gate giữ `passed`.

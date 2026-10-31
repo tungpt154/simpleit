@@ -2,7 +2,7 @@
 
 - **ID:** 2026-026-ds26-hoi-lang-khong-du-com
 - **Series:** Chuyện làng Đình Sinh — tập 26/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~317 → **Ước lượng:** ~85–90s
 - **Ý chính:** Khi không đủ cho tất cả, giữ phần cốt lõi cho mọi người và chủ động bớt phần phụ — trong lúc chờ thêm bếp.
 
@@ -22,7 +22,7 @@
 | 4 | 16–26s | Khách đông gấp ba dự tính. Bếp nấu không kịp. Mâm này chờ mâm kia, người già ngồi đói từ sáng. | **Đông gấp 3 — bếp không kịp** | Hàng mâm trống; cụ già chống gậy, em nhỏ níu áo mẹ. | ASSUMPTION |
 | 5 | 26–34s | Mượn thêm bếp, gọi người xóm khác sang nấu. Nhưng nhóm lửa, vo gạo, cơm chín — mất cả canh giờ. | **Thêm bếp — nhưng cần thời gian** | Bếp mới vừa nhóm lửa; nén hương cháy dần bên cạnh. | ASSUMPTION |
 | 6 | 34–47s | Trong lúc chờ, làng cắt món phụ: không giò, không nem. Mâm nào cũng có cơm, có canh. Người già, trẻ nhỏ được dọn trước. Khách đến muộn, đành hẹn dịp sau. Cái giá: không ai được ăn đủ món. | **Cắt món phụ · giữ cơm canh · người già, trẻ nhỏ trước** | Mâm chỉ còn cơm, canh, rau; cụ già, em nhỏ cầm bát trước; một khách muộn được mời bát nước chè, hẹn hôm sau. | ASSUMPTION |
-| 7 | 47–52s | *(tiếng mõ)* Trong phần mềm, việc này gọi là **graceful degradation** — suy giảm có kiểm soát. | **GRACEFUL DEGRADATION** · suy giảm có kiểm soát | Tờ giấy lật sang mặt sau: một ứng dụng mực chàm, các ô phụ mờ đi, ô lõi sáng. | FACT [S1][S2] |
+| 7 | 47–52s | *(tiếng mõ)* Trong hệ thống, việc này gọi là **graceful degradation** — suy giảm có kiểm soát. | **GRACEFUL DEGRADATION** · suy giảm có kiểm soát | Tờ giấy lật sang mặt sau: một ứng dụng mực chàm, các ô phụ mờ đi, ô lõi sáng. | FACT [S1][S2] |
 | 8 | 52–59s | Thiếu sức, hệ thống tắt bớt chức năng không thiết yếu để giữ chức năng cốt lõi. Trả lời có thể kém đầy đủ, nhưng vẫn chạy. | `nonessential` tắt · `core function` giữ | Biểu tượng giò, nem cạnh các ô "gợi ý", "ảnh đẹp" bị tắt; bát cơm cạnh ô "đặt hàng". | FACT [S1][S2] |
 | 9 | 59–67s | Khi gần quá tải, hệ thống còn chủ động bỏ bớt yêu cầu, ưu tiên theo mức quan trọng. Gọi là **load shedding**. Để những yêu cầu được nhận vẫn nhanh. | `load shedding` · ưu tiên theo `criticality` | Biểu tượng khách muộn được hẹn dịp sau cạnh các yêu cầu bị gạt ra; yêu cầu "quan trọng" đi qua. | FACT [S4][S5][S6] |
 | 10 | 67–75s | Thêm máy tự động gọi là **autoscaling**. Nhưng máy mới cần thời gian để khởi động, và đợt đông có khi qua rồi máy mới sẵn sàng. Nên vẫn phải tính trước sức chứa — **capacity planning**. | `autoscaling` không tức thì · `capacity planning` | Bếp mới vừa đỏ lửa thì hội đã tàn; cạnh đó cuốn sổ "dự tính khách". | FACT [S3][S4] |
@@ -50,3 +50,4 @@ Thêm máy cần thời gian; trong lúc đó, giữ chức năng cốt lõi, t�
 ## Lịch sử sửa
 - **v2 (2026-10-26)** — theo `fact-check.md` (v1):
   - #5 (minor): đổi "xuống cấp có kiểm soát" thành thuật ngữ glossary "suy giảm có kiểm soát" (VO, on-screen, ghi chú).
+- **v2.1 (2026-10-29)** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro).

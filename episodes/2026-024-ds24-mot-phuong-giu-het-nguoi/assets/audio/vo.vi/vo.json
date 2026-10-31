@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 78.24,
+  "total": 81.24,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "48–53s",
-      "text": "Trong phần mềm, cách chia này gọi là bulkhead — vách ngăn.",
-      "tts_text": "Trong phần mềm, cách chia này gọi là bulkhead — vách ngăn.",
+      "text": "Trong hệ thống, cách chia này gọi là bulkhead — vách ngăn.",
+      "tts_text": "Trong hệ thống, cách chia này gọi là bulkhead — vách ngăn.",
       "start": 38.04,
-      "duration": 2.88
+      "duration": 2.96
     },
     {
       "beat": 8,
       "planned": "53–61s",
       "text": "Bên gọi giữ tài nguyên trong lúc chờ một dịch vụ chậm, ví dụ các kết nối trong connection pool. Dịch vụ không trả lời, kết nối cạn dần, đến dịch vụ khác cũng không gọi được.",
       "tts_text": "Bên gọi giữ tài nguyên trong lúc chờ một dịch vụ chậm, ví dụ các kết nối trong connection pool. Dịch vụ không trả lời, kết nối cạn dần, đến dịch vụ khác cũng không gọi được.",
-      "start": 41.22,
+      "start": 41.3,
       "duration": 9.2
     },
     {
@@ -72,7 +72,7 @@
       "planned": "61–68s",
       "text": "Bulkhead chia tài nguyên thành từng pool riêng — mỗi dịch vụ một pool. Dịch vụ nào hỏng thì chỉ cạn pool của nó.",
       "tts_text": "Bulkhead chia tài nguyên thành từng pool riêng — mỗi dịch vụ một pool. Dịch vụ nào hỏng thì chỉ cạn pool của nó.",
-      "start": 50.72,
+      "start": 50.8,
       "duration": 5.52
     },
     {
@@ -80,7 +80,7 @@
       "planned": "68–74s",
       "text": "Cái giá: dùng tài nguyên kém hiệu quả hơn, và thêm việc phải quản lý. Bulkhead nên dùng cùng circuit breaker.",
       "tts_text": "Cái giá: dùng tài nguyên kém hiệu quả hơn, và thêm việc phải quản lý. Bulkhead nên dùng cùng circuit breaker.",
-      "start": 56.54,
+      "start": 56.62,
       "duration": 6.0
     },
     {
@@ -88,7 +88,7 @@
       "planned": "74–83s",
       "text": "Khác với làng ở chỗ: vách ngăn trong phần mềm có nhiều cỡ — một nhóm luồng riêng, một tiến trình, một container, hay cả một máy riêng. Cách ly càng chắc thì thường càng tốn kém.",
       "tts_text": "Khác với làng ở chỗ: vách ngăn trong phần mềm có nhiều cỡ — một nhóm luồng riêng, một tiến trình, một container, hay cả một máy riêng. Cách ly càng chắc thì thường càng tốn kém.",
-      "start": 62.84,
+      "start": 62.92,
       "duration": 9.2
     },
     {
@@ -96,7 +96,7 @@
       "planned": "83–88s",
       "text": "Dùng chung thì tiết kiệm. Nhưng khi hỏng thì cũng hỏng chung.",
       "tts_text": "Dùng chung thì tiết kiệm. Nhưng khi hỏng thì cũng hỏng chung.",
-      "start": 72.34,
+      "start": 72.42,
       "duration": 2.88
     },
     {
@@ -104,8 +104,17 @@
       "planned": "88–91s",
       "text": "Nhưng rồi… chợ phiên cuối năm, khách mười làng kéo đến.",
       "tts_text": "Nhưng rồi… chợ phiên cuối năm, khách mười làng kéo đến.",
-      "start": 75.52,
+      "start": 75.6,
       "duration": 2.72
+    },
+    {
+      "beat": 14,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 78.92,
+      "duration": 2.32
     }
   ]
 }

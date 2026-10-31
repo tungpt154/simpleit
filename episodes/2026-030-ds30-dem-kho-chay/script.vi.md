@@ -2,7 +2,7 @@
 
 - **ID:** 2026-030-ds30-dem-kho-chay
 - **Series:** Chuyện làng Đình Sinh — tập 30/30, kết mùa 1 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~331 → **Ước lượng:** ~90–93s
 - **Ý chính:** Bản chép để ngay cạnh thì cháy cùng; bản sao phải cất nơi khác, và chỉ đáng tin khi đã thử mở lại.
 
@@ -22,7 +22,7 @@
 | 4 | 14–20s | Đêm ấy, kho cháy, lửa bén sang gian đình. Sổ chính, bản chép — cháy cả. | **Đêm ấy — cháy cả hai** | Trống dồn; anh Tuần gõ trống; dân xách nước; hai cuốn sổ hoá tro. | ASSUMPTION |
 | 5 | 20–26s | Sáng ra, không ai biết kho còn bao nhiêu, ai đã nhận gạo. | **Không còn sổ nào** | Tro tàn; bà Hai, bác Thiết đứng nhìn nhau. | ASSUMPTION |
 | 6 | 26–41s | Cụ Bá lập lệ: mười ngày chép một bản sao, cất ở làng bên. Mất tối đa mười ngày ghi chép; ba ngày phải mở lại kho. Mỗi mùa, thử dựng lại sổ. Cái giá: tốn công, tốn đường — mười ngày cuối vẫn có thể mất. | **Bản sao 10 ngày/lần → cất ở làng bên** · **Mất tối đa 10 ngày · Mở lại trong 3 ngày** · **Mỗi mùa: thử dựng lại** | Người làng gánh hòm sổ qua cầu sang làng bên; cụ Bá vuốt râu đọc lệ; cảnh diễn tập: mở hòm, chép lại sổ dưới mái đình. | ASSUMPTION |
-| 7 | 41–45s | *(tiếng mõ)* Trong phần mềm, đây là **backup** và **disaster recovery** — sao lưu, và khôi phục sau thảm hoạ. | **BACKUP & DISASTER RECOVERY** | Tờ giấy lật sang mặt sau: ô "Database" mực chàm, cạnh đó các bản sao. | FACT [S2][S3] |
+| 7 | 41–45s | *(tiếng mõ)* Trong hệ thống, đây là **backup** và **disaster recovery** — sao lưu, và khôi phục sau thảm hoạ. | **BACKUP & DISASTER RECOVERY** | Tờ giấy lật sang mặt sau: ô "Database" mực chàm, cạnh đó các bản sao. | FACT [S2][S3] |
 | 8 | 45–54s | Bản chép chạy theo sổ chính là **replica** — không phải backup. Ghi nhầm, xoá nhầm, sớm muộn replica cũng chép theo, thường trước khi kịp phát hiện. Để cùng chỗ thì hỏng cùng lúc. | **Replica ≠ Backup** | Biểu tượng bản chép ở gian đình cạnh ô `replica`; một dòng bị xoá ở sổ chính, một lúc sau cũng biến mất ở replica; cả hai cùng nằm trong một vòng lửa. | FACT [S1][S3][S4] |
 | 9 | 54–59s | Backup là bản sao theo từng thời điểm, cất đủ xa để không chung một tai hoạ. | `point-in-time backup` · `offsite` | Hòm sổ ở làng bên cạnh ô `offsite`, nối bằng cây cầu. | FACT [S3][S4] |
 | 10 | 59–66s | **RPO**: được phép mất tối đa bao nhiêu dữ liệu, tính từ bản sao cuối. **RTO**: ngừng tối đa bao lâu. Sao lưu càng thưa, càng khó giữ RPO nhỏ. | `RPO` = mất tối đa bao nhiêu · `RTO` = ngừng tối đa bao lâu | Trục thời gian: điểm "bản sao cuối" — "đám cháy" — "mở lại kho"; khoảng trái là RPO, khoảng phải là RTO. | FACT [S2][S3] |
@@ -52,6 +52,7 @@ Replica không phải backup: hãy giữ bản sao theo thời điểm ở nơi 
 - Liên tục với tập 9 (v2): cuốn bị cháy là **sổ kho** của chú Tào (xuất nhập gạo) và bản chép của nó ở gian đình — không phải sổ nợ của ông Lành (tập 9 có ba bản: nhà ông Lành, đình, nhà cụ Bá). Vì vậy nhịp 5 nói "kho còn bao nhiêu, ai đã nhận gạo", không nói "nhà nào còn nợ".
 
 ## Lịch sử sửa
+- **v2.1 (2026-10-29)** — chỉ đổi câu dẫn nhịp 7 "Trong phần mềm" → "Trong hệ thống" theo `series/dinh-sinh/bible.md` §5 (quy định 2026-10-26). Không đổi nội dung kỹ thuật; gate không đổi.
 - **v2 (2026-10-26)** — theo `fact-check.md` (v1):
   - #2 (minor): tránh mâu thuẫn với tập 9 — nêu rõ đây là **sổ kho** của chú Tào (không phải sổ nợ có bản ở nhà cụ Bá); nhịp 5 đổi "nhà nào còn nợ" → "ai đã nhận gạo"; bỏ chú thích "(từ tập 9–10)" ở visual nhịp 2; sửa lý do chọn hook.
   - #5 (minor): nhịp 8 bỏ "chép theo ngay" → "sớm muộn replica cũng chép theo, thường trước khi kịp phát hiện" (nhất quán với replication lag ở tập 10).

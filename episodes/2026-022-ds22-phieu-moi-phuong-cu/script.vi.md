@@ -2,7 +2,7 @@
 
 - **ID:** 2026-022-ds22-phieu-moi-phuong-cu
 - **Series:** Chuyện làng Đình Sinh — tập 22/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.2
 - **Số âm tiết (VO):** ~320 → **Ước lượng:** ~88–90s
 - **Ý chính:** Thêm thì được; xoá, đổi tên, đổi nghĩa thì phá vỡ — muốn đổi lớn, phải cho hai mẫu cùng sống một thời gian và báo trước.
 
@@ -22,7 +22,7 @@
 | 4 | 14–21s | Lúc vài khách quen: chạy sang dặn là xong. Giờ các phường khác, cả năm xóm vẫn giữ phiếu cũ. | **Vài khách: dặn là xong · Cả làng: không dặn xuể** | Chồng phiếu cũ trong tay đủ người: bà Hai, phường than, phường nồi, phường sửa xe, người các xóm. | ASSUMPTION |
 | 5 | 21–28s | Phiếu cũ đến: bị trả lại, hoặc đoán bừa mà rèn. Bà Hai đặt con dao cỡ vừa, nhận về con dao dài như kiếm. | **Trả lại — hoặc làm sai** | Bà Hai cầm con dao dài quá đầu, mặt ngơ ngác. | ASSUMPTION |
 | 6 | 28–43s | Cụ Bá ra lệ: chỉ thêm ô mới; bỏ trống thì làm như cũ. Không xoá, không đổi nghĩa ô cũ. Đổi lớn thì in mẫu hai, nhận cả hai mẫu ít lâu, đóng dấu "sắp bỏ" lên mẫu cũ, treo bảng báo ngày thôi nhận. Cái giá: phải đọc cả hai mẫu. | **Chỉ thêm · không xoá · không đổi nghĩa** · **Mẫu 1 + Mẫu 2 · dấu "sắp bỏ" · báo ngày thôi nhận** · *cái giá: đọc cả hai mẫu* | Phiếu mẫu 1 (đóng dấu đỏ "sắp bỏ") và mẫu 2 nằm cạnh nhau trên bàn phường rèn; bảng ở đình ghi "Thôi nhận mẫu 1 từ rằm tháng Chạp". | ASSUMPTION |
-| 7 | 43–48s | *(tiếng mõ)* Trong phần mềm, mẫu phiếu ấy là **API contract** — giao ước giữa service và những bên gọi nó. | **API CONTRACT** · giao ước API | Mặt sau tờ giấy: ô "Service" (biểu tượng phường rèn) và nhiều ô "Client" (bà Hai, các phường), nối bằng một tờ phiếu. | FACT [S1] |
+| 7 | 43–48s | *(tiếng mõ)* Trong hệ thống, mẫu phiếu ấy là **API contract** — giao ước giữa service và những bên gọi nó. | **API CONTRACT** · giao ước API | Mặt sau tờ giấy: ô "Service" (biểu tượng phường rèn) và nhiều ô "Client" (bà Hai, các phường), nối bằng một tờ phiếu. | FACT [S1] |
 | 8 | 48–53s | Giữ được giao ước gọi là **backward compatibility**: bên gọi cũ vẫn chạy khi bên kia lên bản mới. | `backward compatibility` · client cũ ↔ service mới ✓ | Phiếu cũ đi vào service mới, đèn xanh. | FACT [S2] |
 | 9 | 53–58s | Thêm trường mới thường an toàn — miễn là không bắt buộc, và thiếu nó thì mọi việc như cũ. | ✓ thêm trường (không bắt buộc, mặc định = như cũ) | Một ô mới viền nét đứt trên phiếu, dấu ✓. | FACT [S1][S2][S3] |
 | 10 | 58–63s | Xoá trường, đổi tên, hay đổi nghĩa một trường là **breaking change** — làm hỏng bên gọi cũ. | ✗ xoá · ✗ đổi tên · ✗ đổi nghĩa = `breaking change` | Ba dấu ✗ đỏ son trên ba ô phiếu. | FACT [S1][S2] |
@@ -55,3 +55,4 @@ Muốn đổi API mà không làm hỏng ai: thêm thì được, xoá/đổi t�
   - minor #8: nhịp 11 tách deprecation ("đánh dấu sắp bỏ", vẫn chạy) với ngày tắt hẳn (sunset); on-screen và visual tương ứng; nhịp 6 thêm dấu "sắp bỏ" trên mẫu cũ để truyện khớp với hai khái niệm.
   - Thời lượng: rút gọn nhịp 2, 3, 4, 6, 7, 8, 9, 11; căn lại thời điểm, kết thúc ~89s.
 - v2.1 (2026-10-26, lead) — theo re-check: "giao kèo" → "giao ước" theo docs/glossary.md.
+- v2.2 (2026-10-29) — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro). (Nhãn "v2.1" đã dùng cho đổi "giao ước" ở trên nên đây là v2.2.)

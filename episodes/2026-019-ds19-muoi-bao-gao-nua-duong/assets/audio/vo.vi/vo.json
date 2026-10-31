@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 85.1,
+  "total": 88.1,
   "beats": [
     {
       "beat": 1,
@@ -62,17 +62,17 @@
     {
       "beat": 8,
       "planned": "54–60s",
-      "text": "Trong phần mềm, đây là distributed transaction — một lần ghi trải qua nhiều database.",
-      "tts_text": "Trong phần mềm, đây là distributed transaction — một lần ghi trải qua nhiều database.",
+      "text": "Trong hệ thống, đây là distributed transaction — một lần ghi trải qua nhiều database.",
+      "tts_text": "Trong hệ thống, đây là distributed transaction — một lần ghi trải qua nhiều database.",
       "start": 39.22,
-      "duration": 4.72
+      "duration": 4.8
     },
     {
       "beat": 9,
       "planned": "60–66s",
       "text": "Trong một database, transaction có atomicity: hoặc mọi thao tác thành công, hoặc không gì cả. Qua nhiều database, điều đó không tự có.",
       "tts_text": "Trong một database, transaction có atomicity: hoặc mọi thao tác thành công, hoặc không gì cả. Qua nhiều database, điều đó không tự có.",
-      "start": 44.24,
+      "start": 44.32,
       "duration": 8.16
     },
     {
@@ -80,7 +80,7 @@
       "planned": "66–74s",
       "text": "Cách một là saga: chuỗi giao dịch nhỏ, mỗi bước có compensating action để gỡ. Nhưng gỡ là ghi thêm, không phải xoá sạch. Và lúc đang dở, người khác vẫn thấy.",
       "tts_text": "Cách một là saga: chuỗi giao dịch nhỏ, mỗi bước có compensating action để gỡ. Nhưng gỡ là ghi thêm, không phải xoá sạch. Và lúc đang dở, người khác vẫn thấy.",
-      "start": 52.7,
+      "start": 52.78,
       "duration": 8.96
     },
     {
@@ -88,7 +88,7 @@
       "planned": "74–80s",
       "text": "Cách hai là two-phase commit: các bên chuẩn bị, giữ khoá, chờ lệnh điều phối. Điều phối hỏng lúc các bên đang giữ chỗ, cả nhóm bị treo.",
       "tts_text": "Cách hai là two-phase commit: các bên chuẩn bị, giữ khoá, chờ lệnh điều phối. Điều phối hỏng lúc các bên đang giữ chỗ, cả nhóm bị treo.",
-      "start": 61.96,
+      "start": 62.04,
       "duration": 7.6
     },
     {
@@ -96,7 +96,7 @@
       "planned": "80–85s",
       "text": "Khác với làng ở chỗ: xe gãy thì ai cũng thấy. Trên mạng, thường không biết bước kia hỏng hay chỉ chậm — nên mỗi bước phải làm lại được mà không trùng.",
       "tts_text": "Khác với làng ở chỗ: xe gãy thì ai cũng thấy. Trên mạng, thường không biết bước kia hỏng hay chỉ chậm — nên mỗi bước phải làm lại được mà không trùng.",
-      "start": 69.86,
+      "start": 69.94,
       "duration": 7.52
     },
     {
@@ -104,7 +104,7 @@
       "planned": "85–90s",
       "text": "Trong một cuốn sổ, ghi là xong. Giữa hai cuốn sổ, phải tính cả lúc đang đi nửa đường.",
       "tts_text": "Trong một cuốn sổ, ghi là xong. Giữa hai cuốn sổ, phải tính cả lúc đang đi nửa đường.",
-      "start": 77.68,
+      "start": 77.76,
       "duration": 4.4
     },
     {
@@ -112,8 +112,17 @@
       "planned": "90–93s",
       "text": "Nhưng rồi… lò rèn bác Thiết nhận làm đủ mọi thứ.",
       "tts_text": "Nhưng rồi… lò rèn bác Thiết nhận làm đủ mọi thứ.",
-      "start": 82.38,
+      "start": 82.46,
       "duration": 2.72
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 85.78,
+      "duration": 2.32
     }
   ]
 }

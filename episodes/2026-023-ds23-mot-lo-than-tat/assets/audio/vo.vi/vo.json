@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 81.1,
+  "total": 83.7,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "48–53s",
-      "text": "Trong phần mềm, chuyện này gọi là cascading failure — lỗi dây chuyền.",
-      "tts_text": "Trong phần mềm, chuyện này gọi là cascading failure — lỗi dây chuyền.",
+      "text": "Trong hệ thống, chuyện này gọi là cascading failure — lỗi dây chuyền.",
+      "tts_text": "Trong hệ thống, chuyện này gọi là cascading failure — lỗi dây chuyền.",
       "start": 34.52,
-      "duration": 3.76
+      "duration": 3.44
     },
     {
       "beat": 8,
       "planned": "53–60s",
       "text": "Bên gọi phải chờ bên chậm, trong lúc chờ vẫn giữ tài nguyên: luồng, kết nối, bộ nhớ. Cạn tài nguyên, cả phần không liên quan cũng hỏng theo.",
       "tts_text": "Bên gọi phải chờ bên chậm, trong lúc chờ vẫn giữ tài nguyên: luồng, kết nối, bộ nhớ. Cạn tài nguyên, cả phần không liên quan cũng hỏng theo.",
-      "start": 38.58,
+      "start": 38.26,
       "duration": 6.72
     },
     {
@@ -72,7 +72,7 @@
       "planned": "60–67s",
       "text": "Cầu dao ấy là circuit breaker. Closed: gọi bình thường, đếm lỗi. Lỗi quá ngưỡng thì Open: từ chối ngay, không gọi nữa.",
       "tts_text": "Cầu dao ấy là circuit breaker. Closed: gọi bình thường, đếm lỗi. Lỗi quá ngưỡng thì Open: từ chối ngay, không gọi nữa.",
-      "start": 45.6,
+      "start": 45.28,
       "duration": 6.64
     },
     {
@@ -80,7 +80,7 @@
       "planned": "67–73s",
       "text": "Hết thời gian chờ thì sang Half-Open: cho vài yêu cầu đi thử. Thành công thì đóng lại; còn lỗi thì mở tiếp.",
       "tts_text": "Hết thời gian chờ thì sang Half-Open: cho vài yêu cầu đi thử. Thành công thì đóng lại; còn lỗi thì mở tiếp.",
-      "start": 52.54,
+      "start": 52.22,
       "duration": 5.6
     },
     {
@@ -88,7 +88,7 @@
       "planned": "73–79s",
       "text": "Báo \"tạm hết\" ngay gọi là fail fast — lỗi sớm, rẻ, thay vì chờ hết giờ. Còn bán tạm dao rèn sẵn thay cho lỗi gọi là fallback.",
       "tts_text": "Báo \"tạm hết\" ngay gọi là fail fast — lỗi sớm, rẻ, thay vì chờ hết giờ. Còn bán tạm dao rèn sẵn thay cho lỗi gọi là fallback.",
-      "start": 58.44,
+      "start": 58.12,
       "duration": 6.88
     },
     {
@@ -96,7 +96,7 @@
       "planned": "79–85s",
       "text": "Khác với làng ở chỗ: không có bác Thiết nào đứng canh. Cầu dao tự đếm lỗi, tự đổi trạng thái theo ngưỡng đặt sẵn — đặt sai thì ngắt oan, hoặc mở lại quá vội.",
       "tts_text": "Khác với làng ở chỗ: không có bác Thiết nào đứng canh. Cầu dao tự đếm lỗi, tự đổi trạng thái theo ngưỡng đặt sẵn — đặt sai thì ngắt oan, hoặc mở lại quá vội.",
-      "start": 65.62,
+      "start": 65.3,
       "duration": 8.16
     },
     {
@@ -104,7 +104,7 @@
       "planned": "85–90s",
       "text": "Biết dừng sớm là cách để một chỗ hỏng không kéo cả làng hỏng theo.",
       "tts_text": "Biết dừng sớm là cách để một chỗ hỏng không kéo cả làng hỏng theo.",
-      "start": 74.08,
+      "start": 73.76,
       "duration": 3.6
     },
     {
@@ -112,8 +112,17 @@
       "planned": "90–93s",
       "text": "Nhưng rồi… hôm ấy, đội khuân vác chung bị phường than giữ hết.",
       "tts_text": "Nhưng rồi… hôm ấy, đội khuân vác chung bị phường than giữ hết.",
-      "start": 77.98,
+      "start": 77.66,
       "duration": 3.12
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 81.38,
+      "duration": 2.32
     }
   ]
 }

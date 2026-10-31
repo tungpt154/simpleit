@@ -2,7 +2,7 @@
 
 - **ID:** 2026-023-ds23-mot-lo-than-tat
 - **Series:** Chuyện làng Đình Sinh — tập 23/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~327 → **Ước lượng:** ~85–90s
 - **Ý chính:** Một chỗ chậm có thể kéo cả làng hỏng theo; biết tạm ngừng gọi nó và báo "tạm hết" ngay là cách chặn dây chuyền.
 
@@ -22,7 +22,7 @@
 | 4 | 17–24s | Trưa: phường sửa xe chờ đinh, bản lề của phường rèn. | **Trưa — phường sửa xe chờ rèn** | Hàng chờ thứ hai mọc ra trước lò rèn; xe bò hỏng đứng không. | ASSUMPTION |
 | 5 | 24–33s | Chiều: chợ không có hàng. Bà Hai chờ xe, khách chờ bà. Chỉ một lò than nguội — mà cả làng đứng. | **Chiều — chợ không có hàng** | Quầy bà Hai trống; khách đứng chờ; camera kéo lùi thấy cả chuỗi người đứng im nối về lò than. | ASSUMPTION |
 | 6 | 33–48s | Bác Thiết đặt một "cầu dao" ở cửa phường: than trễ ba lần liền thì thôi không đặt, khách hỏi thì báo ngay "tạm hết", hoặc bán tạm dao rèn sẵn. Qua một buổi, cho một người sang thử. Than về thì đặt lại. Cái giá: có khách bị từ chối sớm. | **Cầu dao: trễ 3 lần → ngừng đặt → báo "tạm hết" / bán dao rèn sẵn → thỉnh thoảng thử** | Bác Thiết treo tấm thẻ "TẠM HẾT" ở cửa, cạnh giá dao rèn sẵn; một thợ trẻ cầm đèn sang lò than thử; khách quay về, mặt tiếc. | ASSUMPTION |
-| 7 | 48–53s | *(tiếng mõ)* Trong phần mềm, chuyện này gọi là **cascading failure** — lỗi dây chuyền. | **CASCADING FAILURE** · lỗi dây chuyền | Tờ giấy lật sang mặt sau: chuỗi ô `Than → Rèn → Sửa xe → Chợ` mực chàm, ô đầu đỏ lan dần sang các ô sau. | FACT [S3] |
+| 7 | 48–53s | *(tiếng mõ)* Trong hệ thống, chuyện này gọi là **cascading failure** — lỗi dây chuyền. | **CASCADING FAILURE** · lỗi dây chuyền | Tờ giấy lật sang mặt sau: chuỗi ô `Than → Rèn → Sửa xe → Chợ` mực chàm, ô đầu đỏ lan dần sang các ô sau. | FACT [S3] |
 | 8 | 53–60s | Bên gọi phải chờ bên chậm, trong lúc chờ vẫn giữ tài nguyên: luồng, kết nối, bộ nhớ. Cạn tài nguyên, cả phần không liên quan cũng hỏng theo. | `threads` · `connections` · `memory` bị giữ khi chờ | Biểu tượng thợ rèn đứng chờ cạnh ô "thread"; các ô cạn dần. | FACT [S2][S3] |
 | 9 | 60–67s | Cầu dao ấy là **circuit breaker**. **Closed**: gọi bình thường, đếm lỗi. Lỗi quá ngưỡng thì **Open**: từ chối ngay, không gọi nữa. | `CLOSED` → (lỗi vượt ngưỡng) → `OPEN` | Sơ đồ trạng thái: ô Closed có bộ đếm; mũi tên sang ô Open có biểu tượng thẻ "TẠM HẾT". | FACT [S1][S2] |
 | 10 | 67–73s | Hết thời gian chờ thì sang **Half-Open**: cho vài yêu cầu đi thử. Thành công thì đóng lại; còn lỗi thì mở tiếp. | `OPEN` → (hết giờ) → `HALF-OPEN` → `CLOSED` / `OPEN` | Biểu tượng người thợ cầm đèn đi thử cạnh ô Half-Open. | FACT [S1][S2] |
@@ -53,3 +53,4 @@ Khi một chỗ đang hỏng, ngừng gọi nó một lúc và báo lỗi ngay s
   - #9 (minor): tách `fail fast` (báo "tạm hết" ngay) và `fallback` (bán tạm dao rèn sẵn thay cho lỗi) ở nhịp 11; thêm "bán tạm dao rèn sẵn" vào cách làng xoay xở (nhịp 6) để fallback có hình ảnh làng.
   - Nhất quán với tập 21 (bản sửa): làng có bốn phường độc lập "than (cho cả làng), rèn, nồi, sửa xe"; chuỗi chờ đổi thành `Than → Rèn → Sửa xe → Chợ`.
   - Cắt vài câu ở nhịp 2, 4 để giữ VO ≤ ~330 âm tiết.
+- **v2.1 (2026-10-29)** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro).

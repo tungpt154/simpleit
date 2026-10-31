@@ -1,0 +1,165 @@
+1
+00:00:00,000 --> 00:00:01,720
+Mười bao gạo… biến mất trên giấy.
+
+2
+00:00:02,000 --> 00:00:04,400
+Làng Đình Sinh, năm ấy có năm nghìn người.
+
+3
+00:00:04,480 --> 00:00:05,620
+Mỗi xóm một cuốn sổ.
+
+4
+00:00:05,700 --> 00:00:06,640
+Xóm Đông thừa gạo,
+
+5
+00:00:06,640 --> 00:00:07,460
+xóm Đoài thiếu.
+
+6
+00:00:07,820 --> 00:00:09,700
+Hồi chỉ có một cuốn sổ: trừ bên này,
+
+7
+00:00:09,740 --> 00:00:11,400
+cộng bên kia, cùng một trang.
+
+8
+00:00:11,700 --> 00:00:12,280
+Xong.
+
+9
+00:00:12,600 --> 00:00:14,100
+Giờ là hai cuốn sổ.
+
+10
+00:00:14,200 --> 00:00:15,900
+Xóm Đông trừ mười bao, xe lên đường.
+
+11
+00:00:16,040 --> 00:00:18,100
+Giữa đường, xe gãy trục, phải quay về.
+
+12
+00:00:18,200 --> 00:00:19,700
+Sổ xóm Đoài chưa cộng gì.
+
+13
+00:00:20,020 --> 00:00:22,100
+Ai tra sổ lúc ấy cũng thấy hụt mười bao.
+
+14
+00:00:22,340 --> 00:00:24,240
+Gạo không mất — sổ chỉ đang ghi dở.
+
+15
+00:00:24,560 --> 00:00:27,050
+Cách một: chia từng bước, bước nào cũng có cách gỡ.
+
+16
+00:00:27,150 --> 00:00:28,950
+Xóm Đoài không nhận được thì gạo quay về,
+
+17
+00:00:29,040 --> 00:00:30,860
+xóm Đông ghi thêm dòng "hoàn mười bao".
+
+18
+00:00:31,180 --> 00:00:33,550
+Cách hai: hai sổ cùng viết bút chì "giữ chỗ",
+
+19
+00:00:33,620 --> 00:00:35,600
+chờ chú Tào hô "ghi" thì cùng tô mực.
+
+20
+00:00:35,800 --> 00:00:36,980
+Chắc hơn, nhưng chậm —
+
+21
+00:00:37,080 --> 00:00:38,920
+chú Tào vắng thì cả hai sổ treo đó.
+
+22
+00:00:39,240 --> 00:00:41,950
+Trong hệ thống, đây là distributed transaction —
+
+23
+00:00:42,150 --> 00:00:44,020
+một lần ghi trải qua nhiều database.
+
+24
+00:00:44,340 --> 00:00:47,250
+Trong một database, transaction có atomicity:
+
+25
+00:00:47,360 --> 00:00:49,850
+hoặc mọi thao tác thành công, hoặc không gì cả.
+
+26
+00:00:50,200 --> 00:00:52,480
+Qua nhiều database, điều đó không tự có.
+
+27
+00:00:52,800 --> 00:00:55,050
+Cách một là saga: chuỗi giao dịch nhỏ,
+
+28
+00:00:55,220 --> 00:00:57,500
+mỗi bước có compensating action để gỡ.
+
+29
+00:00:57,700 --> 00:00:59,800
+Nhưng gỡ là ghi thêm, không phải xoá sạch.
+
+30
+00:00:59,900 --> 00:01:01,740
+Và lúc đang dở, người khác vẫn thấy.
+
+31
+00:01:02,060 --> 00:01:03,620
+Cách hai là two-phase commit:
+
+32
+00:01:03,700 --> 00:01:06,300
+các bên chuẩn bị, giữ khoá, chờ lệnh điều phối.
+
+33
+00:01:06,520 --> 00:01:08,450
+Điều phối hỏng lúc các bên đang giữ chỗ,
+
+34
+00:01:08,600 --> 00:01:09,650
+cả nhóm bị treo.
+
+35
+00:01:09,960 --> 00:01:12,500
+Khác với làng ở chỗ: xe gãy thì ai cũng thấy.
+
+36
+00:01:12,640 --> 00:01:15,400
+Trên mạng, thường không biết bước kia hỏng hay chỉ chậm —
+
+37
+00:01:15,520 --> 00:01:17,460
+nên mỗi bước phải làm lại được mà không trùng.
+
+38
+00:01:17,820 --> 00:01:22,440
+Trong một cuốn sổ, ghi là xong.
+Giữa hai cuốn sổ, phải tính cả lúc đang đi nửa đường.
+
+39
+00:01:22,480 --> 00:01:25,300
+Nhưng rồi… lò rèn bác Thiết nhận làm đủ mọi thứ.
+
+40
+00:01:25,780 --> 00:01:28,200
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+41
+00:01:25,720 --> 00:01:29,440
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

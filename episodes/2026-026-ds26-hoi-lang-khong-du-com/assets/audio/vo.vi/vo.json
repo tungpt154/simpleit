@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 74.48,
+  "total": 77.48,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "47–52s",
-      "text": "Trong phần mềm, việc này gọi là graceful degradation — suy giảm có kiểm soát.",
-      "tts_text": "Trong phần mềm, việc này gọi là graceful degradation — suy giảm có kiểm soát.",
+      "text": "Trong hệ thống, việc này gọi là graceful degradation — suy giảm có kiểm soát.",
+      "tts_text": "Trong hệ thống, việc này gọi là graceful degradation — suy giảm có kiểm soát.",
       "start": 32.76,
-      "duration": 4.24
+      "duration": 4.32
     },
     {
       "beat": 8,
       "planned": "52–59s",
       "text": "Thiếu sức, hệ thống tắt bớt chức năng không thiết yếu để giữ chức năng cốt lõi. Trả lời có thể kém đầy đủ, nhưng vẫn chạy.",
       "tts_text": "Thiếu sức, hệ thống tắt bớt chức năng không thiết yếu để giữ chức năng cốt lõi. Trả lời có thể kém đầy đủ, nhưng vẫn chạy.",
-      "start": 37.3,
+      "start": 37.38,
       "duration": 6.24
     },
     {
@@ -72,7 +72,7 @@
       "planned": "59–67s",
       "text": "Khi gần quá tải, hệ thống còn chủ động bỏ bớt yêu cầu, ưu tiên theo mức quan trọng. Gọi là load shedding. Để những yêu cầu được nhận vẫn nhanh.",
       "tts_text": "Khi gần quá tải, hệ thống còn chủ động bỏ bớt yêu cầu, ưu tiên theo mức quan trọng. Gọi là load shed-ding. Để những yêu cầu được nhận vẫn nhanh.",
-      "start": 43.84,
+      "start": 43.92,
       "duration": 7.28
     },
     {
@@ -80,7 +80,7 @@
       "planned": "67–75s",
       "text": "Thêm máy tự động gọi là autoscaling. Nhưng máy mới cần thời gian để khởi động, và đợt đông có khi qua rồi máy mới sẵn sàng. Nên vẫn phải tính trước sức chứa — capacity planning.",
       "tts_text": "Thêm máy tự động gọi là autoscaling. Nhưng máy mới cần thời gian để khởi động, và đợt đông có khi qua rồi máy mới sẵn sàng. Nên vẫn phải tính trước sức chứa — capacity planning.",
-      "start": 51.42,
+      "start": 51.5,
       "duration": 9.2
     },
     {
@@ -88,7 +88,7 @@
       "planned": "75–83s",
       "text": "Khác với làng ở chỗ: máy không tự biết đâu là \"cơm canh\". Người làm hệ thống phải chọn trước phần nào được cắt — và thử trước khi có chuyện.",
       "tts_text": "Khác với làng ở chỗ: máy không tự biết đâu là \"cơm canh\". Người làm hệ thống phải chọn trước phần nào được cắt — và thử trước khi có chuyện.",
-      "start": 60.92,
+      "start": 61.0,
       "duration": 6.4
     },
     {
@@ -96,7 +96,7 @@
       "planned": "83–88s",
       "text": "Khi không đủ cho tất cả, hãy giữ lại điều quan trọng nhất.",
       "tts_text": "Khi không đủ cho tất cả, hãy giữ lại điều quan trọng nhất.",
-      "start": 67.62,
+      "start": 67.7,
       "duration": 2.88
     },
     {
@@ -104,8 +104,17 @@
       "planned": "88–92s",
       "text": "Nhưng rồi… hội đông, người lạ ra vào — có người lạ vào được kho lương.",
       "tts_text": "Nhưng rồi… hội đông, người lạ ra vào — có người lạ vào được kho lương.",
-      "start": 70.8,
+      "start": 70.88,
       "duration": 3.68
+    },
+    {
+      "beat": 14,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 75.16,
+      "duration": 2.32
     }
   ]
 }

@@ -63,3 +63,6 @@ Tự mở lại RFC 9745 và RFC 8594 (rfc-editor.org) bằng curl.
 **Nhất quán:** Hook khớp teaser tập 21. Teaser dẫn đúng sang tập 23 (Than → Rèn → Sửa xe → Chợ). Ô "số hiệu" trên phiếu dùng đúng nghĩa idempotency key (bible §4).
 
 **Verdict:** Blocker 0 · Major 0 · Minor 1 → **passed**.
+
+## Changelog script v2.2 — 2026-10-29
+- Script v2.1 → v2.2: nhịp 7 "Trong phần mềm" → "Trong hệ thống" (câu dẫn cố định, bible §5). Chỉ đổi cụm cố định, không đổi khẳng định kỹ thuật; `gates.fact_check` giữ `passed`.

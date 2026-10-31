@@ -58,3 +58,6 @@ Phương pháp: tải lại S1–S3 (NIST CSRC Glossary), S4–S5 (OWASP Cheat S
 **Nhất quán:** ông Cổng, cụ Bá, chú Tào đúng bible; teaser dẫn đúng tập 28.
 
 **Verdict:** **passed** — 0 blocker · 0 major · 0 minor mới.
+
+## Changelog script v2.1 — 2026-10-29
+- Script v2.1: nhịp 7 "Trong phần mềm" → "Trong hệ thống" (câu dẫn cố định, bible §5). Chỉ đổi cụm cố định, không đổi khẳng định kỹ thuật; `gates.fact_check` giữ `passed`.

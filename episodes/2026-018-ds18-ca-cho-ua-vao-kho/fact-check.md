@@ -58,3 +58,6 @@
 **Nhất quán:** Hook khớp teaser tập 17. Teaser dẫn đúng sang tập 19. VO 326 âm tiết, kết thúc 92s.
 
 **Verdict:** Blocker 0 · Major 0 · Minor 1 → **passed**.
+
+## Changelog (2026-10-29)
+- Script v2 → v2.1: nhịp 7 "Trong phần mềm" → "Trong hệ thống" (cụm cố định theo bible §5). Chỉ đổi cụm dẫn, không đổi khẳng định kỹ thuật; gate giữ `passed`.

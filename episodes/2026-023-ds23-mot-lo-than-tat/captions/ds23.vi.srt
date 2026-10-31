@@ -1,0 +1,189 @@
+1
+00:00:00,000 --> 00:00:02,360
+Một lò than tắt… và cả làng đứng chờ.
+
+2
+00:00:02,700 --> 00:00:04,800
+Làng Đình Sinh, năm ấy có bảy nghìn người.
+
+3
+00:00:05,400 --> 00:00:07,500
+Lò rèn bác Thiết giờ thành bốn phường:
+
+4
+00:00:07,520 --> 00:00:09,000
+than, rèn, nồi, sửa xe.
+
+5
+00:00:09,320 --> 00:00:10,800
+Sáng: phường than giao chậm.
+
+6
+00:00:10,900 --> 00:00:13,200
+Thợ phường rèn đứng ở cửa lò than, chờ.
+
+7
+00:00:13,540 --> 00:00:15,000
+Trưa: phường sửa xe chờ đinh,
+
+8
+00:00:15,100 --> 00:00:16,300
+bản lề của phường rèn.
+
+9
+00:00:16,640 --> 00:00:17,950
+Chiều: chợ không có hàng.
+
+10
+00:00:18,100 --> 00:00:19,800
+Bà Hai chờ xe, khách chờ bà.
+
+11
+00:00:19,950 --> 00:00:21,660
+Chỉ một lò than nguội — mà cả làng đứng.
+
+12
+00:00:21,980 --> 00:00:23,980
+Bác Thiết đặt một "cầu dao" ở cửa phường:
+
+13
+00:00:24,000 --> 00:00:25,620
+than trễ ba lần liền thì thôi không đặt,
+
+14
+00:00:25,900 --> 00:00:27,300
+khách hỏi thì báo ngay "tạm hết",
+
+15
+00:00:27,620 --> 00:00:28,900
+hoặc bán tạm dao rèn sẵn.
+
+16
+00:00:29,150 --> 00:00:31,000
+Qua một buổi, cho một người sang thử.
+
+17
+00:00:31,150 --> 00:00:32,120
+Than về thì đặt lại.
+
+18
+00:00:32,300 --> 00:00:34,140
+Cái giá: có khách bị từ chối sớm.
+
+19
+00:00:34,520 --> 00:00:36,920
+Trong hệ thống, chuyện này gọi là cascading failure —
+
+20
+00:00:37,150 --> 00:00:37,940
+lỗi dây chuyền.
+
+21
+00:00:38,260 --> 00:00:39,120
+Bên gọi phải chờ bên chậm,
+
+22
+00:00:39,360 --> 00:00:40,720
+trong lúc chờ vẫn giữ tài nguyên:
+
+23
+00:00:40,780 --> 00:00:43,240
+luồng, kết nối, bộ nhớ.
+
+24
+00:00:43,440 --> 00:00:44,960
+Cạn tài nguyên, cả phần không liên quan cũng hỏng theo.
+
+25
+00:00:45,280 --> 00:00:46,760
+Cầu dao ấy là circuit breaker.
+
+26
+00:00:47,100 --> 00:00:48,900
+Closed: gọi bình thường, đếm lỗi.
+
+27
+00:00:49,280 --> 00:00:50,400
+Lỗi quá ngưỡng thì Open:
+
+28
+00:00:50,520 --> 00:00:51,900
+từ chối ngay, không gọi nữa.
+
+29
+00:00:52,220 --> 00:00:53,780
+Hết thời gian chờ thì sang Half-Open:
+
+30
+00:00:53,980 --> 00:00:55,140
+cho vài yêu cầu đi thử.
+
+31
+00:00:55,440 --> 00:00:56,380
+Thành công thì đóng lại;
+
+32
+00:00:56,620 --> 00:00:57,800
+còn lỗi thì mở tiếp.
+
+33
+00:00:58,120 --> 00:00:59,740
+Báo "tạm hết" ngay gọi là fail fast —
+
+34
+00:00:59,860 --> 00:01:01,100
+lỗi sớm, rẻ,
+
+35
+00:01:01,240 --> 00:01:02,300
+thay vì chờ hết giờ.
+
+36
+00:01:02,520 --> 00:01:04,980
+Còn bán tạm dao rèn sẵn thay cho lỗi gọi là fallback.
+
+37
+00:01:05,300 --> 00:01:06,200
+Khác với làng ở chỗ:
+
+38
+00:01:06,360 --> 00:01:07,700
+không có bác Thiết nào đứng canh.
+
+39
+00:01:08,100 --> 00:01:09,300
+Cầu dao tự đếm lỗi,
+
+40
+00:01:09,380 --> 00:01:11,000
+tự đổi trạng thái theo ngưỡng đặt sẵn —
+
+41
+00:01:11,040 --> 00:01:12,140
+đặt sai thì ngắt oan,
+
+42
+00:01:12,260 --> 00:01:13,380
+hoặc mở lại quá vội.
+
+43
+00:01:13,800 --> 00:01:17,360
+Biết dừng sớm là cách để
+một chỗ hỏng không kéo cả làng hỏng theo.
+
+44
+00:01:17,660 --> 00:01:19,040
+Nhưng rồi… hôm ấy,
+
+45
+00:01:19,080 --> 00:01:20,760
+đội khuân vác chung bị phường than giữ hết.
+
+46
+00:01:21,380 --> 00:01:23,800
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+47
+00:01:21,380 --> 00:01:26,190
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

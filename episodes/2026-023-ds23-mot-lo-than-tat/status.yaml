@@ -3,13 +3,13 @@ title: "Một lò than tắt, cả làng đứng chờ"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi, en]
-stage: fact-check          # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: publish-ready          # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
   fact_check: passed # pending|failed|passed
-  qa: pending
+  qa: passed # có điều kiện nghe tai: "khuân vác" nhịp 14, "dao rèn sẵn" nhịp 6/11, "Bên gọi" nhịp 8, "Closed" nhịp 9; 5 minor về hình (B11, B8 thưa; teaser thưa/nhận dạng; bộ đếm 3/5) - xem qa.md
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-10-26
+updated: 2026-10-29
 published:
   tiktok: ""
   youtube_shorts: ""

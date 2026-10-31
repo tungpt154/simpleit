@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 78.7,
+  "total": 80.82,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "43–48s",
-      "text": "Trong phần mềm, mẫu phiếu ấy là API contract — giao ước giữa service và những bên gọi nó.",
-      "tts_text": "Trong phần mềm, mẫu phiếu ấy là ây-pi-ai contract — giao ước giữa service và những bên gọi nó.",
+      "text": "Trong hệ thống, mẫu phiếu ấy là API contract — giao ước giữa service và những bên gọi nó.",
+      "tts_text": "Trong hệ thống, mẫu phiếu ấy là ây-pi-ai contract — giao ước giữa service và những bên gọi nó.",
       "start": 35.88,
-      "duration": 5.44
+      "duration": 4.64
     },
     {
       "beat": 8,
       "planned": "48–53s",
       "text": "Giữ được giao ước gọi là backward compatibility: bên gọi cũ vẫn chạy khi bên kia lên bản mới.",
       "tts_text": "Giữ được giao ước gọi là backward compatibility: bên gọi cũ vẫn chạy khi bên kia lên bản mới.",
-      "start": 41.62,
+      "start": 40.82,
       "duration": 5.44
     },
     {
@@ -72,7 +72,7 @@
       "planned": "53–58s",
       "text": "Thêm trường mới thường an toàn — miễn là không bắt buộc, và thiếu nó thì mọi việc như cũ.",
       "tts_text": "Thêm trường mới thường an toàn — miễn là không bắt buộc, và thiếu nó thì mọi việc như cũ.",
-      "start": 47.36,
+      "start": 46.56,
       "duration": 4.64
     },
     {
@@ -80,7 +80,7 @@
       "planned": "58–63s",
       "text": "Xoá trường, đổi tên, hay đổi nghĩa một trường là breaking change — làm hỏng bên gọi cũ.",
       "tts_text": "Xoá trường, đổi tên, hay đổi nghĩa một trường là breaking change — làm hỏng bên gọi cũ.",
-      "start": 52.3,
+      "start": 51.5,
       "duration": 4.72
     },
     {
@@ -88,7 +88,7 @@
       "planned": "63–71s",
       "text": "Buộc phải phá vỡ thì ra phiên bản mới, giữ bản cũ chạy song song, đánh dấu sắp bỏ — deprecation — và báo trước ngày tắt hẳn.",
       "tts_text": "Buộc phải phá vỡ thì ra phiên bản mới, giữ bản cũ chạy song song, đánh dấu sắp bỏ — deprecation — và báo trước ngày tắt hẳn.",
-      "start": 57.32,
+      "start": 56.52,
       "duration": 6.64
     },
     {
@@ -96,7 +96,7 @@
       "planned": "71–78s",
       "text": "Khác với làng ở chỗ: người đọc phiếu lạ còn biết hỏi lại. Phần mềm thì không — như Protocol Buffers, bản cũ gặp trường lạ thì lặng lẽ bỏ qua.",
       "tts_text": "Khác với làng ở chỗ: người đọc phiếu lạ còn biết hỏi lại. Phần mềm thì không — như Protocol Buffers, bản cũ gặp trường lạ thì lặng lẽ bỏ qua.",
-      "start": 64.26,
+      "start": 63.46,
       "duration": 7.36
     },
     {
@@ -104,7 +104,7 @@
       "planned": "78–84s",
       "text": "Đổi luật thì dễ. Bắt cả làng đổi theo cùng một lúc thì không.",
       "tts_text": "Đổi luật thì dễ. Bắt cả làng đổi theo cùng một lúc thì không.",
-      "start": 71.92,
+      "start": 71.12,
       "duration": 3.04
     },
     {
@@ -112,8 +112,17 @@
       "planned": "84–89s",
       "text": "Nhưng rồi… lò than chậm, phường rèn ngồi chờ, kéo theo cả làng.",
       "tts_text": "Nhưng rồi… lò than chậm, phường rèn ngồi chờ, kéo theo cả làng.",
-      "start": 75.26,
+      "start": 74.46,
       "duration": 3.44
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 78.5,
+      "duration": 2.32
     }
   ]
 }

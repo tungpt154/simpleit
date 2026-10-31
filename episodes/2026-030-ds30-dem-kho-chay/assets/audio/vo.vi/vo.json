@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 81.72,
+  "total": 84.72,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "41–45s",
-      "text": "Trong phần mềm, đây là backup và disaster recovery — sao lưu, và khôi phục sau thảm hoạ.",
-      "tts_text": "Trong phần mềm, đây là backup và disaster recovery — sao lưu, và khôi phục sau thảm hoạ.",
+      "text": "Trong hệ thống, đây là backup và disaster recovery — sao lưu, và khôi phục sau thảm hoạ.",
+      "tts_text": "Trong hệ thống, đây là backup và disaster recovery — sao lưu, và khôi phục sau thảm hoạ.",
       "start": 31.48,
-      "duration": 5.2
+      "duration": 5.28
     },
     {
       "beat": 8,
       "planned": "45–54s",
       "text": "Bản chép chạy theo sổ chính là replica — không phải backup. Ghi nhầm, xoá nhầm, sớm muộn replica cũng chép theo, thường trước khi kịp phát hiện. Để cùng chỗ thì hỏng cùng lúc.",
       "tts_text": "Bản chép chạy theo sổ chính là replica — không phải backup. Ghi nhầm, xoá nhầm, sớm muộn replica cũng chép theo, thường trước khi kịp phát hiện. Để cùng chỗ thì hỏng cùng lúc.",
-      "start": 36.98,
+      "start": 37.06,
       "duration": 9.2
     },
     {
@@ -72,7 +72,7 @@
       "planned": "54–59s",
       "text": "Backup là bản sao theo từng thời điểm, cất đủ xa để không chung một tai hoạ.",
       "tts_text": "Backup là bản sao theo từng thời điểm, cất đủ xa để không chung một tai hoạ.",
-      "start": 46.48,
+      "start": 46.56,
       "duration": 3.68
     },
     {
@@ -80,7 +80,7 @@
       "planned": "59–66s",
       "text": "RPO: được phép mất tối đa bao nhiêu dữ liệu, tính từ bản sao cuối. RTO: ngừng tối đa bao lâu. Sao lưu càng thưa, càng khó giữ RPO nhỏ.",
       "tts_text": "ar-pi-ô: được phép mất tối đa bao nhiêu dữ liệu, tính từ bản sao cuối. ar-ti-ô: ngừng tối đa bao lâu. Sao lưu càng thưa, càng khó giữ ar-pi-ô nhỏ.",
-      "start": 50.46,
+      "start": 50.54,
       "duration": 7.84
     },
     {
@@ -88,7 +88,7 @@
       "planned": "66–71s",
       "text": "Phải thử khôi phục thật. Không ai cần bản sao — người ta cần mở lại được.",
       "tts_text": "Phải thử khôi phục thật. Không ai cần bản sao — người ta cần mở lại được.",
-      "start": 58.6,
+      "start": 58.68,
       "duration": 3.68
     },
     {
@@ -96,7 +96,7 @@
       "planned": "71–79s",
       "text": "Khác với làng ở chỗ: máy có thể sao lưu gần như liên tục. Nhưng dữ liệu hỏng hay xoá nhầm thì vẫn phải lùi về một mốc trước lúc hỏng — và dựng lại luôn tốn thời gian.",
       "tts_text": "Khác với làng ở chỗ: máy có thể sao lưu gần như liên tục. Nhưng dữ liệu hỏng hay xoá nhầm thì vẫn phải lùi về một mốc trước lúc hỏng — và dựng lại luôn tốn thời gian.",
-      "start": 62.58,
+      "start": 62.66,
       "duration": 9.04
     },
     {
@@ -104,7 +104,7 @@
       "planned": "79–83s",
       "text": "Bản sao chưa từng được thử mở lại chỉ là một niềm hy vọng.",
       "tts_text": "Bản sao chưa từng được thử mở lại chỉ là một niềm hy vọng.",
-      "start": 71.92,
+      "start": 72.0,
       "duration": 3.52
     },
     {
@@ -112,7 +112,7 @@
       "planned": "83–90s",
       "text": "Từ năm mươi đến mười nghìn người: mỗi lần làng lớn, một chuyện mới.",
       "tts_text": "Từ năm mươi đến mười nghìn người: mỗi lần làng lớn, một chuyện mới.",
-      "start": 75.74,
+      "start": 75.82,
       "duration": 3.12
     },
     {
@@ -120,8 +120,17 @@
       "planned": "90–93s",
       "text": "Nhưng rồi… làng bắt đầu buôn bán với các làng khác…",
       "tts_text": "Nhưng rồi… làng bắt đầu buôn bán với các làng khác…",
-      "start": 79.16,
+      "start": 79.24,
       "duration": 2.56
+    },
+    {
+      "beat": 16,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 82.4,
+      "duration": 2.32
     }
   ]
 }

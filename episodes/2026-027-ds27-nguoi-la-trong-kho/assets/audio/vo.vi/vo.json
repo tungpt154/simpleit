@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 74.88,
+  "total": 77.8,
   "beats": [
     {
       "beat": 1,
@@ -54,8 +54,8 @@
     {
       "beat": 7,
       "planned": "46–52s",
-      "text": "Trong phần mềm, câu hỏi thứ nhất là authentication — xác thực: kiểm tra bạn có đúng là người bạn nói không.",
-      "tts_text": "Trong phần mềm, câu hỏi thứ nhất là authentication — xác thực: kiểm tra bạn có đúng là người bạn nói không.",
+      "text": "Trong hệ thống, câu hỏi thứ nhất là authentication — xác thực: kiểm tra bạn có đúng là người bạn nói không.",
+      "tts_text": "Trong hệ thống, câu hỏi thứ nhất là authentication — xác thực: kiểm tra bạn có đúng là người bạn nói không.",
       "start": 35.24,
       "duration": 5.52
     },
@@ -106,6 +106,15 @@
       "tts_text": "Nhưng rồi… không vào được kho, kẻ gian làm giả thư trưởng làng.",
       "start": 71.52,
       "duration": 3.36
+    },
+    {
+      "beat": 14,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 75.48,
+      "duration": 2.32
     }
   ]
 }

@@ -64,3 +64,6 @@ Phương pháp: tải lại toàn văn S1–S3 (curl → text) và so khớp t�
 **Nhất quán:** teaser tập 22 ("lò than chậm, phường rèn ngồi chờ, kéo theo cả làng") dẫn đúng hook; teaser tập 23 dẫn đúng tập 24. Bác Thiết, bà Hai đúng bible.
 
 **Verdict:** **passed** — 0 blocker · 0 major · 1 minor mới (thời lượng).
+
+## Changelog script v2.1 — 2026-10-29
+- Script v2 → v2.1: nhịp 7 "Trong phần mềm" → "Trong hệ thống" (câu dẫn cố định, bible §5). Chỉ đổi cụm cố định, không đổi khẳng định kỹ thuật; `gates.fact_check` giữ `passed`.

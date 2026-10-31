@@ -2,7 +2,7 @@
 
 - **ID:** 2026-017-ds17-bang-gia-noi-doi
 - **Series:** Chuyện làng Đình Sinh — tập 17/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~322 → **Ước lượng:** ~85–90s
 - **Ý chính:** Cache có thể cũ; làm nó tươi hơn thì tốn hơn — và kho mới là nơi nói thật.
 
@@ -22,7 +22,7 @@
 | 4 | 17–27s | Rồi giá đổi trong một buổi sáng. Kho tăng giá gạo, sổ kho đã sửa. Ngoài cổng chợ, bảng vẫn con số hôm qua. | **Kho: giá mới · Bảng: giá cũ** | Chia đôi khung: chú Tào sửa sổ kho bằng bút lông; ngoài cổng, bảng vẫn y nguyên. | ASSUMPTION |
 | 5 | 27–34s | Bà Hai lấy gạo ở kho, ghi nợ, cuối tháng mới tính. Bà bán theo giá bảng cũ. Cuối tháng cộng sổ: lỗ. | **Kho tính giá mới — bà bán giá cũ** | Sổ nợ ở kho ghi giá mới; bà Hai bán theo bảng; cuối tháng bấm đốt ngón tay, mũi tên tiền đi xuống. | ASSUMPTION |
 | 6 | 34–48s | Làng bàn ra hai cách. Mỗi sáng xoá bảng, chép lại từ kho. Kho đổi giá thì cử người chạy ra xoá dòng ấy ngay. Góc bảng ghi thêm giờ chép cho người xem biết. Bảng càng tươi, người càng phải chạy nhiều. | **1. Xoá theo giờ · 2. Kho đổi → xoá ngay** · góc bảng: giờ chép · *cái giá: chạy nhiều hơn* | Hai ô tranh nhỏ và một chi tiết: gà gáy và tay xoá bảng; một người chạy từ kho ra cổng chợ; góc bảng có dòng "chép giờ Thìn". | ASSUMPTION |
-| 7 | 48–54s | *(tiếng mõ)* Trong phần mềm, đây là **cache invalidation** — làm cho bản sao trong cache khỏi nói chuyện cũ. | **CACHE INVALIDATION** | Mặt sau tờ giấy: ô "Cache" (biểu tượng bảng giá) và ô "Database" (biểu tượng kho), một dấu ✗ trên dòng cũ. | FACT [S1][S2] |
+| 7 | 48–54s | *(tiếng mõ)* Trong hệ thống, đây là **cache invalidation** — làm cho bản sao trong cache khỏi nói chuyện cũ. | **CACHE INVALIDATION** | Mặt sau tờ giấy: ô "Cache" (biểu tượng bảng giá) và ô "Database" (biểu tượng kho), một dấu ✗ trên dòng cũ. | FACT [S1][S2] |
 | 8 | 54–58s | Câu đùa nổi tiếng, thường được cho là của Phil Karlton, xếp nó vào hai việc khó nhất của ngành. | *"There are only two hard things in Computer Science: cache invalidation and naming things."* — thường được cho là của Phil Karlton | Câu trích in nhỏ, có chú thích nguồn "Martin Fowler, TwoHardThings". | FACT [S4] |
 | 9 | 58–63s | Dữ liệu đã cũ mà vẫn được trả ra gọi là **stale data**. | `stale data` = dữ liệu cũ | Con số trên bảng ngả vàng. | FACT [S1][S3] |
 | 10 | 63–70s | Cách thứ nhất là **TTL**: hết hạn sau một khoảng thời gian. Ngắn quá thì cứ phải vào kho; dài quá thì bảng cũ lâu. | `TTL` · ngắn ↔ dài | Thanh trượt "TTL": bên trái nhiều mũi tên vào kho, bên phải con số ngả vàng. | FACT [S1][S2] |
@@ -53,3 +53,4 @@ Cache luôn có thể cũ; chọn TTL, xoá khi ghi, hay write-through là chọ
   - minor #2: nhịp 5 sửa lỗ hổng logic — bà Hai lấy gạo ghi nợ, cuối tháng mới tính, nên không biết giá mới khi bán; on-screen đổi thành "Kho tính giá mới — bà bán giá cũ".
   - minor #3: nhịp 6 "ba cách" → "hai cách" (xoá theo giờ = TTL; kho đổi → xoá ngay = invalidate on write); "ghi giờ chép" giữ làm chi tiết, không còn được đếm là một cách.
   - minor #10: nhịp 12 "hàng nghìn việc" → "rất nhiều việc" (tránh giống số liệu).
+- **v2.1 (2026-10-29)** — quy tắc series (bible §5): nhịp 7 "Trong phần mềm" → "Trong hệ thống". Chỉ đổi cụm cố định, không đổi nội dung kỹ thuật.

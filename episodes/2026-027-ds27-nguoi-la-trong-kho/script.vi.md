@@ -2,7 +2,7 @@
 
 - **ID:** 2026-027-ds27-nguoi-la-trong-kho
 - **Series:** Chuyện làng Đình Sinh — tập 27/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~329 → **Ước lượng:** ~85–90s
 - **Ý chính:** "Anh là ai?" và "anh được vào đâu?" là hai câu hỏi khác nhau — phải hỏi cả hai, và chỉ cho vào đúng chỗ cần.
 
@@ -22,7 +22,7 @@
 | 4 | 17–24s | Hôm ấy, một người lạ đáp: "Cháu là cháu cụ Bá." Ông Cổng không biết mặt, nghe tên cụ thì cho qua. | **"Cháu là cháu cụ Bá."** | Người lạ (bóng tối, không mặt) cúi chào; ông Cổng ngập ngừng rồi gật. | ASSUMPTION |
 | 5 | 24–31s | Qua cổng, người ấy đi thẳng vào kho lương. Không ai hỏi thêm — "đã qua cổng rồi". | **Qua cổng = vào được mọi nơi?** | Người lạ đi qua sân đình, qua lò rèn, tới kho; chú Tào bận việc, ngẩng lên rồi lại cúi xuống. | ASSUMPTION |
 | 6 | 31–46s | Cụ Bá tách thành hai câu hỏi. Một: "Có đúng là anh không?" — phải có thẻ bài, có người làng nhận mặt. Hai: "Anh được vào đâu?" — tra sổ quyền. Chú Tào được vào kho. Cháu cụ Bá thật cũng chỉ được vào nhà cụ. Cái giá: ra vào chậm hơn, sổ phải luôn đúng. | **① Có đúng là anh? → thẻ bài** · **② Anh được vào đâu? → sổ quyền** | Cụ Bá vuốt râu; thẻ bài tre khắc tên; cuốn "Sổ quyền" mở trang: "Tào — kho lương", "Thiết — lò rèn". Cửa kho có người giữ sổ thứ hai. | ASSUMPTION |
-| 7 | 46–52s | *(tiếng mõ)* Trong phần mềm, câu hỏi thứ nhất là **authentication** — xác thực: kiểm tra bạn có đúng là người bạn nói không. | **AUTHENTICATION** · xác thực — "bạn là ai?" | Tờ giấy lật sang mặt sau: thẻ bài thu nhỏ thành biểu tượng cạnh ô "AuthN". | FACT [S1][S5] |
+| 7 | 46–52s | *(tiếng mõ)* Trong hệ thống, câu hỏi thứ nhất là **authentication** — xác thực: kiểm tra bạn có đúng là người bạn nói không. | **AUTHENTICATION** · xác thực — "bạn là ai?" | Tờ giấy lật sang mặt sau: thẻ bài thu nhỏ thành biểu tượng cạnh ô "AuthN". | FACT [S1][S5] |
 | 8 | 52–59s | Câu hỏi thứ hai là **authorization** — phân quyền: quyết định bạn được làm gì, vào đâu. Nó là bước khác, thường đến sau xác thực. | **AUTHORIZATION** · phân quyền — "bạn được làm gì?" | Cuốn sổ quyền cạnh ô "AuthZ"; mũi tên AuthN → AuthZ. | FACT [S2][S4][S6] |
 | 9 | 59–66s | Người qua được bước một vẫn có thể bị từ chối ở bước hai — cháu cụ Bá thật cũng không vào được kho. | `AuthN ✓` → `AuthZ ✗` → từ chối | Biểu tượng "cháu cụ Bá thật" có thẻ bài hợp lệ, đứng trước cửa kho: dấu ✗. | FACT [S2][S4] |
 | 10 | 66–73s | Mỗi người chỉ được đúng quyền cần cho việc của mình — gọi là **least privilege**, đặc quyền tối thiểu. Chưa được cấp quyền thì mặc định là không. | `least privilege` · `deny by default` | Sổ quyền: mỗi tên một ô duy nhất; ô trống mặc định khoá. | FACT [S3][S4] |
@@ -52,3 +52,4 @@ Xác thực trả lời "bạn là ai", phân quyền trả lời "bạn đượ
 - **v2 (2026-10-26)** — theo `fact-check.md` (v1):
   - #8 (minor): viết lại nhịp 11 — hệ quả đúng của "máy không nhìn mặt" là "ai đưa đúng mật khẩu, khoá hay mã thì máy coi là người ấy", nên phải giữ kỹ chúng và kiểm quyền ở mọi yêu cầu; bỏ vế "không chỉ một lần ở cổng" vì làng (nhịp 6) đã có người giữ sổ ở cửa kho.
   - Cắt vài chữ ở nhịp 2, 5 để giữ VO ≤ ~330.
+- **v2.1 (2026-10-29)** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro).

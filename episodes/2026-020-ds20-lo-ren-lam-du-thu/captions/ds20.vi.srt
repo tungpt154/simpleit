@@ -1,0 +1,149 @@
+1
+00:00:00,000 --> 00:00:02,300
+Một mẻ nồi hỏng… cả lò rèn phải tắt.
+
+2
+00:00:02,540 --> 00:00:04,840
+Làng Đình Sinh, năm ấy đã sáu nghìn người.
+
+3
+00:00:04,940 --> 00:00:07,800
+Lò bác Thiết làm đủ thứ: dao, cuốc, nồi, bản lề.
+
+4
+00:00:08,040 --> 00:00:09,940
+Lúc đầu, chung một lò là nhanh nhất.
+
+5
+00:00:10,180 --> 00:00:11,200
+Làng lớn dần.
+
+6
+00:00:11,380 --> 00:00:13,600
+Muốn thêm lửa cho nồi, phải nhóm to cả lò.
+
+7
+00:00:13,760 --> 00:00:15,620
+Sửa khuôn bản lề, mẻ dao lại hỏng.
+
+8
+00:00:15,840 --> 00:00:18,500
+Một mẻ nồi hỏng: muốn sửa, phải tắt cả lò.
+
+9
+00:00:18,700 --> 00:00:20,060
+Thợ mới phải học hết mọi thứ.
+
+10
+00:00:20,300 --> 00:00:22,600
+Bác Thiết chia xưởng thành từng gian, vách rõ ràng,
+
+11
+00:00:22,640 --> 00:00:24,100
+muốn nhờ gian khác thì đi qua cửa.
+
+12
+00:00:24,560 --> 00:00:26,320
+Nhưng vẫn chung một xưởng, chung một lò —
+
+13
+00:00:26,340 --> 00:00:27,840
+sửa gian nào vẫn phải tắt lò.
+
+14
+00:00:27,900 --> 00:00:30,300
+Chỉ gian nồi, cần lửa riêng, mới dựng lò riêng.
+
+15
+00:00:30,500 --> 00:00:32,200
+Cái giá: tốn công giữ vách.
+
+16
+00:00:32,440 --> 00:00:34,680
+Trong hệ thống, cái lò ấy gọi là monolith —
+
+17
+00:00:34,740 --> 00:00:37,000
+mọi chức năng chung một khối, triển khai cùng nhau.
+
+18
+00:00:37,220 --> 00:00:40,140
+Monolith không xấu: một chỗ code, một đường triển khai,
+
+19
+00:00:40,200 --> 00:00:42,100
+gọi nhau trực tiếp, không qua mạng.
+
+20
+00:00:42,140 --> 00:00:43,400
+Martin Fowler từng viết:
+
+21
+00:00:43,400 --> 00:00:45,460
+phần lớn hệ thống nên là một monolith.
+
+22
+00:00:45,680 --> 00:00:48,620
+Cái khó đến khi nó lớn: các phần dính chặt — coupling.
+
+23
+00:00:48,840 --> 00:00:50,900
+Sửa một chỗ, vỡ chỗ không liên quan.
+
+24
+00:00:51,100 --> 00:00:54,400
+Đổi một phần nhỏ cũng phải build và deploy lại cả khối.
+
+25
+00:00:54,640 --> 00:00:56,960
+Cần thêm sức cho một phần, phải nhân cả khối lên.
+
+26
+00:00:57,160 --> 00:00:59,300
+Cách bác Thiết làm là modular monolith:
+
+27
+00:00:59,380 --> 00:01:00,620
+vẫn triển khai một khối,
+
+28
+00:01:00,740 --> 00:01:02,540
+nhưng ranh giới giữa các phần được giữ nghiêm,
+
+29
+00:01:02,560 --> 00:01:03,600
+mỗi phần có cửa riêng.
+
+30
+00:01:03,780 --> 00:01:06,140
+Phần nào thật sự cần triển khai hay scale riêng,
+
+31
+00:01:06,180 --> 00:01:06,760
+mới tách ra.
+
+32
+00:01:06,960 --> 00:01:10,000
+Khác với làng ở chỗ: vách trong phần mềm là vách vô hình.
+
+33
+00:01:10,040 --> 00:01:12,420
+Không có công cụ kiểm tra, rất dễ bị khoét.
+
+34
+00:01:12,700 --> 00:01:16,440
+Làm chung một lò không có lỗi.
+Lỗi là khi một mẻ hỏng làm tắt cả lò.
+
+35
+00:01:16,760 --> 00:01:18,920
+Nhưng rồi… cả làng thi nhau tách phường.
+
+36
+00:01:19,440 --> 00:01:21,860
+Follow kênh và ấn thích để không bỏ lỡ video mới!
+
+37
+00:01:19,440 --> 00:01:24,273
+Làng Đình Sinh là làng hư cấu.
+Giọng đọc được tạo bằng TTS.

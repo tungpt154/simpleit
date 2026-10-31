@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 78.3,
+  "total": 81.46,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "47–52s",
-      "text": "Trong phần mềm, đây là rate limiting — giới hạn tần suất: chỉ cho một số yêu cầu đi qua trong một khoảng thời gian.",
-      "tts_text": "Trong phần mềm, đây là rate limiting — giới hạn tần suất: chỉ cho một số yêu cầu đi qua trong một khoảng thời gian.",
+      "text": "Trong hệ thống, đây là rate limiting — giới hạn tần suất: chỉ cho một số yêu cầu đi qua trong một khoảng thời gian.",
+      "tts_text": "Trong hệ thống, đây là rate limiting — giới hạn tần suất: chỉ cho một số yêu cầu đi qua trong một khoảng thời gian.",
       "start": 30.6,
-      "duration": 5.76
+      "duration": 6.0
     },
     {
       "beat": 8,
       "planned": "52–60s",
       "text": "Cái ống tre của ông Cổng là token bucket. Mỗi yêu cầu lấy một thẻ. Thẻ được thêm vào đều đặn. Ống rỗng thì từ chối.",
       "tts_text": "Cái ống tre của ông Cổng là token bucket. Mỗi yêu cầu lấy một thẻ. Thẻ được thêm vào đều đặn. Ống rỗng thì từ chối.",
-      "start": 36.66,
+      "start": 36.9,
       "duration": 6.64
     },
     {
@@ -72,7 +72,7 @@
       "planned": "60–66s",
       "text": "Ống đầy thì một đợt khách dồn tới vào ngay được — tối đa bằng số thẻ trong ống. Gọi là burst.",
       "tts_text": "Ống đầy thì một đợt khách dồn tới vào ngay được — tối đa bằng số thẻ trong ống. Gọi là burst.",
-      "start": 43.6,
+      "start": 43.84,
       "duration": 4.88
     },
     {
@@ -80,7 +80,7 @@
       "planned": "66–73s",
       "text": "Bị từ chối, máy nhận mã HTTP 429 — \"Too Many Requests\", gửi quá nhiều. Có thể kèm lời dặn bao lâu nữa thử lại.",
       "tts_text": "Bị từ chối, máy nhận mã HTTP 429 — \"Too Many Requests\", gửi quá nhiều. Có thể kèm lời dặn bao lâu nữa thử lại.",
-      "start": 48.78,
+      "start": 49.02,
       "duration": 7.28
     },
     {
@@ -88,7 +88,7 @@
       "planned": "73–78s",
       "text": "Có thể thêm giới hạn riêng cho từng người dùng: mỗi người một ống, hoặc một hạn mức tổng cho cả kỳ, gọi là quota — để một người gửi dồn không làm khó tất cả.",
       "tts_text": "Có thể thêm giới hạn riêng cho từng người dùng: mỗi người một ống, hoặc một hạn mức tổng cho cả kỳ, gọi là quô-ta — để một người gửi dồn không làm khó tất cả.",
-      "start": 56.36,
+      "start": 56.6,
       "duration": 8.16
     },
     {
@@ -96,7 +96,7 @@
       "planned": "78–85s",
       "text": "Khác với làng ở chỗ: không có thẻ tre nào. Máy chỉ giữ một con số đếm cho mỗi người — và khi chạy nhiều máy, giữ con số ấy khớp nhau lại là một bài toán.",
       "tts_text": "Khác với làng ở chỗ: không có thẻ tre nào. Máy chỉ giữ một con số đếm cho mỗi người — và khi chạy nhiều máy, giữ con số ấy khớp nhau lại là một bài toán.",
-      "start": 64.82,
+      "start": 65.06,
       "duration": 7.84
     },
     {
@@ -104,7 +104,7 @@
       "planned": "85–89s",
       "text": "Mở cổng cho tất cả cùng lúc thì không ai vào được.",
       "tts_text": "Mở cổng cho tất cả cùng lúc thì không ai vào được.",
-      "start": 72.96,
+      "start": 73.2,
       "duration": 2.4
     },
     {
@@ -112,8 +112,17 @@
       "planned": "89–92s",
       "text": "Nhưng rồi… hội làng còn đông hơn — không thể từ chối mãi.",
       "tts_text": "Nhưng rồi… hội làng còn đông hơn — không thể từ chối mãi.",
-      "start": 75.66,
+      "start": 75.9,
       "duration": 2.64
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 79.14,
+      "duration": 2.32
     }
   ]
 }

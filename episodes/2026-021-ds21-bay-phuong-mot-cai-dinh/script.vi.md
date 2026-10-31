@@ -2,7 +2,7 @@
 
 - **ID:** 2026-021-ds21-bay-phuong-mot-cai-dinh
 - **Series:** Chuyện làng Đình Sinh — tập 21/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.2
 - **Số âm tiết (VO):** ~319 → **Ước lượng:** ~88–90s
 - **Ý chính:** Tách ra có giá: mỗi lần đi qua ranh giới là chậm hơn và có thể hỏng; nếu tách, tách theo việc độc lập, không theo công đoạn.
 
@@ -22,7 +22,7 @@
 | 4 | 13–23s | Lúc hai phường: thêm một lá thư, không sao. Bảy phường: mỗi lần chuyển là một lá thư, một lần chờ, một tờ biên nhận. | **2 phường: ổn · 7 phường: thư, chờ, biên nhận × 7** | Đội đưa tin (khăn màu, từ tập 2) chạy giữa các cổng; chồng biên nhận đóng dấu cao dần. | ASSUMPTION |
 | 5 | 23–30s | Hôm phường tôi thép nghỉ, sáu phường kia đứng chờ. Bà Hai đặt một cái đinh, chờ hai ngày. | **Một phường nghỉ — cả bảy đứng** | Cổng phường tôi thép đóng then; sáu phường kia ngồi chờ; bà Hai chống cằm ở quầy. | ASSUMPTION |
 | 6 | 30–44s | Cụ Bá họp làng: công đoạn nào luôn đi cùng nhau thì gộp về phường rèn, làm trọn cái đinh. Chỉ tách những việc độc lập: than cho cả làng, rèn, nồi, sửa xe. Cái giá: các phường vẫn phải đặt hàng nhau — rèn cần than, xe cần đinh. | **Gộp công đoạn đi cùng nhau · tách việc độc lập** · Than · Rèn · Nồi · Sửa xe · *cái giá: các phường vẫn đặt hàng nhau* | Cụ Bá vuốt râu ở đình; bảy cổng công đoạn gộp thành phường Rèn; cạnh đó là ba phường độc lập: Than (cấp than cho rèn, nồi và các nhà), Nồi, Sửa xe. Mũi tên đặt hàng: Than → Rèn → Sửa xe. | ASSUMPTION |
-| 7 | 44–50s | *(tiếng mõ)* Trong phần mềm, mỗi phường ấy là một **microservice**: service nhỏ, chạy riêng, nói chuyện qua mạng, triển khai độc lập. | **MICROSERVICES** | Mặt sau tờ giấy: các ô service nhỏ (biểu tượng cổng phường) nối nhau bằng mũi tên mạng. | FACT [S1][S2] |
+| 7 | 44–50s | *(tiếng mõ)* Trong hệ thống, mỗi phường ấy là một **microservice**: service nhỏ, chạy riêng, nói chuyện qua mạng, triển khai độc lập. | **MICROSERVICES** | Mặt sau tờ giấy: các ô service nhỏ (biểu tượng cổng phường) nối nhau bằng mũi tên mạng. | FACT [S1][S2] |
 | 8 | 50–56s | Nhưng gọi qua mạng đắt hơn gọi trong cùng một chỗ. Chuỗi A gọi B, B gọi C càng dài, độ trễ càng cộng dồn. | `network cost` · A → B → C… độ trễ cộng dồn | Chuỗi bảy ô; đồng hồ cát nhỏ ở mỗi mũi tên, cộng thành đồng hồ lớn. | FACT [S1][S2] |
 | 9 | 56–62s | Lời gọi nào cũng có thể hỏng vì bên kia không sẵn sàng — **partial failure**. Hệ thống phải được thiết kế để chịu được. | `partial failure` · một ô hỏng, cả chuỗi kẹt | Một ô xám (biểu tượng cổng đóng then); các mũi tên sau nó đứt. | FACT [S1] |
 | 10 | 62–67s | Mỗi service thêm là thêm việc triển khai, theo dõi, xử lý lỗi — **operational overhead**. | `operational overhead` · deploy · monitoring · xử lý lỗi | Mỗi ô có thêm một sổ trực, một người canh. | FACT [S4][S2] |
@@ -55,3 +55,4 @@ Microservices đổi cái phức tạp bên trong lấy cái phức tạp trên 
   - minor #9: câu kết → "Tách ra không tự làm việc đơn giản hơn. Nó chuyển một phần cái phức tạp ra đường làng."
   - Thời lượng: rút nhịp 2, 3, 4, 6, 7; căn lại thời điểm, kết thúc ~89s.
 - v2.1 (2026-10-26, lead) — theo re-check: "phường tôi" → "phường tôi thép" để khỏi nghe nhầm là "phường của tôi".
+- **v2.2 (2026-10-29)** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro). (Đánh số v2.2 vì v2.1 đã dùng cho "phường tôi thép".)

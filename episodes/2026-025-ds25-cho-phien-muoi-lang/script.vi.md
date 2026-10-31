@@ -2,7 +2,7 @@
 
 - **ID:** 2026-025-ds25-cho-phien-muoi-lang
 - **Series:** Chuyện làng Đình Sinh — tập 25/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~332 → **Ước lượng:** ~85–90s
 - **Ý chính:** Mở cổng cho tất cả cùng lúc thì không ai mua được; phát thẻ theo nhịp đều — có giới hạn cho mỗi người — thì chợ vẫn chạy.
 
@@ -22,7 +22,7 @@
 | 4 | 16–23s | Phiên cuối năm: khách đông gấp chục. Ai cũng chen vào cùng lúc, cổng tắc. | **Phiên cuối năm — đông gấp 10** | Cổng chợ như cổ chai; người trong chợ muốn ra bị chặn lại. | ASSUMPTION |
 | 5 | 23–31s | Một nhóm khách làng bên chiếm kín quầy bà Hai. Người khác đứng ngoài cả buổi. | **Một nhóm chiếm kín quầy** | Một nhóm áo cùng màu vây quanh quầy bà Hai; phía sau, người khác kiễng chân. | ASSUMPTION |
 | 6 | 31–47s | Ông Cổng đặt một ống tre ở cổng. Mỗi khắc, ông bỏ thêm năm thẻ — ống chỉ chứa ba mươi, đầy thì thôi. Ai vào phải nộp một thẻ; hết thẻ thì chờ. Mỗi làng cả phiên tối đa mười thẻ. Cái giá: có người phải chờ, có người về tay không. | **Ống thẻ: mỗi khắc +5 · chứa tối đa 30 · hết thẻ thì chờ** · **mỗi làng cả phiên ≤ 10 thẻ** | Ông Cổng thả thẻ tre vào ống, trên ống khắc vạch "30"; cạnh cổng là tấm bảng đếm thẻ của từng làng; khách nộp thẻ qua cổng; người đến khi ống rỗng ngồi chờ bên luỹ tre; một người lắc đầu quay về. | ASSUMPTION |
-| 7 | 47–52s | *(tiếng mõ)* Trong phần mềm, đây là **rate limiting** — giới hạn tần suất: chỉ cho một số yêu cầu đi qua trong một khoảng thời gian. | **RATE LIMITING** · giới hạn tần suất | Tờ giấy lật sang mặt sau: cổng chợ thu nhỏ thành ô "API" mực chàm. | FACT [S1][S2] |
+| 7 | 47–52s | *(tiếng mõ)* Trong hệ thống, đây là **rate limiting** — giới hạn tần suất: chỉ cho một số yêu cầu đi qua trong một khoảng thời gian. | **RATE LIMITING** · giới hạn tần suất | Tờ giấy lật sang mặt sau: cổng chợ thu nhỏ thành ô "API" mực chàm. | FACT [S1][S2] |
 | 8 | 52–60s | Cái ống tre của ông Cổng là **token bucket**. Mỗi yêu cầu lấy một thẻ. Thẻ được thêm vào đều đặn. Ống rỗng thì từ chối. | `token bucket` · +thẻ đều đặn · rỗng → từ chối | Ống tre thành biểu tượng "bucket", thẻ tre thành "token". | FACT [S1][S3] |
 | 9 | 60–66s | Ống đầy thì một đợt khách dồn tới vào ngay được — tối đa bằng số thẻ trong ống. Gọi là **burst**. | `burst` ≤ sức chứa của ống | Một đoàn khách vào liền một lượt cho đến khi ống cạn. | FACT [S3][S4] |
 | 10 | 66–73s | Bị từ chối, máy nhận mã **HTTP 429** — "Too Many Requests", gửi quá nhiều. Có thể kèm lời dặn bao lâu nữa thử lại. | `429 Too Many Requests` · `Retry-After` | Tấm thẻ tre khắc "429" treo ở cổng, kèm hình nén hương đang cháy (chờ). | FACT [S2] |
@@ -55,3 +55,4 @@ Rate limiting với token bucket cho phép một đợt dồn ngắn bằng đú
   - #9 (minor): nhịp 11 tách bucket riêng cho từng người và quota (hạn mức cả kỳ); visual dùng một ống chung + bảng đếm "≤ 10 thẻ/phiên" của từng làng, khớp nhịp 6.
   - Cắt vài chữ ở nhịp 3, 4, 7 để giữ VO ≤ ~330.
 - v2.1 (2026-10-26, lead) — theo re-check N1: thêm nguồn S5 cho định nghĩa quota.
+- **v2.1 (2026-10-29)** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro).

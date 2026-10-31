@@ -2,7 +2,7 @@
 
 - **ID:** 2026-024-ds24-mot-phuong-giu-het-nguoi
 - **Series:** Chuyện làng Đình Sinh — tập 24/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~325 → **Ước lượng:** ~85–90s
 - **Ý chính:** Dùng chung một nhóm người thì một chỗ chậm có thể giữ hết; chia thành từng ngăn riêng thì chỗ hỏng chỉ hỏng ngăn của nó.
 
@@ -22,7 +22,7 @@
 | 4 | 17–25s | Hôm ấy lò than lại chậm. Phường nào cần than cũng sai người sang khiêng. Người đến, than chưa ra, cứ thế đứng chờ. | **Lò than chậm — người sang là đứng chờ** | Từng nhóm khuân vác tới lò than, đặt quang gánh xuống, ngồi đợi. | ASSUMPTION |
 | 5 | 25–35s | Đến trưa, cả hai mươi người đều ở lò than. Chú Tào cần chuyển gạo ra chợ: không còn ai. Kho chẳng hỏng gì — chỉ là hết người. | **Trưa — 20/20 người kẹt ở lò than** | Chú Tào đứng giữa kho, nhìn quanh; bà Hai ở chợ chờ gạo. Cầu dao "TẠM HẾT" của bác Thiết (tập 23) treo ở lò rèn, nhưng người đã kẹt cả bên lò than. | ASSUMPTION |
 | 6 | 35–48s | Làng chia lại đội: sáu người cho phường than, tám người cho kho gạo, sáu người cho phường rèn. Như vách ngăn khoang thuyền: một khoang thủng, các khoang khác vẫn nổi. Cái giá: lúc rảnh, nhóm này ngồi chơi, nhóm kia vẫn không mượn được. | **Chia đội: 6 · 8 · 6** · như vách ngăn khoang thuyền | Ba nhóm đeo ba màu khăn; hình chiếc thuyền có vách ngăn, một khoang ngập nước, thuyền vẫn nổi. Rồi cảnh nhóm than ngồi chơi trong khi nhóm kho tất bật. | ASSUMPTION |
-| 7 | 48–53s | *(tiếng mõ)* Trong phần mềm, cách chia này gọi là **bulkhead** — vách ngăn. | **BULKHEAD** · vách ngăn | Tờ giấy lật sang mặt sau: thân tàu mực chàm chia nhiều khoang; một khoang tô nước. | FACT [S1] |
+| 7 | 48–53s | *(tiếng mõ)* Trong hệ thống, cách chia này gọi là **bulkhead** — vách ngăn. | **BULKHEAD** · vách ngăn | Tờ giấy lật sang mặt sau: thân tàu mực chàm chia nhiều khoang; một khoang tô nước. | FACT [S1] |
 | 8 | 53–61s | Bên gọi giữ tài nguyên trong lúc chờ một dịch vụ chậm, ví dụ các kết nối trong **connection pool**. Dịch vụ không trả lời, kết nối cạn dần, đến dịch vụ khác cũng không gọi được. | `connection pool` cạn → gọi dịch vụ khác cũng hỏng | Biểu tượng người khuân vác thu nhỏ thành các ô "connection" trong một pool, lần lượt bị kéo về ô "Service chậm". | FACT [S1] |
 | 9 | 61–68s | Bulkhead chia tài nguyên thành từng **pool** riêng — mỗi dịch vụ một pool. Dịch vụ nào hỏng thì chỉ cạn pool của nó. | `Pool A` · `Pool B` · `Pool C` — tách rời | Ba pool ba màu khăn; pool than cạn, hai pool kia vẫn chạy. | FACT [S1] |
 | 10 | 68–74s | Cái giá: dùng tài nguyên kém hiệu quả hơn, và thêm việc phải quản lý. Bulkhead nên dùng cùng circuit breaker. | `trade-off`: kém hiệu quả hơn · thêm chi phí quản lý | Nhóm than ngồi chơi; cạnh đó biểu tượng cầu dao "TẠM HẾT" từ tập 23. | FACT [S1] |
@@ -50,3 +50,4 @@ Không có code. Thuật ngữ trên màn hình: `bulkhead`, `connection pool`, 
 - **v2 (2026-10-26)** — theo `fact-check.md` (v1):
   - #8 (minor): "Bulkhead thường đi cùng circuit breaker" → "Bulkhead nên dùng cùng circuit breaker" (S1 chỉ khuyến nghị kết hợp, không nói tần suất).
   - #10 (minor): "Cách ly càng chắc, chi phí càng cao" → "Cách ly càng chắc thì thường càng tốn kém" (không tuyệt đối hoá).
+- **v2.1 (2026-10-29)** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro).

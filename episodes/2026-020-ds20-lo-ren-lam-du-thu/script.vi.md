@@ -2,7 +2,7 @@
 
 - **ID:** 2026-020-ds20-lo-ren-lam-du-thu
 - **Series:** Chuyện làng Đình Sinh — tập 20/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~318 → **Ước lượng:** ~88–90s
 - **Ý chính:** Làm chung một khối không có lỗi; cái hại là khi các phần dính chặt đến mức sửa một chỗ phải dừng cả khối.
 
@@ -22,7 +22,7 @@
 | 4 | 13–22s | Làng lớn dần. Muốn thêm lửa cho nồi, phải nhóm to cả lò. Sửa khuôn bản lề, mẻ dao lại hỏng. | **Thêm lửa cho nồi = nhóm to cả lò** | Bễ thổi phì phò, cả lò bùng to; dao nứt cạnh khuôn bản lề mới. | ASSUMPTION |
 | 5 | 22–30s | Một mẻ nồi hỏng: muốn sửa, phải tắt cả lò. Thợ mới phải học hết mọi thứ. | **Sửa một mẻ — dừng cả lò** | Lò tắt, bà Hai đứng chờ con dao đặt từ tập 7; một thợ trẻ nhìn bức tường treo kín khuôn mẫu. | ASSUMPTION |
 | 6 | 30–45s | Bác Thiết chia xưởng thành từng gian, vách rõ ràng, muốn nhờ gian khác thì đi qua cửa. Nhưng vẫn chung một xưởng, chung một lò — sửa gian nào vẫn phải tắt lò. Chỉ gian nồi, cần lửa riêng, mới dựng lò riêng. Cái giá: tốn công giữ vách. | **Chia gian · có cửa · chung một xưởng, chung một lò** · *cái giá: phải giữ vách* | Mặt cắt xưởng: ba gian (dao, nông cụ, nồi), vách tre, mỗi gian một cửa có biển; gian nồi có ống khói riêng. | ASSUMPTION |
-| 7 | 45–50s | *(tiếng mõ)* Trong phần mềm, cái lò ấy gọi là **monolith** — mọi chức năng chung một khối, triển khai cùng nhau. | **MONOLITH** | Mặt sau tờ giấy: một khối lớn chứa bốn ô nhỏ (biểu tượng dao, cuốc, nồi, bản lề). | FACT [S1][S5] |
+| 7 | 45–50s | *(tiếng mõ)* Trong hệ thống, cái lò ấy gọi là **monolith** — mọi chức năng chung một khối, triển khai cùng nhau. | **MONOLITH** | Mặt sau tờ giấy: một khối lớn chứa bốn ô nhỏ (biểu tượng dao, cuốc, nồi, bản lề). | FACT [S1][S5] |
 | 8 | 50–57s | Monolith không xấu: một chỗ code, một đường triển khai, gọi nhau trực tiếp, không qua mạng. Martin Fowler từng viết: phần lớn hệ thống nên là một monolith. | **Monolith ≠ xấu** · một repo · một pipeline · gọi trực tiếp | Ba dấu ✓ nhỏ cạnh khối; dòng chú thích "Martin Fowler — MicroservicePremium (2015)". | FACT [S2][S4] |
 | 9 | 57–62s | Cái khó đến khi nó lớn: các phần dính chặt — **coupling**. Sửa một chỗ, vỡ chỗ không liên quan. | `coupling` · sửa A → vỡ B | Các ô nhỏ bị nối chằng chịt bằng dây mực; một ô đỏ lên kéo ô khác đỏ theo. | FACT [S2] |
 | 10 | 62–68s | Đổi một phần nhỏ cũng phải build và deploy lại cả khối. Cần thêm sức cho một phần, phải nhân cả khối lên. | đổi nhỏ → `deploy` cả khối · `scale` cả khối | Cả khối được nhân đôi chỉ vì ô "nồi" cần thêm. | FACT [S1] |
@@ -56,3 +56,4 @@ Monolith là điểm khởi đầu hợp lý; hãy giữ ranh giới rõ bên tr
   - minor #2: nhịp 6 nói rõ "Nhưng vẫn chung một xưởng, chung một lò — sửa gian nào vẫn phải tắt lò"; on-screen thêm "chung một lò"; nhịp 11 "vẫn triển khai một khối".
   - minor #5: nhịp 8 "Martin Fowler cho rằng…" → "Martin Fowler từng viết: phần lớn hệ thống nên là một monolith."; chú thích on-screen thêm năm 2015.
   - minor #13: rút nhịp 3 còn ~4s, rút gọn nhịp 4, 5, 7, 11; căn lại thời điểm để kết thúc ở 90s, VO ≤ ~330 âm tiết.
+- **v2.1 (2026-10-29)** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro).

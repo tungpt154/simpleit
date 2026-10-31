@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 74.94,
+  "total": 77.94,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "44–50s",
-      "text": "Trong phần mềm, mỗi phường ấy là một microservice: service nhỏ, chạy riêng, nói chuyện qua mạng, triển khai độc lập.",
-      "tts_text": "Trong phần mềm, mỗi phường ấy là một microservice: service nhỏ, chạy riêng, nói chuyện qua mạng, triển khai độc lập.",
+      "text": "Trong hệ thống, mỗi phường ấy là một microservice: service nhỏ, chạy riêng, nói chuyện qua mạng, triển khai độc lập.",
+      "tts_text": "Trong hệ thống, mỗi phường ấy là một microservice: service nhỏ, chạy riêng, nói chuyện qua mạng, triển khai độc lập.",
       "start": 32.12,
-      "duration": 6.08
+      "duration": 6.16
     },
     {
       "beat": 8,
       "planned": "50–56s",
       "text": "Nhưng gọi qua mạng đắt hơn gọi trong cùng một chỗ. Chuỗi A gọi B, B gọi C càng dài, độ trễ càng cộng dồn.",
       "tts_text": "Nhưng gọi qua mạng đắt hơn gọi trong cùng một chỗ. Chuỗi A gọi B, B gọi C càng dài, độ trễ càng cộng dồn.",
-      "start": 38.5,
+      "start": 38.58,
       "duration": 5.76
     },
     {
@@ -72,7 +72,7 @@
       "planned": "56–62s",
       "text": "Lời gọi nào cũng có thể hỏng vì bên kia không sẵn sàng — partial failure. Hệ thống phải được thiết kế để chịu được.",
       "tts_text": "Lời gọi nào cũng có thể hỏng vì bên kia không sẵn sàng — partial failure. Hệ thống phải được thiết kế để chịu được.",
-      "start": 44.56,
+      "start": 44.64,
       "duration": 6.0
     },
     {
@@ -80,7 +80,7 @@
       "planned": "62–67s",
       "text": "Mỗi service thêm là thêm việc triển khai, theo dõi, xử lý lỗi — operational overhead.",
       "tts_text": "Mỗi service thêm là thêm việc triển khai, theo dõi, xử lý lỗi — operational overhead.",
-      "start": 50.86,
+      "start": 50.94,
       "duration": 4.64
     },
     {
@@ -88,7 +88,7 @@
       "planned": "67–74s",
       "text": "Tách theo công đoạn thì các service phải đổi cùng nhau, gọi nhau liên tục — dấu hiệu chúng nên là một. Hãy tách theo năng lực nghiệp vụ độc lập.",
       "tts_text": "Tách theo công đoạn thì các service phải đổi cùng nhau, gọi nhau liên tục — dấu hiệu chúng nên là một. Hãy tách theo năng lực nghiệp vụ độc lập.",
-      "start": 55.8,
+      "start": 55.88,
       "duration": 6.88
     },
     {
@@ -96,7 +96,7 @@
       "planned": "74–79s",
       "text": "Khác với làng ở chỗ: mạng nhanh hơn người đưa tin rất nhiều. Nhưng một yêu cầu có thể đi qua rất nhiều lời gọi.",
       "tts_text": "Khác với làng ở chỗ: mạng nhanh hơn người đưa tin rất nhiều. Nhưng một yêu cầu có thể đi qua rất nhiều lời gọi.",
-      "start": 62.98,
+      "start": 63.06,
       "duration": 5.36
     },
     {
@@ -104,7 +104,7 @@
       "planned": "79–85s",
       "text": "Tách ra không tự làm việc đơn giản hơn. Nó chuyển một phần cái phức tạp ra đường làng.",
       "tts_text": "Tách ra không tự làm việc đơn giản hơn. Nó chuyển một phần cái phức tạp ra đường làng.",
-      "start": 68.64,
+      "start": 68.72,
       "duration": 3.84
     },
     {
@@ -112,8 +112,17 @@
       "planned": "85–89s",
       "text": "Nhưng rồi… phường rèn đổi mẫu phiếu đặt hàng.",
       "tts_text": "Nhưng rồi… phường rèn đổi mẫu phiếu đặt hàng.",
-      "start": 72.78,
+      "start": 72.86,
       "duration": 2.16
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 75.62,
+      "duration": 2.32
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 - **ID:** 2026-019-ds19-muoi-bao-gao-nua-duong
 - **Series:** Chuyện làng Đình Sinh — tập 19/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~328 → **Ước lượng:** ~85–90s
 - **Ý chính:** Ghi trong một cuốn sổ thì "hoặc xong hết, hoặc chưa gì"; ghi giữa hai cuốn sổ thì phải tính cả lúc đang nửa đường.
 
@@ -23,7 +23,7 @@
 | 5 | 27–34s | Ai tra sổ lúc ấy cũng thấy hụt mười bao. Gạo không mất — sổ chỉ đang ghi dở. | **Không mất gạo — sổ ghi dở** | Bà Hai cộng hai sổ, nhíu mày; con số tổng "−10" đỏ son. | ASSUMPTION |
 | 6 | 34–44s | Cách một: chia từng bước, bước nào cũng có cách gỡ. Xóm Đoài không nhận được thì gạo quay về, xóm Đông ghi thêm dòng "hoàn mười bao". | **Cách 1: từng bước · có cách gỡ** | Sổ xóm Đông: dòng "−10", rồi dòng mới "+10 (hoàn)" — không gạch dòng cũ. | ASSUMPTION |
 | 7 | 44–54s | Cách hai: hai sổ cùng viết bút chì "giữ chỗ", chờ chú Tào hô "ghi" thì cùng tô mực. Chắc hơn, nhưng chậm — chú Tào vắng thì cả hai sổ treo đó. | **Cách 2: cùng giữ chỗ — chờ một tiếng hô** · *cái giá: chậm, người hô vắng thì treo* | Hai người giữ sổ cầm bút chì, cùng nhìn về chú Tào; khung sau ghế chú Tào trống, hai dòng bút chì mờ chờ mãi. | ASSUMPTION |
-| 8 | 54–60s | *(tiếng mõ)* Trong phần mềm, đây là **distributed transaction** — một lần ghi trải qua nhiều database. | **DISTRIBUTED TRANSACTION** | Mặt sau tờ giấy: hai ô "Database A" (sổ xóm Đông) và "Database B" (sổ xóm Đoài), mũi tên nối giữa. | FACT [S1] |
+| 8 | 54–60s | *(tiếng mõ)* Trong hệ thống, đây là **distributed transaction** — một lần ghi trải qua nhiều database. | **DISTRIBUTED TRANSACTION** | Mặt sau tờ giấy: hai ô "Database A" (sổ xóm Đông) và "Database B" (sổ xóm Đoài), mũi tên nối giữa. | FACT [S1] |
 | 9 | 60–66s | Trong một database, transaction có **atomicity**: hoặc mọi thao tác thành công, hoặc không gì cả. Qua nhiều database, điều đó không tự có. | `atomicity` · tất cả hoặc không gì | Một ô database khoá kín hai thao tác; hai ô tách rời thì ổ khoá vỡ đôi. | FACT [S1] |
 | 10 | 66–74s | Cách một là **saga**: chuỗi giao dịch nhỏ, mỗi bước có **compensating action** để gỡ. Nhưng gỡ là ghi thêm, không phải xoá sạch. Và lúc đang dở, người khác vẫn thấy. | `saga` · `compensating action` · ⚠ trạng thái dở dang bị nhìn thấy | Ba ô bước nối nhau, mỗi ô có mũi tên ngược màu đỏ son; một con mắt nhìn vào ô giữa. | FACT [S1][S2][S3] |
 | 11 | 74–80s | Cách hai là **two-phase commit**: các bên chuẩn bị, giữ khoá, chờ lệnh điều phối. Điều phối hỏng lúc các bên đang giữ chỗ, cả nhóm bị treo. | `two-phase commit (2PC)` · prepare → commit · coordinator hỏng giữa chừng = treo | Hai ô cùng giơ tay "sẵn sàng"; ô "Coordinator" (biểu tượng chú Tào) tắt đèn, hai ô đứng im. | FACT [S4][S5] |
@@ -54,3 +54,4 @@ Khi một việc ghi trải qua nhiều nơi, không còn "hoặc tất cả, ho
   - minor #1: "xe lật, bao gạo vương vãi" → "xe gãy trục, phải quay về" (bao gạo vẫn nguyên) ở phương án hook, nhịp 1, 4, 12; nhịp 6 thêm "gạo quay về" trước khi xóm Đông ghi hoàn.
   - Rút gọn nhịp 5, 6, 8, 11 để giữ VO ≤ ~330 âm tiết.
   - minor #8: nhịp 11 nói chính xác điều kiện treo của 2PC — "Điều phối hỏng lúc các bên đang giữ chỗ, cả nhóm bị treo"; on-screen "coordinator hỏng giữa chừng = treo".
+- **v2.1 (2026-10-29)** — nhịp 8: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro).

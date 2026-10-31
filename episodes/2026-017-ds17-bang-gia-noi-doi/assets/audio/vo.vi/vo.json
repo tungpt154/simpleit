@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 76.94,
+  "total": 79.62,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "48–54s",
-      "text": "Trong phần mềm, đây là cache invalidation — làm cho bản sao trong cache khỏi nói chuyện cũ.",
-      "tts_text": "Trong phần mềm, đây là cache invalidation — làm cho bản sao trong cache khỏi nói chuyện cũ.",
+      "text": "Trong hệ thống, đây là cache invalidation — làm cho bản sao trong cache khỏi nói chuyện cũ.",
+      "tts_text": "Trong hệ thống, đây là cache invalidation — làm cho bản sao trong cache khỏi nói chuyện cũ.",
       "start": 33.8,
-      "duration": 5.04
+      "duration": 4.8
     },
     {
       "beat": 8,
       "planned": "54–58s",
       "text": "Câu đùa nổi tiếng, thường được cho là của Phil Karlton, xếp nó vào hai việc khó nhất của ngành.",
       "tts_text": "Câu đùa nổi tiếng, thường được cho là của Phil Karlton, xếp nó vào hai việc khó nhất của ngành.",
-      "start": 39.14,
+      "start": 38.9,
       "duration": 4.32
     },
     {
@@ -72,7 +72,7 @@
       "planned": "58–63s",
       "text": "Dữ liệu đã cũ mà vẫn được trả ra gọi là stale data.",
       "tts_text": "Dữ liệu đã cũ mà vẫn được trả ra gọi là stale data.",
-      "start": 43.76,
+      "start": 43.52,
       "duration": 3.2
     },
     {
@@ -80,7 +80,7 @@
       "planned": "63–70s",
       "text": "Cách thứ nhất là TTL: hết hạn sau một khoảng thời gian. Ngắn quá thì cứ phải vào kho; dài quá thì bảng cũ lâu.",
       "tts_text": "Cách thứ nhất là TTL: hết hạn sau một khoảng thời gian. Ngắn quá thì cứ phải vào kho; dài quá thì bảng cũ lâu.",
-      "start": 47.26,
+      "start": 47.02,
       "duration": 6.32
     },
     {
@@ -88,7 +88,7 @@
       "planned": "70–78s",
       "text": "Cách thứ hai: ghi vào kho trước, rồi xoá mục trong cache — invalidate on write. Nếu muốn ghi kho và sửa bảng trong cùng một lần, đó là write-through: tươi ngay, nhưng ghi chậm hơn.",
       "tts_text": "Cách thứ hai: ghi vào kho trước, rồi xoá mục trong cache — invalidate on write. Nếu muốn ghi kho và sửa bảng trong cùng một lần, đó là write-through: tươi ngay, nhưng ghi chậm hơn.",
-      "start": 53.88,
+      "start": 53.64,
       "duration": 9.52
     },
     {
@@ -96,7 +96,7 @@
       "planned": "78–84s",
       "text": "Khác với làng ở chỗ: máy làm rất nhiều việc cùng lúc, nên thứ tự cũng quan trọng. Xoá bảng trước khi sửa kho, giá cũ có thể bị chép lại ngay.",
       "tts_text": "Khác với làng ở chỗ: máy làm rất nhiều việc cùng lúc, nên thứ tự cũng quan trọng. Xoá bảng trước khi sửa kho, giá cũ có thể bị chép lại ngay.",
-      "start": 63.7,
+      "start": 63.46,
       "duration": 7.36
     },
     {
@@ -104,7 +104,7 @@
       "planned": "84–89s",
       "text": "Bảng giá nhanh hơn kho. Nhưng kho mới là nơi nói thật.",
       "tts_text": "Bảng giá nhanh hơn kho. Nhưng kho mới là nơi nói thật.",
-      "start": 71.36,
+      "start": 71.12,
       "duration": 2.96
     },
     {
@@ -112,7 +112,16 @@
       "planned": "89–92s",
       "text": "Nhưng rồi… bảng bị xoá đúng lúc chợ đông nhất.",
       "tts_text": "Nhưng rồi… bảng bị xoá đúng lúc chợ đông nhất.",
-      "start": 74.62,
+      "start": 74.38,
+      "duration": 2.32
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 77.3,
       "duration": 2.32
     }
   ]

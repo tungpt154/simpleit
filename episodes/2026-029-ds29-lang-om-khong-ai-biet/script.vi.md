@@ -2,7 +2,7 @@
 
 - **ID:** 2026-029-ds29-lang-om-khong-ai-biet
 - **Series:** Chuyện làng Đình Sinh — tập 29/30 (xem `series/dinh-sinh/bible.md`)
-- **Phiên bản:** v2
+- **Phiên bản:** v2.1
 - **Số âm tiết (VO):** ~330 → **Ước lượng:** ~85–90s
 - **Ý chính:** "Nhà nào cũng sáng đèn" chưa có nghĩa là làng khoẻ; phải đo, ghi và lần theo được từng lá thư, rồi báo động khi dân bắt đầu chờ lâu.
 
@@ -22,7 +22,7 @@
 | 4 | 18–25s | Nhưng bà Hai chờ gạo từ sáng tới trưa. Không ai biết chậm ở đâu. | **Ai cũng thấy chậm — không ai biết ở đâu** | Bà Hai nhìn mặt trời; dân làng hỏi nhau, lắc đầu. | ASSUMPTION |
 | 5 | 25–42s | Thầy Phúc bảo: làng cũng như người, phải bắt mạch đều. Mỗi trạm đếm việc, đo thời gian chờ. Mỗi trạm ghi sổ trực: chuyện gì, lúc nào. Mỗi lá thư buộc một dải vải chàm, qua trạm nào ghi lại. Dân bắt đầu chờ lâu thì đánh trống. Cái giá: thêm việc ghi chép ở mọi trạm. | **Bắt mạch · Sổ trực · Dải vải chàm theo thư · Đánh trống khi dân chờ lâu** | Thầy Phúc bắt mạch cho "làng" (bản đồ làng thu nhỏ); mỗi trạm có một tấm bảng đếm, một cuốn sổ trực; lá thư buộc dải vải chàm; anh Tuần đứng cạnh trống. | ASSUMPTION |
 | 6 | 42–48s | Lần theo dải vải chàm, thấy ngay: thư nào cũng kẹt ở bến đò — đò hỏng một mái chèo, mỗi chuyến chở được nửa. | **Lần theo dải vải chàm → kẹt ở bến đò** | Đường đi của một lá thư vẽ chấm đỏ qua các trạm, dừng lâu ở bến đò; con đò một mái chèo. | ASSUMPTION |
-| 7 | 48–53s | *(tiếng mõ)* Trong phần mềm, đây là **observability** — khả năng quan sát: hỏi được hệ thống từ bên ngoài đang hỏng ở đâu, vì sao. | **OBSERVABILITY** · khả năng quan sát — hỏng ở đâu, vì sao? | Tờ giấy lật sang mặt sau: bản đồ làng thành sơ đồ các service mực chàm. | FACT [S1][S4] |
+| 7 | 48–53s | *(tiếng mõ)* Trong hệ thống, đây là **observability** — khả năng quan sát: hỏi được hệ thống từ bên ngoài đang hỏng ở đâu, vì sao. | **OBSERVABILITY** · khả năng quan sát — hỏng ở đâu, vì sao? | Tờ giấy lật sang mặt sau: bản đồ làng thành sơ đồ các service mực chàm. | FACT [S1][S4] |
 | 8 | 53–62s | Muốn hỏi được, hệ thống phải tự phát tín hiệu. **Metrics**: số đo lúc chạy, như bắt mạch. **Logs**: bản ghi sự kiện có thời điểm, như sổ trực. | `metrics` = số đo · `logs` = sự kiện + thời điểm | Bảng đếm cạnh ô `metrics`; sổ trực cạnh ô `logs`. | FACT [S1][S2] |
 | 9 | 62–68s | **Traces**: đường đi của một yêu cầu qua nhiều service, nhờ một mã chung đi kèm — như dải vải chàm buộc theo lá thư. | `traces` · `trace_id` đi kèm yêu cầu | Lá thư buộc dải vải chàm cạnh một chuỗi ô (span) cùng `trace_id`. | FACT [S1][S3] |
 | 10 | 68–75s | Ít nhất nên đo bốn thứ — bốn tín hiệu vàng: thời gian chờ, lượng việc, tỉ lệ lỗi, và mức đầy. Và đánh trống theo triệu chứng người dùng thấy — không phải chỉ vì một lò nóng. | `latency` · `traffic` · `errors` · `saturation` | Bốn ô "golden signals"; cái trống cạnh hình bà Hai đang chờ. | FACT [S4] |
@@ -55,3 +55,4 @@ Không có code. Thuật ngữ trên màn hình: `observability`, `metrics`, `lo
   - #8 (minor): đổi hình ảnh trace từ "số hiệu dán trên thư" sang "dải vải chàm buộc theo lá thư" (nhịp 5, 6, 9 và visual), tránh trùng với số hiệu đơn hàng = idempotency key ở tập 7.
   - #9 (minor): "Nên đo bốn thứ" → "Ít nhất nên đo bốn thứ — bốn tín hiệu vàng".
   - Cắt vài chữ ở nhịp 2, 4, 6 để giữ VO ≤ ~330.
+- **v2.1 (2026-10-29)** — nhịp 7: "Trong phần mềm" → "Trong hệ thống" theo bible §5 (câu dẫn cố định). Chỉ đổi cách dẫn, không đổi khẳng định kỹ thuật. Tạo lại VO (thêm nhịp outro).

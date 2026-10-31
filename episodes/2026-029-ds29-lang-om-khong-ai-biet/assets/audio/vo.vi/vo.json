@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 77.77,
+  "total": 80.61,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "48–53s",
-      "text": "Trong phần mềm, đây là observability — khả năng quan sát: hỏi được hệ thống từ bên ngoài đang hỏng ở đâu, vì sao.",
-      "tts_text": "Trong phần mềm, đây là observability — khả năng quan sát: hỏi được hệ thống từ bên ngoài đang hỏng ở đâu, vì sao.",
+      "text": "Trong hệ thống, đây là observability — khả năng quan sát: hỏi được hệ thống từ bên ngoài đang hỏng ở đâu, vì sao.",
+      "tts_text": "Trong hệ thống, đây là observability — khả năng quan sát: hỏi được hệ thống từ bên ngoài đang hỏng ở đâu, vì sao.",
       "start": 36.61,
-      "duration": 6.08
+      "duration": 6.0
     },
     {
       "beat": 8,
       "planned": "53–62s",
       "text": "Muốn hỏi được, hệ thống phải tự phát tín hiệu. Metrics: số đo lúc chạy, như bắt mạch. Logs: bản ghi sự kiện có thời điểm, như sổ trực.",
       "tts_text": "Muốn hỏi được, hệ thống phải tự phát tín hiệu. Metrics: số đo lúc chạy, như bắt mạch. Logs: bản ghi sự kiện có thời điểm, như sổ trực.",
-      "start": 42.99,
+      "start": 42.91,
       "duration": 7.6
     },
     {
@@ -72,7 +72,7 @@
       "planned": "62–68s",
       "text": "Traces: đường đi của một yêu cầu qua nhiều service, nhờ một mã chung đi kèm — như dải vải chàm buộc theo lá thư.",
       "tts_text": "Traces: đường đi của một yêu cầu qua nhiều service, nhờ một mã chung đi kèm — như dải vải chàm buộc theo lá thư.",
-      "start": 50.89,
+      "start": 50.81,
       "duration": 5.84
     },
     {
@@ -80,7 +80,7 @@
       "planned": "68–75s",
       "text": "Ít nhất nên đo bốn thứ — bốn tín hiệu vàng: thời gian chờ, lượng việc, tỉ lệ lỗi, và mức đầy. Và đánh trống theo triệu chứng người dùng thấy — không phải chỉ vì một lò nóng.",
       "tts_text": "Ít nhất nên đo bốn thứ — bốn tín hiệu vàng: thời gian chờ, lượng việc, tỉ lệ lỗi, và mức đầy. Và đánh trống theo triệu chứng người dùng thấy — không phải chỉ vì một lò nóng.",
-      "start": 57.03,
+      "start": 56.95,
       "duration": 8.64
     },
     {
@@ -88,7 +88,7 @@
       "planned": "75–83s",
       "text": "Khác với làng ở chỗ: máy không than ốm. \"Còn trả lời\" chưa có nghĩa là phục vụ tốt — và máy chỉ kể những gì đã cài cho nó ghi.",
       "tts_text": "Khác với làng ở chỗ: máy không than ốm. \"Còn trả lời\" chưa có nghĩa là phục vụ tốt — và máy chỉ kể những gì đã cài cho nó ghi.",
-      "start": 65.97,
+      "start": 65.89,
       "duration": 6.24
     },
     {
@@ -96,7 +96,7 @@
       "planned": "83–88s",
       "text": "Không đo thì chỉ đoán. Mà làng càng đông, đoán sai càng đắt.",
       "tts_text": "Không đo thì chỉ đoán. Mà làng càng đông, đoán sai càng đắt.",
-      "start": 72.51,
+      "start": 72.43,
       "duration": 2.96
     },
     {
@@ -104,8 +104,17 @@
       "planned": "88–91s",
       "text": "Nhưng rồi… đêm ấy, kho lương cháy.",
       "tts_text": "Nhưng rồi… đêm ấy, kho lương cháy.",
-      "start": 75.77,
+      "start": 75.69,
       "duration": 2.0
+    },
+    {
+      "beat": 14,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 78.29,
+      "duration": 2.32
     }
   ]
 }

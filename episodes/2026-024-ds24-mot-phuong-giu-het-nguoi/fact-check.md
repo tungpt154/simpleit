@@ -60,3 +60,6 @@ Phương pháp: tải lại toàn văn S1 (Azure Bulkhead) và S2 (Azure Circuit
 **Nhất quán:** teaser tập 23 dẫn đúng hook; hình cầu dao "TẠM HẾT" của tập 23 xuất hiện đúng; teaser dẫn đúng tập 25. Chú Tào, bà Hai, bác Thiết đúng bible.
 
 **Verdict:** **passed** — 0 blocker · 0 major · 0 minor mới.
+
+## Changelog script v2.1 — 2026-10-29
+- Script v2 → v2.1: nhịp 7 "Trong phần mềm" → "Trong hệ thống" (câu dẫn cố định, bible §5). Chỉ đổi cụm cố định, không đổi khẳng định kỹ thuật; `gates.fact_check` giữ `passed`.

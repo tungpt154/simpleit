@@ -1,7 +1,7 @@
 {
   "voice": "Thanh Bình",
   "gap": 0.3,
-  "total": 79.08,
+  "total": 81.76,
   "beats": [
     {
       "beat": 1,
@@ -54,17 +54,17 @@
     {
       "beat": 7,
       "planned": "45–50s",
-      "text": "Trong phần mềm, cái lò ấy gọi là monolith — mọi chức năng chung một khối, triển khai cùng nhau.",
-      "tts_text": "Trong phần mềm, cái lò ấy gọi là monolith — mọi chức năng chung một khối, triển khai cùng nhau.",
+      "text": "Trong hệ thống, cái lò ấy gọi là monolith — mọi chức năng chung một khối, triển khai cùng nhau.",
+      "tts_text": "Trong hệ thống, cái lò ấy gọi là monolith — mọi chức năng chung một khối, triển khai cùng nhau.",
       "start": 32.44,
-      "duration": 4.72
+      "duration": 4.48
     },
     {
       "beat": 8,
       "planned": "50–57s",
       "text": "Monolith không xấu: một chỗ code, một đường triển khai, gọi nhau trực tiếp, không qua mạng. Martin Fowler từng viết: phần lớn hệ thống nên là một monolith.",
       "tts_text": "Monolith không xấu: một chỗ code, một đường triển khai, gọi nhau trực tiếp, không qua mạng. Martin Fowler từng viết: phần lớn hệ thống nên là một monolith.",
-      "start": 37.46,
+      "start": 37.22,
       "duration": 8.16
     },
     {
@@ -72,7 +72,7 @@
       "planned": "57–62s",
       "text": "Cái khó đến khi nó lớn: các phần dính chặt — coupling. Sửa một chỗ, vỡ chỗ không liên quan.",
       "tts_text": "Cái khó đến khi nó lớn: các phần dính chặt — coupling. Sửa một chỗ, vỡ chỗ không liên quan.",
-      "start": 45.92,
+      "start": 45.68,
       "duration": 5.12
     },
     {
@@ -80,7 +80,7 @@
       "planned": "62–68s",
       "text": "Đổi một phần nhỏ cũng phải build và deploy lại cả khối. Cần thêm sức cho một phần, phải nhân cả khối lên.",
       "tts_text": "Đổi một phần nhỏ cũng phải build và deploy lại cả khối. Cần thêm sức cho một phần, phải nhân cả khối lên.",
-      "start": 51.34,
+      "start": 51.1,
       "duration": 5.76
     },
     {
@@ -88,7 +88,7 @@
       "planned": "68–75s",
       "text": "Cách bác Thiết làm là modular monolith: vẫn triển khai một khối, nhưng ranh giới giữa các phần được giữ nghiêm, mỗi phần có cửa riêng.",
       "tts_text": "Cách bác Thiết làm là modular monolith: vẫn triển khai một khối, nhưng ranh giới giữa các phần được giữ nghiêm, mỗi phần có cửa riêng.",
-      "start": 57.4,
+      "start": 57.16,
       "duration": 6.32
     },
     {
@@ -96,7 +96,7 @@
       "planned": "75–78s",
       "text": "Phần nào thật sự cần triển khai hay scale riêng, mới tách ra.",
       "tts_text": "Phần nào thật sự cần triển khai hay scale riêng, mới tách ra.",
-      "start": 64.02,
+      "start": 63.78,
       "duration": 2.88
     },
     {
@@ -104,7 +104,7 @@
       "planned": "78–82s",
       "text": "Khác với làng ở chỗ: vách trong phần mềm là vách vô hình. Không có công cụ kiểm tra, rất dễ bị khoét.",
       "tts_text": "Khác với làng ở chỗ: vách trong phần mềm là vách vô hình. Không có công cụ kiểm tra, rất dễ bị khoét.",
-      "start": 67.2,
+      "start": 66.96,
       "duration": 5.36
     },
     {
@@ -112,7 +112,7 @@
       "planned": "82–87s",
       "text": "Làm chung một lò không có lỗi. Lỗi là khi một mẻ hỏng làm tắt cả lò.",
       "tts_text": "Làm chung một lò không có lỗi. Lỗi là khi một mẻ hỏng làm tắt cả lò.",
-      "start": 72.86,
+      "start": 72.62,
       "duration": 3.84
     },
     {
@@ -120,8 +120,17 @@
       "planned": "87–90s",
       "text": "Nhưng rồi… cả làng thi nhau tách phường.",
       "tts_text": "Nhưng rồi… cả làng thi nhau tách phường.",
-      "start": 77.0,
+      "start": 76.76,
       "duration": 2.08
+    },
+    {
+      "beat": 16,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 79.44,
+      "duration": 2.32
     }
   ]
 }

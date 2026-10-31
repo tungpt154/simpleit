@@ -3,13 +3,13 @@ title: "Mười bao gạo đi nửa đường"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi, en]
-stage: fact-check          # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: publish-ready         # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
   fact_check: passed # pending|failed|passed
-  qa: pending
+  qa: passed # vòng 2 2026-10-29: passed có điều kiện nghe tai (0 major; 2 minor: giấy trống 0.4s đầu B12, đạo cụ teaser); vòng 1 failed vì B8 đã sửa; xem qa.md. publish.md đã soạn 2026-10-29; người đăng phải nghe tai theo checklist đầu publish.md trước khi đăng
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-10-26
+updated: 2026-10-29
 published:
   tiktok: ""
   youtube_shorts: ""

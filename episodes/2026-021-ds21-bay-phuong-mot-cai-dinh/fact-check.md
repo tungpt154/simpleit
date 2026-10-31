@@ -59,3 +59,6 @@
 - N1 · minor (diễn đạt khi nghe) · Nhịp 5 VO: "Hôm **phường tôi** nghỉ, sáu phường kia đứng chờ." Khi nghe, "phường tôi" dễ hiểu thành "phường của tôi", vì người kể ở ngôi thứ ba. Sửa: "Hôm phường tôi thép nghỉ, sáu phường kia đứng chờ." On-screen/visual: "Cổng phường Tôi thép đóng then".
 
 **Verdict:** Blocker 0 · Major 0 · Minor 1 → **passed**.
+
+## Changelog script v2.2 — 2026-10-29
+- Script v2.1 → v2.2: nhịp 7 "Trong phần mềm" → "Trong hệ thống" (câu dẫn cố định, bible §5). Chỉ đổi cụm cố định, không đổi khẳng định kỹ thuật; `gates.fact_check` giữ `passed`.

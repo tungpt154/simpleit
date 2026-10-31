@@ -62,3 +62,5 @@ Nhịp 8 VO đổi thành "một lần ghi trải qua nhiều database": vẫn k
 **Nhất quán:** Hook khớp teaser tập 18. Teaser dẫn đúng sang tập 20. Số hiệu đơn (tập 7) dùng đúng nghĩa idempotency key.
 
 **Verdict:** Blocker 0 · Major 0 · Minor 1 → **passed**.
+
+- **Changelog (2026-10-29):** script v2 → v2.1 chỉ đổi cụm cố định nhịp 8 "Trong phần mềm" → "Trong hệ thống" (bible §5). Không đổi khẳng định kỹ thuật, gate `fact_check` giữ `passed`.

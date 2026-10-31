@@ -65,3 +65,6 @@ Tự mở lại S4 (martinfowler.com/bliki/MicroservicePremium.html) bằng curl
 **Nhất quán:** Teaser dẫn đúng sang tập 21. Bác Thiết đúng vai. Mốc 6.000 người nằm trong khung chương III.
 
 **Verdict:** Blocker 0 · Major 0 · Minor 0 → **passed**.
+
+## Changelog script v2.1 — 2026-10-29
+- Script v2 → v2.1: nhịp 7 "Trong phần mềm" → "Trong hệ thống" (câu dẫn cố định, bible §5). Chỉ đổi cụm cố định, không đổi khẳng định kỹ thuật; `gates.fact_check` giữ `passed`.
