@@ -1,0 +1,16 @@
+python 3.9.6 | cryptography 50.0.1 | macOS-15.5-arm64-arm-64bit
+
+[1] Kẻ lấy được bản sao, KHÔNG có KEK:
+    bản rõ có nằm trong file không? False | chuỗi 'nha A' trong file? False
+    -> InvalidUnwrap: không gỡ được DEK đã bọc bằng khoá sai
+
+[2] DEK nằm cùng file nhưng đã bọc: True | độ dài wrapped_dek (byte): 40
+
+[3] Mất KEK (không có bản sao KEK):
+    còn KEK nào để mở không? False -> bản sao không mở lại được
+
+[4] Chương trình hợp lệ đang giữ KEK đọc bản sao:
+     So no (GIA DINH): nha A no 3 quan; nha B no 5 quan
+
+[5] Sửa 1 byte ciphertext rồi mở bằng đúng KEK:
+    -> InvalidTag: AES-GCM phát hiện bị sửa (phát hiện, không ngăn)

@@ -1,0 +1,25 @@
+== A. Ma tom tat (SHA-256): doi 1 byte la lech
+original: e595562a747d09a8efd88d519ea74d45e863d432cc5c1255342a42a47024373c
+changed : 9410c90600ecda8999bbd5e34c20faf11781107babcb684631bf018cebb73866
+khop?   : False
+
+== B. Ma tom tat di cung kenh voi file: ke tráo ca hai thi van 'khop'
+so voi ma di cung file  : True (tuong 'an toan' - sai)
+so voi ma tu kenh tin cay: False (phat hien tráo)
+
+== C. Ban ke co chu ky cua ben lam
+chu ky tren ban ke hop le: True
+  lo-sat-01.txt: khop ban ke? False
+  lo-sat-02.txt: khop ban ke? True
+ban ke bi sua, chu ky cu con hop le?: False
+
+== D. Khoa cong khai phai lay tu noi tin cay
+kiem bang khoa nguoi la tu dua kem: True (vo nghia)
+kiem bang khoa that cua ben lam   : False
+
+== E. Chu ky hop le != noi dung an toan
+chu ky hop le?: True -> chi chung minh AI ky va CHUA BI SUA, khong chung minh TOT
+
+== F. SBOM: tra nguoc thanh phan -> san pham
+thanh phan loi lo-sat@01 co trong: ['dao-phay@1.0', 'liem@3.0']
+(chi dung khi SBOM day du va cap nhat; thieu dong nao la sot san pham do)

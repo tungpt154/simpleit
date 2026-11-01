@@ -1,0 +1,31 @@
+2026-10-31T21:54Z
+Python 3.9.6
+keys=100000  N=5 -> N+1=6  trials(ring)=20
+theory: mod N moves N/(N+1) = 0.8333 (uniform hash, derived); ring expected 1/(N+1) = 0.1667 (Karger Thm 4.4)
+
+[mod N]      moved=0.8346   balance at N: max/mean=1.006 min/mean=0.994
+             of all keys, moved between two OLD nodes: 0.6670
+
+[ring v=  1] moved mean=0.1657 min=0.0013 max=0.5802 | balance at N: worst max/mean=3.492 worst min/mean=0.013 | keys moved to an OLD node: 0
+[ring v= 10] moved mean=0.1667 min=0.0933 max=0.2666 | balance at N: worst max/mean=1.962 worst min/mean=0.527 | keys moved to an OLD node: 0
+[ring v=100] moved mean=0.1649 min=0.1494 max=0.2039 | balance at N: worst max/mean=1.263 worst min/mean=0.825 | keys moved to an OLD node: 0
+[ring v=200] moved mean=0.1646 min=0.1494 max=0.1836 | balance at N: worst max/mean=1.188 worst min/mean=0.826 | keys moved to an OLD node: 0
+
+[ring v=  1] trial0: old nodes that hand keys to new node -> {1: 0.0013}
+[ring v=100] trial0: old nodes that hand keys to new node -> {0: 0.021, 1: 0.0352, 2: 0.0227, 3: 0.0454, 4: 0.0301}
+python3 -I rehash_demo.py 100000 5 20  3.09s user 0.03s system 99% cpu 3.134 total
+
+### run 2
+keys=100000  N=10 -> N+1=11  trials(ring)=20
+theory: mod N moves N/(N+1) = 0.9091 (uniform hash, derived); ring expected 1/(N+1) = 0.0909 (Karger Thm 4.4)
+
+[mod N]      moved=0.9101   balance at N: max/mean=1.022 min/mean=0.987
+             of all keys, moved between two OLD nodes: 0.8192
+
+[ring v=  1] moved mean=0.0962 min=0.0403 max=0.2191 | balance at N: worst max/mean=4.919 worst min/mean=0.000 | keys moved to an OLD node: 0
+[ring v= 10] moved mean=0.0997 min=0.0461 max=0.1426 | balance at N: worst max/mean=2.279 worst min/mean=0.420 | keys moved to an OLD node: 0
+[ring v=100] moved mean=0.0939 min=0.0765 max=0.1094 | balance at N: worst max/mean=1.245 worst min/mean=0.746 | keys moved to an OLD node: 0
+[ring v=200] moved mean=0.0918 min=0.0792 max=0.1079 | balance at N: worst max/mean=1.169 worst min/mean=0.820 | keys moved to an OLD node: 0
+
+[ring v=  1] trial0: old nodes that hand keys to new node -> {8: 0.1347}
+[ring v=100] trial0: old nodes that hand keys to new node -> {0: 0.0066, 1: 0.0052, 2: 0.0149, 3: 0.0072, 4: 0.0061, 5: 0.0101, 6: 0.0022, 7: 0.0096, 8: 0.0074, 9: 0.0072}

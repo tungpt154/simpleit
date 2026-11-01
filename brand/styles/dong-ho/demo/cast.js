@@ -2,6 +2,7 @@
 // Proportions follow the style frame: an adult is ~430 px tall with hat at s = 1, head radius ~52, shoulders at y = -238, waist -120.
 // Every character carries one or two marks that never change between episodes (see series/dinh-sinh/bible.md §3): scarf colour for the couriers, the turban and beard of cụ Bá, ...
 import { q, ell, LW, LT, ROBE } from './kit.js';
+import { dense as S2dense, PAL as S2PAL } from './print.js';   // season 2 (additive): overprint helper below
 
 const P_ = (k) => k.P;
 const mapHead = (hx, hy, f) => pts => pts.map(([x, y]) => [hx + (x - 700) * f, hy + (y - 988) * f]);   // points drawn around (700, 988) for an r = 70 head → head at (hx, hy), scale f
@@ -535,5 +536,240 @@ def('beHaiBui', 'Em bé', 'hai búi tóc, cầm thư', 'hai búi tóc · áo đ�
     shape(ell(0, -368, 38, 12, 10), 'K', { w: LT + 1 });
   });
 });
+// ───────────────────────── season 2 (tập 31–60): the five villages ─────────────────────────
+// Additive: nothing above this line changed; every function below is new and only runs for the ids defined here.
+// Colour plan (season-2.md §4, owner feedback ds04): almost no yellow; each figure separates its clothes, its props and the ground by ink and by an outline.
+// Helpers that only these figures use:
+//  · S2over: fills a colour block WITHOUT carving (an overprint: yellow over teal = green, yellow under red = rust). Same smoothing as kit.shape, same local→sheet mapping as kit.at.
+//  · S2hatch: parallel line segments clipped to a polygon (the mesh of a net, the weave of a basket).
+//  · S2leaf: a pointed leaf.
+const S2map = (cx, by, s, dir) => ([x, y]) => [cx + x * s * dir, by + y * s];
+function S2over(k, M, pts, col) {
+  const x = k.L[col]; if (!x) return;
+  const d = S2dense(pts.map(M), 7, true);
+  x.fillStyle = PAL_(col); x.beginPath(); x.moveTo(d[0][0], d[0][1]); for (let i = 1; i < d.length; i++) x.lineTo(d[i][0], d[i][1]); x.closePath(); x.fill();
+}
+const PAL_ = c => S2PAL[c];
+function S2hatch(poly, ang, step, inset = 0) {
+  const c = Math.cos(ang), s = Math.sin(ang), R = ([x, y]) => [x * c + y * s, -x * s + y * c], B = ([u, v]) => [u * c - v * s, u * s + v * c];
+  const P = poly.map(R), ys = P.map(p => p[1]), out = [];
+  for (let v = Math.min(...ys) + step / 2; v < Math.max(...ys); v += step) {
+    const xs = [];
+    for (let i = 0; i < P.length; i++) { const a = P[i], b = P[(i + 1) % P.length]; if ((a[1] <= v) !== (b[1] <= v)) xs.push(a[0] + (v - a[1]) / (b[1] - a[1]) * (b[0] - a[0])); }
+    xs.sort((m, n) => m - n);
+    for (let i = 0; i + 1 < xs.length; i += 2) if (xs[i + 1] - xs[i] > 2 * inset + 4) out.push([B([xs[i] + inset, v]), B([xs[i + 1] - inset, v])]);
+  }
+  return out;
+}
+// S2k(k): the same kit, but every closed outline is really closed. The engine's carve() (print.js) never draws the segment from a closed outline's last point back to
+// its first: smooth outlines get a small gap at their first point (faces: at the right, eye height), sharp ones (rects) lose their whole last edge (usually the left side).
+// This is the likely cause of the missing roof stroke in ds30 (season-2.md §2 #3). Fixing carve() itself would change every existing render, so the season-2 figures
+// close the seam themselves: after each closed shape, a stroke of the same weight along exactly that missing piece. limb() is left alone (its open end is its shoulder, which must
+// stay open so the arm joins the jacket without a line).
+function S2close(k, pts, w, sharp) {
+  const n = pts.length; if (n < 3) return;
+  const a = pts[n - 1], b = pts[0];
+  if (sharp) { k.stroke([a, b], w, { taper: [0, 0] }); return; }
+  const d = S2dense([pts[n - 2], a, b, pts[1]], 6, false).slice(6, 12).concat([b]);   // the Catmull-Rom piece a→b, same curve as the outline
+  k.stroke(d, w, { taper: [0, 0] });
+}
+function S2k(k) {
+  const K = { ...k };
+  K.shape = (pts, fill, o = {}) => { k.shape(pts, fill, o); if (o.line !== false) S2close(k, pts, o.w ?? LW, !!o.sharp); };
+  K.rect = (x0, y0, x1, y1, fill, o = {}) => K.shape([[x0, y0], [x1, y0], [x1, y1], [x0, y1]], fill, { ...o, sharp: true });
+  K.face = (cx, cy, r, dir = 1, o = {}) => { k.face(cx, cy, r, dir, o); S2close(k, ell(cx, cy, r, r * 1.04, 14), LW, false); };
+  K.hand = (x, y, r) => { k.hand(x, y, r); S2close(k, ell(x, y, r, r * .9, 10), LT + 1, false); };
+  K.foot = (x, y, sc = 1) => { k.foot(x, y, sc); S2close(k, ell(x, y, 17 * sc, 8 * sc, 10), LT + 1, false); };
+  K.letter = (x, y, sc = 1, rot = -.15) => {
+    k.letter(x, y, sc, rot);
+    const p = [[-20, -14], [20, -14], [20, 14], [-20, 14]].map(([a, b]) => [x + (a * Math.cos(rot) - b * Math.sin(rot)) * sc, y + (a * Math.sin(rot) + b * Math.cos(rot)) * sc]);
+    S2close(k, p, LT + 1, false);
+  };
+  return K;
+}
+const S2leaf = (cx, cy, len, wid, rot) => {
+  const pts = [], n = 6, c = Math.cos(rot), s = Math.sin(rot);
+  for (let i = 0; i <= n; i++) { const t = -1 + 2 * i / n; pts.push([t * len, -Math.pow(1 - t * t, .7) * wid]); }
+  for (let i = n - 1; i > 0; i--) { const t = -1 + 2 * i / n; pts.push([t * len, Math.pow(1 - t * t, .7) * wid]); }
+  return pts.map(([x, y]) => [cx + x * c - y * s, cy + x * s + y * c]);
+};
+// a tea leaf: teal block + yellow overprint = green, black midrib
+function S2teaLeaf(k, M, cx, cy, len, wid, rot) {
+  const p = S2leaf(cx, cy, len, wid, rot);
+  k.shape(p, 'G', { w: LT }); S2over(k, M, p, 'Y');
+  k.stroke([[cx - Math.cos(rot) * len * .7, cy - Math.sin(rot) * len * .7], [cx + Math.cos(rot) * len * .7, cy + Math.sin(rot) * len * .7]], LT - 1.6, { taper: [.1, .5] });
+}
+// short-cropped black hair (adults); r = head radius, hy = head centre
+const S2hair = (k, hy, r) => k.shape([[-r * .96, hy - r * .3], [-r * .78, hy - r * .9], [0, hy - r * 1.12], [r * .78, hy - r * .9], [r * .96, hy - r * .3], [r * .56, hy - r * .66], [0, hy - r * .74], [-r * .56, hy - r * .66]], 'K', { w: LW - 3 });
+
+// —— Cam (đã lớn) — head of the inter-village mail station. Same marks as young Cam: the red head-scarf (same knot, two tails behind) and a cloth bag, now indigo (teal ink).
+// Adult proportions (full scale, head r 54; young Cam is drawn at .82), standing: one hand on the bag flap, the other holding out a letter. Rolled white trousers like the courier he was.
+def('camLon', 'Cam (đã lớn)', 'trưởng trạm thư liên làng', 'khăn đỏ · túi vải chàm · đứng, tay cầm thư', 440, (k, cx, by, s, dir = 1) => {
+  const K = S2k(k), { shape, stroke, cut, dot, cutDot, face, hand, foot, limb, letter } = K;
+  k.at(cx, by, s, dir, () => {
+    legs(K, { col: null, stance: 4, rolled: true }); bareFeet(K, 26, -8, 1.05);
+    shape([[-64, -240], [-62, -110], [64, -110], [66, -240], [32, -260], [-32, -260]], ROBE, { w: LW });   // áo cánh chàm, a little longer than the courier jacket
+    stroke([[0, -256], [2, -112]], LT); for (let i = 0; i < 4; i++) cutDot(ROBE, 10, -226 + i * 30, 4);
+    // bag: strap over the far shoulder, pouch at the near hip BELOW the jacket hem, so the teal bag sits on white trousers, not on the teal jacket
+    stroke([[50, -250], [-52, -118]], LT + 3);
+    shape([[-100, -122], [-30, -118], [-28, -48], [-96, -52]], 'G', { w: LW - 2 });
+    shape([[-102, -124], [-28, -120], [-30, -94], [-100, -98]], 'G', { w: LT + 1 }); cut('G', [[-90, -76], [-40, -74]], 2.6); cut('G', [[-88, -62], [-42, -60]], 2.6);
+    shape([[-86, -138], [-64, -140], [-62, -120], [-84, -118]], null, { w: LT, sharp: true }); dot('R', -74, -129, 4);   // a letter peeking out of the bag
+    limb([[-56, -234], [-86, -186], [-70, -132]], [34, 30, 24], ROBE); hand(-66, -124, 14);
+    limb([[54, -234], [98, -206], [112, -238]], [34, 30, 24], ROBE); hand(116, -244, 14); letter(128, -262, 1);
+    face(0, -300, 54, 1, { brow: 1.1 });
+    S2hair(K, -300, 54);
+    shape([[-54, -328], [54, -328], [54, -312], [-54, -312]], 'R', { w: LT + 1, sharp: true });
+    shape([[-56, -326], [-84, -338], [-74, -316]], 'R', { w: LT, sharp: true }); shape([[-56, -318], [-88, -308], [-72, -300]], 'R', { w: LT, sharp: true });
+  });
+});
+
+// —— Ông Gốm — head of làng Gốm: white áo cánh, black potter's apron with a red border and red waist-tie (no yellow), clay (red) on both hands, a small red pot ——
+def('ongGom', 'Ông Gốm', 'trưởng làng Gốm', 'tạp dề đen viền đỏ · tay dính đất · bình gốm nhỏ', 430, (k, cx, by, s, dir = 1) => {
+  const K = S2k(k), { shape, stroke, cut, dot, face, hand, foot, limb } = K;
+  const M = S2map(cx, by, s, dir);
+  const clay = (x, y, r) => { const p = [[x - r * .9, y - r * .3], [x - r * .2, y - r * .9], [x + r * .7, y - r * .5], [x + r * .9, y + r * .4], [x + r * .1, y + r * .8], [x - r * .7, y + r * .5]]; shape(p, 'R', { w: LT - 1.4 }); S2over(K, M, p, 'Y'); };   // wet clay: rust = red + yellow overprint
+  k.at(cx, by, s, dir, () => {
+    legs(K, { col: 'K', stance: 6 }); foot(-30, -8, 1.1); foot(34, -8, 1.1);
+    shape([[-70, -240], [-66, -108], [66, -108], [70, -240], [34, -262], [-34, -262]], null, { w: LW });   // áo cánh (paper)
+    stroke(q([-26, -256], [0, -236], [26, -256], 4), LT);
+    // apron: black, red border at the hem, red tie at the waist; carved pocket
+    stroke([[-30, -226], [-40, -258]], LT + 2); stroke([[30, -226], [40, -258]], LT + 2);
+    shape([[-44, -228], [44, -228], [60, -56], [-60, -56]], 'K', { w: LW - 1 });
+    shape([[-58, -80], [58, -80], [60, -56], [-60, -56]], 'R', { w: LT, sharp: true });
+    cut('K', [[-26, -126], [26, -126], [28, -100], [-28, -100]], 2.6, true);
+    shape([[-66, -160], [66, -160], [66, -144], [-66, -144]], 'R', { w: LT, sharp: true });
+    shape([[-66, -150], [-84, -124], [-72, -118], [-60, -142]], 'R', { w: LT - 1, sharp: true });
+    // near arm hangs; far arm holds a small red pot on the palm. Sleeves rolled: bare forearms, clay smears on hands and wrists
+    limb([[-60, -236], [-90, -188]], [36, 32], null); stroke([[-104, -194], [-76, -182]], LT + 1); limb([[-90, -188], [-80, -138]], [30, 24], null); hand(-79, -130, 15);
+    clay(-80, -128, 12); clay(-86, -154, 7);
+    shape(ell(122, -190, 30, 30, 14), 'R', { w: LW - 2 }); shape([[110, -230], [134, -230], [132, -216], [112, -216]], 'R', { w: LT + 1, sharp: true }); shape(ell(122, -232, 18, 6, 10), 'R', { w: LT });
+    cut('R', q([96, -196], [122, -186], [148, -196], 6), 2.6); cut('R', q([98, -178], [122, -168], [146, -178], 6), 2.4);
+    limb([[60, -236], [96, -198]], [36, 32], null); stroke([[84, -210], [108, -190]], LT + 1); limb([[96, -198], [118, -162]], [30, 24], null); hand(120, -156, 15);
+    clay(120, -154, 12); clay(106, -178, 7);
+    face(0, -304, 56, 1, { brow: 1.4 });
+    S2hair(K, -304, 56);
+    shape([[-30, -276], [-4, -284], [0, -280], [4, -284], [30, -276], [22, -268], [0, -274], [-22, -268]], 'K', { w: LT });   // moustache
+  });
+});
+
+// —— Bà Chè — head of làng Chè (on the hill): white conical hat (nón lá, paper with black ribs), red áo, black skirt; a bamboo basket of green tea leaves at the hip
+// (a hand basket on a shoulder strap, not a back basket: no regional dress); a sprig of tea in the other hand. Green = teal block + yellow overprint, framed by black lines. ——
+def('baChe', 'Bà Chè', 'trưởng làng Chè', 'nón lá trắng · giỏ chè xanh lục · áo đỏ', 440, (k, cx, by, s, dir = 1) => {
+  const K = S2k(k), { shape, stroke, cut, cutDot, face, hand, foot, limb } = K, M = S2map(cx, by, s, dir);
+  k.at(cx, by, s, dir, () => {
+    shape([[-96, -22], [-58, -164], [58, -164], [96, -22], [58, -8], [-58, -8]], 'K', { w: LW });
+    for (let i = 0; i < 3; i++) cut('K', q([-70 + i * 8, -54 - i * 30], [0, -44 - i * 32], [70 - i * 8, -54 - i * 30], 6), 2.4);
+    foot(-26, -6); foot(30, -6);
+    shape([[-56, -236], [-62, -140], [62, -140], [58, -236], [26, -252], [-26, -252]], 'R', { w: LW });
+    stroke([[2, -248], [4, -142]], LT); for (let i = 0; i < 3; i++) cutDot('R', 14, -222 + i * 30, 4);
+    // basket strap over the far shoulder, basket at the near hip
+    stroke([[44, -246], [-80, -150]], LT + 2);
+    const bk = [[-138, -146], [-50, -146], [-58, -54], [-130, -54]];
+    shape(bk, null, { w: LW - 2 });
+    S2hatch(bk, 0, 15, 3).forEach(sg => stroke(sg, LT - 1.6, { taper: [0, 0] }));
+    S2hatch(bk, Math.PI / 2, 15, 3).forEach(sg => stroke(sg, LT - 1.6, { taper: [0, 0] }));
+    // heap of leaves above the rim, then the rim over their stems
+    [[-128, -158, -.5], [-70, -160, .6], [-112, -176, -.2], [-84, -180, .3], [-98, -166, 0], [-122, -192, -.8], [-74, -196, .9], [-98, -200, .1]].forEach(([x, y, r]) => S2teaLeaf(K, M, x, y, 22, 10, r));
+    shape([[-144, -156], [-44, -156], [-44, -140], [-144, -140]], null, { w: LT + 1, sharp: true });
+    limb([[-52, -232], [-84, -196], [-70, -160]], [32, 28, 22], 'R'); hand(-68, -154, 14);
+    // far arm up with a sprig of tea
+    limb([[54, -232], [96, -214], [96, -270]], [32, 28, 22], 'R');
+    stroke([[98, -270], [106, -350]], LT + 1, { taper: [.1, .3] });
+    [[92, -318, -2.2], [118, -330, -.9], [96, -348, -2.0], [114, -356, -1.1]].forEach(([x, y, r]) => S2teaLeaf(K, M, x, y, 16, 7, r));
+    hand(97, -278, 14);
+    face(0, -292, 50, 1, { brow: 1.1 });
+    [-1, 1].forEach(sd => shape([[sd * 50, -320], [sd * 54, -296], [sd * 44, -300], [sd * 40, -322]], 'K', { w: LT }));   // hair at the temples under the hat
+    shape([[0, -432], [-100, -322], [-48, -334], [0, -338], [48, -334], [100, -322]], null, { w: LW });   // nón lá (paper)
+    for (let i = 1; i < 5; i++) stroke(q([-(84 - i * 16), -(334 + i * 17)], [0, -(326 + i * 19)], [(84 - i * 16), -(334 + i * 17)], 6), LT - 1, { taper: [.15, .15] });
+    stroke([[-30, -334], [-30, -296]], LT); stroke([[30, -334], [30, -296]], LT);
+  });
+});
+
+// —— Ông Chài — head of làng Chài (by the lagoon): a wide, low conical hat in teal, black áo, rolled white trousers, bare feet; a fishing net (white mesh, lead weights) over the far shoulder ——
+def('ongChai', 'Ông Chài', 'trưởng làng Chài', 'nón chóp thấp màu chàm · lưới vắt vai · áo đen', 440, (k, cx, by, s, dir = 1) => {
+  const K = S2k(k), { shape, stroke, cut, dot, hand, foot, limb } = K;
+  k.at(cx, by, s, dir, () => {
+    legs(K, { col: null, rolled: true }); bareFeet(K, 24, -8, 1.05);
+    shape([[-62, -240], [-60, -112], [60, -112], [64, -240], [32, -258], [-32, -258]], 'K', { w: LW });
+    cut('K', [[0, -250], [2, -116]], 2.6); cut('K', q([-40, -196], [-30, -160], [-40, -126], 5), 2.6);
+    limb([[-56, -232], [-84, -190], [-68, -140]], [32, 28, 22], 'K'); hand(-68, -134, 14);
+    // the net: over the far shoulder, hanging in front down to the knee; mesh carved as black lines on paper, a rope edge with lead weights
+    const net = [[18, -262], [58, -258], [88, -224], [104, -150], [124, -66], [98, -52], [62, -60], [34, -66], [36, -150], [26, -220]];
+    shape(net, null, { w: LW - 2 });
+    S2hatch(net, .75, 17, 2).forEach(sg => stroke(sg, LT - 1.6, { taper: [0, 0] }));
+    S2hatch(net, -.75, 17, 2).forEach(sg => stroke(sg, LT - 1.6, { taper: [0, 0] }));
+    stroke(q([34, -64], [80, -48], [124, -64], 6), LT + 2);
+    [[44, -60], [64, -54], [84, -52], [104, -56], [120, -62]].forEach(([x, y]) => shape(ell(x, y + 6, 6, 7, 8), 'K', { w: LT - 1 }));
+    limb([[56, -232], [92, -196], [72, -168]], [32, 28, 22], 'K'); hand(68, -164, 14);   // the far hand holds the net against the chest
+    elderHead(K, 0, -300, 54, { turban: 'none', beard: 'sparse', mouth: true });
+    shape([[0, -404], [-126, -326], [-66, -340], [0, -346], [66, -340], [126, -326]], 'G', { w: LW });
+    for (let i = 1; i < 4; i++) cut('G', q([-(108 - i * 26), -(336 + i * 16)], [0, -(330 + i * 18)], [(108 - i * 26), -(336 + i * 16)], 6), 2.6);
+    stroke([[-34, -340], [-36, -294]], LT); stroke([[34, -340], [36, -294]], LT);
+  });
+});
+
+// —— Bà Lụa — head of làng Lụa: black wound head-wrap (khăn vấn, a thick ring with twist marks, no tails), a red silk sash over the shoulder with carved wave lines,
+// long áo in indigo (teal ink; the five inks have no brown, see cast.md), black trousers. Silhouette differs from bà Hai: long áo + trousers, no skirt, no bib, round wrap. ——
+def('baLua', 'Bà Lụa', 'trưởng làng Lụa', 'khăn vấn đen · dải lụa đỏ vắt vai · áo dài chàm', 430, (k, cx, by, s, dir = 1) => {
+  const K = S2k(k), { shape, stroke, cut, cutDot, face, hand, foot, limb } = K;
+  k.at(cx, by, s, dir, () => {
+    legs(K, { col: 'K', hem: -16 }); foot(-22, -8); foot(26, -8);
+    shape([[-54, -238], [-60, -130], [-68, -52], [68, -52], [60, -130], [54, -238], [26, -254], [-26, -254]], ROBE, { w: LW });
+    stroke([[-30, -150], [-36, -54]], LT); stroke([[30, -150], [36, -54]], LT);   // side slits of the long áo
+    shape([[-22, -254], [0, -230], [22, -254]], null, { w: LT, sharp: true });
+    // sash: far shoulder → across the chest → near hip, the end hanging down
+    const sash = [[30, -258], [56, -244], [-30, -150], [-58, -132], [-50, -60], [-62, -40], [-80, -66], [-84, -136], [-60, -158]];
+    shape(sash, 'R', { w: LT + 1 });
+    for (let i = 0; i < 3; i++) cut('R', q([24 - i * 26, -240 + i * 30], [16 - i * 26, -228 + i * 30], [26 - i * 26, -222 + i * 30], 4), 2.4);
+    for (let i = 0; i < 3; i++) cut('R', q([-76, -126 + i * 24], [-68, -120 + i * 24], [-60, -126 + i * 24], 4), 2.4);
+    limb([[-50, -232], [-82, -190], [-66, -146]], [32, 28, 22], ROBE); hand(-64, -140, 14);
+    limb([[52, -232], [86, -196], [70, -152]], [32, 28, 22], ROBE); hand(68, -146, 14);
+    face(0, -296, 50, 1, { brow: 1.1 });
+    shape([[-44, -334], [-36, -358], [0, -368], [36, -358], [44, -334]], 'K', { w: LW - 3 });   // hair crown inside the wrap
+    // khăn vấn: a thick ring wound round the head, wider than the head, rounded ends; carved diagonal twists show the winding
+    const ring = [[-72, -318], [-76, -332], [-66, -346], [-34, -352], [0, -354], [34, -352], [66, -346], [76, -332], [72, -318], [40, -314], [0, -312], [-40, -314]];
+    shape(ring, 'K', { w: LW - 2 });
+    for (let i = 0; i < 8; i++) { const x = -60 + i * 17; cut('K', [[x - 6, -320], [x + 6, -346]], 2.6); }
+  });
+});
+
+// —— Chị Lái — itinerant trader: teal khăn mỏ quạ (the whole head wrapped, beak at the front: not a band with tails like Dừa's scarf), white áo, black trousers,
+// a shoulder pole held in both hands with two baskets (bowls from làng Gốm, goods under a red cloth), and a small BROWN cloth pouch at the waist (her cards, ds45–46).
+// Brown = red block over a yellow overprint (rust); an indigo bag is Cam's mark. Keep her out of frames with Dừa (teal scarf). ——
+def('chiLai', 'Chị Lái', 'thương lái đi khắp các làng', 'khăn mỏ quạ xanh · đòn gánh hai thúng · túi vải nâu ở thắt lưng', 430, (k, cx, by, s, dir = 1) => {
+  const K = S2k(k), { shape, stroke, cut, dot, face, hand, foot, limb } = K, M = S2map(cx, by, s, dir);
+  const basket = (x) => {
+    stroke([[x, -248], [x - 34, -102]], LT); stroke([[x, -248], [x + 34, -102]], LT);
+    const b = ell(x, -74, 44, 30, 16);
+    shape(b, null, { w: LW - 2 });
+    S2hatch(b, .8, 13, 3).forEach(sg => stroke(sg, LT - 1.8, { taper: [0, 0] }));
+    S2hatch(b, -.8, 13, 3).forEach(sg => stroke(sg, LT - 1.8, { taper: [0, 0] }));
+    shape([[x - 46, -104], [x + 46, -104], [x + 44, -92], [x - 44, -92]], null, { w: LT + 1, sharp: true });   // rim
+  };
+  k.at(cx, by, s, dir, () => {
+    // pole first (behind the body), ropes and baskets
+    shape([[-150, -254], [150, -254], [150, -242], [-150, -242]], null, { w: LT + 1, sharp: true });
+    basket(-128); basket(128);
+    shape(q([-170, -104], [-128, -150], [-86, -104], 8), 'K', { w: LT + 1 }); cut('K', q([-156, -114], [-128, -132], [-100, -114], 6), 2.4); cut('K', q([-146, -124], [-128, -138], [-110, -124], 6), 2.4);   // black cloth over the goods (no red near the brown pouch)
+    for (let i = 0; i < 3; i++) shape(ell(128, -110 - i * 12, 34 - i * 4, 7, 12), null, { w: LT });   // a stack of bowls
+    legs(K, { col: 'K' }); foot(-22, -8); foot(26, -8);
+    shape([[-54, -238], [-56, -126], [56, -126], [56, -238], [26, -254], [-26, -254]], null, { w: LW });
+    stroke([[2, -250], [4, -128]], LT); for (let i = 0; i < 3; i++) dot('K', 12, -222 + i * 28, 3.6);
+    // brown pouch at the waist on a short cord
+    stroke([[18, -132], [34, -112]], LT);
+    const pouch = [[22, -114], [52, -114], [58, -78], [40, -66], [18, -78]];
+    shape(pouch, 'R', { w: LT + 1 }); S2over(k, M, pouch, 'Y');
+    stroke(q([24, -104], [38, -98], [52, -104], 4), LT - 1);
+    // both hands up on the pole
+    limb([[-52, -232], [-90, -222], [-98, -246]], [32, 28, 22], null); hand(-100, -248, 14);
+    limb([[52, -232], [92, -222], [100, -246]], [32, 28, 22], null); hand(102, -248, 14);
+    face(0, -292, 48, 1, { brow: 1 });
+    // khăn mỏ quạ: same garment as bà Hai's (crown wrapped, the beak in front), told apart by colour (teal, not black), a shorter beak and the cloth coming down over both temples
+    shape([[-52, -286], [-54, -340], [-16, -374], [32, -368], [60, -344], [84, -352], [72, -330], [54, -314], [52, -296], [38, -322], [0, -334], [-34, -326], [-38, -292]], 'G', { w: LW - 2 });
+    cut('G', q([-38, -348], [0, -362], [40, -348], 6), 2.6);
+  });
+});
+
 // legacy aliases used by the style frame
 CAST.man = CAST.danNonLa; CAST.woman = CAST.danQuaiThao; CAST.child = CAST.beHaiBui;

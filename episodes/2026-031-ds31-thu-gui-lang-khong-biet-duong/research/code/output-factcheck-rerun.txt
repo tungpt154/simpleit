@@ -1,0 +1,132 @@
+# run: 2026-10-31T21:35:42Z
+$ dig +trace +nodnssec @1.1.1.1 example.com A
+
+; <<>> DiG 9.10.6 <<>> +trace +nodnssec @1.1.1.1 example.com A
+; (1 server found)
+;; global options: +cmd
+.			517801	IN	NS	a.root-servers.net.
+.			517801	IN	NS	b.root-servers.net.
+.			517801	IN	NS	c.root-servers.net.
+.			517801	IN	NS	d.root-servers.net.
+.			517801	IN	NS	e.root-servers.net.
+.			517801	IN	NS	f.root-servers.net.
+.			517801	IN	NS	g.root-servers.net.
+.			517801	IN	NS	h.root-servers.net.
+.			517801	IN	NS	i.root-servers.net.
+.			517801	IN	NS	j.root-servers.net.
+.			517801	IN	NS	k.root-servers.net.
+.			517801	IN	NS	l.root-servers.net.
+.			517801	IN	NS	m.root-servers.net.
+;; Received 239 bytes from 1.1.1.1#53(1.1.1.1) in 24 ms
+
+com.			172800	IN	NS	a.gtld-servers.net.
+com.			172800	IN	NS	b.gtld-servers.net.
+com.			172800	IN	NS	c.gtld-servers.net.
+com.			172800	IN	NS	d.gtld-servers.net.
+com.			172800	IN	NS	e.gtld-servers.net.
+com.			172800	IN	NS	f.gtld-servers.net.
+com.			172800	IN	NS	g.gtld-servers.net.
+com.			172800	IN	NS	h.gtld-servers.net.
+com.			172800	IN	NS	i.gtld-servers.net.
+com.			172800	IN	NS	j.gtld-servers.net.
+com.			172800	IN	NS	k.gtld-servers.net.
+com.			172800	IN	NS	l.gtld-servers.net.
+com.			172800	IN	NS	m.gtld-servers.net.
+;; Received 836 bytes from 192.5.5.241#53(f.root-servers.net) in 25 ms
+
+example.com.		172800	IN	NS	hera.ns.cloudflare.com.
+example.com.		172800	IN	NS	elliott.ns.cloudflare.com.
+;; Received 359 bytes from 192.43.172.30#53(i.gtld-servers.net) in 57 ms
+
+example.com.		300	IN	A	172.66.147.243
+example.com.		300	IN	A	104.20.23.154
+;; Received 72 bytes from 172.64.35.228#53(elliott.ns.cloudflare.com) in 25 ms
+
+$ dig @1.1.1.1 +short example.com NS
+hera.ns.cloudflare.com.
+elliott.ns.cloudflare.com.
+
+$ dig @hera.ns.cloudflare.com. +noall +answer +norecurse example.com A
+example.com.		300	IN	A	104.20.23.154
+example.com.		300	IN	A	172.66.147.243
+
+$ dig @1.1.1.1 +noall +answer example.com A
+example.com.		41	IN	A	104.20.23.154
+example.com.		41	IN	A	172.66.147.243
+
+# chờ 5 giây...
+
+$ dig @1.1.1.1 +noall +answer example.com A
+example.com.		36	IN	A	172.66.147.243
+example.com.		36	IN	A	104.20.23.154
+
+# chờ 5 giây...
+
+$ dig @1.1.1.1 +noall +answer example.com A
+example.com.		230	IN	A	172.66.147.243
+example.com.		230	IN	A	104.20.23.154
+
+
+# fact-checker glue check: 2026-10-31T21:39:29Z
+$ dig @198.41.0.4 com NS +norecurse +nodnssec
+
+; <<>> DiG 9.10.6 <<>> @198.41.0.4 com NS +norecurse +nodnssec
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 45688
+;; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 13, ADDITIONAL: 27
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; QUESTION SECTION:
+;com.				IN	NS
+
+;; AUTHORITY SECTION:
+com.			172800	IN	NS	l.gtld-servers.net.
+com.			172800	IN	NS	j.gtld-servers.net.
+com.			172800	IN	NS	h.gtld-servers.net.
+com.			172800	IN	NS	d.gtld-servers.net.
+com.			172800	IN	NS	b.gtld-servers.net.
+com.			172800	IN	NS	f.gtld-servers.net.
+com.			172800	IN	NS	k.gtld-servers.net.
+com.			172800	IN	NS	m.gtld-servers.net.
+com.			172800	IN	NS	i.gtld-servers.net.
+com.			172800	IN	NS	g.gtld-servers.net.
+com.			172800	IN	NS	a.gtld-servers.net.
+com.			172800	IN	NS	c.gtld-servers.net.
+com.			172800	IN	NS	e.gtld-servers.net.
+
+;; ADDITIONAL SECTION:
+l.gtld-servers.net.	172800	IN	A	192.41.162.30
+l.gtld-servers.net.	172800	IN	AAAA	2001:500:d937::30
+j.gtld-servers.net.	172800	IN	A	192.48.79.30
+j.gtld-servers.net.	172800	IN	AAAA	2001:502:7094::30
+h.gtld-servers.net.	172800	IN	A	192.54.112.30
+h.gtld-servers.net.	172800	IN	AAAA	2001:502:8cc::30
+d.gtld-servers.net.	172800	IN	A	192.31.80.30
+d.gtld-servers.net.	172800	IN	AAAA	2001:500:856e::30
+b.gtld-servers.net.	172800	IN	A	192.33.14.30
+b.gtld-servers.net.	172800	IN	AAAA	2001:503:231d::2:30
+f.gtld-servers.net.	172800	IN	A	192.35.51.30
+f.gtld-servers.net.	172800	IN	AAAA	2001:503:d414::30
+k.gtld-servers.net.	172800	IN	A	192.52.178.30
+k.gtld-servers.net.	172800	IN	AAAA	2001:503:d2d::30
+m.gtld-servers.net.	172800	IN	A	192.55.83.30
+m.gtld-servers.net.	172800	IN	AAAA	2001:501:b1f9::30
+i.gtld-servers.net.	172800	IN	A	192.43.172.30
+i.gtld-servers.net.	172800	IN	AAAA	2001:503:39c1::30
+g.gtld-servers.net.	172800	IN	A	192.42.93.30
+g.gtld-servers.net.	172800	IN	AAAA	2001:503:eea3::30
+a.gtld-servers.net.	172800	IN	A	192.5.6.30
+a.gtld-servers.net.	172800	IN	AAAA	2001:503:a83e::2:30
+c.gtld-servers.net.	172800	IN	A	192.26.92.30
+c.gtld-servers.net.	172800	IN	AAAA	2001:503:83eb::30
+e.gtld-servers.net.	172800	IN	A	192.12.94.30
+e.gtld-servers.net.	172800	IN	AAAA	2001:502:1ca1::30
+
+;; Query time: 103 msec
+;; SERVER: 198.41.0.4#53(198.41.0.4)
+;; WHEN: Sun Nov 01 04:39:29 +07 2026
+;; MSG SIZE  rcvd: 828
+

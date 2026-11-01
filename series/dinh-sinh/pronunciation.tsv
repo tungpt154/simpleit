@@ -175,3 +175,28 @@ container		ok
 Protocol Buffers		ok	
 Too Many Requests		ok	
 requests		ok	
+canary release		untested	thêm 2026-11-01 cho ds53: cụm tiếng Anh
+canary		untested	thêm 2026-11-01 cho ds53: dùng lẻ ('Canary cũng chưa chắc…'); từ lạ với TTS, cần nghe
+control		untested	thêm 2026-11-01 cho ds53: nhóm đối chứng; từ quen
+progressive rollout		untested	thêm 2026-11-01 cho ds53: cụm tiếng Anh
+rollback		untested	thêm 2026-11-01 cho ds53: từ ghép dễ đọc sai
+blast radius		untested	thêm 2026-11-01 cho ds53/ds60: cụm tiếng Anh
+blue-green deployment		untested	thêm 2026-11-01 cho ds54: cụm tiếng Anh có gạch nối
+DNS	đi-en-ét	untested	thêm 2026-11-01 cho ds54: viết tắt, đọc từng chữ cái
+zero-downtime schema migration		untested	thêm 2026-11-01 cho ds55: cụm tiếng Anh dài; 'schema' dễ đọc sai
+expand		untested	thêm 2026-11-01 cho ds55: 'expand rồi contract'; contract đã có trong từ điển
+backfill		untested	thêm 2026-11-01 cho ds55: từ ghép dễ đọc sai
+feature flag		untested	thêm 2026-11-01 cho ds56: cụm tiếng Anh
+release		untested	thêm 2026-11-01 cho ds56: đối lập với deploy (đã có)
+kill switch		untested	thêm 2026-11-01 cho ds56: cụm tiếng Anh
+SLI	ét-eo-ai	untested	thêm 2026-11-01 cho ds57: viết tắt, đọc từng chữ cái như API
+SLO	ét-eo-ô	untested	thêm 2026-11-01 cho ds57: viết tắt, đọc từng chữ cái như API
+SLA	ét-eo-ây	untested	thêm 2026-11-01 cho ds57: viết tắt, đọc từng chữ cái như API
+error budget		untested	thêm 2026-11-01 cho ds57: cụm tiếng Anh; budget đã ear-ok
+incident response		untested	thêm 2026-11-01 cho ds58: cụm tiếng Anh
+incident commander		untested	thêm 2026-11-01 cho ds58: cụm tiếng Anh
+unity of command		untested	thêm 2026-11-01 cho ds58: cụm tiếng Anh
+containment		untested	thêm 2026-11-01 cho ds58: từ dài, dễ đọc sai
+blameless postmortem		untested	thêm 2026-11-01 cho ds59: cụm tiếng Anh; 'blameless' và 'postmortem' dễ đọc sai
+chaos engineering		untested	thêm 2026-11-01 cho ds60: 'chaos' đọc /kay-os/, dễ đọc sai
+steady state		untested	thêm 2026-11-01 cho ds60: cụm tiếng Anh

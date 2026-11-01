@@ -1,0 +1,28 @@
+sqlite3 3.43.2
+
+1a. Dual-write, khong hong:
+  -> ket qua: orders=1, broker=1 tin
+1b. Dual-write, hong sau khi ghi so, truoc khi gui:
+  [crash] bi goi di truoc khi gui tin
+  -> ket qua (so co, tin mat): orders=1, broker=0 tin
+1c. Dual-write kieu gui tin truoc, roi ghi so hong:
+  [crash] ghi so hong, rollback
+  -> ket qua (tin co, so khong): orders=0, broker=1 tin
+
+2. Hai dong ghi rieng, khong transaction, hong giua chung:
+  [crash] bi goi di giua hai dong
+  -> orders=1, outbox=0  (lech: co dong chinh, khong co dong 'can bao')
+
+3a. Outbox, hong truoc COMMIT:
+  [crash] hong giua hai dong, truoc COMMIT
+  -> orders=0, outbox=0  (ca hai cung khong co)
+3b. Outbox, COMMIT xong roi tien trinh chinh chet ngay (chua ai gui tin):
+  -> orders=1, outbox chua gui=1, broker=0
+  -> relay chay sau: broker=1 tin, outbox sent=1
+
+4. Relay hong sau khi gui nhung truoc khi danh dau -> chay lai:
+  [crash] relay hong sau khi gui, truoc khi danh dau
+  -> broker=2 tin, msg_id: ['m1', 'm1']
+  consumer KHONG idempotent: ton kho thay doi -20 (dung ra -10)
+  [consumer] bo qua tin trung m1
+  consumer idempotent:       ton kho thay doi -10

@@ -1,0 +1,17 @@
+ds46 federation demo — chạy lúc 2026-10-31T21:57:57Z
+openssl: OpenSSL 4.0.3 29 Sep 2026 (Library: OpenSSL 4.0.3 29 Sep 2026) | python: 3.9.6
+
+1) Một nơi cấp thẻ, mỗi làng tự kiểm dấu + tự quyết quyền
+  [1a] lang-gom: xác thực OK (sub=chi-lai); hành động 'mua-gom' → CHO PHÉP
+  [1b] lang-gom: xác thực OK (sub=chi-lai); hành động 'vao-kho' → TỪ CHỐI ở bước phân quyền (làng tự quyết)
+  [1c] lang-che: xác thực OK (sub=chi-lai); hành động 'mua-che' → CHO PHÉP
+
+2) Các bước kiểm token (mỗi bước bắt một lỗi khác)
+  [2a aud] lang-che: TỪ CHỐI ở bước xác thực — aud không có tên làng này (token cấp cho nơi khác)
+  [2b sửa nội dung] lang-gom: TỪ CHỐI ở bước xác thực — chữ ký không khớp khoá công khai của IdP đã tin
+  [2c hết hạn] lang-gom: TỪ CHỐI ở bước xác thực — token đã hết hạn (exp)
+  [2d IdP lạ] lang-gom: TỪ CHỐI ở bước xác thực — chữ ký không khớp khoá công khai của IdP đã tin
+
+3) Cái giá: mọi làng cùng dựa vào một khoá ký của IdP
+  Ai có khoá ký bí mật của IdP thì ký được token mà MỌI làng tin là hợp lệ.
+  (Không minh hoạ bằng code — xem notes.md mục ví dụ thực tế, nguồn B1.)

@@ -80,7 +80,8 @@ Nhiễu ASR giống các tập trước nên không tính lỗi; các dòng "c�
 | 12 | 3.4 | Chuyển hook -> B2 đột ngột từ trời đen sang ngày sáng (một bước nhảy sáng), không gây nhấp nháy (một lần). Giống các tập đêm trước. | info |
 
 ## Điểm để chủ series quyết (không tự kết luận)
-- **Q1 — Nhãn "Mùa 2:"** (nhịp 15, plaque 79.5-81.67): script ghi nhãn này, nhưng outline/bible/publish-notes không có chữ "Mùa 2" hay cam kết mùa 2 (outline chỉ ghi "(Kết mùa 1) Làng bắt đầu buôn bán với các làng khác…"). Plaque + sau "HẾT MÙA 1" tạo cam kết ngầm về mùa 2 cho người xem. Teaser không thêm khẳng định nội dung mùa 2 ngoài câu outline. Cần chủ series xác nhận có kế hoạch mùa 2 trước khi đăng; nếu chưa, đổi nhãn thành "Tiếp theo:" hoặc bỏ chữ "Mùa 2" (phải dựng lại, không cần tạo lại VO).
+- **Q1 — ĐÃ QUYẾT 2026-11-01:** chủ series xác nhận có mùa 2 (30 tập, ds31–ds60; xem `series/dinh-sinh/season-2.md`). Nhãn "Mùa 2:" giữ nguyên, không cần dựng lại.
+  - *Ghi chú gốc:* **Q1 — Nhãn "Mùa 2:"** (nhịp 15, plaque 79.5-81.67): script ghi nhãn này, nhưng outline/bible/publish-notes không có chữ "Mùa 2" hay cam kết mùa 2 (outline chỉ ghi "(Kết mùa 1) Làng bắt đầu buôn bán với các làng khác…"). Plaque + sau "HẾT MÙA 1" tạo cam kết ngầm về mùa 2 cho người xem. Teaser không thêm khẳng định nội dung mùa 2 ngoài câu outline. Cần chủ series xác nhận có kế hoạch mùa 2 trước khi đăng; nếu chưa, đổi nhãn thành "Tiếp theo:" hoặc bỏ chữ "Mùa 2" (phải dựng lại, không cần tạo lại VO).
 - **Q2 — Độ dài nhịp 14** (#4): giữ 3.1s/11 ô hay kéo dài.
 - **Q3 — Giọng "ar-pi-ô"/"ar-ti-ô"**: cách đọc đã được người dùng chọn (tsv), nhưng ASR hai lần nghe "Apo" — nếu tai nghe hai thuật ngữ gần giống nhau, tạo lại nhịp 10 với cách đọc khác.
 

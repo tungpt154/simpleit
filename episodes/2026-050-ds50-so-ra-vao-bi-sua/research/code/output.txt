@@ -1,0 +1,33 @@
+python hashlib sha256; GENESIS=901131d8
+--- 0. Sổ gốc
+  trang 1: anh Tuần   vào kho, kiểm gạo      canh một     mã trước=901131d8 mã trang=33e264a2
+  trang 2: chú Tào    lấy 2 bao gạo          canh hai     mã trước=33e264a2 mã trang=a2aab424
+  trang 3: chị Lái    nhận 2 bao gạo         canh ba      mã trước=a2aab424 mã trang=a9fbc78c
+  trang 4: anh Tuần   khoá kho               canh tư      mã trước=a9fbc78c mã trang=c351df0e
+  tự kiểm: ĐÚNG
+  gửi người ngoài giữ: mã trang 4 = c351df0e
+--- 1. Sửa trang 2, không tính lại
+  trang 1: anh Tuần   vào kho, kiểm gạo      canh một     mã trước=901131d8 mã trang=33e264a2
+  trang 2: chú Tào    lấy 1 bao gạo          canh hai     mã trước=33e264a2 mã trang=a2aab424
+  trang 3: chị Lái    nhận 2 bao gạo         canh ba      mã trước=a2aab424 mã trang=a9fbc78c
+  trang 4: anh Tuần   khoá kho               canh tư      mã trước=a9fbc78c mã trang=c351df0e
+  tự kiểm: LỆCH ở trang 2
+--- 1b. Sửa trang 2, tính lại mã của riêng trang 2
+  trang 1: anh Tuần   vào kho, kiểm gạo      canh một     mã trước=901131d8 mã trang=33e264a2
+  trang 2: chú Tào    lấy 1 bao gạo          canh hai     mã trước=33e264a2 mã trang=a4371b1f
+  trang 3: chị Lái    nhận 2 bao gạo         canh ba      mã trước=a2aab424 mã trang=a9fbc78c
+  trang 4: anh Tuần   khoá kho               canh tư      mã trước=a9fbc78c mã trang=c351df0e
+  tự kiểm: LỆCH ở trang 3 (mã trước ghi ở trang 3 không còn khớp)
+--- 2. Sửa trang 2 rồi tính lại mọi mã sau đó
+  trang 1: anh Tuần   vào kho, kiểm gạo      canh một     mã trước=901131d8 mã trang=33e264a2
+  trang 2: chú Tào    lấy 1 bao gạo          canh hai     mã trước=33e264a2 mã trang=a4371b1f
+  trang 3: chị Lái    nhận 2 bao gạo         canh ba      mã trước=a4371b1f mã trang=184f155c
+  trang 4: anh Tuần   khoá kho               canh tư      mã trước=184f155c mã trang=f16b2c71
+  tự kiểm: ĐÚNG (không lộ!)
+  so với mã người ngoài giữ: f16b2c71 vs c351df0e -> KHÁC -> LỘ
+--- 3. Trang 5 ghi sau lần gửi mã gần nhất, rồi bị sửa và tính lại
+  tự kiểm bản sửa: ĐÚNG
+  4 trang đầu so với mã người ngoài giữ: KHỚP -> trang 5 KHÔNG được mốc ngoài che
+--- 4. Xoá hai trang cuối (cắt đuôi sổ)
+  tự kiểm: ĐÚNG (không lộ!)
+  người ngoài giữ mã trang 4; sổ chỉ còn 2 trang -> LỘ (thiếu trang)

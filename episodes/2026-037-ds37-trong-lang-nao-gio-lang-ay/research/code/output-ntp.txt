@@ -1,0 +1,24 @@
+run_utc: 2026-10-31T21:57:43Z
+python: 3.9.6
+offset = dong ho may chu - dong ho may nay (duong: may nay cham hon)
+
+== time.apple.com
+  lan 1: stratum= 1  offset=  +82.41 ms  delay=  62.99 ms  delay/2= 31.50 ms
+  lan 2: stratum= 1  offset=  +80.18 ms  delay=  63.64 ms  delay/2= 31.82 ms
+  lan 3: stratum= 1  offset=  +80.66 ms  delay=  64.40 ms  delay/2= 32.20 ms
+  lan 4: stratum= 1  offset=  +81.28 ms  delay=  63.54 ms  delay/2= 31.77 ms
+  lan 5: stratum= 1  offset=  +80.87 ms  delay=  59.65 ms  delay/2= 29.82 ms
+
+== time.google.com
+  lan 1: stratum= 1  offset=  +80.68 ms  delay=  51.97 ms  delay/2= 25.99 ms
+  lan 2: stratum= 1  offset=  +82.79 ms  delay=  51.22 ms  delay/2= 25.61 ms
+  lan 3: stratum= 1  offset=  +81.61 ms  delay=  54.19 ms  delay/2= 27.09 ms
+  lan 4: stratum= 1  offset=  +79.00 ms  delay=  51.07 ms  delay/2= 25.53 ms
+  lan 5: stratum= 1  offset=  +82.36 ms  delay=  52.18 ms  delay/2= 26.09 ms
+
+== pool.ntp.org
+  lan 1: stratum= 2  offset= +131.34 ms  delay= 107.22 ms  delay/2= 53.61 ms
+  lan 2: stratum= 2  offset=  +81.09 ms  delay=   6.48 ms  delay/2=  3.24 ms
+  lan 3: stratum= 2  offset=  +81.03 ms  delay=  10.79 ms  delay/2=  5.39 ms
+  lan 4: stratum= 2  offset=  +80.61 ms  delay=   6.03 ms  delay/2=  3.01 ms
+  lan 5: stratum= 2  offset=  +80.91 ms  delay=   6.22 ms  delay/2=  3.11 ms

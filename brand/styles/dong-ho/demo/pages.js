@@ -10,6 +10,7 @@ const SHEETS = {
   cast2: { title: 'BỘ NHÂN VẬT', sub: 'Tờ 2/2', ids: ['chuTao', 'ongCong', 'anhTuan', 'thayPhuc', 'nguoiLa', 'danNonLa', 'danQuaiThao', 'beHaiBui', 'cuBaSeated'] },
   cast3: { title: 'DÁNG NGỒI', sub: 'Tờ phụ (tập 1–2)', ids: ['bacThietSit', 'quytSit', 'duaSit', 'mitSit', 'naSit', 'quytLie'] },
   cast4: { title: 'NGƯỜI GIỮ SỔ', sub: 'Tờ phụ (tập 12)', ids: ['ongLanh', 'giuSoDinh', 'giuSoBa', 'giuSoHai', 'giuSoNam'], opt: { ongLanh: { robe: 'R', sleeve: 'K', book: 'teal' } } },
+  cast5: { title: 'NGƯỜI CÁC LÀNG', sub: 'Mùa 2', ids: ['camLon', 'ongGom', 'baChe', 'ongChai', 'chiLai', 'baLua'] },   // season 2 (tập 31–60)
 };
 const COLX = [205, 540, 875], ROWY = [560, 1060, 1560];
 function sheetLayers(id) {
@@ -53,6 +54,7 @@ export const PAGES = {
   cast2: { paper: 'front', layers: sheetLayers('cast2'), overlay: sheetOverlay('cast2') },
   cast3: { paper: 'front', layers: sheetLayers('cast3'), overlay: sheetOverlay('cast3') },
   cast4: { paper: 'front', layers: sheetLayers('cast4'), overlay: sheetOverlay('cast4') },
+  cast5: { paper: 'front', layers: sheetLayers('cast5'), overlay: sheetOverlay('cast5') },
 };
 
 // ───────── Engineering: the back of the sheet ─────────

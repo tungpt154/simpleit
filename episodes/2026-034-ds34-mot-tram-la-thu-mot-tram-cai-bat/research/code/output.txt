@@ -1,0 +1,6 @@
+ASSUMPTION: RTT=50 ms, xu ly=0.5 ms/mon, N=100
+Tuan tu 100 request :   5.43 s  (~N x RTT = 5.00 s)
+Mot lo 100 mon      :   0.13 s  (~1 x RTT + N x xu ly = 0.10 s)
+Song song 10 luong  :   0.55 s  (~N/10 x RTT = 0.50 s)
+Lo: 98 mon xong, 2 mon loi -> [{'index': 42, 'ok': False, 'error': 'NOT_FOUND'}, {'index': 77, 'ok': False, 'error': 'NOT_FOUND'}]
+Gom 30 ms roi gui    : mon dau cho   101 ms (lo 23 mon) vs gui ngay ~50 ms

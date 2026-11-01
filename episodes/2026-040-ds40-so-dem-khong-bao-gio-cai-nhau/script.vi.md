@@ -1,0 +1,84 @@
+# Script (vi) — Sổ đếm không bao giờ cãi nhau
+
+- **ID:** 2026-040-ds40-so-dem-khong-bao-gio-cai-nhau
+- **Series:** Chuyện làng Đình Sinh — mùa 2, tập 40/60 (xem `series/dinh-sinh/bible.md`, `series/dinh-sinh/season-2.md`, `series/dinh-sinh/outline-s2.md` hàng 40)
+- **Phiên bản:** v2.1
+- **Số âm tiết (VO):** lệnh bible §6 (`awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w`, locale mặc định), đo 2026-11-01 trên bản hiện tại: **328** (trần ≤ 330, `season-2.md` §2 #4). Chưa gồm câu outro. Sát trần: nếu phải cắt, **không** cắt câu "chưa nhận đủ thì có thể lệch". Bấm giờ bằng Thanh Bình ở QA.
+- **Ý chính:** CRDT là kiểu dữ liệu cho mỗi bản sao nhận ghi ngay, không cần hỏi bản khác. Phép gộp được thiết kế sao cho các bản đã nhận cùng những lần ghi thì ra cùng kết quả; trong lúc chưa nhận đủ thì các bản có thể lệch nhau. Ví dụ là bộ đếm: mỗi bản sao một ô, chỉ tăng, gộp bằng cách lấy số lớn hơn ở từng ô (G-Counter). Muốn trừ thì thêm bộ ô trừ (PN-Counter). Cái giá: mỗi bản sao một ô, nên bản sao càng nhiều thì bộ đếm càng dài; không phải kiểu dữ liệu nào, luật nào cũng tự gộp được; và bộ đếm này không giữ được luật "không bán quá kho" nếu không phối hợp. Mỗi cột ứng với một máy giữ bản sao, không phải với một làng hay một người bán.
+
+## Phương án hook
+1. (Hình) Hai cuốn sổ đặt cạnh nhau: sổ Đình Sinh ghi 3, sổ làng Gốm ghi 5. Một bàn tay chép số lớn hơn sang, ra 5. VO: "Đình Sinh bán ba bao, làng Gốm bán năm. Gộp sổ, lấy số lớn hơn: năm."
+2. "Năm làng cùng đếm gạo bán ra: năm cuốn sổ, năm con số."
+3. "Cộng sổ thêm một lần, tám bao thành mười ba."
+
+**Chọn:** #1. Phép tính sai hiện ra ngay trong 3 giây (3 + 5 mà gộp ra 5). Nhịp 3 nói tiếp rằng gộp bằng cộng cũng sai, và nhịp 4–5 sửa đúng chỗ đó. Hook #2 được nhịp 2 chứng minh, #3 được nhịp 3 chứng minh. Không phương án nào hứa "lúc nào cũng cùng số".
+
+## Kịch bản
+
+| # | Thời điểm | VO (lời đọc) | On-screen (chữ/code) | Visual gợi ý | Nhãn |
+|---|---|---|---|---|---|
+| 1 | 0–4s | Đình Sinh bán ba bao, làng Gốm bán năm. Gộp sổ, lấy số lớn hơn: năm. | **3 + 5 = … 5?** | Hai cuốn sổ mở cạnh nhau trên chiếu: sổ Đình Sinh ghi "3", sổ làng Gốm ghi "5". Một bàn tay cầm bút lông chép số lớn hơn sang, ô kết quả hiện "5"; ba bao gạo của Đình Sinh mờ đi. | ASSUMPTION (số minh hoạ, theo E1; cơ chế theo S2 §3.1.2) |
+| 2 | 4–9s | Vùng Đình Sinh năm ấy có năm làng, cùng bán gạo kho lương, mỗi làng một sổ đếm bao bán ra. | Cartouche: **Vùng Đình Sinh · năm làng** · `Đình Sinh · Gốm · Chè · Chài · Lụa` — **mỗi làng một sổ đếm** · *(dòng nhỏ)* gạo nằm ở kho, các làng nhận đơn | Từ trên cao: thị trấn và bốn làng. Kho lương của chú Tào **nằm một chỗ** ở thị trấn, chồng bao gạo chỉ có ở đó; không có xe chở gạo đi trước về các làng. Ở mỗi làng, người bán **nhận đơn** của khách rồi ghi vào cuốn sổ đếm của làng mình; gạo được giao từ kho sau đó. | ASSUMPTION |
+| 3 | 9–14s | Sổ chỉ có một con số. Cộng lại ra tám, nhưng thư làng Gốm tới lần nữa là mười ba. | **Một con số chung:** lấy số lớn hơn → mất lượt bán · cộng → thư trùng đếm hai lần: `3 + 5 = 8` → `8 + 5 = 13` | Cam (đã lớn, khăn đỏ, túi vải chàm, đứng ở trạm thư) đưa lá thư chép sổ làng Gốm tới; người ghi cộng vào ra 8. Một lá thư giống hệt tới thêm lần nữa (người đưa tin gửi lại, nhắc ds06), cộng tiếp ra 13; con số 13 đỏ lên. | ASSUMPTION (số minh hoạ, theo E1; cơ chế theo S2 §3.1.2) |
+| 4 | 14–21s | Cụ Bá kẻ sổ: mỗi làng một cột, chỉ ghi cột mình. Gộp: lấy số lớn hơn từng cột, tổng là cộng các cột. | **Mỗi làng một cột** · chỉ ghi cột mình · gộp: số lớn hơn **từng cột** · tổng = cộng các cột | Nối teaser ds39: cụ Bá (khăn xếp, râu bạc) cầm cuốn sổ đã kẻ dọc nhiều cột, cạnh chồng sổ có giấy "cần người xem". Cụ đưa sổ cho ông Lành (kính, bút lông); ông Lành ghi tên năm làng lên đầu năm cột: Đình Sinh · Gốm · Chè · Chài · Lụa. Hai bản sổ đặt cạnh nhau, ở từng cột chép số lớn hơn sang; dòng tổng cuối trang cộng năm cột. | ASSUMPTION (cơ chế theo S2 Spec. 6, S3 Fig. 1) |
+| 5 | 21–25s | Cột nào chỉ một làng ghi, chỉ tăng, nên số lớn hơn là số mới. | Cột Gốm: `5` (cũ) · `9` (mới) → giữ `9` | Cận cảnh cột làng Gốm ở hai bản: một bản ghi 5, bản kia ghi 9. Chỉ người làng Gốm cầm bút ở cột này; mũi tên chỉ vào số 9 được giữ lại. | ASSUMPTION (cơ chế theo S2 Spec. 6) |
+| 6 | 25–30s | Bao trả lại không trừ vào cột được: số lớn hơn nuốt lần trừ. Phải thêm cột trừ. | Trừ thẳng: `5 − 2 = 3` · gộp với bản cũ `5` → **5** ✗ · thêm **cột trừ**: `5 − 2 = 3` ✓ | Khách trả lại hai bao ở làng Gốm; người ghi sửa 5 thành 3, nhưng khi gộp với bản cũ ghi 5 thì số 5 thắng. Ông Lành kẻ thêm một dãy cột "trả lại" bên cạnh; tổng = cột bán − cột trả lại. | ASSUMPTION (số minh hoạ, theo E1; cơ chế theo S2 §3.1.3) |
+| 7 | 30–36s | Cái giá: kho còn hai bao, Đình Sinh và làng Chè xem sổ mình, cùng bán hai. Gộp lại: vượt kho. | **Kho: 10 bao** · đã bán 8 · Đình Sinh nhận đơn 2 · Chè nhận đơn 2 → gộp: **12 > 10** | Chia đôi khung: người bán ở Đình Sinh và bà Chè (nón lá, gùi chè) cùng nhìn sổ mình thấy "còn 2", cùng **nhận đơn** hai bao và ghi vào cột mình. Rồi hai bản sổ gộp lại, dòng tổng ra 12. Cuối nhịp: người giao hàng của hai làng cùng đứng trước kho lương của chú Tào, trong kho chỉ còn 2 bao; con số 12 đỏ lên. | ASSUMPTION (số minh hoạ, theo E1; cơ chế theo S4 Claim 12) |
+| 8 | 36–41s | *(tiếng mõ)* Trong hệ thống, kiểu sổ ấy gọi là **CRDT**: mỗi bản sao nhận ghi ngay, không cần hỏi bản khác. | **CRDT** · Conflict-free Replicated Data Type · mỗi `replica` nhận ghi **không cần phối hợp** | Tờ giấy lật sang mặt sau: năm ô `replica` mực chàm, mỗi ô kèm biểu tượng một cuốn sổ. Mỗi ô tự nhận một mũi tên "ghi" từ ngoài vào, giữa các ô không có mũi tên hỏi nhau. | FACT [S1][S6] |
+| 9 | 41–50s | Phép gộp của sổ này giao hoán, kết hợp, luỹ đẳng: thứ tự nào, mấy lần cũng thế. Các bản đã nhận cùng những lần ghi thì ra cùng kết quả; chưa nhận đủ thì có thể lệch. | `merge` *(kiểu gộp trạng thái · state-based)* · giao hoán: A⊔B = B⊔A · kết hợp: gộp nhóm nào trước cũng được · luỹ đẳng: A⊔A = A · nhận đủ → **cùng kết quả** · chưa đủ → **tạm lệch** · *(dòng nhỏ)* `strong eventual consistency` | Ô đỏ "merge" ở giữa là điểm nhấn đỏ duy nhất. Các mũi tên gửi bản qua lại giữa các ô theo đủ thứ tự, có mũi tên lặp hai lần. Trong lúc mũi tên còn đang bay, năm ô hiện năm số khác nhau; ô nào nhận đủ thì đổi dần về cùng một số. Cạnh chữ "luỹ đẳng" có biểu tượng hai lá thư giống hệt (thư trùng). | FACT [S1][S3][S2] |
+| 10 | 50–54s | Mỗi bản sao một ô, chỉ tăng: **G-Counter**. Thêm bộ ô trừ: **PN-Counter**. | `G-Counter` = mỗi replica một ô, chỉ tăng · `PN-Counter` = ô tăng + ô giảm, giá trị = tổng tăng − tổng giảm | Một vector năm ô hiện cạnh biểu tượng sổ năm cột; rồi vector thứ hai "giảm" hiện bên dưới, cạnh biểu tượng dãy cột "trả lại". | FACT [S2][S3] |
+| 11 | 54–61s | Cái giá: mỗi bản sao một ô, bản sao càng nhiều, bộ đếm càng dài. Không phải kiểu dữ liệu nào, luật nào cũng tự gộp được. | `n replicas → n ô` (PN-Counter: `2n`) · **bản sao càng nhiều, bộ đếm càng dài** · **không phải kiểu dữ liệu nào, luật nào cũng tự gộp được** | Vector dài ra khi số ô replica tăng (không ghi con số thật). Bên cạnh, vài kiểu dữ liệu khác hiện thành biểu tượng, trong đó một biểu tượng có dấu hỏi. | FACT [S3][S2]; bổ trợ [S6] |
+| 12 | 61–67s | Bộ đếm này không giữ được luật không bán quá kho. Muốn giữ phải phối hợp, ví dụ chia trước mỗi bản một phần được bán. | `invariant`: tổng đã bán ≤ kho · **bộ đếm này** không tự giữ được → cần `coordination` · ví dụ: chia trước phần được bán (`escrow`) · *(dòng nhỏ)* hết phần thì lại phải hỏi nhau | Hai ô replica cùng cộng 2 khi thấy "còn 2", gộp ra 12, vạch giới hạn "10" bị vượt. Rồi số 10 được chia thành năm phần nhỏ đặt vào năm ô; một ô dùng hết phần thì phát mũi tên hỏi sang ô bên cạnh. | FACT [S4][S2][S5]; bổ trợ [S6] |
+| 13 | 67–72s | Khác với làng ở chỗ: mỗi cột là một máy giữ bản sao, không phải một làng hay người bán. | **Khác với làng:** cột = **máy giữ bản sao**, không phải làng hay người bán | Mặt trước (làng): sổ năm cột, đầu mỗi cột là tên một làng. Mặt sau (máy): mỗi cột nối với một ô `replica`; một làng có nhiều người bán thì cả nhóm người ấy cùng ghi vào **một** ô replica của máy mình, không mỗi người một cột. | FACT [S2][S3] |
+| 14 | 72–75s | Ai ghi phần nấy thì gộp lại không ai cãi ai. | Cartouche đỏ son: *"Ai ghi phần nấy thì gộp lại không ai cãi ai."* | Quay về mặt trước: ông Lành gộp hai bản sổ năm cột, người ghi của năm làng đứng quanh, không ai phải phân xử; cụ Bá vuốt râu; con ấn đỏ ở góc tranh. | OPINION (câu kết của series, đúng về kỹ thuật) |
+| 15 | 75–79s | Nhưng rồi… chị Lái hỏi: "Sao nợ tôi ra số này?" Sổ chỉ ghi số cuối. | **Tập sau:** Sổ chỉ ghi thêm, không tẩy | Chị Lái (đòn gánh, khăn mỏ quạ xanh) chỉ vào cuốn sổ nợ của mình. Trang sổ chỉ có một ô số dư, chỗ cũ tẩy xoá nhoè; ông Lành gãi đầu. | ASSUMPTION |
+
+Nhãn: `FACT [S#]` · `OPINION` · `EXPERIENCE` · `ASSUMPTION` (hư cấu / minh hoạ)
+
+## Outro (bible §5, áp dụng từ ds05)
+- Sau nhịp 15, ở đuôi tập (~79–82s), khi hiện `disclaimer_fiction` + `disclaimer_tts`, giọng kể đọc **nguyên văn** câu trong `series/dinh-sinh/outro.vi.txt`: "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+- `scripts/tts/render.py` tự thêm nhịp này (`kind: "outro"` trong `vo.json`), nên mình không đặt nó thành một dòng trong bảng kịch bản và không tính vào số âm tiết ở header. Đây là lời kêu gọi của kênh, không phải phát biểu kỹ thuật, nên không gắn nhãn.
+
+## Code trên màn hình
+Không có code. Ký hiệu `⊔` ở nhịp 9 là ký hiệu phép gộp (join) theo S1 §2.3, không phải code. Các số trên màn hình (3, 5, 8, 13, 9, 10, 12, 2) là **số minh hoạ** của truyện, lấy theo demo `research/code/gcounter_demo.py` / `output.txt` (E1), không phải số liệu đo. Thuật ngữ trên màn hình: `CRDT`, `replica`, `merge`, `state-based`, `strong eventual consistency`, `G-Counter`, `PN-Counter`, `invariant`, `coordination`, `escrow`. Không đưa tên sản phẩm nào lên video (brief ghi là ngoài phạm vi; bible §7.6).
+
+## Takeaway (1 câu)
+CRDT cho mỗi bản sao nhận ghi ngay mà không cần hỏi nhau. Các bản đã nhận cùng những lần ghi thì ra cùng kết quả, còn trong lúc chưa nhận đủ thì có thể tạm lệch. Bộ đếm làm được vậy nhờ mỗi bản sao giữ một ô chỉ tăng, và gộp bằng cách lấy số lớn hơn ở từng ô. Đổi lại, bản sao càng nhiều thì bộ đếm càng dài, không phải kiểu dữ liệu hay luật nào cũng làm theo cách này được, và luật kiểu "không bán quá kho" vẫn cần phối hợp.
+
+## Ghi chú cho fact-checker
+- **Hư cấu (ASSUMPTION):** nhịp 1–7 và 15. Số trong nhịp 1, 3, 5, 6, 7 lấy theo E1 (số minh hoạ); cơ chế đã ghi nguồn ngay trong nhãn.
+- **Nhịp 1 + 3 (vấn đề mở đầu):** giữ một con số chung rồi gộp bằng số lớn hơn thì mất lượt ("converge to 1 instead of the expected 2"); gộp bằng cộng thì không luỹ đẳng ("This is not a CvRDT, as merge is not idempotent"). Cả hai theo S2 §3.1.2. E1 ra 3 + 5 → 5 và 8 → 13. Thư trùng ở nhịp 3 nhắc ds06 (gửi lại), chỉ bằng hình. Không nhắc "ghi sau cùng thì thắng" (ds39 đã nói).
+- **F4 (nhịp 2, 7):** kho lương nằm một chỗ, các làng chỉ **nhận đơn** rồi ghi sổ, gạo giao từ kho sau đó. Như vậy không có cảnh hàng đã được chia sẵn về từng làng (chia sẵn chính là cách sửa escrow ở nhịp 12). Vượt kho ở nhịp 7 là **nhận đơn** quá số hàng; cảnh người giao hàng của hai làng đứng trước kho chỉ còn 2 bao cho thấy hậu quả. VO nhịp 7 giữ "cùng bán hai"; on-screen ghi "nhận đơn".
+- **Nhịp 4 (mỗi làng một cột):** đúng với điều kiện **mỗi làng giữ một bản sổ** (cột = bản sao), như nhịp 2 đã dựng ("mỗi làng một sổ"). Nhịp 13 nói thẳng chỗ ẩn dụ này không khớp (F1).
+- **F5 (nhịp 4, liên tục với ds39):** teaser ds39 v1 cho cụ Bá cầm cuốn sổ trống kẻ dọc nhiều cột. Ở ds40, VO thành "Cụ Bá kẻ sổ", và visual cho cụ Bá đưa cuốn sổ đó cho ông Lành ghi tên năm làng. Chồng sổ "cần người xem" của ds39 có mặt trong khung. Teaser nhịp 15 giữ đúng chữ "Sao nợ tôi ra số này?", vì hook ds41 (v1.1) đã đổi theo chữ này, nên không đổi sang "con số" như F5(b) đề xuất.
+- **Nhịp 5:** lấy số lớn hơn ở từng ô là an toàn, vì mỗi ô chỉ một nơi ghi và chỉ tăng (S2 Spec. 6: increment chỉ "P[g] := P[g] + 1" với g = myID(); notes §1).
+- **Nhịp 6 (vì sao không trừ thẳng):** theo S2 §3.1.3, "since merge is a max operation, decrement would have no effect"; E1 Phần 3. "Thêm cột trừ" = PN-Counter (S2 Spec. 7; S3 §7.3; S1 §4.1).
+- **Nhịp 7 + 12 (⚠ 40, luật kho):** tình huống đúng S4 Claim 12 (bộ đếm **chỉ tăng** + giới hạn trên). Hai làng cùng **cộng** vào cột bán, không có phép trừ. VO nói "**Bộ đếm này** không giữ được luật không bán quá kho". "Muốn giữ phải phối hợp" theo S4 §4.3 và S2 §3.1.4. "Ví dụ chia trước…" theo S2 §3.1.4 (escrow) và S5 §I; chia trước được gọi là **một cách phối hợp**. Dòng nhỏ "hết phần thì lại phải hỏi nhau" theo S5 §II.B và S6 §2.3.2. Không nêu tên Bounded Counter.
+- **Nhịp 8:** dựa trên S1 Abstract ("accept updates without remote synchronisation"); S6 §1 (B) chỉ bổ trợ.
+- **F2 (nhịp 9):** VO mở bằng "Phép gộp **của sổ này**", và on-screen thêm "(kiểu gộp trạng thái · state-based)", nên ba tính chất gắn với bộ đếm này chứ không gắn với mọi CRDT (S1 §2.3, §2.4; S3 §3). "Các bản đã nhận cùng những lần ghi thì ra cùng kết quả" là S1 Def. 3.
+- **F1, phần tạm lệch (nhịp 9):** câu "chưa nhận đủ thì có thể lệch" giữ ⚠ "không cãi nhau ≠ lúc nào cũng cùng số" **trong lời đọc**. Nguồn: S1 Def. 2–3; S2 §3.1.3 ("may diverge temporarily from its true value, but it will eventually be exact"); E1 (còn lệch sau 3 và 10 lần trao, như nhau sau 17 lần). Chữ "có thể" là bắt buộc. Visual tạm lệch chuyển từ nhịp 13 v1 sang nhịp 9.
+- **Nhịp 10:** tên G-Counter / PN-Counter dẫn **S2, S3**, không dẫn S1. VO bỏ chữ "Bộ đếm" ở đầu nhịp cho gọn (nhịp 11–12 vẫn gọi "bộ đếm").
+- **F3 (nhịp 11):** bỏ "phải biết trước có những bản nào" khỏi VO và on-screen, vì đó chỉ là giả định của phiên bản Spec. 6; S2 tự nêu cách khác, và S3 dùng map. Cái giá thay vào là "bản sao càng nhiều, bộ đếm càng dài": S3 §1 ("the state size of a counter CRDT … increases with the number of replicas"), S2 Spec. 6–7 ("One entry per replica"), S2 §3.1.3 ("to avoid excessively large vectors"). Không có con số kích thước nào. "Không phải kiểu dữ liệu nào, luật nào cũng tự gộp được" theo S2 §1 và §3.4.1.
+- **F1 (nhịp 13, "Khác với làng ở chỗ…"):** đổi sang **K2**: "mỗi cột là một máy giữ bản sao, không phải một làng hay người bán". Nguồn: S2 Spec. 6 ("One entry per replica"), S3 Fig. 1 ("a map from replica identifiers to positive integers"), S3 §1. Đây là chỗ ẩn dụ không khớp: trong truyện, cột mang tên làng; trong hệ thống, cột là của từng replica. Visual cho nhiều người bán cùng ghi vào **một** ô replica. Tôi không viết "hàng trăm máy" (không có số liệu).
+- **Câu kết:** giữ nguyên câu nháp trong outline. Câu nói về lúc gộp; nhịp 9 đã chặn nghĩa "lúc nào cũng cùng số".
+- **Teaser:** là truyện, nối sang ds41 theo outline hàng 40 ("sổ chỉ ghi số cuối"). Chữ khớp hook ds41 v1.1.
+- **Quy ước ẩn dụ:** không dùng "bảng", "dấu", "hòm thư". Thư chép sổ do Cam mang. Tiếng mõ chỉ có ở đầu nhịp 8.
+- **Không dùng:** tên sản phẩm, số liệu hiệu năng/kích thước, ví dụ "mạng xã hội X dùng CRDT", tên "Bounded Counter", kiểu op-based (chỉ có chữ "state-based" trên màn hình để khoanh phạm vi).
+
+## Điểm cần quyết
+- **Số đo bằng lệnh bible §6 cho v2:** 328 (đo 2026-11-01). Nếu bấm giờ > 90s, có hai chỗ cắt mà không mất ý bắt buộc:
+  - nhịp 5 (14 từ; ý vẫn còn trên hình nhịp 4);
+  - nhịp 9 bỏ "thứ tự nào, mấy lần cũng thế" (7 từ; ý vẫn còn trên màn hình).
+  Không cắt câu "chưa nhận đủ thì có thể lệch" (F1).
+
+## Lịch sử sửa
+- **v1 (2026-11-01)**: bản đầu, theo brief (gồm "Ghi chú sau research"), `research/sources.md`, `research/notes.md`, outline-s2 hàng 39–41. Đếm tay 300; lệnh bible §6 (fact-checker đo) ra 321.
+- **v2 (2026-11-01)**: sửa theo `fact-check.md` (v1 failed: 1 major, 5 minor):
+  - **F1 (major):** nhịp 13 đổi từ K1 sang K2 ("mỗi cột là một máy giữ bản sao, không phải một làng hay người bán"), on-screen và visual sửa theo. Ý tạm lệch chuyển vào lời đọc cuối nhịp 9 ("chưa nhận đủ thì có thể lệch"), kèm hình năm ô tạm lệch.
+  - F2: nhịp 9 thành "Phép gộp của sổ này…", on-screen thêm "(kiểu gộp trạng thái · state-based)".
+  - F3: nhịp 11 bỏ "phải biết trước có những bản nào" (cả VO và on-screen), thay bằng "bản sao càng nhiều, bộ đếm càng dài". Ý chính và Takeaway sửa theo.
+  - F4: visual nhịp 2 cho kho lương nằm một chỗ, các làng chỉ nhận đơn (không chở gạo đi trước). Nhịp 7 đổi thành "nhận đơn" hai bao, thêm cảnh người giao hàng đứng trước kho chỉ còn 2 bao. VO không đổi.
+  - F5: nhịp 4 đổi "Ông Lành kẻ lại" thành "Cụ Bá kẻ sổ", visual nối teaser ds39 (cụ Bá đưa cuốn sổ kẻ cột cho ông Lành). Teaser giữ "Sao nợ tôi ra số này?" (khớp hook ds41 v1.1).
+  - F6: header ghi số đo của v1 (321) và ước tính của v2 (~326). Số thật của v2 vẫn chờ chạy lệnh.
+  - Bù độ dài: nhịp 10 bỏ "Bộ đếm" (−2). Đếm tay 300 → 305.
+- v2 → v2.1: continuity pass 2026-11-01: nhịp 3 visual: Cam đã lớn, đứng ở trạm thư (season-2 §4); "con dấu đỏ" → "con ấn đỏ" ở nhịp 14; header ghi số đo lệnh bible §6 = 328. Không đổi lời đọc.

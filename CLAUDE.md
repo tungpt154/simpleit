@@ -57,6 +57,7 @@ idea → brief → research → script → FACT-CHECK GATE → storyboard → pr
 | Vai trò các agent                          | `.claude/agents/*.md`                 |
 | Template từng bước                         | `templates/episode/`                  |
 | Series "Chuyện làng Đình Sinh" (tập 1–30)  | `series/dinh-sinh/bible.md`, `series/dinh-sinh/outline.md` — **bắt buộc đọc** trước khi làm bất kỳ tập `ds*` nào |
+| Đình Sinh mùa 2 (tập 31–60)               | thêm `series/dinh-sinh/season-2.md`, `series/dinh-sinh/outline-s2.md` — **bắt buộc đọc** cho mọi tập ds31–ds60 |
 
 ## Các agent (subagents)
 

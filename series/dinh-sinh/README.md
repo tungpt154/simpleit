@@ -32,3 +32,8 @@
 3. Nhờ người am hiểu tranh Đông Hồ xem lại bảng màu/chất liệu ở bible §8.
 4. ~~Kiểm tra tên "Đình Sinh"~~ — đã kiểm tra: tên này có trong một câu ca dao về Hải Dương, nhiều khả năng là tên một làng có thật, nên mọi bài đăng đều có dòng "làng hư cấu" (xem [publish-notes.md](publish-notes.md)).
 5. ~~Chốt giọng đọc~~ — đã chốt: **VieNeu-TTS, giọng Thanh Bình** ([voice.md](voice.md)). Còn việc: hỏi tác giả VieNeu về giấy phép dùng thương mại, nghe và chỉnh [từ điển phát âm](pronunciation.tsv).
+
+## Mùa 2 (ds31–ds60) — dàn ý đã duyệt 2026-11-01
+
+- Bổ sung bible cho mùa 2 (tiêu chuẩn chặt hơn, bốn làng mới, nhân vật mới, ẩn dụ bổ sung): [season-2.md](season-2.md)
+- Dàn ý 30 tập: [outline-s2.md](outline-s2.md)
