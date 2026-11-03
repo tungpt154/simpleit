@@ -23,7 +23,7 @@
 |---|---|---|
 | I — Tin đi trong làng | 1–8 | bottleneck, load balancing, sync/async, backpressure, timeout, retry, idempotency, backoff & jitter |
 | II — Sổ sách của làng | 9–19 | SPOF, replication, failover, split brain/quorum, CAP, sharding, hot partition, caching, invalidation, stampede, distributed transaction |
-| III — Làng thành thị trấn | 20–30 | monolith, microservices, API contract, circuit breaker, bulkhead, rate limiting, graceful degradation, authN/authZ, chữ ký số, observability, backup & DR |
+| III — Làng đông lên | 20–30 | monolith, microservices, API contract, circuit breaker, bulkhead, rate limiting, graceful degradation, authN/authZ, chữ ký số, observability, backup & DR |
 
 ## Việc cần con người làm trước khi dựng
 

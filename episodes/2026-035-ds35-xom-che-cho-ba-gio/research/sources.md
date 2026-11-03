@@ -1,4 +1,4 @@
-# Sources — 2026-035-ds35-lang-che-cho-ba-ngay
+# Sources — 2026-035-ds35-xom-che-cho-ba-gio
 
 | ID | Hạng | Tiêu đề | URL | Truy cập | Hỗ trợ khẳng định |
 |----|------|---------|-----|----------|-------------------|
@@ -27,4 +27,4 @@ Ghi chú truy xuất:
 - "RFC 9111 quy định purge" — sai; RFC 9111 không định nghĩa purge (S3 §4.4). Purge dẫn S4/S5/S8.
 - "CDN chỉ dùng được cho nội dung tĩnh" / "giá thì không bao giờ được cache" — không có nguồn cho dạng tuyệt đối. S5 dùng chữ "typically"; S6 còn lấy "product and pricing information" làm ví dụ dữ liệu nên cache.
 - Số liệu tăng tốc, % giảm độ trễ, số mili-giây — ngoài phạm vi (brief) và không đưa lên màn hình.
-- "Làng Chè đi về ~3 ngày" — hư cấu (`ASSUMPTION`), không cần nguồn, không được trình bày như số liệu.
+- "Xóm Chè đi về ~3 giờ" — hư cấu (`ASSUMPTION`), không cần nguồn, không được trình bày như số liệu.

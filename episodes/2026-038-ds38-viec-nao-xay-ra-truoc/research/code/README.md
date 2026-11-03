@@ -2,7 +2,7 @@
 
 Mô phỏng kiểm chứng đồng hồ logic Lamport (và vector clock để đối chiếu). **Không phải code để đưa lên màn hình** — brief không có code trên màn hình.
 
-- `lamport_demo.py` — Phần 1: kịch bản làng Gốm gửi hàng → làng Chài nhận, giờ trống lệch (độ lệch là `ASSUMPTION`). Phần 2: 2.000 lần chạy ngẫu nhiên (4 tiến trình, 40 bước, thư có thể tới lệch thứ tự, seed 38) kiểm (a) a→b ⇒ L(a)<L(b); (b) đếm phản ví dụ của chiều ngược; (c) L bằng nhau ⇒ đồng thời; (d) vector clock: a→b ⇔ V(a)<V(b); (e) thứ tự (L, mã tiến trình) là thứ tự toàn phần không xếp ngược cặp a→b.
+- `lamport_demo.py` — Phần 1: kịch bản xóm Gốm gửi hàng → xóm Chài nhận, giờ trống lệch (độ lệch là `ASSUMPTION`). Phần 2: 2.000 lần chạy ngẫu nhiên (4 tiến trình, 40 bước, thư có thể tới lệch thứ tự, seed 38) kiểm (a) a→b ⇒ L(a)<L(b); (b) đếm phản ví dụ của chiều ngược; (c) L bằng nhau ⇒ đồng thời; (d) vector clock: a→b ⇔ V(a)<V(b); (e) thứ tự (L, mã tiến trình) là thứ tự toàn phần không xếp ngược cặp a→b.
 - `output.txt` — output nguyên văn.
 
 Chạy: `python3 -I lamport_demo.py` (exit 0 = mọi kiểm tra đạt).

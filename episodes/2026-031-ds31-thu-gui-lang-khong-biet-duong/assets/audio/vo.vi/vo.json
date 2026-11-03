@@ -1,0 +1,274 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 79.82,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Các xóm bắt đầu buôn bán với nhau. Và thư bắt đầu đi lạc.",
+      "tts_text": "Các xóm bắt đầu buôn bán với nhau. Và thư bắt đầu đi lạc.",
+      "start": 0.0,
+      "duration": 2.96,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "3–7s",
+      "text": "Làng giờ có năm xóm. Cam giờ trông trạm thư.",
+      "tts_text": "Làng giờ có năm xóm. Cam giờ trông trạm thư.",
+      "start": 3.26,
+      "duration": 2.48,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "làng",
+          "lặng"
+        ],
+        [
+          "trông trạm",
+          "trong trạng"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "7–11s",
+      "text": "Thư chỉ ghi: gửi ông Sành. Quầy ở đâu, người đưa tin tự nhớ.",
+      "tts_text": "Thư chỉ ghi: gửi ông Sành. Quầy ở đâu, người đưa tin tự nhớ.",
+      "start": 6.04,
+      "duration": 3.2,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "quầy",
+          "quay"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "11–15s",
+      "text": "Rồi xóm Gốm dời quầy. Ai nhớ chỗ cũ thì gặp quầy trống.",
+      "tts_text": "Rồi xóm Gốm dời quầy. Ai nhớ chỗ cũ thì gặp quầy trống.",
+      "start": 9.54,
+      "duration": 3.12,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "rồi xóm gốm dời quầy",
+          "tàu xong cốm rời quay"
+        ],
+        [
+          "quầy",
+          "quẩy"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "15–21s",
+      "text": "Cam chép chỗ quầy bốn xóm vào một cuốn sổ ở đình. Đổi gì cũng phải báo đình. Sổ chép không kịp.",
+      "tts_text": "Cam chép chỗ quầy bốn xóm vào một cuốn sổ ở đình. Đổi gì cũng phải báo đình. Sổ chép không kịp.",
+      "start": 12.96,
+      "duration": 5.2,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "cam",
+          "trang"
+        ],
+        [
+          "bốn",
+          "bún"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "21–30s",
+      "text": "Sổ đình chỉ ghi: quầy xóm Gốm, hỏi xóm Gốm. Xóm Gốm tự giữ trang ghi chỗ quầy mình, tự ghi \"dùng đến ngày…\". Người đưa tin chép lại, quá ngày thì hỏi lại.",
+      "tts_text": "Sổ đình chỉ ghi: quầy xóm Gốm, hỏi xóm Gốm. Xóm Gốm tự giữ trang ghi chỗ quầy mình, tự ghi \"dùng đến ngày…\". Người đưa tin chép lại, quá ngày thì hỏi lại.",
+      "start": 18.46,
+      "duration": 8.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "sổ",
+          "rồi"
+        ],
+        [
+          "xóm",
+          "sông"
+        ],
+        [
+          "xóm",
+          "sông"
+        ],
+        [
+          "xóm",
+          "sông"
+        ],
+        [
+          "ngày",
+          "ngay"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "30–35s",
+      "text": "Cái giá: hỏi hai nơi thì lâu hơn; ai cầm trang cũ vẫn tìm chỗ cũ tới hết hạn.",
+      "tts_text": "Cái giá: hỏi hai nơi thì lâu hơn; ai cầm trang cũ vẫn tìm chỗ cũ tới hết hạn.",
+      "start": 26.76,
+      "duration": 4.24,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "planned": "35–38s",
+      "text": "Trong hệ thống, đây là DNS — hệ thống tên miền.",
+      "tts_text": "Trong hệ thống, đây là đi-en-ét — hệ thống tên miền.",
+      "start": 31.3,
+      "duration": 3.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "đi en ét",
+          "dns"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "38–43s",
+      "text": "Tên cho biết mình tìm ai. Địa chỉ cho biết nó ở đâu. DNS tra từ tên ra địa chỉ.",
+      "tts_text": "Tên cho biết mình tìm ai. Địa chỉ cho biết nó ở đâu. đi-en-ét tra từ tên ra địa chỉ.",
+      "start": 34.64,
+      "duration": 4.88,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "đi en ét tra",
+          "dnscha"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "43–49s",
+      "text": "Internet thời đầu dùng một tệp chung, máy nào cũng tải về. Đổi gì cũng phải chờ nơi giữ tệp sửa.",
+      "tts_text": "Internet thời đầu dùng một tệp chung, máy nào cũng tải về. Đổi gì cũng phải chờ nơi giữ tệp sửa.",
+      "start": 39.82,
+      "duration": 4.96,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "chung",
+          "trung"
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "planned": "49–56s",
+      "text": "DNS chia theo vùng — zone. Hỏi tên vùng dưới, vùng trên chỉ đáp: hỏi chỗ kia — uỷ quyền, delegation. Bản ghi gốc do máy chủ authoritative của vùng giữ.",
+      "tts_text": "đi-en-ét chia theo vùng — zone. Hỏi tên vùng dưới, vùng trên chỉ đáp: hỏi chỗ kia — uỷ quyền, delegation. Bản ghi gốc do máy chủ authoritative của vùng giữ.",
+      "start": 45.08,
+      "duration": 8.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "đi en ét chia theo vùng zone hỏi tên vùng dưới vùng trên chỉ đáp hỏi chỗ kia ủy quyền delegation",
+          ""
+        ]
+      ]
+    },
+    {
+      "beat": 12,
+      "planned": "56–62s",
+      "text": "Mỗi bản ghi có TTL, hạn nhớ tối đa, do bên giữ bản ghi đặt. Resolver, bên đi hỏi, nhớ tạm trong cache cho nhanh.",
+      "tts_text": "Mỗi bản ghi có TTL, hạn nhớ tối đa, do bên giữ bản ghi đặt. Resolver, bên đi hỏi, nhớ tạm trong cache cho nhanh.",
+      "start": 54.1,
+      "duration": 6.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "tối",
+          "túi"
+        ]
+      ]
+    },
+    {
+      "beat": 13,
+      "planned": "62–67s",
+      "text": "Nên đổi địa chỉ không có hiệu lực ngay: nơi đã nhớ bản cũ có thể dùng tới hết hạn.",
+      "tts_text": "Nên đổi địa chỉ không có hiệu lực ngay: nơi đã nhớ bản cũ có thể dùng tới hết hạn.",
+      "start": 61.2,
+      "duration": 4.08,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 14,
+      "planned": "67–72s",
+      "text": "Khác với làng ở chỗ: DNS cho biết địa chỉ; chọn đường là việc của định tuyến.",
+      "tts_text": "Khác với làng ở chỗ: đi-en-ét cho biết địa chỉ; chọn đường là việc của định tuyến.",
+      "start": 65.58,
+      "duration": 4.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khác với làng",
+          "chắc vui là"
+        ],
+        [
+          "đi en ét",
+          "dns"
+        ]
+      ]
+    },
+    {
+      "beat": 15,
+      "planned": "72–77s",
+      "text": "Nhớ tên thì dễ. Nhớ chỗ ở thì phải biết lúc nào cần hỏi lại.",
+      "tts_text": "Nhớ tên thì dễ. Nhớ chỗ ở thì phải biết lúc nào cần hỏi lại.",
+      "start": 69.96,
+      "duration": 3.44,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 16,
+      "planned": "77–81s",
+      "text": "Nhưng rồi… quầy xóm Gốm mở theo mẻ lò, hết hàng là đóng.",
+      "tts_text": "Nhưng rồi… quầy xóm Gốm mở theo mẻ lò, hết hàng là đóng.",
+      "start": 73.7,
+      "duration": 3.2,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "xóm",
+          "sóng"
+        ],
+        [
+          "mẻ lò",
+          "mẹ lo"
+        ]
+      ]
+    },
+    {
+      "beat": 17,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 77.5,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

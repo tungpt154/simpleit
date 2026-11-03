@@ -1,5 +1,7 @@
 # Fact-check — 2026-050-ds50-so-ra-vao-bi-sua
 
+> **Ghi chú 2026-11-03 (concept xóm):** các trích dẫn VO/tên cũ bên dưới (thị trấn, mốc dân số, "làng Lụa"...) là lịch sử của lần kiểm trước; script đã đổi (xem "Lịch sử sửa" trong `script.vi.md`). Kết luận kỹ thuật không đổi nhưng cần fact-check lại các câu VO đã đổi.
+
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01

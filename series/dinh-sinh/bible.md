@@ -38,7 +38,7 @@ Làng Đình Sinh là **hư cấu**, phi thời gian (không gắn với triều
 | Nhà thầy lang | Thầy Phúc | health check, observability |
 | Điếm canh | Đội tuần tra của anh Tuần | monitoring |
 
-**Dân số theo series** (mốc gợi ý, chỉ để tạo cảm giác lớn dần): Tập 1–8: 50 → ~1.000 người · Tập 9–19: ~1.000 → ~5.000 · Tập 20–30: ~5.000 → ~10.000 (làng thành một thị trấn nhỏ). Mọi con số là **minh hoạ**, gắn nhãn `ASSUMPTION`.
+**Dân số theo series (chỉ mùa 1; mùa 2 không nêu dân số — xem season-2.md §1)** (mốc gợi ý, chỉ để tạo cảm giác lớn dần): Tập 1–8: 50 → ~1.000 người · Tập 9–19: ~1.000 → ~5.000 · Tập 20–30: ~5.000 → ~10.000. Mọi con số là **minh hoạ**, gắn nhãn `ASSUMPTION`.
 
 ## 3. Nhân vật
 

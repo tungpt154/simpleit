@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước.
 
 ## Ví dụ thực tế mở đầu
-Chị Lái nhờ người làng Lụa lấy hàng ở kho, đưa luôn thẻ bài của mình: người đó làm được mọi việc chị làm, bao lâu cũng được.
+Chị Lái nhờ người xóm Lụa lấy hàng ở kho, đưa luôn thẻ bài của mình: người đó làm được mọi việc chị làm, bao lâu cũng được.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. OAuth 2.0 cho phép ứng dụng bên thứ ba truy cập hạn chế tài nguyên thay mặt chủ sở hữu, không cần chia sẻ thông tin đăng nhập (RFC 6749 §1).
@@ -42,9 +42,9 @@ Các grant type chi tiết, PKCE chi tiết, cách tấn công lấy token (lu�
 ## Ghi chú sau research (2026-11-01)
 - "Limited access … on behalf of" ở **Abstract** RFC 6749; §1 liệt kê cái hại của việc đưa mật khẩu.
 - `expires_in` chỉ RECOMMENDED; thu hồi access token là SHOULD; thu hồi **không nhất thiết có hiệu lực ngay**. Không hứa "rút là mất hiệu lực ngay ở mọi nơi".
-- "Hạn ngắn" = khuyến nghị ~1 giờ (RFC 6750 §5.3), không phải luật cứng; "ba ngày" chỉ là thời gian của làng, phần Engineering không nói đó là hạn token.
+- "Hạn ngắn" = khuyến nghị ~1 giờ (RFC 6750 §5.3), không phải luật cứng; "ba ngày" chỉ là thời gian của xóm, phần Engineering không nói đó là hạn token.
 - **Không** nói "OAuth không xác thực ai cả": nơi cấp token có xác thực người dùng; điều đúng là OAuth không cho **ứng dụng** biết người dùng là ai (RFC 6749 §10.16; OIDC Core §1). Viết sai chỗ này = major.
 - DPoP gắn token với **khoá** của client, không với danh tính người; không thay HTTPS.
-- Truyện: chị Lái tự đến kho đồng ý, kho trao giấy thẳng cho người làng Lụa (sát RFC 6749 §1).
+- Truyện: chị Lái tự đến kho đồng ý, kho trao giấy thẳng cho người xóm Lụa (sát RFC 6749 §1).
 - "Khác với làng": khuyến nghị K1 (nối sang ds46).
 - Quyết định của lead: **không** dùng vụ việc của công ty có thật trong video (series không đánh giá sản phẩm/công ty); ví dụ in ảnh của RFC 6749 §1 dùng được nếu nói là ví dụ của đặc tả.

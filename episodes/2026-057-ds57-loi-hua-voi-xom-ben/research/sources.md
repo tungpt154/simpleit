@@ -1,4 +1,4 @@
-# Sources — 2026-057-ds57-loi-hua-voi-lang-ben
+# Sources — 2026-057-ds57-loi-hua-voi-xom-ben
 
 > Researcher, 2026-11-01. Mọi nguồn dưới đây đã được **tải về và đọc** (curl + chuyển văn bản; PDF bằng `pdftotext`) trong phiên này. Câu trong ngoặc kép là nguyên văn (dấu "…" là chỗ lược). Thư mục tải nằm ngoài repo, không commit.
 > **Về hạng nguồn:** khái niệm SLI/SLO/SLA/error budget có **nguồn gốc** ở Google SRE Book/Workbook (hạng B, S6–S9). Theo yêu cầu của outline, đã tìm nguồn hạng A **độc lập** (tài liệu chính thức của NIST, của nhà cung cấp đám mây, hợp đồng SLA thật): S1–S5. Ghi rõ từng ý nào có A, ý nào chỉ có B ở phần "Nguồn hạng A cho từng giải pháp" bên dưới để fact-checker quyết.

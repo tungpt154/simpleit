@@ -3,6 +3,7 @@
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
+- **Ghi chú 2026-11-03:** script đổi theo concept xóm (nhịp 2, 14 đổi VO) — cần fact-check lại; kết quả dưới đây là của v1 (2026-11-01).
 - **Kết quả:** **passed** (0 blocker · 0 major · 6 minor)
 
 Phương pháp: mình tự mở lại nguồn, không dựa vào phần tóm tắt của researcher.
@@ -18,9 +19,9 @@ Phương pháp: mình tự mở lại nguồn, không dựa vào phần tóm t�
 
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
-| 1 | "Cửa nào cũng soi tờ. Riêng cửa nhỏ sau kho thì không." | Hook (VO + on-screen) | ASSUMPTION | — | Nối đúng hình teaser ds51 nhịp 13 (dãy cửa trong thị trấn có người soi tờ, cửa nhỏ cuối dãy không người, đèn lồng chao). Nhịp 4–5 chứng minh hook. ds51 không nói cửa nhỏ nằm "sau kho", ds52 thêm chi tiết này và không mâu thuẫn. | — | — |
-| 2 | "Thị trấn Đình Sinh năm ấy có mười bảy nghìn người." · cartouche "17.000 người" | Nhịp 2 | ASSUMPTION | season-2 §3 | Khớp mốc chương III (ds47 trở đi ≈ 17.000) và khớp ds47, ds50, ds51. Lưu ý của scriptwriter về ds48 ("gần hai mươi nghìn") và ds49 ("hơn mười nghìn") là chuyện ngoài tập này. Bảng ds48/ds49 mình đọc lại hiện đều ghi "mười bảy nghìn", có thể đã được sửa. | — | — |
-| 3 | Bảy hình nhắc lại, mỗi hình kèm lỗ của tập ấy: ds45 giấy rơi ngoài cửa kho · ds46 đình sáng như cái trục · ds47 hòm giữ chìa · ds48 ông Lành đọc được sổ · ds49 bác Thiết bẻ thử sắt · ds50 mảnh giấy mã gửi làng Lụa · ds51 người cầm tờ thật qua đúng cửa | Nhịp 2 visual | ASSUMPTION | script ds45–51 | Khớp: ds45 nhịp 6, ds46 nhịp 7, ds47 nhịp 7/14, ds48 nhịp 11, ds49 nhịp 6/13, ds50 nhịp 6/11, ds51 nhịp 8. Mỗi lỗ đúng với ⚠ của tập ấy và không nói quá vai trò. Có hai chỗ nhỏ (F5). | minor (F5) | Xem F5 |
+| 1 | "Cửa nào cũng soi tờ. Riêng cửa nhỏ sau kho thì không." | Hook (VO + on-screen) | ASSUMPTION | — | Nối đúng hình teaser ds51 nhịp 13 (dãy cửa trong làng có người soi tờ (bản fact-check 2026-11-01; ds51 nay có thể ghi "xóm Chợ"), cửa nhỏ cuối dãy không người, đèn lồng chao). Nhịp 4–5 chứng minh hook. ds51 không nói cửa nhỏ nằm "sau kho", ds52 thêm chi tiết này và không mâu thuẫn. | — | — |
+| 2 | [đã bỏ 2026-11-03: câu mốc dân số "Thị trấn Đình Sinh năm ấy có mười bảy nghìn người" + cartouche "17.000 người"; concept xóm không dùng mốc dân số] | Nhịp 2 | ASSUMPTION | season-2 §3 | Khớp mốc chương III (ds47 trở đi ≈ 17.000) và khớp ds47, ds50, ds51. Lưu ý của scriptwriter về ds48 ("gần hai mươi nghìn") và ds49 ("hơn mười nghìn") là chuyện ngoài tập này. Bảng ds48/ds49 mình đọc lại hiện đều ghi "mười bảy nghìn", có thể đã được sửa. | — | — |
+| 3 | Bảy hình nhắc lại, mỗi hình kèm lỗ của tập ấy: ds45 giấy rơi ngoài cửa kho · ds46 đình sáng như cái trục · ds47 hòm giữ chìa · ds48 ông Lành đọc được sổ · ds49 bác Thiết bẻ thử sắt · ds50 mảnh giấy mã gửi xóm Lụa · ds51 người cầm tờ thật qua đúng cửa | Nhịp 2 visual | ASSUMPTION | script ds45–51 | Khớp: ds45 nhịp 6, ds46 nhịp 7, ds47 nhịp 7/14, ds48 nhịp 11, ds49 nhịp 6/13, ds50 nhịp 6/11, ds51 nhịp 8. Mỗi lỗ đúng với ⚠ của tập ấy và không nói quá vai trò. Có hai chỗ nhỏ (F5). | minor (F5) | Xem F5 |
 | 4 | "Quanh kho lương có bảy lớp: trạm ở cổng, tờ có dấu, sổ quyền, hòm giữ chìa, sổ mật mã, sổ ra vào, tuần đêm." | Nhịp 3 | ASSUMPTION | script ds27/29/36/45–51 | Từng lớp khớp với tập gốc: trạm, ông Cổng, ghế tre, luỹ tre (ds36 nhịp 6/12, ds51 nhịp 1–2) · tờ có dấu so với mẫu dấu treo sẵn (ds46 nhịp 5–6, ds51 nhịp 5) · sổ quyền (ds27 nhịp 6) và giấy uỷ quyền "lấy hàng" (ds45 nhịp 5) · hòm giữ chìa ở đình, dải vải màu từng phường (ds47 nhịp 7) · sổ là hàng ký hiệu đều (ds48 nhịp 5) · sổ ra vào ở điếm canh, anh Tuần ghi (ds50 nhịp 4) · anh Tuần với đèn lồng (ds29; bible §2 "Điếm canh = monitoring"). Hình không đánh số, không có nhãn "tầng", nên không gợi tới OSI. "Bảy" chỉ là chi tiết truyện. Lớp "tuần đêm" có một chỗ lệch nhẹ với ds29 (F4). | minor (F4) | Xem F4 |
 | 5 | "Một đêm, người lạ lọt qua cửa nhỏ. Gian kho khoá, hắn không có chìa. Sổ hắn mang đi viết mật mã, không đọc được." · on-screen "**Lọt một lớp**" | Nhịp 4 | ASSUMPTION | (S3, S7 SC-28) | Đúng ⚠ 48: hắn không có quyền đọc, không có chìa giải, không chiếm chương trình nào. Hình không chỉ cách vào hay cách mở (luật 9). Riêng on-screen "Lọt một lớp" thì đếm thiếu (F2). | minor (F2) | Xem F2 |
 | 6 | "Anh Tuần thấy bóng lạ, đánh trống. Làng đóng cửa nhỏ, chép lại sổ từ bản sao ở làng bên." | Nhịp 5 | ASSUMPTION | (S7 IR-4, CP-10; S9 RESPOND/RECOVER) | **Có lớp ứng phó và khôi phục.** Trống báo khớp ds29 nhịp 5 và ds30 nhịp 4. Hòm bản sao qua cầu sang làng bên và cảnh chép lại dưới mái đình khớp ds30 nhịp 6. Chìa giải để riêng khớp ds48 nhịp 5. Đóng cửa nhỏ là khoanh vùng (containment). | — | — |
@@ -32,7 +33,7 @@ Phương pháp: mình tự mở lại nguồn, không dựa vào phần tóm t�
 | 12 | "Cái giá: tốn hơn, phức tạp hơn, có thể chậm hơn. Lớp quá phiền thì người dùng lách, như luật mật khẩu quá rắc rối." · dòng nhỏ "phối hợp kém → khoá cứng hệ thống, chuông báo dây chuyền" | Nhịp 11 | FACT | S3, S4, S6, S2 PL-8(1); S5 SA-8(27); S11 A.5 | **verified.** Mọi vế đều có nguyên văn. Ví dụ mật khẩu là ví dụ thật có nguồn A (S11). Không có con số, không có tên sản phẩm. Không có ý "nhiều lớp yếu = một lớp mạnh" (S6 SA-8(9) bác ý này, và script cũng không nói). | — | — |
 | 13 | "Khác với làng ở chỗ: lỗ trong hệ thống không đứng yên. Mỗi lần thay đổi, lỗ có thể mở ra, dời chỗ, nên phải kiểm lại thường xuyên." | Nhịp 12 | FACT | S10, S6 SA-8(8), S3 | **verified** (K1 theo brief). S10 nói lỗ "continually opening, shutting, and shifting". S6 SA-8(8) đỡ vế "thay đổi thì không có gì bảo đảm". S3 và S10 ("latent conditions can be identified and remedied") đỡ vế "kiểm lại". Ghi chú: Reason so với miếng pho mát, không so với rào vật lý. Vế "làng thì lỗ đứng yên" chỉ đúng với cửa nhỏ trong truyện ("xưa nay vẫn trống", nhịp 1 và 12). Vì nhịp này nói chỗ ẩn dụ của tập không khớp nên chấp nhận được. | — | — |
 | 14 | "Không có hàng rào nào kín. Nhiều hàng rào hở khác chỗ nhau thì kín hơn." | Câu kết | OPINION | (S10 "always weaknesses"; S6 SA-8(8)) | Đúng nguyên văn outline. Dùng dạng so sánh "**kín hơn**", không tuyệt đối. Đúng về kỹ thuật. | — | — |
-| 15 | "Nhưng rồi… thị trấn ban cách cân mới cho chợ cả năm làng cùng một sáng." · "Tập sau: Luật mới ban cùng một sáng" | Teaser | ASSUMPTION | outline-s2 hàng 52/53 | Khớp nguyên văn cột teaser hàng 52 và tên tập hàng 53. Hình không lộ quả cân lệch. ⚠ của ds53 để ds53 kiểm. | — | — |
+| 15 | "Nhưng rồi… cụ Bá ban cách cân mới cho chợ cả năm xóm cùng một sáng." (đổi 2026-11-03 theo concept xóm; trước đó: "thị trấn ban … cả năm làng") · "Tập sau: Luật mới ban cùng một sáng" | Teaser | ASSUMPTION | outline-s2 hàng 52/53 | Khớp nguyên văn cột teaser hàng 52 và tên tập hàng 53. Hình không lộ quả cân lệch. ⚠ của ds53 để ds53 kiểm. | — | — |
 | 16 | Outro "Follow kênh và ấn thích để không bỏ lỡ video mới!" | Đuôi tập | — | outro.vi.txt | Đúng nguyên văn, không tính vào số âm tiết, đúng bible §5. | — | — |
 
 ## Danh sách lỗi và đề xuất sửa
@@ -57,7 +58,7 @@ Phương pháp: mình tự mở lại nguồn, không dựa vào phần tóm t�
 | 52: pho mát là mô hình của James Reason (an toàn), nêu tên phải ghi nguồn | Nhịp 10 | **Đạt.** Có ghi ngành an toàn và S10. Cần đưa link vào mô tả (F6). |
 | Outline 52: có lớp ứng phó/khôi phục (trống báo, bản sao làng bên) | Nhịp 5, 9 | **Đạt.** |
 | Outline 52: khác loại nhưng vẫn phối hợp | Nhịp 8 (dòng nhỏ), nhịp 11 | **Đạt.** |
-| Brief: không con số tỉ lệ ngăn chặn | Toàn tập | **Đạt.** Ngoài mốc dân số chỉ có năm 2000 (năm bài báo). |
+| Brief: không con số tỉ lệ ngăn chặn | Toàn tập | **Đạt.** Chỉ có năm 2000 (năm bài báo). |
 | ⚠ 45 bearer · 46 phụ thuộc IdP · 47 secret · 48 không che người có quyền đọc · 49 dấu ≠ hàng tốt · 50 phát hiện ≠ ngăn (sổ ra vào xếp vào nhóm phát hiện) · 51 không chặn hết | Nhịp 2, 3, 4, 9 | **Đạt.** Mỗi lỗ chỉ nói đúng ⚠ của tập ấy. Sổ ra vào nằm trong nhóm "phát hiện". |
 | Quy ước ẩn dụ (dấu, thẻ bài/tờ, tiếng mõ) | Toàn tập | **Đạt.** "Dấu" chỉ dùng cho chữ ký. Ở cửa thì trình "tờ" (theo ds46/51), thẻ bài chỉ trình ở đình. Tiếng mõ chỉ có ở nhịp 7. |
 
@@ -69,7 +70,7 @@ Phương pháp: mình tự mở lại nguồn, không dựa vào phần tóm t�
 ## Liên tục series
 - ds51 → ds52: hook và nhịp 1 nối đúng teaser ds51 (dãy cửa có người soi tờ, cửa nhỏ cuối dãy không người, đèn lồng chao). Lệ của ds51 nhịp 5 (cửa nào cũng soi tờ có dấu và tra sổ quyền) được giữ.
 - ds29/ds30: trống báo, bản sao ở làng bên, chép lại dưới mái đình đều khớp. Riêng hình đèn lồng đi vòng, xem F4.
-- ds36: trạm ở cổng thị trấn, ông Cổng, luỹ tre phải tự dựng đều khớp.
+- ds36: trạm ở cổng (bản 2026-11-01 ghi "cổng thị trấn"), ông Cổng, luỹ tre phải tự dựng đều khớp.
 - ds45–ds50: mọi hình nhắc lại đều có trong script đã pass (xem #3, #4).
 - ds52 → ds53: teaser khớp outline hàng 52/53.
 

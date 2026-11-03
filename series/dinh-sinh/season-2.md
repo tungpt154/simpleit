@@ -1,15 +1,19 @@
-# Mùa 2 — Thị trấn Đình Sinh và các làng (bổ sung cho bible)
+# Mùa 2 — Làng Đình Sinh và năm xóm (bổ sung cho bible)
 
 > Đọc **sau** `bible.md`. Mọi quy định của bible vẫn giữ nguyên (cấu trúc 8 nhịp, 70–90 giây, câu "Trong hệ thống…", nhịp "Khác với làng ở chỗ…", style Đông Hồ, giọng Thanh Bình, câu outro, dòng miễn trừ). File này chỉ ghi những gì **mới** hoặc **chặt hơn** ở mùa 2.
 > Trạng thái: **đã duyệt 2026-11-01** — chủ series chấp nhận toàn bộ đề xuất (dàn ý, nhân vật mới, quy tắc nguồn trong caption; teaser mùa 3 ở ds60 để quyết sau). Dàn ý từng tập: [outline-s2.md](outline-s2.md).
 
 ## 1. Ý tưởng mùa 2
 
-Mùa 1 kết khi Đình Sinh có ~10.000 người và cất bản sao sổ ở làng bên (ds30), kèm teaser *"Nhưng rồi… làng bắt đầu buôn bán với các làng khác…"*. Mùa 2 bắt đầu đúng từ câu đó: Đình Sinh **trưởng thành thành thị trấn trung tâm** của một vùng có bốn làng khác.
+Mùa 1 kết khi Đình Sinh cất bản sao sổ ở làng bên (ds30), kèm teaser *"Nhưng rồi… làng bắt đầu buôn bán với các làng khác…"* (ds30 giữ nguyên, không sửa). Mùa 2 mở sang một hướng: Đình Sinh vẫn là **một làng duy nhất**, nhưng nay có thêm **các xóm**: xóm Chợ (khu lõi cũ của mùa 1: chợ, đình, kho lương, các phường; xóm Chợ và xóm Đông của ds13–14 vẫn như cũ), cùng bốn xóm xa hơn — xóm Gốm, xóm Chè, xóm Chài, xóm Lụa.
 
-Điều khác căn bản so với mùa 1: **không còn một người quyết tất cả.** Mỗi làng có trưởng làng, sổ sách, giờ trống và luật riêng. Muốn làm việc với nhau, các làng phải thoả thuận, phải kiểm chứng được nhau, và thị trấn phải vận hành suốt mà không được dừng chợ.
+Điều khác căn bản so với mùa 1: **cụ Bá không còn tự làm mọi việc.** Mỗi xóm có trưởng xóm (xóm Chợ do chính cụ Bá trông), sổ sách, giờ trống và quầy riêng; các xóm cách xa, lệch nhau, hay đổi. Muốn chạy suốt, các xóm phải tra được nhau, tin được nhau, và chợ chung không được dừng.
 
-Bốn chương: đường giữa các làng (mạng & biên) → giờ và thứ tự giữa các làng (dữ liệu phân tán) → tin nhau giữa các làng (bảo mật) → vận hành thị trấn (vận hành & phát hành).
+**Quy tắc quyền quyết định (chốt 2026-11-03, thay quy tắc "đồng thuận" cùng ngày):** **cụ Bá — trưởng làng Đình Sinh — vẫn là người quyết việc chung.** Năm trưởng xóm (ông Sành xóm Gốm, bà Thơm xóm Chè, ông Kình xóm Chài, bà Tơ xóm Lụa; xóm Chợ do cụ Bá trực tiếp) **góp ý và thi hành**, không có quyền phủ quyết. Mỗi xóm tự quyết việc **nội bộ** của mình (giữ sổ, giờ trống, chỗ quầy…). Lời thoại có thể dùng "cụ Bá chốt", "sau khi nghe các trưởng xóm". Khi cụ Bá chốt thì phải nói rõ cái giá nếu có (một nơi quyết thì nhanh nhưng thành chỗ phải chờ, chỗ phải qua — nhắc ds01; xóm xa chịu chậm). Đây là quy tắc câu chuyện — **không** ánh xạ vào thuật toán đồng thuận cụ thể nếu chưa có nguồn đọc.
+
+**Không dùng ở mùa 2:** từ "thị trấn", "vùng Đình Sinh", "cả vùng", "làng khác/làng bên" (cho các xóm), và **mọi số dân/mốc dân số**. Nhịp 2 "Làng hôm ấy" của bible §6 vẫn có, nhưng chỉ nói tình hình hiện tại, không có mốc dân số. Các nơi mới gọi là **xóm** (xóm Gốm, xóm Chè…), không gọi là làng; "trưởng xóm", không "trưởng làng" (trừ cụ Bá).
+
+Bốn chương: đường giữa các xóm (mạng & biên) → giờ và thứ tự giữa các xóm (dữ liệu phân tán) → tin nhau giữa các xóm (bảo mật) → vận hành chợ chung (vận hành & phát hành).
 
 Nguyên tắc "giải pháp tập trước sinh ra vấn đề tập sau" giữ nguyên; tập 31 nối thẳng từ teaser ds30.
 
@@ -29,21 +33,21 @@ Nguyên tắc "giải pháp tập trước sinh ra vấn đề tập sau" giữ 
 
 ## 3. Thế giới mở rộng
 
-**Vùng Đình Sinh** (hư cấu). Tên các làng là **tên chung theo nghề** (không phải địa danh riêng) để giảm khả năng trùng tên làng có thật; không gắn tỉnh, huyện nào.
+**Làng Đình Sinh và năm xóm** (hư cấu). Tên các xóm là **tên chung theo nghề** (không phải địa danh riêng) để giảm khả năng trùng tên có thật; không gắn tỉnh, huyện nào.
 
-| Nơi | Vị trí trong vùng | Đặc điểm dùng trong truyện |
+| Nơi | Vị trí | Đặc điểm dùng trong truyện |
 |---|---|---|
-| Thị trấn Đình Sinh | trung tâm | chợ lớn, đình, kho lương, trạm ở cổng thị trấn (từ tập 36) |
-| Làng Gốm | bên kia sông, qua bến đò | nhiều lò, quầy mở/đóng theo mẻ — gần nhưng hay thay đổi |
-| Làng Chè | trên đồi, **xa nhất** (đi về ~3 ngày, ASSUMPTION) | dùng để nói về khoảng cách, độ trễ |
-| Làng Chài | ven đầm | đường hay ngập → hay mất liên lạc |
-| Làng Lụa | bên kia cánh đồng | người buôn qua lại nhiều nhất |
+| Xóm Chợ (lõi Đình Sinh) | ở giữa, do cụ Bá trông | chợ lớn, đình, kho lương, các phường, trạm ở cổng (từ tập 36) |
+| Xóm Gốm | bên kia sông, qua bến đò | nhiều lò, quầy mở/đóng theo mẻ — gần nhưng hay thay đổi |
+| Xóm Chè | trên đồi, **xa nhất** (đi về ~3 giờ, ASSUMPTION) | dùng để nói về khoảng cách, độ trễ |
+| Xóm Chài | ven đầm | đường hay ngập → hay mất liên lạc |
+| Xóm Lụa | bên kia cánh đồng | người buôn qua lại nhiều nhất |
 
-Bốn làng này khớp với hình teaser ds30 (bốn làng nhỏ quanh Đình Sinh, có xe hàng).
+Bốn xóm xa khớp hình teaser ds30 (bốn cụm nhà nhỏ quanh Đình Sinh, có xe hàng).
 
-**Dân số (minh hoạ, `ASSUMPTION`):** thị trấn Đình Sinh ~10.000 → ~20.000; cả vùng ~40.000 vào cuối mùa. **Mốc theo chương (chốt 2026-11-01, dùng nhất quán, không được đi lùi):** Chương I (31–36) ~10.000–12.000 · Chương II (37–44) ~12.000–15.000 (ds44 ≈ 15.000) · Chương III (45–52) ~15.000–17.000 (ds47 trở đi ≈ 17.000) · Chương IV (53–60) ~17.000–20.000. Mở tập bằng câu mốc như mùa 1 (biến thể: *"Vùng Đình Sinh, năm ấy có năm làng."* khi cần).
+**Dân số:** không nêu ở mùa 2 (xem §1). Nếu cần cảm giác quy mô thì dùng việc cụ thể (số quầy, số chuyến đò), gắn nhãn `ASSUMPTION`.
 
-**Mốc giờ:** mỗi làng có trống **điểm giờ** do người đánh trống của làng mình đánh (dùng cho tập 37–39). Không gọi là "trống canh" (canh là các phần của ban đêm). Dùng tên giờ (giờ Mão, giờ Thìn…) như nhãn trong truyện, **không** quy đổi ra giờ đồng hồ trên video (chưa kiểm nguồn).
+**Mốc giờ:** mỗi làng có trống **điểm giờ** do người đánh trống của xóm mình đánh (dùng cho tập 37–39). Không gọi là "trống canh" (canh là các phần của ban đêm). Dùng tên giờ (giờ Mão, giờ Thìn…) như nhãn trong truyện, **không** quy đổi ra giờ đồng hồ trên video (chưa kiểm nguồn).
 
 ## 4. Nhân vật
 
@@ -51,16 +55,16 @@ Giữ toàn bộ nhân vật mùa 1 với dấu hiệu cố định (`cast.md`).
 
 | Nhân vật | Vai | Dấu hiệu (đề xuất) | Ghi chú |
 |---|---|---|---|
-| **Cam** (đã lớn) | trưởng trạm thư liên làng | vẫn **khăn đỏ**, túi vải chàm; cao hơn, đứng thay vì chạy | nối mùa 1 · mã `camLon` (đã dựng; túi chàm treo dưới vạt áo — Cam nhỏ trong mã đeo túi vàng, xem `cast.md`) |
-| **Ông Gốm** | trưởng làng Gốm | tạp dề đất nâu → dùng **đen + đỏ** (tránh vàng), tay dính đất | mã `ongGom` (tạp dề đen viền đỏ, đất màu gỉ trên tay, bình gốm đỏ) |
-| **Bà Chè** | trưởng làng Chè | nón lá, gùi chè xanh lục | mã `baChe` (nón lá trắng; **giỏ đeo hông** thay cho gùi, xem `cast.md`) |
-| **Ông Chài** | trưởng làng Chài | nón, chiếc vó/lưới vai | mã `ongChai` (nón chóp thấp màu chàm, lưới vắt vai) |
-| **Bà Lụa** | trưởng làng Lụa | khăn vấn, dải lụa **đỏ** vắt vai, áo nâu (tránh vàng) | thêm 2026-11-01 (ds46 cần) · mã `baLua` (năm màu mực không có nâu → **áo dài chàm**, chờ duyệt, xem `cast.md`) |
-| **Chị Lái** | thương lái đi khắp các làng | đòn gánh hai thúng, khăn mỏ quạ **xanh** (phân biệt bà Hai khăn đen), **túi vải nâu** nhỏ ở thắt lưng đựng thẻ (ds45–46; túi chàm là dấu hiệu của Cam) | "người dùng" mới, thay một phần vai bà Hai · mã `chiLai` (túi nâu = đỏ chồng vàng; không cùng khung với Dừa) |
+| **Cam** (đã lớn) | trưởng trạm thư liên xóm | vẫn **khăn đỏ**, túi vải chàm; cao hơn, đứng thay vì chạy | nối mùa 1 · mã `camLon` (đã dựng; túi chàm treo dưới vạt áo — Cam nhỏ trong mã đeo túi vàng, xem `cast.md`) |
+| **Ông Sành** | trưởng xóm Gốm | tạp dề đất nâu → dùng **đen + đỏ** (tránh vàng), tay dính đất | mã `ongSanh` (tạp dề đen viền đỏ, đất màu gỉ trên tay, bình gốm đỏ) |
+| **Bà Thơm** | trưởng xóm Chè | nón lá, gùi chè xanh lục | mã `baThom` (nón lá trắng; **giỏ đeo hông** thay cho gùi, xem `cast.md`) |
+| **Ông Kình** | trưởng xóm Chài | nón, chiếc vó/lưới vai | mã `ongKinh` (nón chóp thấp màu chàm, lưới vắt vai) |
+| **Bà Tơ** | trưởng xóm Lụa | khăn vấn, dải lụa **đỏ** vắt vai, áo nâu (tránh vàng) | thêm 2026-11-01 (ds46 cần) · mã `baTo` (năm màu mực không có nâu → **áo dài chàm**, chờ duyệt, xem `cast.md`) |
+| **Chị Lái** | thương lái đi khắp các xóm | đòn gánh hai thúng, khăn mỏ quạ **xanh** (phân biệt bà Hai khăn đen), **túi vải nâu** nhỏ ở thắt lưng đựng thẻ (ds45–46; túi chàm là dấu hiệu của Cam) | "người dùng" mới, thay một phần vai bà Hai · mã `chiLai` (túi nâu = đỏ chồng vàng; không cùng khung với Dừa) |
 
-- Trưởng các làng dùng **tên theo vai** như ông Cổng, anh Tuần — không dùng tên riêng của người.
-- Không gắn làng nào với vùng miền, dân tộc hay tôn giáo cụ thể; không làng nào là "làng xấu". Kẻ gian vẫn là **người lạ** mặt trống (`nguoiLa`).
-- Màu khăn của đội đưa tin (đỏ, vàng, xanh, đen, trắng) vẫn dành riêng cho đội khi đội xuất hiện cùng cảnh; nhân vật mới tránh trùng trong cùng khung (chị Lái ↔ Dừa, bà Lụa ↔ Mít).
+- Trưởng các xóm dùng **tên theo vai** như ông Cổng, anh Tuần — không dùng tên riêng của người.
+- Không gắn làng nào với vùng miền, dân tộc hay tôn giáo cụ thể; không xóm nào là "xóm xấu". Kẻ gian vẫn là **người lạ** mặt trống (`nguoiLa`).
+- Màu khăn của đội đưa tin (đỏ, vàng, xanh, đen, trắng) vẫn dành riêng cho đội khi đội xuất hiện cùng cảnh; nhân vật mới tránh trùng trong cùng khung (chị Lái ↔ Dừa, bà Tơ ↔ Mít).
 - Đã dựng 2026-11-01: tờ mẫu `brand/styles/dong-ho/cast-sheet-5.jpg`; dấu hiệu cố định và các quyết định chờ duyệt ở `cast.md`.
 - Lưu ý màu (phản hồi ds04): tránh vàng tràn khung; tách màu rõ giữa người, đồ vật, nền.
 
@@ -70,21 +74,21 @@ Bảng mùa 1 (bible §4) vẫn dùng nguyên. Thêm:
 
 | Trong làng | Trong hệ thống |
 |---|---|
-| Sổ ở đình chỉ "hỏi làng nào"; mỗi làng tự giữ trang ghi **chỗ** các quầy của mình (không phải đường đi), ghi "dùng đến ngày…" | DNS: phân cấp, uỷ quyền, authoritative, TTL |
+| Sổ ở đình chỉ "hỏi xóm nào"; mỗi xóm tự giữ trang ghi **chỗ** các quầy của mình (không phải đường đi), ghi "dùng đến ngày…" | DNS: phân cấp, uỷ quyền, authoritative, TTL |
 | Quầy tự báo "tôi mở" và nhắn định kỳ "vẫn mở" với đầu mối | service registry + heartbeat |
 | Hai bên trao đổi thư để cùng tạo một chìa chung cho **tráp thư** (không gọi "hòm thư" — hòm thư là message queue) + giấy chứng nhận có dấu người bảo chứng + dấu riêng của bên nhận trên lần trao đổi | TLS 1.3 handshake (key exchange), certificate, CA, CertificateVerify |
 | Một lá thư hỏi cả danh sách, chia thành từng tờ | batching, pagination |
 | Quầy nhánh ở làng xa giữ bản sao mẫu hàng, danh mục (thứ ít đổi); giá lúc chốt đơn vẫn hỏi kho chính | CDN / edge cache |
-| Trạm ở cổng thị trấn | API gateway |
-| Trống điểm giờ mỗi làng một nhịp | đồng hồ vật lý lệch nhau (clock skew) |
+| Trạm ở cổng Đình Sinh | API gateway |
+| Trống điểm giờ mỗi xóm một nhịp | đồng hồ vật lý lệch nhau (clock skew) |
 | Số đếm ghi trên mỗi lá thư, nhận thư thì lấy số lớn hơn rồi cộng một | Lamport clock |
 | Mỗi làng một cột riêng trong sổ đếm | CRDT (G-Counter) |
 | Sổ nhật ký chỉ ghi thêm, không tẩy | event log / event sourcing |
-| Đầu mối theo chủ đề chép tin vào hòm thư của mọi làng đã đăng ký | publish/subscribe (fan-out) |
+| Đầu mối theo chủ đề chép tin vào hòm thư của mọi xóm đã đăng ký | publish/subscribe (fan-out) |
 | Dòng "cần báo" ghi trong **cùng một lần chốt sổ** với dòng chính (có cả hai hoặc không dòng nào) | transactional outbox |
 | Vòng tròn chia hộ cho các cuốn sổ | consistent hashing |
 | Giấy uỷ quyền có hạn, có phạm vi | OAuth access token, scope |
-| Một nơi cấp thẻ mà các làng cùng tin | identity provider, SSO/federation |
+| Một nơi cấp thẻ mà các xóm cùng tin | identity provider, SSO/federation |
 | Hòm giữ chìa khoá, ghi sổ người mượn, đổi khoá theo mùa | secrets management, rotation |
 | Sổ viết mật mã, chìa giải cất riêng | encryption at rest, key management |
 | Dấu (chữ ký) của nơi làm trên bản kê lô hàng; sổ "mẻ nào dùng lô nào" | signed artifact, SBOM |
@@ -102,7 +106,7 @@ Bảng mùa 1 (bible §4) vẫn dùng nguyên. Thêm:
 
 ## 6. Kết mùa 2
 
-ds60 kết mùa bằng nhìn lại vùng. **Chưa quyết** (chủ series để quyết sau, 2026-11-01) có teaser "Mùa 3" hay không — tránh lặp lại tình huống Q1 của ds30; chủ series quyết trước khi viết script ds60.
+ds60 kết mùa bằng nhìn lại từ một làng đến năm xóm. **Chưa quyết** (chủ series để quyết sau, 2026-11-01) có teaser "Mùa 3" hay không — tránh lặp lại tình huống Q1 của ds30; chủ series quyết trước khi viết script ds60.
 
 ## 7. Bản tiếng Anh
 

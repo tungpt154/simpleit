@@ -18,8 +18,8 @@
 Ghi chú truy xuất: S1–S11 tải nguyên văn bằng `curl` từ rfc-editor.org (bản .txt chính thức) và đọc trực tiếp bằng `sed`/`grep` (không qua bước tóm tắt); các câu trích ở trên là nguyên văn. Phiên bản: RFC là văn bản cố định; lưu ý RFC 1035 §3.2.1/§4.1.3 (định nghĩa TTL) **đã được cập nhật** bởi RFC 2181 §8 và RFC 8767 §4 — script dùng nghĩa chung "được nhớ tối đa tới hết hạn" là khớp cả ba.
 
 Nguồn hạng A cho từng giải pháp (season-2.md §2.1):
-- Sổ ở đình chỉ ghi "hỏi làng nào" (uỷ quyền / referral) → S1 §4.1, §4.2, §4.2.1, §4.3.2; S3 (Delegation, Referrals).
-- Làng Gốm tự giữ trang của mình (authoritative) → S1 §4.1, §4.2; S3 (Authoritative data).
+- Sổ ở đình chỉ ghi "hỏi xóm nào" (uỷ quyền / referral) → S1 §4.1, §4.2, §4.2.1, §4.3.2; S3 (Delegation, Referrals).
+- Xóm Gốm tự giữ trang của mình (authoritative) → S1 §4.1, §4.2; S3 (Authoritative data).
 - "Dùng đến ngày…", người đưa tin chép lại, quá hạn thì hỏi lại (TTL + resolver cache) → S1 §2.3, §3.6, §5.1, §5.3.3; S2 §3.2.1; S4 §8; S5.
 - Cái giá (hỏi nhiều nơi lâu hơn; bản cũ dùng tới hạn) → S1 §2.3, §3.6, §5.1.
 - Vấn đề mở đầu (sổ chung chép không kịp) → S1 §2.1; S9.

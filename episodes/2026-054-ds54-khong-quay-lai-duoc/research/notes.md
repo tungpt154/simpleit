@@ -40,7 +40,7 @@ Không khẳng định nào **unsupported**; chỉ cụm "tốn gấp đôi" tro
 | Sổ đổi kiểu mà dãy cũ không đọc nổi → dẫn khách về cũng vô ích | schema "deletive" làm bản cũ không chạy được | S1 |
 | Sổ ghi chỗ quầy "dùng đến ngày…" (ds31) — nhớ địa chỉ cũ đến hết hạn | DNS TTL / client cache | S1 |
 
-Quy ước ẩn dụ: "người chỉ lối ở đầu chợ" = router/load balancer. Có thể nhắc lại **hình bàn phân thư** (ds02, load balancer) và **trạm ở cổng thị trấn** (ds36) vì chúng cùng là "chỗ mọi người phải qua". **Không** dùng "bảng" (cache) làm biển chỉ lối. **Không** dùng "số hiệu"/"dấu"/"hòm thư" cho khái niệm này.
+Quy ước ẩn dụ: "người chỉ lối ở đầu chợ" = router/load balancer. Có thể nhắc lại **hình bàn phân thư** (ds02, load balancer) và **trạm ở cổng Đình Sinh** (ds36) vì chúng cùng là "chỗ mọi người phải qua". **Không** dùng "bảng" (cache) làm biển chỉ lối. **Không** dùng "số hiệu"/"dấu"/"hòm thư" cho khái niệm này.
 
 ## 4. Nhịp "Khác với làng ở chỗ…" — phương án có nguồn
 

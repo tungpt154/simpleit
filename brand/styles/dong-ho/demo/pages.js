@@ -10,7 +10,7 @@ const SHEETS = {
   cast2: { title: 'BỘ NHÂN VẬT', sub: 'Tờ 2/2', ids: ['chuTao', 'ongCong', 'anhTuan', 'thayPhuc', 'nguoiLa', 'danNonLa', 'danQuaiThao', 'beHaiBui', 'cuBaSeated'] },
   cast3: { title: 'DÁNG NGỒI', sub: 'Tờ phụ (tập 1–2)', ids: ['bacThietSit', 'quytSit', 'duaSit', 'mitSit', 'naSit', 'quytLie'] },
   cast4: { title: 'NGƯỜI GIỮ SỔ', sub: 'Tờ phụ (tập 12)', ids: ['ongLanh', 'giuSoDinh', 'giuSoBa', 'giuSoHai', 'giuSoNam'], opt: { ongLanh: { robe: 'R', sleeve: 'K', book: 'teal' } } },
-  cast5: { title: 'NGƯỜI CÁC LÀNG', sub: 'Mùa 2', ids: ['camLon', 'ongGom', 'baChe', 'ongChai', 'chiLai', 'baLua'] },   // season 2 (tập 31–60)
+  cast5: { title: 'NGƯỜI CÁC XÓM', sub: 'Mùa 2', ids: ['camLon', 'ongSanh', 'baThom', 'ongKinh', 'chiLai', 'baTo'] },   // season 2 (tập 31–60)
 };
 const COLX = [205, 540, 875], ROWY = [560, 1060, 1560];
 function sheetLayers(id) {

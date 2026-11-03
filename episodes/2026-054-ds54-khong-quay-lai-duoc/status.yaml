@@ -5,11 +5,11 @@ format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incid
 languages: [vi]
 stage: fact-check
 gates:
-  fact_check: passed # pending|failed|passed
+  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại (trước đó: passed)
   qa: pending
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-01
+updated: 2026-11-03
 published:
   tiktok: ""
   youtube_shorts: ""

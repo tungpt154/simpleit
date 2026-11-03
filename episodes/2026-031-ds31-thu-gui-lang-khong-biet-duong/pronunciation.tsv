@@ -1,0 +1,7 @@
+# Danh sách thuật ngữ riêng tập 31; giữ cách đọc mô hình hiện tại.
+# ASR không thay thế nghe; không đánh dấu ok trước khi xác nhận.
+term	tts	status	note
+zone		ear?	Tập31 nhịp11, cần nghe lại cùng DNS
+delegation		ear?	Tập31 nhịp11, ASR crop nhận được
+authoritative		ear?	Tập31 nhịp11, ASR nhận đúng nhưng cần nghe
+resolver		ear?	Tập31 nhịp12, ASR nhận đúng nhưng cần nghe

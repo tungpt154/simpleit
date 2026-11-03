@@ -1,6 +1,6 @@
-# Brief — Hai làng cùng sửa một món nợ
+# Brief — Hai xóm cùng sửa một món nợ
 
-- **ID:** 2026-039-ds39-hai-lang-cung-sua-mot-mon-no
+- **ID:** 2026-039-ds39-hai-xom-cung-sua-mot-mon-no
 - **Series:** Chuyện làng Đình Sinh — mùa 2, tập 39/60 (xem `series/dinh-sinh/bible.md`, `series/dinh-sinh/season-2.md`, `series/dinh-sinh/outline-s2.md` hàng 39)
 - **Pillar:** SYS
 - **Format:** series (explainer dạng truyện ẩn dụ)
@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước.
 
 ## Ví dụ thực tế mở đầu
-Đường sang làng Chài ngập (nhắc ds13). Làng Chài và Đình Sinh được phép cùng ghi sổ nợ của chị Lái; cả hai sửa ô 'số dư': bên này 7 quan, bên kia 12 quan. Thông đường: hai số khác nhau.
+Đường sang xóm Chài ngập (nhắc ds13). Xóm Chài và Đình Sinh được phép cùng ghi sổ nợ của chị Lái; cả hai sửa ô 'số dư': bên này 7 quan, bên kia 12 quan. Thông đường: hai số khác nhau.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Multi-leader (multi-master) replication: nhiều node cùng nhận ghi và đồng bộ với nhau, có thể bất đồng bộ.

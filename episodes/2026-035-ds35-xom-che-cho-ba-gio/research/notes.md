@@ -1,4 +1,4 @@
-# Research notes — ds35 "Làng Chè chờ ba ngày"
+# Research notes — ds35 "Xóm Chè chờ ba giờ"
 
 Truy cập nguồn: 2026-11-01. Không có code trên màn hình → không có gì trong `research/code/`. Không có phiên bản phần mềm nào liên quan (khái niệm, không gắn sản phẩm); phiên bản đặc tả: RFC 9111 (STD 98, 06/2022, thay RFC 7234), RFC 8007 (12/2016), RFC 6707 (09/2012), RFC 3466 (02/2003), ITU-T G.114 (05/2003).
 
@@ -21,9 +21,9 @@ Truy cập nguồn: 2026-11-01. Không có code trên màn hình → không có 
 | 2 | Độ trễ tăng theo khoảng cách vật lý; đưa nội dung lại gần làm giảm round trip | **Có nguồn một phần → phải sửa câu chữ** | S9 (A), S5 (A), S7 (A), S1 §2.4 | Đúng: **mỗi** lượt đi về ngắn hơn. Sai nếu nói "giảm số round trip". Độ trễ còn do tắc nghẽn, đường đi (S1 §2.4: vị trí tĩnh "usually not sufficient"); CDN chọn edge "gần nhất **theo độ trễ**", không hẳn gần nhất trên bản đồ (S7). |
 | 3 | Hợp với nội dung tĩnh/ít đổi; nội dung động hoặc theo người dùng thường vẫn về origin | **Có nguồn** (giữ chữ "thường") | S5, S7, S3 §5.2.2.7, S6 | Xem mục 4 (sắc thái về "giá"). |
 | 4 | Bản ở edge có thể cũ; cần TTL hoặc purge khi gốc đổi (RFC 9111) | **Có nguồn — sửa trích dẫn** | TTL/stale: S3; purge: S4, S5, S8 | RFC 9111 chỉ lo phần hết hạn/stale; **không** định nghĩa purge (§4.4 chỉ nói invalidate sau PUT/POST/DELETE). Ghi nguồn purge là RFC 8007 + tài liệu chính thức. |
-| 5 | Cái giá: thêm nơi phải quản lý, nguy cơ giao bản cũ | **Có nguồn** | S5 (Deployment, Versioning & TTL, Testing, Resilience), S3, S6 | "Người làng Chè hỏi giá vẫn phải chờ" = yêu cầu động vẫn về origin (S7). |
+| 5 | Cái giá: thêm nơi phải quản lý, nguy cơ giao bản cũ | **Có nguồn** | S5 (Deployment, Versioning & TTL, Testing, Resilience), S3, S6 | "Người xóm Chè hỏi giá vẫn phải chờ" = yêu cầu động vẫn về origin (S7). |
 
-Ý mở đầu "Làng Chè đi về ~3 ngày" là hư cấu (`ASSUMPTION`), không cần nguồn.
+Ý mở đầu "Xóm Chè đi về ~3 giờ" là hư cấu (`ASSUMPTION`), không cần nguồn.
 
 ## 3. Kiểm ⚠ tập 35 (outline-s2): "CDN không làm dữ liệu động 'gần' hơn nếu vẫn phải về origin"
 
@@ -35,7 +35,7 @@ Sắc thái (đừng nói quá lên thành "CDN vô dụng với dữ liệu đ�
 
 1. **"Giá vẫn phải hỏi kho chính" là lựa chọn thiết kế, không phải luật của CDN.** S6 lấy đúng "product and pricing information" làm ví dụ dữ liệu *nên* cache. Outline giữ giá ở kho chính vì (a) nhắc ds17 (bảng giá cũ làm lỗ), (b) lúc **chốt đơn và trừ kho** cần đúng tuyệt đối. → Viết theo hướng *"giá lúc chốt đơn, và việc trừ kho, vẫn phải hỏi kho chính"*, hoặc *"thứ cần đúng từng lúc"*; **tránh** "giá thì không bao giờ để ở nhánh". Câu này hợp với ý chính của brief ("thay đổi liên tục **hoặc** cần đúng tuyệt đối"). S6 cũng nói chính cách này: cache phần tĩnh, lấy/tính phần động khi cần ("account balance… more dynamic").
 2. **Gần lại ≠ ít chuyến hơn.** ds34 giảm *số* chuyến (batching); ds35 rút *độ dài* mỗi chuyến. Nói lẫn hai ý là sai.
-3. **"Gần" là gần theo độ trễ**, không phải lúc nào cũng gần nhất trên bản đồ (S7). Trong truyện để "làng Chè xa" là được; phần Engineering đừng nói "luôn chọn máy gần nhất về địa lý".
+3. **"Gần" là gần theo độ trễ**, không phải lúc nào cũng gần nhất trên bản đồ (S7). Trong truyện để "xóm Chè xa" là được; phần Engineering đừng nói "luôn chọn máy gần nhất về địa lý".
 4. **Nhánh thường không chép sẵn mọi thứ.** Có hai cách đưa nội dung tới edge: chép trước (pre-positioning) hoặc lấy khi có người hỏi (fetch on demand / dynamic acquisition). [S1 §3] [S2 §1.1] Cách hay thấy: lần đầu có người hỏi mà edge chưa có thì edge về gốc lấy, rồi giữ lại cho người sau (S7; S3 §4.1). → Người hỏi đầu tiên vẫn chờ lâu. Truyện "quầy nhánh giữ sẵn bản sao" ứng với pre-positioning — vẫn đúng, nhưng không phải cách duy nhất.
 5. **TTL nghĩa là bản cũ vẫn được dùng tới hạn** (giống ⚠ ds31 về DNS). Đổi danh mục ở gốc **không** tự đổi ngay ở nhánh. [S3] [S5]
 6. **Purge không tức thì và không với tới mọi nơi.** Lệnh xoá có trạng thái chờ/đang làm/xong, thời điểm do bên nhận quyết (S4). Xoá ở CDN rồi, trình duyệt hoặc proxy công ty vẫn có thể giữ bản cũ tới hết hạn (S8). Cách khác: đổi tên/phiên bản file (S8).
@@ -53,7 +53,7 @@ Sắc thái (đừng nói quá lên thành "CDN vô dụng với dữ liệu đ�
 
 ## 6. Ví dụ thực tế (công khai)
 
-- **Steam, 25/12/2015** [S10, hạng B — tuyên bố của Valve về hệ thống của chính họ]: một cấu hình cache sai đã "incorrectly cached web traffic for authenticated users", khiến một số người thấy trang cửa hàng tạo cho người khác; Valve cho xoá cache ở edge. Minh hoạ đúng ý "thứ theo từng người dùng không được để ở bản sao dùng chung" (S3 `private`). Truyện mở đầu vẫn là làng Chè (theo brief); ví dụ này có thể dùng trong mô tả video hoặc ghi chú, **không bắt buộc**. Nếu dùng: nói "do cấu hình sai", không suy đoán thêm, không nêu tên nhà cung cấp cache (brief: ngoài phạm vi); số "about 34k" cần fact-checker mở lại S10 trước khi dùng.
+- **Steam, 25/12/2015** [S10, hạng B — tuyên bố của Valve về hệ thống của chính họ]: một cấu hình cache sai đã "incorrectly cached web traffic for authenticated users", khiến một số người thấy trang cửa hàng tạo cho người khác; Valve cho xoá cache ở edge. Minh hoạ đúng ý "thứ theo từng người dùng không được để ở bản sao dùng chung" (S3 `private`). Truyện mở đầu vẫn là xóm Chè (theo brief); ví dụ này có thể dùng trong mô tả video hoặc ghi chú, **không bắt buộc**. Nếu dùng: nói "do cấu hình sai", không suy đoán thêm, không nêu tên nhà cung cấp cache (brief: ngoài phạm vi); số "about 34k" cần fact-checker mở lại S10 trước khi dùng.
 
 ## 7. Đề xuất sửa brief / outline
 

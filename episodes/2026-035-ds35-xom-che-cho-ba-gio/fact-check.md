@@ -1,4 +1,4 @@
-# Fact-check — 2026-035-ds35-lang-che-cho-ba-ngay
+# Fact-check — 2026-035-ds35-xom-che-cho-ba-gio
 
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
@@ -18,10 +18,10 @@ Mọi câu trích trong `research/sources.md` cho S1–S10 đều có trong ngu�
 
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
-| 1 | "Xem một cuốn danh mục… mất ba ngày đường." | Hook, VO + on-screen | ASSUMPTION | — | Hư cấu; được nhịp 2–5 chứng minh ("ba ngày" là đi đường) và nhịp 6 giải | — | — |
-| 2 | Vùng có năm làng; làng Chè xa nhất; đi về ~3 ngày | Nhịp 2 | ASSUMPTION | season-2.md | Khớp season-2 (Đình Sinh + 4 làng; làng Chè "xa nhất, đi về ~3 ngày, ASSUMPTION"); câu mốc đúng biến thể bible/season-2 | — | — |
-| 3 | Ít buôn: một chuyến mua cả mùa; buôn nhiều: câu nào cũng ba ngày; gộp danh sách vào một lá thư vẫn ba ngày | Nhịp 3–4 | ASSUMPTION | — | Đúng ý kỹ thuật: gộp (batching, ds34) giảm số lượt chứ không rút ngắn một lượt — tách bạch đúng với nhịp 10 | — | — |
-| 4 | "Ba ngày ấy không phải để xem hàng. Là để đi đường." | Nhịp 5 | ASSUMPTION | (S9) | Ẩn dụ đúng: thời gian truyền theo quãng đường chiếm phần lớn khi ở xa | — | — |
+| 1 | "Xem một cuốn danh mục… mất ba giờ đường." | Hook, VO + on-screen | ASSUMPTION | — | Hư cấu; được nhịp 2–5 chứng minh ("ba giờ" là đi đường) và nhịp 6 giải | — | — |
+| 2 | Làng có năm xóm; xóm Chè xa nhất; đi về ~3 giờ | Nhịp 2 | ASSUMPTION | season-2.md | Khớp season-2 (Đình Sinh + 4 xóm xa; xóm Chè "xa nhất, đi về ~3 giờ, ASSUMPTION"); câu mốc đúng biến thể bible/season-2 | — | — |
+| 3 | Ít buôn: một chuyến mua cả mùa; buôn nhiều: câu nào cũng ba giờ; gộp danh sách vào một lá thư vẫn ba giờ | Nhịp 3–4 | ASSUMPTION | — | Đúng ý kỹ thuật: gộp (batching, ds34) giảm số lượt chứ không rút ngắn một lượt — tách bạch đúng với nhịp 10 | — | — |
+| 4 | "Ba giờ ấy không phải để xem hàng. Là để đi đường." | Nhịp 5 | ASSUMPTION | (S9) | Ẩn dụ đúng: thời gian truyền theo quãng đường chiếm phần lớn khi ở xa | — | — |
 | 5 | Quầy nhánh giữ sẵn bản sao mẫu hàng, danh mục (ít đổi); giá lúc chốt đơn và trừ kho vẫn hỏi kho chính vì "cần đúng từng lúc" | Nhịp 6 | ASSUMPTION (ánh xạ FACT) | S1 §3 (pre-positioning), S6, S7 | Đúng. Được viết là **lựa chọn** vì cần đúng tuyệt đối, không phải luật của CDN — đúng "Ghi chú sau research" của brief. S6: "don't use the cache as the authoritative store of critical information"; S6 cũng lấy "product and pricing information" làm ví dụ nên cache → script không nói "giá không bao giờ để ở nhánh" là đúng | — | — |
 | 6 | Danh mục đổi thì báo nhánh bỏ bản cũ; cái giá: thêm quầy phải giữ, báo có khi chậm, hỏi giá vẫn phải chờ | Nhịp 7 | ASSUMPTION (ánh xạ FACT) | S5 (Deployment, Versioning & TTL), S4 §2.1, S7 | verified. "báo bỏ bản cũ" = purge (S4 "purge - used to instruct the dCDN to delete"); "có khi chậm" = S4 §2.1 "Timing of the execution of CI/T Commands is under the dCDN's control"; "hỏi giá vẫn phải chờ" = S7 "Dynamic requests… go directly to the origin" | — | (tuỳ chọn, xem #M1) cụm "và hỏi giá vẫn phải chờ" lặp ý nhịp 6/11 — có thể chỉ để on-screen |
 | 7 | "Trong hệ thống, đây là CDN — mạng phân phối nội dung." On-screen: `CDN · content delivery network · mạng phân phối nội dung` | Nhịp 8 | FACT | S1 §2.4 + §3, S2 §1.1, S5 | verified. **Quyết định cách mở rộng:** giữ "content delivery network". Chính RFC 3466 viết cả hai: §2.4 "the CDN (Content Distribution Network or Content Delivery Network)", §3 "CDN — Content Delivery Network or Content Distribution Network"; RFC 6707 §1.1 "Content Distribution Network (CDN) / Content Delivery Network (CDN)". Hai cách là đồng nghĩa theo chính RFC → không cần hiện cả hai trên màn hình. "Mạng phân phối nội dung" dịch được cho cả hai. Câu dẫn "Trong hệ thống" đúng bible §5; tiếng mõ chỉ ở nhịp này | — | Sửa ghi chú sources.md (xem #M3); nhãn nhịp 8 có thể ghi rõ S1 §2.4/§3 |
@@ -34,9 +34,9 @@ Mọi câu trích trong `research/sources.md` cho S1–S10 đều có trong ngu�
 | 14 | "Muốn bỏ sớm thì purge, nhưng không xong ngay." On-screen `purge = xoá bản sao — không tức thì` | Nhịp 12 | FACT | S4 §2, §2.1, §4; S5; (đề xuất S11) | verified. S4: "purge - used to instruct the dCDN to delete specific metadata or content"; "Timing… is under the dCDN's control"; trạng thái "pending" → "active" → "complete". S5 "You can also manually purge a CDN endpoint". Lưu ý: RFC 8007 nói về **liên thông giữa hai CDN** (uCDN → dCDN), nên dùng nó cho "purge nói chung không tức thì" là suy rộng; Azure Front Door docs nói thẳng "Cache purging can take up to 10 minutes to propagate across all … POP locations" — nên thêm làm nguồn trực tiếp. Không dẫn RFC 9111 cho purge — đúng | minor (#M4) | Thêm S11 (Azure Front Door — Cache purging) vào sources.md; nhãn nhịp 12 (và nhịp 7) → `[S4][S11]`. Không đưa con số "10 phút" lên video (con số của một nhà cung cấp) |
 | 15 | "Khác với làng ở chỗ: quầy nhánh thật thường không chép sẵn mọi thứ. Người đầu tiên hỏi thì nhánh mới về kho lấy, rồi giữ lại cho người sau." | Nhịp 13 | FACT | S1 §3, S2 §1.1, S3 §4.1, S7 | verified. S1 DISTRIBUTION: "either in anticipation of a SURROGATE receiving a REQUEST (pre-positioning) or in response to a SURROGATE receiving a REQUEST (fetching on demand)"; S2 "Typically, Surrogates will cache requested content…" và định nghĩa "Dynamic content acquisition"; S3 §4.1 "Typically, the request is forwarded to the origin server"; S7 "adds the object to the cache for the next time someone requests it". Chữ "thường" có nguồn (S2 "Typically"). Nhịp "Khác với làng" có nguồn A — đạt season-2 §2.1 | — | — |
 | 16 | "Thứ ít đổi thì nên đến gần người cần. Thứ cần đúng từng lúc thì vẫn phải hỏi tận kho." | Nhịp 14 | OPINION (câu kết series) | S6 | Đúng về kỹ thuật (S6: không dùng cache làm nơi giữ thông tin quan trọng có thẩm quyền). Đổi từ "đổi từng lúc" (outline) sang "cần đúng từng lúc" là tốt hơn: không ngụ ý mọi dữ liệu hay đổi đều cấm cache | minor (#M5) | Cập nhật outline-s2.md hàng 35 cột câu kết theo bản script để hai nơi khớp nhau (việc của người giữ outline) |
-| 17 | "Nhưng rồi… khách các làng đổ về thị trấn, mỗi phường tự kiểm thẻ bài một kiểu." · "Tập sau: Mỗi phường một cái cổng" | Nhịp 15 | ASSUMPTION | outline-s2 hàng 35–36 | Khớp teaser hàng 35 và tên tập 36 | — | — |
+| 17 | "Nhưng rồi… khách các xóm đổ về xóm Chợ, mỗi phường tự kiểm thẻ bài một kiểu." · "Tập sau: Mỗi phường một cái cổng" | Nhịp 15 | ASSUMPTION | outline-s2 hàng 35–36 | Khớp teaser hàng 35 và tên tập 36 | — | — |
 | 18 | Outro "Follow kênh và ấn thích để không bỏ lỡ video mới!" | outro | — | bible §5, outro.vi.txt | Nguyên văn đúng; không phải phát biểu kỹ thuật | — | Đảm bảo không đọc hai lần nếu `render.py` tự thêm |
-| 19 | Độ dài VO | Toàn script | — | bible §6 | Lệnh bible §6 chạy nguyên văn (locale mặc định) → **345** (ds25 cùng lệnh: 332, chạy ~92s). Đếm sạch (bỏ `**`, `—`, `…`, dấu câu, "(tiếng mõ)"): ds35 **319** từ vs ds25 **307** → nhiều hơn ~12 từ (~4%) → ước ~95–96s theo nhịp đo của ds25 (kể cả outro), vượt trần 90s của bible §6. Header script ghi "~85–90s" là lạc quan so với số đo thực tế của ds25. Ngoài ra nhiều thuật ngữ đọc thành nhiều âm tiết (CDN, TTL ~3 âm mỗi chữ) | minor (#M1) — nên xử lý trước khi render TTS | Cắt ~12–15 từ, ví dụ: (a) nhịp 7 bỏ "và hỏi giá vẫn phải chờ" khỏi VO, giữ trên on-screen (−6; ý đã có ở nhịp 6 và 11); (b) nhịp 6 "Còn giá lúc chốt đơn và trừ kho vẫn hỏi kho chính: cần đúng từng lúc." (−3); (c) nhịp 4 bỏ "Hỏi tấm lụa, lại ba ngày." (−6) hoặc nhịp 2 "Muốn xem mẫu hàng, danh mục, phải về tận Đình Sinh" → "Xem hàng, phải về tận Đình Sinh" (−4). Không cắt các chữ "thường", "không xong ngay", "số lượt thì vẫn vậy", "người đầu tiên hỏi" — đó là chỗ giữ độ chính xác. Đọc thử bấm giờ sau khi cắt |
+| 19 | Độ dài VO | Toàn script | — | bible §6 | Lệnh bible §6 chạy nguyên văn (locale mặc định) → **345** (ds25 cùng lệnh: 332, chạy ~92s). Đếm sạch (bỏ `**`, `—`, `…`, dấu câu, "(tiếng mõ)"): ds35 **319** từ vs ds25 **307** → nhiều hơn ~12 từ (~4%) → ước ~95–96s theo nhịp đo của ds25 (kể cả outro), vượt trần 90s của bible §6. Header script ghi "~85–90s" là lạc quan so với số đo thực tế của ds25. Ngoài ra nhiều thuật ngữ đọc thành nhiều âm tiết (CDN, TTL ~3 âm mỗi chữ) | minor (#M1) — nên xử lý trước khi render TTS | Cắt ~12–15 từ, ví dụ: (a) nhịp 7 bỏ "và hỏi giá vẫn phải chờ" khỏi VO, giữ trên on-screen (−6; ý đã có ở nhịp 6 và 11); (b) nhịp 6 "Còn giá lúc chốt đơn và trừ kho vẫn hỏi kho chính: cần đúng từng lúc." (−3); (c) nhịp 4 bỏ "Hỏi tấm lụa, lại ba giờ." (−6) hoặc nhịp 2 "Muốn xem mẫu hàng, danh mục, phải về tận Đình Sinh" → "Xem hàng, phải về tận Đình Sinh" (−4). Không cắt các chữ "thường", "không xong ngay", "số lượt thì vẫn vậy", "người đầu tiên hỏi" — đó là chỗ giữ độ chính xác. Đọc thử bấm giờ sau khi cắt |
 
 ## Kiểm từng ⚠ (outline-s2, tập 35) — season-2 §2.4
 
@@ -64,14 +64,14 @@ Chấp nhận S5 ở hạng A **bổ trợ**: là tài liệu chính thức đã
 
 ## Ẩn dụ & nhất quán series
 - "Quầy nhánh ↔ CDN/edge cache" khớp bảng ẩn dụ season-2. Bảng đó ghi quầy nhánh giữ "bản sao bảng giá, mẫu hàng"; script giữ giá **lúc chốt đơn** ở kho chính — không mâu thuẫn (giá để xem có thể có ở nhánh, giá chốt đơn hỏi gốc), chỉ cần storyboard đừng vẽ nhánh "không có bảng giá nào".
-- "Kho chính / kho lương ↔ origin / source of truth" khớp bible §4. Nhân vật: bà Chè (nón lá, gùi lục), chị Lái (khăn mỏ quạ xanh), Cam (trưởng trạm thư, khăn đỏ) khớp season-2; không ai xuất hiện cùng đội đưa tin.
+- "Kho chính / kho lương ↔ origin / source of truth" khớp bible §4. Nhân vật: bà Thơm (nón lá, giỏ đeo hông), chị Lái (khăn mỏ quạ xanh), Cam (trưởng trạm thư, khăn đỏ) khớp season-2; không ai xuất hiện cùng đội đưa tin.
 - Không dùng "dấu", "mã tóm tắt", "số hiệu". Đạt.
 
 ## Code
 - Không có code trên màn hình; `research/code/` trống — không có gì để chạy. Không có phiên bản phần mềm liên quan.
 
 ## Hook & tiêu đề
-- Được nội dung chứng minh: có. "Ba ngày" là con số hư cấu được giải thích ngay (đi đường, không phải xem hàng); không clickbait.
+- Được nội dung chứng minh: có. "Ba giờ" là con số hư cấu được giải thích ngay (đi đường, không phải xem hàng); không clickbait.
 
 ## Bảo mật, PII, ẩn danh
 - [x] Không có thông tin nhạy cảm / PII
@@ -107,7 +107,7 @@ Chấp nhận S5 ở hạng A **bổ trợ**: là tài liệu chính thức đã
 
 **Kiểm các chỗ cắt (mất sắc thái?):**
 - Nhịp 2 "Xem danh mục, phải về tận Đình Sinh" — không mất ý: "mẫu hàng" vẫn có ở nhịp 6 (bản sao mẫu hàng, danh mục). Không sao.
-- Nhịp 4 bỏ "Hỏi tấm lụa, lại ba ngày." — nhịp tăng dần ngắn hơn nhưng ý "mỗi câu một chuyến ba ngày" vẫn có ("hỏi mẫu bát, ba ngày" + on-screen "câu nào cũng ba ngày"); đối chiếu batching (gộp thư vẫn ba ngày) giữ nguyên → ⚠ "không giảm số lượt / mỗi lượt ngắn hơn" không bị ảnh hưởng.
+- Nhịp 4 bỏ "Hỏi tấm lụa, lại ba giờ." — nhịp tăng dần ngắn hơn nhưng ý "mỗi câu một chuyến ba giờ" vẫn có ("hỏi mẫu bát, ba giờ" + on-screen "câu nào cũng ba giờ"); đối chiếu batching (gộp thư vẫn ba giờ) giữ nguyên → ⚠ "không giảm số lượt / mỗi lượt ngắn hơn" không bị ảnh hưởng.
 - Nhịp 6 "Còn giá lúc chốt đơn và trừ kho vẫn hỏi kho chính: cần đúng từng lúc." — vẫn là lựa chọn vì cần đúng tuyệt đối, không thành "giá không bao giờ cache". Không sao.
 - Nhịp 7 bỏ "và hỏi giá vẫn phải chờ" khỏi VO — ý vẫn có ở on-screen + visual (khách ngồi chờ) và ở VO nhịp 6 (giá chốt đơn hỏi kho chính) và nhịp 11 ("thường vẫn về tận origin"). ⚠ "dữ liệu động không 'gần' hơn" vẫn đạt. Cái giá vẫn đủ (thêm quầy phải giữ, báo có khi chậm).
 - Các cụm giữ độ chính xác ("thường", "số lượt thì vẫn vậy", "không xong ngay", "người đầu tiên hỏi") còn nguyên. Nhịp 8–15 không đổi lời.

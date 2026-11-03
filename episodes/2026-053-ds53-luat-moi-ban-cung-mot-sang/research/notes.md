@@ -37,7 +37,7 @@ Không khẳng định nào **unsupported** hay **wrong**.
 | Hình trong truyện | Kỹ thuật | Nguồn |
 |---|---|---|
 | Quả cân mới dùng cho cả năm chợ cùng một sáng | deploy toàn bộ một lúc (all at once) — "replaces all the code in one deployment action" | S8; S9 (anti-pattern "all of production all at once") |
-| Quả cân lệch → cả vùng bán sai một ngày | lỗi phát hành lan hết người dùng cùng lúc | S9 ("all customers are impacted simultaneously"), S12 |
+| Quả cân lệch → cả năm xóm bán sai một ngày | lỗi phát hành lan hết người dùng cùng lúc | S9 ("all customers are impacted simultaneously"), S12 |
 | Thử ở một quầy nhỏ trước | canary: phần nhỏ nhận bản mới | S1–S5, S8, S12 |
 | Quầy dùng cân cũ cùng buổi | control / baseline | S12, S6 |
 | Thầy Phúc bắt mạch (ds29) riêng quầy thử, so với quầy cân cũ | metrics của canary so với control, không nhìn số chung | S12; S6; ds29 (metrics = bắt mạch) |
@@ -61,7 +61,7 @@ Bible yêu cầu **một** câu (3–5 giây). K1 là phù hợp nhất về đ�
 1. **[major — thông tin cho fact-checker] Outline hàng 53 ghi nguồn dự kiến hạng B và "⚠ tìm thêm nguồn A".** Đã tìm: tài liệu chính thức (Kubernetes, Argo Rollouts, Flagger, Google Cloud Deploy, AWS, Azure) mô tả canary; **không có RFC/đặc tả/chuẩn** và S5 nói rõ không có chuẩn. Xem `sources.md`.
 2. **[minor] Outline "Làng xoay xở": "so với các quầy cũ"** — nên là "so với các quầy dùng cân cũ **cùng buổi**" (đối chứng song song). S12: "before/after canary … it is difficult to assess degradation of performance with before/after evaluation" vì thời gian là nguồn nhiễu lớn. Script dùng "cùng buổi".
 3. **[minor] Outline "Khái niệm liên quan: so sánh số đo"** — cần thêm "so **riêng từng nhóm** (canary vs control), không nhìn số chung" [S12]. Script thêm ý này.
-4. **[minor] Câu kết nháp "Luật mới thì thử ở một quầy trước, đừng thử ở cả vùng."** Giữ được. Không đổi thành "thử ở một quầy là an toàn" (vì vẫn có khách chịu) hay "thì không bao giờ lỗi".
+4. **[minor] Câu kết nháp "Luật mới thì thử ở một quầy trước, đừng thử ở cả năm xóm."** Giữ được. Không đổi thành "thử ở một quầy là an toàn" (vì vẫn có khách chịu) hay "thì không bao giờ lỗi".
 5. **[minor] Mầm tập sau** ("Lúc thu lại mới biết quả cân cũ đã cất kho, mất nửa ngày mới lấy ra") là truyện — thuộc ds54 (blue-green: giữ bản cũ nguyên). Trong ds53 **không** kết luận "thu về là xong"; script dừng ở quyết định "thu về" để teaser tiếp nối.
 6. **[minor] Brief/outline: "rollback"** — tránh nói "quay về bản cũ là dễ/ngay": S10 nói thu về khi có dữ liệu/schema đã đổi "can be complex"; S5 cho thấy giữ bản cũ sẵn sàng có giá. VO chỉ định nghĩa rollback = "quay về bản cũ", không hứa nhanh.
 
@@ -80,7 +80,7 @@ Bible yêu cầu **một** câu (3–5 giây). K1 là phù hợp nhất về đ�
 
 ## 7. Ví dụ thực tế (cho mở đầu / câu đối chiếu)
 
-- Ví dụ mở đầu theo brief là chuyện làng (quả cân lệch cả vùng một ngày) — `ASSUMPTION`, hư cấu.
+- Ví dụ mở đầu theo brief là chuyện làng (quả cân lệch cả năm xóm một ngày) — `ASSUMPTION`, hư cấu.
 - Có ví dụ có nguồn cho thấy "số chung che lỗi": SRE Workbook (S12) — canary 5% lỗi 20% → toàn hệ thống chỉ thấy 1% lỗi. Là ví dụ **của sách**, mô phỏng với "ứng dụng mẫu có tham số điều chỉnh", không phải sự cố thật; **không dùng con số trên video** (brief để ngoài phạm vi; chỉ dùng ý).
 - Không dùng sự cố/postmortem công khai cụ thể (kéo theo tên công ty/sản phẩm; brief để ngoài phạm vi).
 

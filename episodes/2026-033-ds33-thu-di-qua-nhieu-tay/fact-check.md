@@ -16,7 +16,7 @@ Phương pháp: tải lại bản `.txt` gốc từ rfc-editor.org bằng `curl`
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
 | 1 | "Lá thư hỏi giá qua mấy tay… tới nơi, giá đã khác." / on-screen **Qua mấy tay — tới nơi, giá đã khác** | Hook (nhịp 1) | ASSUMPTION | — | Được chứng minh ở nhịp 3 (truyện), trả lời đúng mức ở nhịp 9 (phát hiện, không ngăn). Không clickbait | — | — |
-| 2 | "Vùng Đình Sinh, năm ấy có năm làng." Thư qua lái đò, trạm làng Chài tới quầy làng Gốm | Nhịp 2 | ASSUMPTION | — | Câu mốc đúng biến thể season-2 §3; địa lý làng Gốm (bên kia sông), làng Chài (ven đầm) khớp §3 | — | — |
+| 2 | "Làng giờ có năm xóm." Thư qua lái đò, trạm xóm Chài tới quầy xóm Gốm | Nhịp 2 | ASSUMPTION | — | Câu mốc đúng biến thể season-2 §3; địa lý xóm Gốm (bên kia sông), xóm Chài (ven đầm) khớp §3 | — | — |
 | 3 | Bị đọc trộm · "mười quan" thành "mười lăm" · lá rơi vào tay kẻ giả quầy Gốm | Nhịp 3 | ASSUMPTION | — | Hư cấu. Ba mối đe doạ ứng đúng ba tính chất (confidentiality / integrity / authentication). Kẻ giả = người lạ mặt trống ở chỗ quầy vừa đóng — nối đúng teaser ds32 nhịp 15 | — | — |
 | 4 | "hai bên gửi nhau vài lá thư, mỗi bên góp một phần, ghép ra một chìa chung… Người mang thấy hết, vẫn không ghép được." Visual: chìa **không** nằm trong thư | Nhịp 4 | ASSUMPTION | S1 §2, F.1 | Đúng ý TLS 1.3 (cả hai cùng đóng góp; không có hình "ổ khoá của server khoá thư"). Đạt yêu cầu brief / outline ⚠ | — | — (xem #M2: chính vì truyện đã đúng, nhịp 12 không còn là "khác với làng") |
 | 5 | Giấy chứng nhận có dấu người bảo chứng **bà Hai tin**; dấu riêng lên chính lần trao đổi; kiểm ba thứ; visual: bản chép giấy bị gạch | Nhịp 5 | ASSUMPTION | S1 §2; S3 §3.1, §6; S4 | Ánh xạ đúng: dấu CA trên certificate, CertificateVerify, so tên. "Người bảo chứng bà Hai tin" đúng sắc thái "mỗi bên tự tin" (S3 §6). Bản chép giấy bị gạch đúng (S3 §3.1). Một người bảo chứng thay cho chuỗi certificate là đơn giản hoá chấp nhận được | — | — |
@@ -30,8 +30,8 @@ Phương pháp: tải lại bản `.txt` gốc từ rfc-editor.org bằng `curl`
 | 13 | "TLS không bảo đảm thư tới nơi" · on-screen ⚠ **Không bảo đảm tới nơi** | Nhịp 11 | FACT | S1 §1, §5.2; S6 §3, §3.3.3, §6.1.3 | verified (suy ra, không có câu nguyên văn). **Đánh giá:** chấp nhận được làm FACT. Đây là khẳng định về *điều TLS không hứa*: S1 §1 liệt kê đúng ba tính chất, không có tính chất giao nhận, và giao việc chuyển cho tầng dưới; mô hình kẻ tấn công mà S1 dẫn (S6 §3) cho phép "remove"; sửa thì kết nối bị cắt (§5.2) nên thư sửa cũng không tới; S6 §6.1.3 nói thẳng bảo mật tầng truyền không chống DoS. Không có nguồn nào nói ngược lại. Câu VO không vượt quá suy luận (không nói "làm chậm", không nói cách chặn) | — | Giữ. Trong mô tả/caption nên dẫn S1 §1 + S6 §3 cùng nhau cho ý này |
 | 14 | "không lo máy ở hai đầu" · on-screen "hai đầu: ngoài phạm vi TLS" | Nhịp 11 | FACT | S1 §1; S6 §3 | verified ("only visible to the endpoints"; "end-systems … have not themselves been compromised") | — | — |
 | 15 | "Cái giá: một lượt đi về khi mở kết nối, không phải mỗi yêu cầu." · on-screen +1 lượt đi về / **kết nối** | Nhịp 11 | FACT | S1 §1.2, §2 Fig. 1; S5 §9.3, §9.7 | verified — chặn đúng ⚠ ds34. Đơn giản hoá chấp nhận: có thể thêm một lượt khi HelloRetryRequest (S1 §2.1) hoặc bớt với 0-RTT (S1 §1.2); con số "1" là handshake đầy đủ thông thường | — | — |
-| 16 | "Khác với làng ở chỗ: không ai gửi chìa đi cả. Hai bên góp phần, tính ra một chìa mới riêng cho lần ấy. Dấu chỉ chứng minh đúng là làng Gốm." | Nhịp 12 | FACT | S1 §1.2, §2, F.1 | Đúng về kỹ thuật, nhưng **không phải điểm khác với làng** — xem **#M2** | **major** | Xem #M2 |
-| 17 | Chữ "chỉ" trong "Dấu chỉ chứng minh đúng là làng Gốm" | Nhịp 12 | FACT | S1 §1.2, §2, F.1 | **Trả lời câu hỏi của scriptwriter:** không quá mạnh về vai trò khoá. Ở TLS 1.3 chế độ certificate, khoá riêng của server chỉ dùng để ký CertificateVerify, không dùng để mã hoá hay chuyển khoá (static RSA đã bỏ). Sắc thái: chữ ký phủ cả handshake, nên nó còn **gắn danh tính với chính lần góp khoá này** (F.1: khoá chung "authenticated by the server's signature over the handshake transcript") — "chỉ chứng minh đúng là làng Gốm" hơi hẹp nhưng không sai. Vấn đề thật là **nghe nhầm**: "dấu chỉ" trong tiếng Việt là một danh từ ghép (= dấu hiệu) → câu có thể nghe thành "Dấu hiệu chứng minh đúng là làng Gốm" | minor | Nếu giữ câu này (sau khi sửa #M2): "Con dấu chỉ để chứng minh đúng là làng Gốm" (chữ "để" tách nghĩa). On-screen "dấu chỉ để chứng minh danh tính" đã ổn |
+| 16 | "Khác với làng ở chỗ: không ai gửi chìa đi cả. Hai bên góp phần, tính ra một chìa mới riêng cho lần ấy. Dấu chỉ chứng minh đúng là xóm Gốm." | Nhịp 12 | FACT | S1 §1.2, §2, F.1 | Đúng về kỹ thuật, nhưng **không phải điểm khác với làng** — xem **#M2** | **major** | Xem #M2 |
+| 17 | Chữ "chỉ" trong "Dấu chỉ chứng minh đúng là xóm Gốm" | Nhịp 12 | FACT | S1 §1.2, §2, F.1 | **Trả lời câu hỏi của scriptwriter:** không quá mạnh về vai trò khoá. Ở TLS 1.3 chế độ certificate, khoá riêng của server chỉ dùng để ký CertificateVerify, không dùng để mã hoá hay chuyển khoá (static RSA đã bỏ). Sắc thái: chữ ký phủ cả handshake, nên nó còn **gắn danh tính với chính lần góp khoá này** (F.1: khoá chung "authenticated by the server's signature over the handshake transcript") — "chỉ chứng minh đúng là xóm Gốm" hơi hẹp nhưng không sai. Vấn đề thật là **nghe nhầm**: "dấu chỉ" trong tiếng Việt là một danh từ ghép (= dấu hiệu) → câu có thể nghe thành "Dấu hiệu chứng minh đúng là xóm Gốm" | minor | Nếu giữ câu này (sau khi sửa #M2): "Con dấu chỉ để chứng minh đúng là xóm Gốm" (chữ "để" tách nghĩa). On-screen "dấu chỉ để chứng minh danh tính" đã ổn |
 | 18 | "Thư an toàn không phải vì người mang tốt bụng, mà vì người mang không đọc được, và sửa thì bị lộ ngay." | Câu kết (nhịp 13) | OPINION | S1 §1, §5.2, F.2 | Câu của series, khớp outline hàng 33, đúng kỹ thuật ("lộ ngay": mỗi record kiểm khi nhận). "An toàn" được giới hạn bởi hai lý do nêu ngay sau, và nhịp 11 vừa nói giới hạn — chấp nhận | — | — |
 | 19 | "Nhưng rồi… bà Hai đặt một trăm món gốm, mỗi món một lá thư, một chuyến đò." | Teaser (nhịp 14) | ASSUMPTION | — | Khớp outline hàng 33/34. Nhịp 11 đã nói handshake theo kết nối, nên teaser không gợi ý "mỗi lá thư bắt tay lại" (⚠ ds34) | — | — |
 | 20 | Header "Số âm tiết (VO): ~329" | Header | — | season-2 §2.4 | **wrong** — lệnh bible §6 chạy nguyên văn ra **348** | **major** | Xem **#M1** |
@@ -50,8 +50,8 @@ Số từ từng nhịp (cùng lệnh): 1:12 · 2:28 · 3:26 · 4:38 · **5:43**
 |---|---|---|
 | 12 | Viết lại theo #M2 (vd. 24–28 từ thay cho 34) | −6 … −10 |
 | 4 | "Cam bày cách: trước khi làm ăn, mỗi bên gửi một phần, cùng ghép ra một chìa chung khoá tráp thư. Người mang thấy hết, vẫn không ghép được." (31) | −7 |
-| 5 | "Làng Gốm đưa giấy chứng nhận có dấu người bảo chứng bà Hai tin, rồi đóng dấu riêng lên lần trao đổi này. Bà Hai kiểm hai dấu, và tên trên giấy đúng là làng Gốm." (39) — on-screen vẫn đánh số ①②③ | −4 |
-| 2 | "Vùng Đình Sinh, năm ấy có năm làng. Bà Hai hỏi giá làng Gốm, thư qua lái đò, qua trạm làng Chài." (26) | −2 |
+| 5 | "Xóm Gốm đưa giấy chứng nhận có dấu người bảo chứng bà Hai tin, rồi đóng dấu riêng lên lần trao đổi này. Bà Hai kiểm hai dấu, và tên trên giấy đúng là xóm Gốm." (39) — on-screen vẫn đánh số ①②③ | −4 |
+| 2 | "Làng giờ có năm xóm. Bà Hai hỏi giá xóm Gốm, thư qua lái đò, qua trạm xóm Chài." (26) | −2 |
 | 3 | "…Có lá vào tay kẻ giả quầy Gốm." (25) | −1 |
 
 Tổng −20 … −24 → **324–328**; thêm "nội dung" ở nhịp 9 → 326–330. Nếu chọn câu nhịp 12 dài 28 từ thì **không** thêm "nội dung" hoặc cắt thêm ở chỗ khác. Sau khi cắt: dồn lại timeline (hiện kết thúc 92s, bible §6 là 70–90s) và đọc thử bằng giọng thật.
@@ -85,7 +85,7 @@ Tránh câu kiểu "không có gì bí mật đi trên đường": với KEM (S1
 |---|---|---|---|
 | Không dùng hình "ổ khoá của server khoá thư" (static RSA) | **Đạt.** Truyện không có ổ khoá của bên nhận; chìa do hai bên cùng tạo, không nằm trong thư; khoá riêng server "chỉ để ký" | Nhịp 4, 8, 10 on-screen | S1 §1.2, §2 |
 | Hai bên cùng góp phần tạo khoá chung; khoá server chỉ ký handshake | **Đạt** | Nhịp 4, 8, 10 | S1 §2, F.1 |
-| Người bảo chứng là người mỗi bên tin (không phải "cả vùng tin") | **Đạt** | Nhịp 5 "bà Hai tin", nhịp 10 "danh sách CA mình tin" | S3 §6; S4 |
+| Người bảo chứng là người mỗi bên tin (không phải "cả làng tin") | **Đạt** | Nhịp 5 "bà Hai tin", nhịp 10 "danh sách CA mình tin" | S3 §6; S4 |
 | TLS phát hiện sửa chứ không ngăn sửa | **Đạt** | Nhịp 9 "phát hiện, cắt kết nối"; câu kết "bị lộ" | S1 §1, §5.2 |
 | Không bảo đảm thư tới | **Đạt** (suy ra; chấp nhận — xem #13) | Nhịp 6, 11 | S1 §1, §5.2; S6 §3, §6.1.3 |
 | Không bảo vệ dữ liệu ở hai đầu | **Đạt** | Nhịp 11 | S1 §1; S6 §3 |
@@ -94,10 +94,10 @@ Tránh câu kiểu "không có gì bí mật đi trên đường": với KEM (S1
 | Nhịp "Khác với làng ở chỗ…" có nguồn **và** chỉ ra điểm khác | **Không đạt** — có nguồn nhưng không chỉ ra điểm khác | Nhịp 12 | → #M2 |
 
 ## Ẩn dụ & tính liên tục
-- Quy ước series giữ đúng: "dấu" chỉ dùng cho chữ ký số (dấu CA trên giấy, dấu riêng làng Gốm trên lần trao đổi); không nhắc MAC/Finished/hash. **"Tráp thư"** thay "hòm thư" đúng season-2 §5 ("không gọi 'hòm thư' — hòm thư là message queue", bible §4) — xác nhận.
-- **ds32:** teaser ds32 nhịp 15 ("có kẻ đứng đúng chỗ quầy vừa đóng, xưng là quầy làng Gốm") → ds33 nhịp 3 nhận đúng hình ảnh đó; ds32 nhịp 12 ("Người gọi phải tự kiểm khi kết nối") được trả lời ở ds33 nhịp 5/10. Liên kết logic đúng với S4 (kiểm certificate chống cả kẻ "controls name resolution"), dù chỉ thể hiện bằng hình — chấp nhận.
-- **ds28:** ds28 dạy dấu = chữ ký số, khoá bí mật để ký / khoá công khai để kiểm phải lấy từ nơi tin cậy, "Ký ≠ mã hoá", và "chữ ký số gắn với nội dung". ds33 nhất quán: người bảo chứng chính là "nơi tin cậy" xác nhận mẫu dấu của làng Gốm; "dấu riêng lên chính lần trao đổi này" chỉ có nghĩa nhờ bài học ds28 (dấu số gắn với nội dung, nên không bóc sang lần khác được); khoá riêng "chỉ để ký" khớp "ký ≠ mã hoá". Không mâu thuẫn. Hình con dấu đỏ theo ds28 — đúng bible §7.7.
-- Nhân vật: Cam (đã lớn, khăn đỏ, túi vải chàm), ông Gốm (tạp dề đen–đỏ, tay dính đất), bà Hai (khăn đen), người lạ mặt trống — khớp season-2 §4. Một điểm nhấn đỏ ở phần Engineering (nhịp 9) — đúng bible.
+- Quy ước series giữ đúng: "dấu" chỉ dùng cho chữ ký số (dấu CA trên giấy, dấu riêng xóm Gốm trên lần trao đổi); không nhắc MAC/Finished/hash. **"Tráp thư"** thay "hòm thư" đúng season-2 §5 ("không gọi 'hòm thư' — hòm thư là message queue", bible §4) — xác nhận.
+- **ds32:** teaser ds32 nhịp 15 ("có kẻ đứng đúng chỗ quầy vừa đóng, xưng là quầy xóm Gốm") → ds33 nhịp 3 nhận đúng hình ảnh đó; ds32 nhịp 12 ("Người gọi phải tự kiểm khi kết nối") được trả lời ở ds33 nhịp 5/10. Liên kết logic đúng với S4 (kiểm certificate chống cả kẻ "controls name resolution"), dù chỉ thể hiện bằng hình — chấp nhận.
+- **ds28:** ds28 dạy dấu = chữ ký số, khoá bí mật để ký / khoá công khai để kiểm phải lấy từ nơi tin cậy, "Ký ≠ mã hoá", và "chữ ký số gắn với nội dung". ds33 nhất quán: người bảo chứng chính là "nơi tin cậy" xác nhận mẫu dấu của xóm Gốm; "dấu riêng lên chính lần trao đổi này" chỉ có nghĩa nhờ bài học ds28 (dấu số gắn với nội dung, nên không bóc sang lần khác được); khoá riêng "chỉ để ký" khớp "ký ≠ mã hoá". Không mâu thuẫn. Hình con dấu đỏ theo ds28 — đúng bible §7.7.
+- Nhân vật: Cam (đã lớn, khăn đỏ, túi vải chàm), ông Sành (tạp dề đen–đỏ, tay dính đất), bà Hai (khăn đen), người lạ mặt trống — khớp season-2 §4. Một điểm nhấn đỏ ở phần Engineering (nhịp 9) — đúng bible.
 
 ## Code
 - Không có code trên màn hình. `key_share` là tên extension trong handshake (S1 §2 Fig. 1, §4.3.8), dùng làm nhãn sơ đồ — đúng chính tả. `research/code/` trống, không cần.
@@ -109,7 +109,7 @@ Tránh câu kiểu "không có gì bí mật đi trên đường": với KEM (S1
 - [x] Không có thông tin nhạy cảm / PII; không tên công ty, sản phẩm, domain.
 - [x] Checklist ẩn danh — không áp dụng (không có EXPERIENCE).
 - [x] Checklist bảo mật (luật 9): chỉ nói TLS bảo vệ gì / không bảo vệ gì và vì sao phải kiểm certificate — thuần giáo dục, phòng thủ. Không mô tả cách chặn/sửa gói tin, cách dựng MITM, cách làm giả certificate, không nêu công cụ. Không CVE. DigiNotar không đưa vào video. Phần phòng thủ rõ: kiểm dấu người bảo chứng, dấu riêng trên lần trao đổi, tên đúng nơi cần tới.
-- Kẻ gian là người lạ mặt trống, không gắn vùng miền; không làng nào là "làng xấu" (lái đò, trạm làng Chài chỉ là nơi thư đi qua, bàn tay sửa là "người lạ") — đạt season-2 §4. Lưu ý cho storyboard: visual nhịp 3 "lái đò hé thư liếc đọc" gán hành vi xấu cho một nhân vật làng; nên để bàn tay người lạ, hoặc ghi rõ lái đò là người lạ, để không thành "lái đò xấu".
+- Kẻ gian là người lạ mặt trống, không gắn vùng miền; không xóm nào là "xóm xấu" (lái đò, trạm xóm Chài chỉ là nơi thư đi qua, bàn tay sửa là "người lạ") — đạt season-2 §4. Lưu ý cho storyboard: visual nhịp 3 "lái đò hé thư liếc đọc" gán hành vi xấu cho một nhân vật làng; nên để bàn tay người lạ, hoặc ghi rõ lái đò là người lạ, để không thành "lái đò xấu".
 
 ## Tổng kết
 - Blocker: 0 · Major: 2 (M1 độ dài 348 > 330; M2 nhịp "Khác với làng" không chỉ ra điểm khác) · Minor: 6 (m1–m6)
@@ -130,7 +130,7 @@ Tránh câu kiểu "không có gì bí mật đi trên đường": với KEM (S1
 | m4 quá tải nhãn | resolved | Bỏ `trust anchors`, `key_share`; `private key` → "khoá riêng của server". Còn TLS + handshake, confidentiality, integrity, certificate/CA — trong khung bible §6. |
 | m5 timeline 92s | resolved | 88s. Vẫn cần đọc thử bằng giọng thật và bấm giờ ở production. |
 | m6 dẫn nguồn cho "không bảo đảm tới nơi" | resolved | Mục "Ghi chú cho publish": S1 §1 + S6 §3; caption giữ link RFC 9846 (season-2 §2.2). |
-| Ghi chú storyboard: hành vi xấu nhịp 3 | resolved | Mọi hành vi xấu (đọc trộm, sửa, nhận thay) là của người lạ mặt trống; nhịp 2 ghi lái đò, trạm làng Chài là người tốt; nhịp 6, 11 "góc bến" (không gắn với trạm làng Chài); nhịp 8 biểu tượng giữa đường là người lạ. Đạt season-2 §4 ("không làng nào là 'làng xấu'"). |
+| Ghi chú storyboard: hành vi xấu nhịp 3 | resolved | Mọi hành vi xấu (đọc trộm, sửa, nhận thay) là của người lạ mặt trống; nhịp 2 ghi lái đò, trạm xóm Chài là người tốt; nhịp 6, 11 "góc bến" (không gắn với trạm xóm Chài); nhịp 8 biểu tượng giữa đường là người lạ. Đạt season-2 §4 ("không làng nào là 'làng xấu'"). |
 
 ### Lỗi mới
 - Không có. Các FACT nhịp 7–11 không đổi nội dung kỹ thuật so với v1 (đã verified). Bảo mật vẫn thuần giáo dục/phòng thủ; không PII.

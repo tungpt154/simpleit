@@ -10,13 +10,13 @@
 - **Độ dài mục tiêu:** 70–90s
 
 ## Ý chính (1 câu)
-> Sau khi xem, người xem hiểu: tên (ông Gốm) khác địa chỉ (quầy ở đâu); DNS tra tên theo phân cấp — nơi trung tâm chỉ nói 'hỏi ai', mỗi vùng tự giữ bản ghi của mình — và kết quả được nhớ tạm trong một thời hạn (TTL), nên đổi địa chỉ không có hiệu lực ngay.
+> Sau khi xem, người xem hiểu: tên (ông Sành) khác địa chỉ (quầy ở đâu); DNS tra tên theo phân cấp — nơi trung tâm chỉ nói 'hỏi ai', mỗi vùng tự giữ bản ghi của mình — và kết quả được nhớ tạm trong một thời hạn (TTL), nên đổi địa chỉ không có hiệu lực ngay.
 
 ## Khán giả
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem mùa 1.
 
 ## Ví dụ thực tế mở đầu
-Mùa 2 mở màn (nối teaser ds30 'làng bắt đầu buôn bán với các làng khác'): thư ghi 'gửi ông Gốm', người đưa tin nhớ đường cũ, làng Gốm dời quầy → đi lạc. Thử một sổ đường đi chung ở đình → chép không kịp.
+Mùa 2 mở màn (nối teaser ds30 'làng bắt đầu buôn bán với các làng khác'): thư ghi 'gửi ông Sành', người đưa tin nhớ đường cũ, xóm Gốm dời quầy → đi lạc. Thử một sổ đường đi chung ở đình → chép không kịp.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Tên miền (name) và địa chỉ (address) là hai thứ khác nhau; DNS ánh xạ tên sang bản ghi (vd. địa chỉ).

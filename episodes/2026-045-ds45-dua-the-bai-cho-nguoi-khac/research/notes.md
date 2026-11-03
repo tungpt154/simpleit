@@ -6,7 +6,7 @@
 
 - **Vấn đề: đưa mật khẩu cho bên thứ ba.** Cách cũ: muốn cho ứng dụng khác dùng dữ liệu của mình thì đưa luôn mật khẩu. RFC 6749 kể đúng những cái hại của cách đó: bên kia phải cất mật khẩu của mình; bên kia có quyền **quá rộng**, mình **không giới hạn được thời gian** hay phạm vi; muốn cắt quyền **một** bên thì phải đổi mật khẩu, tức cắt **mọi** bên; một bên bị lộ là lộ luôn mật khẩu và mọi dữ liệu [S1 §1]. → Khớp chính xác cảnh chị Lái đưa luôn thẻ bài: "làm được mọi việc chị làm, bao lâu cũng được".
 - **OAuth 2.0: đưa giấy uỷ quyền, không đưa thẻ.** Ứng dụng bên thứ ba nhận một **access token** — "một chuỗi ghi phạm vi (scope), thời hạn và các thuộc tính truy cập khác" — thay cho mật khẩu của chủ tài nguyên; token do **authorization server** cấp **khi chủ tài nguyên đồng ý** [S1 §1]. Ví dụ trong chính RFC: cho dịch vụ in ảnh lấy ảnh ở trang chia sẻ ảnh mà "không chia sẻ tên đăng nhập và mật khẩu" [S1 §1]. Token có thể hẹp hơn quyền gốc [S1 §1.4]; nơi cấp có thể cấp ít hơn số quyền xin [S1 §3.3, §10.3].
-- **Bốn vai** [S1 §1.1]: chủ tài nguyên (chị Lái), client = ứng dụng bên thứ ba (người làng Lụa), resource server = nơi giữ tài nguyên (kho), authorization server = nơi cấp token (có thể **chính là** kho hoặc một nơi riêng [S1 §1.1]).
+- **Bốn vai** [S1 §1.1]: chủ tài nguyên (chị Lái), client = ứng dụng bên thứ ba (người xóm Lụa), resource server = nơi giữ tài nguyên (kho), authorization server = nơi cấp token (có thể **chính là** kho hoặc một nơi riêng [S1 §1.1]).
 - **Phạm vi nhỏ nhất.** Client nên xin phạm vi nhỏ nhất cần dùng [S1 §10.3]; thực hành tốt hiện hành: quyền của token nên giới hạn ở mức tối thiểu, ở đúng nơi nhận, đúng tài nguyên và hành động [S5 §2.3]. → "chỉ lấy hàng, chỉ đơn này".
 - **Có hạn.** Token có thời hạn [S1 §1, §1.4]; `expires_in` (giây) là RECOMMENDED [S1 §5.1]. Hết hạn thì client có thể dùng **refresh token** để xin token mới (nếu nơi cấp có phát) — refresh token chỉ đưa cho nơi cấp, không bao giờ đưa cho kho [S1 §1.5].
 - **Rút lại được.** RFC 7009 thêm cách để client báo nơi cấp "token này không cần nữa", làm token (và nếu có, các token cùng lần cấp quyền) mất hiệu lực [S3 Abstract, §1]. Bắt buộc hỗ trợ thu hồi refresh token, **chỉ nên** (SHOULD) hỗ trợ thu hồi access token [S3 §2]. Ngoài đời, người dùng tự gỡ quyền của ứng dụng trong trang tài khoản (ví dụ Google: "Remove access" → "the app can't access your Google Account") [S13]. Kho có thể hỏi nơi cấp "giấy này còn hiệu lực không, có bị chủ rút chưa?" (introspection) [S8].
@@ -27,17 +27,17 @@
 
 Không có khẳng định nào bị **unsupported**. Hai chỗ cần diễn đạt cẩn thận (2, 4) và một chỗ ở outline cần chỉnh nhẹ (§5).
 
-## 3. Ánh xạ làng → kỹ thuật (đối chiếu outline hàng 45)
+## 3. Ánh xạ xóm → kỹ thuật (đối chiếu outline hàng 45)
 
 | Trong làng (outline/brief) | Kỹ thuật | Khớp? | Nguồn |
 |---|---|---|---|
 | Chị Lái đưa luôn thẻ bài: làm được mọi việc chị làm, bao lâu cũng được | chia sẻ credentials với bên thứ ba: quyền quá rộng, không giới hạn thời gian/phạm vi, không rút riêng được | khớp rất sát | S1 §1; S5 §2.4 |
 | Thẻ bài (bible: thẻ bài = xác thực, ds27) | credentials của chủ tài nguyên (mật khẩu) | khớp | S1 §1 |
-| Người làng Lụa | client (ứng dụng bên thứ ba) | khớp | S1 §1.1 |
+| Người xóm Lụa | client (ứng dụng bên thứ ba) | khớp | S1 §1.1 |
 | Kho | resource server; kho tự cấp giấy = authorization server trùng resource server (được phép) | khớp | S1 §1.1 |
 | Giấy uỷ quyền | access token | khớp | S1 §1, §1.4 |
 | "Chỉ lấy hàng, chỉ đơn này" | scope; quyền tối thiểu, đúng tài nguyên/hành động | khớp | S1 §3.3, §10.3; S5 §2.3 |
-| "Hết hạn sau ba ngày" | expiry | khớp về khái niệm; con số là `ASSUMPTION` của làng | S1 §5.1; S2 §5.3 |
+| "Hết hạn sau ba ngày" | expiry | khớp về khái niệm; con số là `ASSUMPTION` của xóm | S1 §5.1; S2 §5.3 |
 | "Chị rút lại được" | revocation (người dùng gỡ quyền ở nơi cấp; client gọi revocation endpoint) | khớp, có sắc thái (không nhất thiết tức thì) | S3; S8; S13 |
 | "Thẻ bài chị vẫn giữ" | credentials không rời chủ; token tách khỏi mật khẩu | khớp | S1 §1 |
 | Cái giá: thêm bước xin giấy; kho phải kiểm giấy | luồng cấp quyền thêm bước; resource server phải kiểm token (introspection hoặc tự kiểm hạn/chữ ký) | khớp | S1 §1; S8; S9 §4 |
@@ -56,13 +56,13 @@ Chọn **một** (bible: một câu, 3–5 giây). K1 có lợi nhất cho độ
 ## 5. Đề xuất sửa brief / outline
 
 1. **[major nếu viết sai] "OAuth là uỷ quyền, không phải xác thực".** Giữ ý, nhưng VO không được ngụ ý "OAuth không xác thực ai": nơi cấp **có** kiểm người dùng trước khi cấp [S1 §1.1]. Câu an toàn: "OAuth trao **quyền làm việc**; nó không cho ứng dụng biết **bạn là ai**. Phần đó là việc của OpenID Connect." [S1 §10.16; S6 §1]. Thêm cảnh báo ngầm đúng: dùng access token như bằng chứng đăng nhập là một lỗi đã được RFC nêu [S1 §10.16] — chỉ nói ở mức khái niệm.
-2. **[minor] Outline: "Kho cấp giấy uỷ quyền" + "chị rút lại được".** Đúng. Chi tiết nên giữ: giấy do **kho (nơi cấp) cấp cho người làng Lụa sau khi chị Lái tự đến kho đồng ý** — vì token được cấp cho client "with the approval of the resource owner", và người dùng xác thực **trực tiếp với nơi cấp**, không qua bên thứ ba [S1 §1]. Tránh hình chị Lái đưa thẻ bài cho người Lụa cầm đi xin giấy (ngược ý). Việc chị "nhận giấy rồi trao tay" cũng chấp nhận được như đơn giản hoá, nhưng phương án "kho trao giấy thẳng cho người được nhờ" sát RFC hơn.
+2. **[minor] Outline: "Kho cấp giấy uỷ quyền" + "chị rút lại được".** Đúng. Chi tiết nên giữ: giấy do **kho (nơi cấp) cấp cho người xóm Lụa sau khi chị Lái tự đến kho đồng ý** — vì token được cấp cho client "with the approval of the resource owner", và người dùng xác thực **trực tiếp với nơi cấp**, không qua bên thứ ba [S1 §1]. Tránh hình chị Lái đưa thẻ bài cho người Lụa cầm đi xin giấy (ngược ý). Việc chị "nhận giấy rồi trao tay" cũng chấp nhận được như đơn giản hoá, nhưng phương án "kho trao giấy thẳng cho người được nhờ" sát RFC hơn.
 3. **[minor] Outline cột nguồn: "giấy gắn với người cầm" (DPoP).** DPoP gắn token với **khoá** của client, không với danh tính hay "người" [S4 §1]; và "DPoP itself is not used for client authentication" [S4 §1]. Diễn đạt: "giấy gắn với một chiếc khoá riêng của người được nhờ".
-4. **[minor] "Hết hạn sau ba ngày" + "hạn phải ngắn".** Ba ngày là thời gian của làng (`ASSUMPTION`); trong phần Engineering **không** chuyển thành "token sống ba ngày". Nếu cần con số thật: "thường khuyến nghị một giờ hoặc ít hơn" [S2 §5.3]. Không nói "luôn 1 giờ".
+4. **[minor] "Hết hạn sau ba ngày" + "hạn phải ngắn".** Ba ngày là thời gian của xóm (`ASSUMPTION`); trong phần Engineering **không** chuyển thành "token sống ba ngày". Nếu cần con số thật: "thường khuyến nghị một giờ hoặc ít hơn" [S2 §5.3]. Không nói "luôn 1 giờ".
 5. **[minor] "Thu hồi được" (brief Ý chính, khẳng định 2).** Đúng như khái niệm; tránh "rút là mất hiệu lực ngay ở mọi nơi" [S3 §3, §5]. Nếu không dùng K2, ít nhất đừng hứa tức thì.
 6. **[minor] Brief khẳng định 1 trích "RFC 6749 §1".** Cụm "limited access … on behalf of a resource owner" nằm ở **Abstract**; §1 có phần "không chia sẻ mật khẩu". Ghi "RFC 6749 Abstract & §1".
 7. **Câu kết nháp** "Nhờ người làm một việc thì đưa giấy cho việc đó, đừng đưa cả cái thẻ." → **không mâu thuẫn nguồn**; khớp S1 §1, S5 §2.3, §2.4. Giữ.
-8. **Teaser ds46** "Mỗi làng một kiểu thẻ — chị Lái đi năm làng mang năm cái thẻ." → không có khẳng định kỹ thuật; ổn. Lưu ý đừng để teaser ngụ ý OAuth gây ra vấn đề này.
+8. **Teaser ds46** "Mỗi xóm một kiểu thẻ — chị Lái đi năm xóm mang năm cái thẻ." → không có khẳng định kỹ thuật; ổn. Lưu ý đừng để teaser ngụ ý OAuth gây ra vấn đề này.
 
 ## 6. Kiểm các ⚠ của tập 45 (outline-s2 "Ghi chú cho người viết" + hàng 45)
 
@@ -74,7 +74,7 @@ Chọn **một** (bible: một câu, 3–5 giây). K1 có lợi nhất cho độ
 - **Ví dụ trong chính RFC 6749 §1** [S1]: cho dịch vụ in ảnh lấy ảnh ở trang chia sẻ ảnh mà không đưa mật khẩu. Đây là ví dụ minh hoạ của đặc tả (không phải sự kiện) — nếu dùng, gọi là "ví dụ trong đặc tả OAuth".
 - **Đời thường, kiểm được** [S13]: trang tài khoản Google cho xem các ứng dụng đã được cấp quyền truy cập "một phần dữ liệu" và nút "Remove access"; mục "Sign in with Google" tách riêng — minh hoạ cả *rút lại được* lẫn *đăng nhập là chuyện khác*. Giao diện vendor có thể đổi; nếu lên màn hình thì dựng lại bằng mock, không chụp màn hình thật.
 - **Sự cố công khai (hạng B)** [S12]: 04/2022, GitHub công bố token OAuth cấp cho hai ứng dụng bên thứ ba bị đánh cắp và bị dùng để tải kho mã riêng của hàng chục tổ chức; GitHub cho rằng token **không** bị lấy từ hệ thống của GitHub; cách xử lý chính là **thu hồi** token. Bài học khớp tập: token ở tay bên được nhờ là token "ai cầm cũng dùng được", và thu hồi được là điều cứu vãn. Được RFC 9449 §2 dẫn lại [S4]. **Lưu ý:** chỉ nhắc ở mức "đã có vụ token bị lộ ở phía ứng dụng bên thứ ba và phải thu hồi hàng loạt"; **không** kể các bước kẻ gian làm (S12 có liệt kê — luật 9). Bible §7.6 không khuyến khích nêu tên sản phẩm; nếu nêu tên GitHub/Heroku/Travis CI thì chủ series quyết.
-- Phần mở đầu của tập vẫn là chuyện làng (theo series); các ví dụ trên dùng cho caption/hình nhắc nếu cần.
+- Phần mở đầu của tập vẫn là chuyện xóm (theo series); các ví dụ trên dùng cho caption/hình nhắc nếu cần.
 
 ## 8. Hiểu lầm phổ biến & sắc thái (để không đơn giản hoá sai)
 

@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước; người đã xem cả mùa sẽ nhận ra các lệ cũ (giờ hẹn, gửi lại có giãn cách, cầu dao, cách bán khi đường đứt) được đem ra thử thật.
 
 ## Ví dụ thực tế mở đầu
-Cụ Bá chọn một ngày, báo trước cả vùng, cố tình đóng cây cầu sang làng Chài **một khắc**; có người đứng sẵn mở lại ngay nếu chợ bắt đầu ùn. Làng xem các lệ đã đặt có chạy thật không. (Chuyện làng — `ASSUMPTION`.)
+Cụ Bá chọn một ngày, báo trước cả năm xóm, cố tình đóng cây cầu sang xóm Chài **một khắc**; có người đứng sẵn mở lại ngay nếu chợ bắt đầu ùn. Làng xem các lệ đã đặt có chạy thật không. (Chuyện làng — `ASSUMPTION`.)
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Chaos engineering là kỷ luật thử nghiệm trên một hệ thống để xây niềm tin rằng nó chịu nổi điều kiện xấu (Basiri et al., IEEE Software 2016; principlesofchaos.org).
@@ -32,7 +32,7 @@ Cụ Bá chọn một ngày, báo trước cả vùng, cố tình đóng cây c�
 - Kiểm ⚠ của tập này trong `outline-s2.md` (hàng 60 + "Ghi chú cho người viết": "chaos engineering có kiểm soát, không phá bừa").
 - Độ dài: lệnh bible §6 nguyên văn ≤ 330 (đếm tay thường thấp hơn 20–30).
 - Quy ước ẩn dụ: "dấu" = chữ ký số; "mã tóm tắt" = hash; "bảng" = cache; "hòm thư" = message queue; "thẻ tre" = rate limit; "số hiệu" chỉ cho idempotency key; tiếng mõ chỉ là tín hiệu chuyển phần Engineering.
-- Mốc dân số chương IV (season-2 §3): ds60 ≈ 20.000, không đi lùi.
+- Không nêu số dân (concept xóm 2026-11-03, season-2 §1).
 
 ## Ngoài phạm vi
 Tên công cụ/sản phẩm chaos cụ thể (Chaos Monkey…), tên công ty, con số tỉ lệ/ngưỡng khuyến nghị, hướng dẫn chạy thí nghiệm từng bước trên hệ thống thật, game day như một thực hành riêng, so sánh với penetration testing/red team.
@@ -41,7 +41,7 @@ Tên công cụ/sản phẩm chaos cụ thể (Chaos Monkey…), tên công ty, 
 - Nội dung kinh nghiệm cần ẩn danh? không
 - Nội dung bảo mật? không (vận hành & độ tin cậy; nói ở mức khái niệm)
 - Series / tập liên quan: ds05 (giờ hẹn), ds06–08 (gửi lại, giãn cách), ds13 (cách bán khi đường đứt), ds23 (cầu dao) — nhắc bằng hình; ds29 (bắt mạch/đánh trống, nếu cần làm số đo); ds53 (canary — thử nhỏ trước), ds59 (teaser: "sao không tự tạo chuyện nhỏ?").
-- **Kết mùa:** chủ series **chưa quyết** có teaser "Mùa 3" hay không (season-2 §6) → **không** viết teaser mùa 3; nhịp cuối là một dòng kết mùa trung tính (nhìn lại từ một làng đến năm làng). Teaser cần chủ series quyết.
+- **Kết mùa:** chủ series **chưa quyết** có teaser "Mùa 3" hay không (season-2 §6) → **không** viết teaser mùa 3; nhịp cuối là một dòng kết mùa trung tính (nhìn lại từ một làng đến năm xóm). Teaser cần chủ series quyết.
 
 ## Ghi chú sau research (2026-11-01)
 - Nguồn đã mở: bài gốc Basiri et al. (IEEE Software 2016), principlesofchaos.org, AWS Well-Architected REL12-BP04/BP05, AWS FIS stop conditions. Không có nguồn trung lập nào ngoài hai phía (tác giả thuật ngữ, tài liệu AWS) — fact-checker quyết xếp hạng (xem `research/sources.md`).

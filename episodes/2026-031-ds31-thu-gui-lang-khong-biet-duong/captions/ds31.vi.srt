@@ -1,0 +1,111 @@
+1
+00:00:00,000 --> 00:00:03,200
+Các xóm bắt đầu buôn bán với nhau. Và thư bắt đầu đi lạc.
+
+2
+00:00:03,260 --> 00:00:05,980
+Làng giờ có năm xóm. Cam giờ trông trạm thư.
+
+3
+00:00:06,040 --> 00:00:09,480
+Thư chỉ ghi: gửi ông Sành. Quầy ở đâu, người đưa tin tự nhớ.
+
+4
+00:00:09,540 --> 00:00:12,900
+Rồi xóm Gốm dời quầy. Ai nhớ chỗ cũ thì gặp quầy trống.
+
+5
+00:00:12,960 --> 00:00:15,780
+Cam chép chỗ quầy bốn xóm vào một cuốn sổ ở đình.
+
+6
+00:00:15,780 --> 00:00:18,400
+Đổi gì cũng phải báo đình. Sổ chép không kịp.
+
+7
+00:00:18,460 --> 00:00:21,720
+Sổ đình chỉ ghi: quầy xóm Gốm, hỏi xóm Gốm. Xóm Gốm
+
+8
+00:00:21,720 --> 00:00:23,660
+tự giữ trang ghi chỗ quầy mình, tự ghi "dùng đến
+
+9
+00:00:23,660 --> 00:00:26,700
+ngày…". Người đưa tin chép lại, quá ngày thì hỏi lại.
+
+10
+00:00:26,760 --> 00:00:29,120
+Cái giá: hỏi hai nơi thì lâu hơn; ai cầm
+
+11
+00:00:29,120 --> 00:00:31,240
+trang cũ vẫn tìm chỗ cũ tới hết hạn.
+
+12
+00:00:31,300 --> 00:00:34,580
+Trong hệ thống, đây là DNS — hệ thống tên miền.
+
+13
+00:00:34,640 --> 00:00:36,680
+Tên cho biết mình tìm ai. Địa chỉ cho
+
+14
+00:00:36,680 --> 00:00:39,760
+biết nó ở đâu. DNS tra từ tên ra địa chỉ.
+
+15
+00:00:39,820 --> 00:00:42,260
+Internet thời đầu dùng một tệp chung, máy nào cũng
+
+16
+00:00:42,260 --> 00:00:45,020
+tải về. Đổi gì cũng phải chờ nơi giữ tệp sửa.
+
+17
+00:00:45,080 --> 00:00:47,992
+DNS chia theo vùng — zone. Hỏi tên vùng dưới, vùng
+
+18
+00:00:47,992 --> 00:00:50,640
+trên chỉ đáp: hỏi chỗ kia — uỷ quyền, delegation.
+
+19
+00:00:50,640 --> 00:00:54,040
+Bản ghi gốc do máy chủ authoritative của vùng giữ.
+
+20
+00:00:54,100 --> 00:00:57,720
+Mỗi bản ghi có TTL, hạn nhớ tối đa, do bên giữ bản ghi
+
+21
+00:00:57,720 --> 00:01:01,140
+đặt. Resolver, bên đi hỏi, nhớ tạm trong cache cho nhanh.
+
+22
+00:01:01,200 --> 00:01:03,480
+Nên đổi địa chỉ không có hiệu lực ngay:
+
+23
+00:01:03,480 --> 00:01:05,520
+nơi đã nhớ bản cũ có thể dùng tới hết hạn.
+
+24
+00:01:05,580 --> 00:01:07,540
+Khác với làng ở chỗ: DNS cho biết địa
+
+25
+00:01:07,540 --> 00:01:09,900
+chỉ; chọn đường là việc của định tuyến.
+
+26
+00:01:09,960 --> 00:01:13,640
+Nhớ tên thì dễ. Nhớ chỗ ở thì phải biết lúc nào cần hỏi lại.
+
+27
+00:01:13,700 --> 00:01:17,140
+Nhưng rồi… quầy xóm Gốm mở theo mẻ lò, hết hàng là đóng.
+
+28
+00:01:17,500 --> 00:01:20,060
+Follow kênh và ấn thích để không bỏ lỡ video mới!

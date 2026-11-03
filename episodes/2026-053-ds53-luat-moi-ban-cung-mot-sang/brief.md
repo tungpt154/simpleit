@@ -1,7 +1,7 @@
 # Brief — Luật mới ban cùng một sáng
 
 - **ID:** 2026-053-ds53-luat-moi-ban-cung-mot-sang
-- **Series:** Chuyện làng Đình Sinh — mùa 2, tập 53/60, mở chương IV — vận hành thị trấn: phát hành & vận hành (xem `series/dinh-sinh/bible.md`, `series/dinh-sinh/season-2.md`, `series/dinh-sinh/outline-s2.md` hàng 53)
+- **Series:** Chuyện làng Đình Sinh — mùa 2, tập 53/60, mở chương IV — vận hành chợ chung: phát hành & vận hành (xem `series/dinh-sinh/bible.md`, `series/dinh-sinh/season-2.md`, `series/dinh-sinh/outline-s2.md` hàng 53)
 - **Pillar:** SYS
 - **Format:** series (explainer dạng truyện ẩn dụ)
 - **Level:** beginner
@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước; người đã xem sẽ nhận ra "bắt mạch" (ds29) và quả cân mới cho năm chợ (teaser ds52).
 
 ## Ví dụ thực tế mở đầu
-Thị trấn ban quả cân mới cho chợ cả năm làng cùng một sáng; quả cân lệch → cả vùng bán sai một ngày. (Chuyện làng — `ASSUMPTION`.)
+Cụ Bá chốt, sau khi nghe các trưởng xóm, dùng quả cân mới ở chợ cả năm xóm cùng một sáng; quả cân lệch → cả năm xóm bán sai một ngày. (Chuyện làng — `ASSUMPTION`.)
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Canary release = đưa bản mới cho một tập con nhỏ lưu lượng/người dùng trước, phần còn lại vẫn dùng bản cũ; đánh giá rồi mới quyết định tiếp tục.

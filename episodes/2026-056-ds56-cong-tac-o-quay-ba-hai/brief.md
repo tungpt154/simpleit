@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước.
 
 ## Ví dụ thực tế mở đầu
-Cách bán chịu mới đã dựng sẵn ở mọi quầy trong chợ thị trấn (nối teaser ds55) nhưng chưa ai dám mở: mở cùng lúc cho cả chợ thì sai khắp nơi, mà muốn thu lại phải dựng lại quầy. Bác Thiết gắn cho mỗi quầy một cần gạt; bà Hai mở trước ở quầy mình; thấy chưa ổn thì gạt đậy lại.
+Cách bán chịu mới đã dựng sẵn ở mọi quầy trong chợ xóm Chợ (nối teaser ds55) nhưng chưa ai dám mở: mở cùng lúc cho cả chợ thì sai khắp nơi, mà muốn thu lại phải dựng lại quầy. Bác Thiết gắn cho mỗi quầy một cần gạt; bà Hai mở trước ở quầy mình; thấy chưa ổn thì gạt đậy lại.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Feature flag là cơ chế để một chương trình đã dựng mang sẵn nhiều đường chạy, chọn đường nào lúc đang chạy theo một luật (OpenFeature specification, glossary).
@@ -50,4 +50,4 @@ Cách bán chịu mới đã dựng sẵn ở mọi quầy trong chợ thị tr�
 - Không nói "flag lúc nào cũng nên dọn": kill switch dài hạn có chủ đích là có thật (S11 B; S3 nói "some flags persist"). Câu cái giá nói "không dọn thì **dễ** thành nợ".
 - Dữ liệu của Rahman (Chrome) là một dự án trình duyệt máy tính; không dùng con số trên video.
 - "Khác với làng": khuyến nghị K1 (xem `notes.md` §4).
-- Dân số: dùng câu mốc "Vùng Đình Sinh, năm ấy có năm làng." (biến thể của season-2 §3), tránh lệch mốc với ds55/ds57 đang viết song song.
+- Dân số: không dùng mốc dân số (concept xóm 2026-11-03).

@@ -1,7 +1,7 @@
 # Brief — Đổi mẫu sổ khi chợ đang mở
 
 - **ID:** 2026-055-ds55-doi-mau-so-khi-cho-dang-mo
-- **Series:** Chuyện làng Đình Sinh — mùa 2, tập 55/60, chương IV (vận hành thị trấn: phát hành & vận hành). Xem `series/dinh-sinh/bible.md`, `series/dinh-sinh/season-2.md`, `series/dinh-sinh/outline-s2.md` hàng 55
+- **Series:** Chuyện làng Đình Sinh — mùa 2, tập 55/60, chương IV (vận hành chợ chung: phát hành & vận hành). Xem `series/dinh-sinh/bible.md`, `series/dinh-sinh/season-2.md`, `series/dinh-sinh/outline-s2.md` hàng 55
 - **Pillar:** SYS
 - **Format:** series (explainer dạng truyện ẩn dụ)
 - **Level:** intermediate
@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước (ds22 mẫu phiếu và ds54 hai dãy quầy chỉ nhắc bằng hình).
 
 ## Ví dụ thực tế mở đầu
-Muốn tách ô "tên" trong sổ nợ thành "tên" + "làng" (cả vùng có người trùng tên), mà chợ không đóng được và hai dãy quầy (cũ, mới — ds54) vẫn cùng đọc, ghi một cuốn sổ.
+Muốn tách ô "tên" trong sổ nợ thành "tên" + "xóm" (cả làng có người trùng tên), mà chợ không đóng được và hai dãy quầy (cũ, mới — ds54) vẫn cùng đọc, ghi một cuốn sổ.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Đổi cấu trúc dữ liệu khi hệ thống chạy cần các bước nhỏ, tương thích ngược, để bản cũ và bản mới của chương trình cùng chạy được.

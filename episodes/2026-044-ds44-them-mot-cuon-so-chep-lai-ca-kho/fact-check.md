@@ -17,7 +17,7 @@ Phương pháp: mình tự mở lại toàn bộ nguồn, không dựa vào tóm
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
 | 1 | "Thêm một cuốn sổ, gần hết các hộ phải chép sang sổ khác." · visual có mũi tên giữa hai cuốn cũ | Hook (VO + on-screen + visual) | ASSUMPTION | (S1, S2 §4, E1) | Được nhịp 5 và 9 chứng minh. "Gần hết" ứng với ~5/6 (E1 83,5%) và S2 "almost every item". Không có con số. Không clickbait. | — | — |
-| 2 | "Thị trấn Đình Sinh năm ấy chừng mười lăm nghìn người. Hộ làng mới xin vào sổ chung." · "~15.000 người" | Nhịp 2 | ASSUMPTION | season-2 §3 | Nằm trong khoảng ~10.000 → ~20.000. Nối đúng teaser ds43 ("làng mới xin vào sổ chung"). | — | Ghi chú liên tục ds47 (N1) |
+| 2 | "Các hộ mới xin vào sổ chung." (v1.4; bản cũ có "~15.000 người", đã bỏ 2026-11-03) | Nhịp 2 | ASSUMPTION | season-2 §1 | Không còn số dân. Nối đúng teaser ds43 ("hộ mới xin vào sổ chung"). | — | Ghi chú liên tục ds47 (N1) |
 | 3 | "tên chủ hộ tính ra một số, chia cho năm, lấy phần dư" | Nhịp 3 | ASSUMPTION | (S1) | Khớp ds15 nhịp 6 (tên chủ hộ → quy tắc cố định → số) và ds15 nhịp 12 ("chỉ chia lấy dư"). "Tính ra" = mã tóm tắt; không gọi là "dấu" (season-2 §5). | minor (F3, chỉ ở visual) | Xem F3 |
 | 4 | "Năm cuốn đầy, ông thêm cuốn thứ sáu, chia cho sáu." | Nhịp 4 | ASSUMPTION | — | Truyện. | — | — |
 | 5 | "Gần hết các hộ đổi sổ, kể cả giữa các sổ cũ." | Nhịp 5 | ASSUMPTION (cơ sở toán học) | S1, S2 §4 (định nghĩa monotone), suy luận số học, E1 | **Giữ.** Đây là hệ quả số học kiểm được, không phải chi tiết bịa (xem phần "Quyết định nhịp 5"). | minor (F2, chỉ ở tài liệu) | Xem F2 |
@@ -35,7 +35,7 @@ Phương pháp: mình tự mở lại toàn bộ nguồn, không dựa vào tóm
 | 17 | "phần bị dời vẫn phải chuyển dữ liệu: rebalancing" | Nhịp 13 | FACT | S1, S4 §4.9 | **verified.** S1: "Rebalancing moves data between shards and often causes downtime or reduced throughput". S4 §4.9: "these nodes transfer those keys to X". | — | — |
 | 18 | "Khác với làng ở chỗ: một phần sáu chỉ là trung bình. Mỗi máy một điểm thì có lần dời rất ít, có lần rất nhiều." | Nhịp 14 | FACT | S2 Thm 4.4 ("expected"); S3 §4.1, §6.2; S4 §4.2; E1 minh hoạ | **verified.** Phần dời bằng đúng phần vòng của máy mới. Phần này dao động mạnh khi mỗi máy chỉ có một điểm (S3: tới O(log N) lần trung bình; "some nodes store no keys", nên có thể "rất ít"). E1 chạy lại: 0,13%–58% qua 20 lần thử. Không có số phần trăm trên màn hình. Nhịp này có nguồn A, đạt season-2 §2.1. | — | — |
 | 19 | "Thêm một cuốn sổ không nên bắt cả làng dọn nhà." | Câu kết | OPINION | (S2 §4 smoothness, S3 §4.1) | Đúng câu trong outline. Chữ "không nên" là khuyến nghị, không tuyệt đối hoá. | — | — |
-| 20 | "Nhưng rồi… chị Lái nhờ người lấy hàng, đưa luôn thẻ bài của mình." · "Tập sau: Đưa thẻ bài cho người khác · Chương III · Tin nhau giữa các làng" | Teaser | ASSUMPTION | outline-s2 hàng 44–45 | Khớp hook ds45 (chị Lái, người làng Lụa, cửa kho lương, "đưa luôn cả thẻ bài"). Tên chương III đúng outline. ⚠ 45 để ds45 kiểm. | — | — |
+| 20 | "Nhưng rồi… chị Lái nhờ người lấy hàng, đưa luôn thẻ bài của mình." · "Tập sau: Đưa thẻ bài cho người khác · Chương III · Tin nhau giữa các xóm" | Teaser | ASSUMPTION | outline-s2 hàng 44–45 | Khớp hook ds45 (chị Lái, người xóm Lụa, cửa kho lương, "đưa luôn cả thẻ bài"). Tên chương III đúng outline. ⚠ 45 để ds45 kiểm. | — | — |
 | 21 | Outro "Follow kênh và ấn thích để không bỏ lỡ video mới!" | Đuôi tập | — | outro.vi.txt | Được tự thêm, không tính âm tiết, không gắn nhãn. Đúng bible §5. | — | — |
 
 ## Quyết định nhịp 5 ("đổi cả giữa các sổ cũ")
@@ -58,7 +58,7 @@ Lý do chấp nhận suy luận toán học làm căn cứ:
 | F4 | minor | Header script | Header ghi đếm tay 295 và "lệnh bible §6 chưa chạy". Fact-checker đã chạy đúng lệnh (locale mặc định): **306**. `LC_ALL=C` cũng ra 306. Dưới trần 330. | Ghi "lệnh bible §6: 306" vào header. QA vẫn phải bấm giờ bằng Thanh Bình (dự kiến khoảng 85s + outro). |
 
 ### Ghi chú (không tính lỗi cho ds44)
-- **N1, liên tục với ds47:** ds47 nhịp 2 viết "Thị trấn Đình Sinh năm ấy **đã hơn mười nghìn** người", sau khi ds44 đã nói ~15.000. Về chữ nghĩa thì không sai ("hơn"), nhưng nghe như dân số giảm. Đề xuất cho ds47: "gần hai mươi nghìn" hoặc "hơn mười lăm nghìn", hoặc bỏ con số. Fact-checker của ds47 kiểm.
+- **N1, liên tục với ds47:** [Hết hiệu lực 2026-11-03: mùa 2 không còn số dân; ds44 đã bỏ "~15.000"; ds47 cũng không được nêu số dân.] Ghi chú cũ: ds47 nhịp 2 từng viết một mốc dân số khác ds44. Fact-checker của ds47 kiểm.
 - **N2, glossary:** chưa có "consistent hashing", "virtual node", "rebalancing". Lead quyết có thêm hay không. Trên màn hình vẫn giữ thuật ngữ tiếng Anh như các tập khác.
 - **Tiêu đề** "chép lại cả kho" là phóng đại cho vấn đề mod N (thực tế ~5/6, S2 "almost every item"). Vấn đề này được giải ngay trong tập, tên đã cố định trong outline, nên chấp nhận được. Hook dùng chữ "gần hết", đúng mức.
 
@@ -79,12 +79,12 @@ Lý do chấp nhận suy luận toán học làm căn cứ:
 - **§2.1:** mọi giải pháp có ít nhất một nguồn A đã mở lại. Vấn đề mod N: S1, S2. Vòng/successor: S3, S4. Dời trung bình 1/(N+1): S2, S3. Virtual nodes: S4, S3 (S2). Cái giá: S1, S3, S4. Nhịp "Khác với làng" có nguồn A. **Đạt** (F1 chỉ là căn cứ của một dòng nhỏ).
 - **§2.4:** lệnh bible §6 ra 306, ≤ 330. **Đạt** (F4: header cần ghi số).
 - **§2.5:** đã ghi từng ⚠ ở bảng trên.
-- **Không có số liệu nào thiếu nhãn.** "~15.000" là ASSUMPTION. "1997", "1/(N+1)", "1/6" có [S2]. "5 → 6" là truyện.
+- **Không có số liệu nào thiếu nhãn.** ("~15.000" đã bỏ.) "1997", "1/(N+1)", "1/6" có [S2]. "5 → 6" là truyện.
 
 ## Liên tục series
 - **ds15:** nhịp 3 dùng "tên chủ hộ tính ra một số" (ds15 nhịp 6), nhịp 5 và 9 lặp lại đúng hình "ô thứ sáu, mũi tên đổi hướng" của ds15 nhịp 12, và S1 giữ nguyên câu đã dùng ở ds15. Chỉ có F3 ở visual.
-- **ds43 → ds44:** teaser ds43 "làng mới xin vào sổ chung, thêm một cuốn sổ là chép lại gần hết" khớp hook và nhịp 2 ds44 ("gần hết", "làng mới xin vào sổ chung"). Visual ds43 (nhà ông Thủ Bạ, năm sổ nhắc ds15) khớp nhịp 2 ds44.
-- **ds44 → ds45:** teaser khớp hook ds45: chị Lái, người làng Lụa, cửa kho lương, "đưa luôn thẻ bài". Nhãn "Chương III · Tin nhau giữa các làng" đúng outline.
+- **ds43 → ds44:** teaser ds43 "hộ mới xin vào sổ chung, thêm một cuốn sổ là chép lại gần hết" khớp hook và nhịp 2 ds44 ("gần hết", "hộ mới xin vào sổ chung"). Visual ds43 (nhà ông Thủ Bạ, năm sổ nhắc ds15) khớp nhịp 2 ds44.
+- **ds44 → ds45:** teaser khớp hook ds45: chị Lái, người xóm Lụa, cửa kho lương, "đưa luôn thẻ bài". Nhãn "Chương III · Tin nhau giữa các xóm" đúng outline.
 - Ông Lành và ông Thủ Bạ dùng đúng như các tập trước. Tiếng mõ chỉ ở nhịp 9. Không dùng "dấu" cho hash.
 
 ## Code

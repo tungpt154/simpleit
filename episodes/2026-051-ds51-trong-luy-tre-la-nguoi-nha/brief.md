@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước.
 
 ## Ví dụ thực tế mở đầu
-Cổng làng kiểm kỹ, nhưng vào trong luỹ tre rồi thì kho, đình, phường không ai hỏi nữa; kẻ gian lọt vào đi khắp nơi.
+Cổng xóm Chợ kiểm kỹ (luỹ tre chỉ bao xóm Chợ), nhưng vào trong luỹ tre rồi thì kho, đình, phường không ai hỏi nữa; kẻ gian lọt vào đi khắp nơi.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Mô hình perimeter tin ngầm mọi thứ bên trong ranh giới mạng (NIST SP 800-207).

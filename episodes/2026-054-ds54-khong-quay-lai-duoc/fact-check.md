@@ -3,6 +3,7 @@
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
+- **Ghi chú 2026-11-03:** script đổi theo concept xóm (nhịp 2, 13 đổi VO) — cần fact-check lại; kết quả dưới là của v1.1.
 - **Kết quả:** **passed** (0 blocker · 0 major · 8 minor)
 
 ## Phương pháp (mình tự mở lại nguồn, không dựa vào tóm tắt của researcher)
@@ -38,7 +39,7 @@ Tải bằng `curl` vào `/private/var/folders/xd/zgc3m4b52fsbp6cf70w3qptc0000gp
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
 | 1 | "Quầy mới trục trặc. Quầy cũ thì đã dỡ rồi." · on-screen "Quầy mới trục trặc · quầy cũ đã dỡ" | Nhịp 1 (hook) | ASSUMPTION | brief | Truyện. Được nhịp 3 chứng minh (quầy cũ dỡ thì phải dựng lại từ đầu), nhịp 4–10 trả lời. Không hứa "không bao giờ lỗi" hay "quay lại tức thì". | — | — |
-| 2 | "Thị trấn Đình Sinh năm ấy có mười tám nghìn người." · "18.000 người" | Nhịp 2 | ASSUMPTION | season-2 §3 | Chương IV 17.000–20.000, không đi lùi. ds52 = 17.000 · ds53 = 17.500 · **ds54 = 18.000** · ds55 = 18.000 · ds56 "gần mười chín nghìn" · ds57–59 = 19.000 · ds60 = 20.000. Đơn điệu không giảm. | — | — |
+| 2 | [2026-11-03: bỏ câu mốc dân số "Thị trấn Đình Sinh năm ấy có mười tám nghìn người" và cartouche "18.000 người"; concept xóm không dùng số dân] | Nhịp 2 | ASSUMPTION | season-2 §1, §3 | Không còn mốc dân số. | — | — |
 | 3 | "Mỗi lần đổi quầy, làng dỡ dãy cũ rồi dựng dãy mới ngay chỗ ấy." | Nhịp 2 | ASSUMPTION | S1 (Introduction) | Hình của cách truyền thống "redeploy lên cùng bộ tài nguyên": đúng ý S1 ("Redeployment in traditional data centers is typically done on the same set of resources"). | — | — |
 | 4 | "Lần này quầy mới có chỗ lỗi. Muốn bán như cũ, phải dựng lại dãy cũ từ đầu. Cả chợ ngồi chờ." · "dựng lại dãy cũ từ đầu" | Nhịp 3 | ASSUMPTION | S1 | Khớp "redeployment of an earlier version from scratch. This process takes time, making the application potentially unavailable for long periods". Chú Tào lục kho khớp ds53 nhịp 12 (chú Tào lục sau bao thóc tìm quả cân cũ). | — | — |
 | 5 | "Cụ Bá ra lệ: dựng dãy mới ngay cạnh dãy cũ. Dãy mới bán thử cho vài người làng. Ổn rồi, người chỉ lối ở đầu chợ dẫn khách sang. Dãy cũ cứ để nguyên, có chuyện thì dẫn khách về." | Nhịp 4 | ASSUMPTION | S1, S3 | Ánh xạ đúng: alongside (S3), validate with test traffic (S1), redirect (S1), keep blue / roll back (S1, S3). "Bán thử cho vài người làng" dễ lẫn với canary ds53 (F4). | minor (F4) | Xem F4 |
@@ -60,7 +61,7 @@ Tải bằng `curl` vào `/private/var/folders/xd/zgc3m4b52fsbp6cf70w3qptc0000gp
 | 21 | "nên chuyển, cả chuyển ngược, không tức thì." | Nhịp 11 | FACT | S1 | **verified** (suy từ "how quickly can you complete a rollback … rollback can be challenging" trong đoạn DNS). Câu nằm sau "Chuyển qua DNS" nên không khái quát. Khớp với nhịp 8 ("nhanh hơn", không "tức thì"). | — | — |
 | 22 | Biểu tượng "dùng đến ngày…" (ds31) cạnh mũi tên còn trỏ vào blue | Nhịp 11 visual | ASSUMPTION | ds31 | Khớp ds31 nhịp 6, 12: trang "dùng đến ngày…" = TTL, tối đa. Không giảng lại TTL. | — | — |
 | 23 | "Muốn quay lại được thì đừng dỡ đường cũ khi chưa chắc đường mới." | Nhịp 12 | OPINION (đúng về kỹ thuật) | S3, S1 | Khớp outline hàng 54. Đã đánh dấu OPINION. Không nói quá: không "đảm bảo quay lại". Nhịp 10 đã nêu thêm chuyện dữ liệu. | — | — |
-| 24 | "Nhưng rồi… muốn thêm ô 'làng' vào sổ nợ, mà hai dãy quầy dùng chung một cuốn sổ." · "Tập sau: Đổi mẫu sổ khi chợ đang mở" | Nhịp 13 | ASSUMPTION | outline hàng 54/55 | Khớp cột "Mầm tập sau" hàng 54 và tên hàng 55. Khớp ds55 nhịp 1 (ông Lành, bút lông, ô trống cạnh ô "tên", chợ vẫn đông). Không lộ expand/contract. | — | — |
+| 24 | "Nhưng rồi… muốn thêm ô 'xóm' vào sổ nợ, mà hai dãy quầy dùng chung một cuốn sổ." (đổi 2026-11-03; trước: ô 'làng') · "Tập sau: Đổi mẫu sổ khi chợ đang mở" | Nhịp 13 | ASSUMPTION | outline hàng 54/55 | Khớp cột "Mầm tập sau" hàng 54 và tên hàng 55. Khớp ds55 nhịp 1 (ông Lành, bút lông, ô trống cạnh ô "tên", chợ vẫn đông). Không lộ expand/contract. | — | — |
 | 25 | Outro "Follow kênh và ấn thích để không bỏ lỡ video mới!" | Đuôi tập | — | `outro.vi.txt` | Đúng nguyên văn `series/dinh-sinh/outro.vi.txt`, không tính vào số âm tiết. | — | — |
 
 ## Danh sách lỗi và đề xuất sửa
@@ -83,7 +84,7 @@ Tải bằng `curl` vào `/private/var/folders/xd/zgc3m4b52fsbp6cf70w3qptc0000gp
 | Không nói "rollback luôn an toàn / tức thì" | Nhịp 8 ("miễn là…"), nhịp 10, nhịp 11 | **Đạt.** Có điều kiện bên cũ chưa dỡ, dữ liệu và DNS. Câu kết cũng không "đảm bảo". |
 | Không nói "tốn gấp đôi" | Nhịp 5, 9 | **Đạt.** "Nuôi hai dãy quầy một thời gian" / "tốn thêm một môi trường". |
 | Không hứa "không ngừng chợ chút nào" / zero-downtime | Toàn tập | **Đạt.** Không có. |
-| Không hứa số liệu (nhanh gấp N lần, thời gian chờ) | Toàn tập | **Đạt.** Ngoài mốc dân số chỉ có "18.000". Không số phút, giây, tỉ lệ. |
+| Không hứa số liệu (nhanh gấp N lần, thời gian chờ) | Toàn tập | **Đạt.** Không số phút, giây, tỉ lệ. |
 | "Khác với làng" có nguồn | Nhịp 11 | **Đạt** (S1, kèm F1). Có S6 và Elastic Beanstalk docs củng cố ý chung "cập nhật không tức thì". |
 | Canary là ds53 (không giảng ở đây) | Toàn tập | **Đạt.** Không có chữ "canary". Xem F4 về hình. |
 | Không tên hãng/sản phẩm trên màn hình | Toàn tập | **Đạt.** Chỉ có `blue`, `green`, `rollback`, `shared data`, `database`, `DNS`, `TTL`. |
@@ -158,8 +159,8 @@ Các câu nhịp 9–11 đã soát lại:
 Chạy nguyên văn trong thư mục tập: `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` → **313**. Khớp header (313), ≤ 330. **Đạt.**
 
 ## (4) Liên tục với ds53, ds55 hiện tại
-- **ds53 (v1.1):** nhịp 12 teaser (quả cân cũ đã cất kho, "Tập sau: Không quay lại được") nối đúng ds54 nhịp 1, 3. Mốc 17.500 → 18.000 (không đi lùi). Không còn chữ "canary" trong ds54.
-- **ds55 (v1.2):** nhịp 1 (ông Lành, ô mới bên cạnh ô "tên", chợ vẫn đông) nối ds54 nhịp 13; nhịp 3 dùng cùng hình ds54 nhịp 4–6 (hai dãy, người chỉ lối ở đầu chợ, ông Lành với một cuốn sổ); nhịp 6 "quầy cũ dùng được cho tới bước cuối" khớp ds54 nhịp 10. Mốc 18.000 khớp. Tên tập sau "Đổi mẫu sổ khi chợ đang mở" khớp. Không mâu thuẫn.
+- **ds53 (v1.1):** nhịp 12 teaser (quả cân cũ đã cất kho, "Tập sau: Không quay lại được") nối đúng ds54 nhịp 1, 3. (mốc dân số đã bỏ 2026-11-03.) Không còn chữ "canary" trong ds54.
+- **ds55 (v1.2):** nhịp 1 (ông Lành, ô mới bên cạnh ô "tên", chợ vẫn đông) nối ds54 nhịp 13; nhịp 3 dùng cùng hình ds54 nhịp 4–6 (hai dãy, người chỉ lối ở đầu chợ, ông Lành với một cuốn sổ); nhịp 6 "quầy cũ dùng được cho tới bước cuối" khớp ds54 nhịp 10. Tên tập sau "Đổi mẫu sổ khi chợ đang mở" khớp. Không mâu thuẫn.
 
 ## (5) Quy ước ẩn dụ, PII
 - Lời đọc và on-screen: không có "dấu", "mã tóm tắt", "bảng", "hòm thư", "tráp thư", "thẻ tre", "số hiệu", "người lạ" (chỉ xuất hiện trong dòng ghi chú liệt kê từ cấm). "Tiếng mõ" chỉ ở nhịp 7. "Cuốn sổ" = database; "con ấn đỏ" nhịp 12 là con dấu tranh, không phải chữ ký số. Không tên hãng/sản phẩm trên màn hình.

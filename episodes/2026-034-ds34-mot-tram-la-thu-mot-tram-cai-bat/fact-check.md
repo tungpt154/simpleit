@@ -17,7 +17,7 @@ Phương pháp: tải lại bằng curl và grep nguyên văn: RFC 9110, 2681, 7
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
 | 1 | "Một trăm cái bát… một trăm chuyến đò." | Hook, nhịp 1 (VO + on-screen) | ASSUMPTION | — | Nhịp 5 chứng minh (100 lá, 100 chuyến). Khớp teaser ds33 nhịp 14 ("một trăm món gốm, mỗi món một lá thư, một chuyến đò") | — | — |
-| 2 | "Vùng Đình Sinh, năm ấy có năm làng. Hỏi gì làng Gốm, phải gửi thư qua đò, chờ thư về." | Nhịp 2 | ASSUMPTION | — | Hư cấu, đúng season-2 §3 (làng Gốm bên kia sông) | — | — |
+| 2 | "Làng giờ có năm xóm. Hỏi gì xóm Gốm, phải gửi thư qua đò, chờ thư về." | Nhịp 2 | ASSUMPTION | — | Hư cấu, đúng season-2 §3 (xóm Gốm bên kia sông) | — | — |
 | 3 | Visual nhịp 2: "**Hòm thư** có khoá chung (nhắc ds33) chỉ vẽ một lần" | Nhịp 2 (visual) | — | season-2 §5 | Sai từ ẩn dụ: season-2 §5 quy định cái được khoá chung là **tráp thư**, "không gọi 'hòm thư' — hòm thư là message queue". ds33 dùng "tráp thư" | minor | Đổi thành "**Tráp thư** có khoá chung (nhắc ds33) chỉ vẽ một lần". Cũng áp dụng cho mọi chỗ storyboard nhắc lại |
 | 4 | "Hỏi một món: một chuyến. Viết thư thì nhanh, ngồi đò mới lâu." · "Mười món: mười chuyến. Lá này về, lá kia mới đi." · "100 kiểu bát — 100 lá thư — 100 chuyến… Tối rồi, chưa đủ giá." | Nhịp 3–5 | ASSUMPTION | — | Hư cấu; "lá này về, lá kia mới đi" dựng đúng điều kiện tuần tự mà nhịp 9 dùng | — | — |
 | 5 | Cam: "Gộp lại." Một lá cả danh sách, một chuyến đi về. Cái giá: chờ ghi đủ mới gửi; lá có hạn; dòng hỏi nhầm thì có quầy trả cả lá, có quầy điền từng dòng, ghi rõ dòng nào thiếu | Nhịp 6 | ASSUMPTION | (đối ứng S7, S9, S10, S12, S14) | Ẩn dụ đúng: có giá, có giới hạn, lỗi từng phần **tuỳ quầy**. Câu dài nhất tập (59 từ) và lặp gần nguyên ý ở nhịp 10–11 — xem #F1 | — (xem #F1) | Rút gọn, xem #F1 |
@@ -36,7 +36,7 @@ Phương pháp: tải lại bằng curl và grep nguyên văn: RFC 9110, 2681, 7
 | 18 | "Khác với làng ở chỗ: chuyến đầu đắt hơn, phải mở kết nối, bắt tay trước. Các lá sau dùng lại kết nối, khỏi bắt tay lại, nhưng hỏi rồi chờ thì mỗi lá vẫn một lượt." | Nhịp 13 | FACT | S4, S5, S6 | Về kỹ thuật: verified (RFC 7413 "3WHS… adds one RTT"; RFC 9846 §2 handshake trước Application Data; RFC 9112 §9.3 persistent connections; vế "hỏi rồi chờ" có điều kiện đúng vì §9.3.2 pipelining). Nhưng **không phải điểm "khác với làng"** — mâu thuẫn với chính truyện làng ds33 và lặp ds33 — xem #F2 | **major** | Dùng phương án dự phòng (gửi song song), xem #F2 |
 | 19 | (Ngầm) "Các lá sau… khỏi bắt tay lại" | Nhịp 13 | FACT | S6 | partially — chỉ đúng khi kết nối còn được giữ (S6 §9.3 là mặc định, nhưng kết nối có thể bị đóng; mở lại thì bắt tay lại, có thể rút gọn bằng resumption — RFC 9846 §2.2) | minor | Nếu vẫn giữ nhịp 13 hiện tại: "…**nếu giữ kết nối**, các lá sau khỏi bắt tay lại". Nếu đổi theo #F2 thì không còn áp dụng |
 | 20 | "Thư nhẹ mà đường xa, thì cái đắt là số chuyến, không phải số chữ." | Nhịp 14 (câu kết, cartouche) | OPINION | S3, S4, S7 | Chấp nhận — câu có điều kiện "thư nhẹ mà đường xa"; ⚠34 "quy tắc cho request nhỏ, không phải định luật" — **đạt**. Gắn OPINION đúng. S7 "don't make your I/O requests too large" là giới hạn của quy tắc, script đã ghi | — | — |
-| 21 | "Nhưng rồi… gộp rồi vẫn xa: làng Chè đi về ba ngày, chỉ để xem mẫu hàng." · **Tập sau:** Làng Chè chờ ba ngày | Nhịp 15 | ASSUMPTION | season-2 §3 | Khớp outline hàng 34 "Mầm tập sau", tên tập 35, và ds35: hook "Xem một cuốn danh mục… mất ba ngày đường", nhịp 2 `đi về ~3 ngày`, nhịp 4 "Gộp cả danh sách vào một lá thư rồi — vẫn ba ngày (hình đã quen từ tập 34)" | — | — |
+| 21 | "Nhưng rồi… gộp rồi vẫn xa: xóm Chè đi về ba giờ, chỉ để xem mẫu hàng." · **Tập sau:** Xóm Chè chờ ba giờ | Nhịp 15 | ASSUMPTION | season-2 §3 | Khớp outline hàng 34 "Mầm tập sau", tên tập 35, và ds35: hook "Xem một cuốn danh mục… mất ba giờ đường", nhịp 2 `đi về ~3 ngày`, nhịp 4 "Gộp cả danh sách vào một lá thư rồi — vẫn ba giờ (hình đã quen từ tập 34)" | — | — |
 | 22 | Header: "**Số âm tiết (VO):** ~327 (đếm tay theo từ…)" | Header | — | season-2 §2.4 | wrong — chạy nguyên lệnh bible §6 trong repo ra **347** (> 330). season-2 §2.4 cấm đếm tay và yêu cầu ghi kết quả lệnh vào header | **major** (cùng #F1) | Cắt ≥ 17 từ, xem #F1; ghi kết quả lệnh vào header |
 | 23 | `[S5]` = RFC 8446 | Nhãn nhịp 13, sources.md | FACT (trích dẫn) | S5 | Nguồn đã bị thay thế — xem #F3 | **major** | Xem #F3 |
 | 24 | Ghi chú cho fact-checker, nhịp 11: "khớp với việc AIP-231 nguyên khối và **DynamoDB BatchGetItem thành công một phần**" (ý: quầy "ghi rõ dòng nào thiếu") | Ghi chú script / sources | — | S13 | wrong (lập luận, không phải lời đọc) — xem #F7 | minor | Xem #F7 |
@@ -117,7 +117,7 @@ VO nhịp 11 là câu khái quát, đúng nhờ S9 (AIP-233 `failed_requests` th
 ## Liên tục với ds33 / ds35
 
 - **ds33 → ds34:** teaser ds33 ("bà Hai đặt một trăm món gốm, mỗi món một lá thư, một chuyến đò") khớp hook và nhịp 5 của ds34. Cam (đã lớn, khăn đỏ, trưởng trạm thư) và bà Hai (khăn đen) nhất quán. Chỗ chưa khớp: nhịp 13 (#F2) và chữ "hòm thư" ở visual nhịp 2 (#3).
-- **ds34 → ds35:** teaser khớp hook ds35 ("Xem một cuốn danh mục… mất ba ngày đường"), khớp nhịp 4 ds35 (lá thư gộp "hình đã quen từ tập 34", "vẫn ba ngày") và tên tập 35. Áp #F2 không ảnh hưởng ds35.
+- **ds34 → ds35:** teaser khớp hook ds35 ("Xem một cuốn danh mục… mất ba giờ đường"), khớp nhịp 4 ds35 (lá thư gộp "hình đã quen từ tập 34", "vẫn ba giờ") và tên tập 35. Áp #F2 không ảnh hưởng ds35.
 - Lưu ý ngoài phạm vi tập này: `gates.fact_check` của ds33 và ds35 vẫn đang `pending`. Nếu ds33 đổi nhịp 4/6/11 thì phải soát lại #F2.
 
 ## Code
@@ -140,7 +140,7 @@ VO nhịp 11 là câu khái quát, đúng nhờ S9 (AIP-233 `failed_requests` th
 - [x] Checklist ẩn danh — không áp dụng (không có EXPERIENCE)
 - [x] Checklist bảo mật — không áp dụng (không phải nội dung SEC; nhắc TLS chỉ ở mức khái niệm)
 - Tên công nghệ thật (Rails) chỉ xuất hiện như ví dụ minh hoạ có nguồn A, không đánh giá công nghệ (bible §7.6) — đạt. AWS/Google/Kafka chỉ nằm trong nguồn, không lên màn hình.
-- Nhân vật thiện lương, không gắn vùng miền; tên làng theo nghề (season-2 §3, §4) — đạt.
+- Nhân vật thiện lương, không gắn vùng miền; tên xóm theo nghề (season-2 §3, §4) — đạt.
 
 ## Tổng kết
 - Blocker: 0 · **Major: 3** (#F1/#22 độ dài 347 > 330 · #F2/#18 nhịp "Khác với làng" mâu thuẫn và lặp ds33 · #F3/#23 S5 là RFC 8446 đã bị RFC 9846 thay thế) · Minor: 6 (#3 "hòm thư" → "tráp thư" · #11 "chatty API" không có trong S7 · #15 "món đầu phải chờ gom" · #19 "khỏi bắt tay lại" thiếu điều kiện, nếu giữ nhịp 13 cũ · #F7/#24 nguồn cho lô đọc báo từng món · #6 thứ tự nhãn S2/S1, tuỳ chọn)

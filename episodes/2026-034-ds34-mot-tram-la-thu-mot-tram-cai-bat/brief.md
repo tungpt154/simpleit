@@ -36,7 +36,7 @@ Con số độ trễ cụ thể không nguồn, HTTP/2 multiplexing chi tiết, 
 ## Ràng buộc
 - Nội dung kinh nghiệm cần ẩn danh? không
 - Nội dung bảo mật? không
-- Series / tập liên quan: ds33 (mỗi chuyến tốn công), ds35 (làng Chè xa)
+- Series / tập liên quan: ds33 (mỗi chuyến tốn công), ds35 (xóm Chè xa)
 
 ## Ghi chú sau research (2026-11-01)
 - KĐ1: bỏ chữ "phần lớn" → "một phần đáng kể" hoặc có điều kiện.

@@ -1,6 +1,6 @@
-# Brief — Làng Chè chờ ba ngày
+# Brief — Xóm Chè chờ ba giờ
 
-- **ID:** 2026-035-ds35-lang-che-cho-ba-ngay
+- **ID:** 2026-035-ds35-xom-che-cho-ba-gio
 - **Series:** Chuyện làng Đình Sinh — mùa 2, tập 35/60 (xem `series/dinh-sinh/bible.md`, `series/dinh-sinh/season-2.md`, `series/dinh-sinh/outline-s2.md` hàng 35)
 - **Pillar:** SYS
 - **Format:** series (explainer dạng truyện ẩn dụ)
@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem mùa 1.
 
 ## Ví dụ thực tế mở đầu
-Làng Chè (xa nhất, đi về ~3 ngày — ASSUMPTION) muốn xem mẫu hàng, danh mục phải về tận Đình Sinh.
+Xóm Chè (xa nhất, đi về ~3 giờ — ASSUMPTION) muốn xem mẫu hàng, danh mục phải về tận Đình Sinh.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. CDN: mạng các máy chủ đặt ở nhiều nơi, giữ bản sao nội dung để phục vụ người dùng từ chỗ gần hơn origin (RFC 3466/6707).

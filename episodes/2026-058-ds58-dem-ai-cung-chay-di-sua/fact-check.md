@@ -50,12 +50,12 @@ Tải về `/tmp/fc58dl/` (ngoài repo), chuyển bằng `pdftotext` rồi grep 
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
 | 1 | "Đêm ấy, ai cũng chạy đi sửa. Mà chẳng ai nghe ai." · **Ai cũng chạy đi sửa · chẳng ai nghe ai** | Hook (nhịp 1) | ASSUMPTION | — | Nối đúng mầm ds57 nhịp 14 ("một đêm, đơn trễ hàng loạt. Cả làng chạy ra, mỗi người sửa một kiểu") và outline hàng 57. Nhịp 3 ("mười lệnh ngược nhau") và nhịp 4 chứng minh hook. Không hứa "sửa xong ngay". | — | — |
-| 2 | "Thị trấn Đình Sinh năm ấy có mười chín nghìn người." · cartouche "19.000 người" | Nhịp 2 | ASSUMPTION | season-2 §3 | Mốc chương IV 17.000–20.000. Đối chiếu: ds53 = 17.500; ds54, ds55 = 18.000; ds56 = "gần 19.000"; **ds57 = 19.000**; ds59 = 19.000; ds60 = 20.000. Không đi lùi, không thấp hơn ds57. | — | — |
+| 2 | [bản cũ, đã đổi 2026-11-03] "Thị trấn Đình Sinh năm ấy có mười chín nghìn người." · cartouche "19.000 người" → nay: "Làng giờ có năm xóm." (không số dân) | Nhịp 2 | ASSUMPTION | season-2 §3 | Mốc chương IV 17.000–20.000. Đối chiếu: ds53 = 17.500; ds54, ds55 = 18.000; ds56 = "gần 19.000"; **ds57 = 19.000**; ds59 = 19.000; ds60 = 20.000. Không đi lùi, không thấp hơn ds57. | — | — |
 | 3 | "Một đêm, đơn giao trễ hàng loạt. Anh Tuần đánh trống dồn." | Nhịp 2 | ASSUMPTION | ds29, ds57 | Trống dồn = alerting (ds29; ds29 teaser cũng "tiếng trống dồn"). Không nêu nguyên nhân trễ, đúng ý header. Chi tiết visual "lời hứa… treo ở trạm" lệch ds57 (biển ở **cổng chợ**) và "trạm" là hình API gateway (ds36) → F7. | minor (F7) | Xem F7 |
-| 4 | "Cả làng chạy ra. Người bảo đóng kho, người bảo mở. Mười người, mười lệnh ngược nhau. Bác Thiết nhận ba lệnh một lúc… Các làng bên chờ hàng, không ai báo họ một lời." | Nhịp 3 | ASSUMPTION | S1, S3 (nguyên tắc) | Truyện, không phải số liệu; nguồn chỉ nêu nguyên tắc, không nêu "đêm nào cũng rối". "Mười" chỉ là hình ảnh. Không có khẳng định kỹ thuật riêng. Không vẽ nguyên nhân gây trễ. | — | — |
-| 5 | "Giữa đêm, cụ Bá bước ra sân đình, lập lệ. Giao quyền cho một người làm chỉ huy; ai cũng chỉ nghe người ấy." | Nhịp 4 | ASSUMPTION | (S1) | Khớp S1: "the appropriate authority designates a single Incident Commander" (trong truyện cụ Bá = thẩm quyền; trong một thẩm quyền). "Ai cũng chỉ nghe một người" là cách nói của truyện (4 người, một cấp); cấp lớn hơn xem nhịp 7, 10. Cuộn lệnh có dấu đỏ = giao quyền, không dùng thẻ tre. | — | — |
-| 6 | "Một người lo báo tin cho các làng, một người ghi sổ diễn biến, thợ chỉ làm việc chỉ huy giao. Việc đầu: chặn chỗ ùn lan ra. Tìm vì sao, để sau." | Nhịp 4 | ASSUMPTION | (S1, S4) | Truyện, ánh xạ vai đúng nguồn: PIO/Liaison, Documentation Unit, Operations "achieve the incident objectives established by the Incident Commander". Cam khăn đỏ + túi chàm, ông Lành, bác Thiết khớp `cast.md`. "Sổ diễn biến" tách khỏi "sổ trực" ds29. | — | — |
-| 7 | "Cái giá: phải định vai từ trước, và phải tập đều. Kẻo đến lúc cháy mới đi chọn người, thì đã muộn." | Nhịp 5 | ASSUMPTION | — | Phần truyện, nhưng chính truyện đã chọn chỉ huy giữa đêm mà vẫn ổn, nên "thì đã muộn" là cường điệu tu từ. Cùng vấn đề với #19 → F5. | minor (F5) | Xem F5 |
+| 4 | "Cả làng chạy ra. Người bảo đóng kho, người bảo mở. Mười người, mười lệnh ngược nhau. Bác Thiết nhận ba lệnh một lúc… Các xóm bên chờ hàng, không ai báo họ một lời." | Nhịp 3 | ASSUMPTION | S1, S3 (nguyên tắc) | Truyện, không phải số liệu; nguồn chỉ nêu nguyên tắc, không nêu "đêm nào cũng rối". "Mười" chỉ là hình ảnh. Không có khẳng định kỹ thuật riêng. Không vẽ nguyên nhân gây trễ. | — | — |
+| 5 | "Cụ Bá bước ra sân đình. Chỉ huy và người lo báo tin, cụ đã cử từ trước: anh Tuần chỉ huy, Cam báo tin cho các xóm. Ai cũng chỉ nghe một người." (v1.3, 2026-11-03; bản cũ: cụ Bá lập lệ giữa đêm) | Nhịp 4 | ASSUMPTION | (S1) | Khớp S1: "the appropriate authority designates a single Incident Commander" (trong truyện cụ Bá = thẩm quyền; trong một thẩm quyền). "Ai cũng chỉ nghe một người" là cách nói của truyện (4 người, một cấp); cấp lớn hơn xem nhịp 7, 10. Cuộn lệnh có dấu đỏ = giao quyền, không dùng thẻ tre. | — | — |
+| 6 | "Một người lo báo tin cho các xóm, một người ghi sổ diễn biến, thợ chỉ làm việc chỉ huy giao. Việc đầu: chặn chỗ ùn lan ra. Tìm vì sao, để sau." | Nhịp 4 | ASSUMPTION | (S1, S4) | Truyện, ánh xạ vai đúng nguồn: PIO/Liaison, Documentation Unit, Operations "achieve the incident objectives established by the Incident Commander". Cam khăn đỏ + túi chàm, ông Lành, bác Thiết khớp `cast.md`. "Sổ diễn biến" tách khỏi "sổ trực" ds29. | — | — |
+| 7 | "Cái giá: phải định vai từ trước, và phải tập đều. Kẻo đến lúc cháy mới đi chọn người, thì đã muộn." | Nhịp 5 | ASSUMPTION | — | Phần truyện, nhưng (v1.3: chỉ huy đã được cử từ trước nên truyện khớp với cái giá "định vai từ trước"); "thì đã muộn" là cường điệu tu từ. Cùng vấn đề với #19 → F5. | minor (F5) | Xem F5 |
 | 8 | "Trong hệ thống, đây là **incident response**, ứng phó sự cố." · `INCIDENT RESPONSE` · ứng phó sự cố | Nhịp 6 | FACT | S4 (Exec Summary), S1 | **verified.** "Incident response" là thuật ngữ của NIST (tên SP 800-61r3); NIMS dùng "incident management". Cùng nằm một nhịp với `incident commander` (NIMS) nhưng on-screen đã ghi nguồn vai → chấp nhận. | — | — |
 | 9 | "Người chỉ huy gọi là **incident commander**." · `incident commander` · *vai này mượn từ NIMS/ICS (FEMA)* | Nhịp 6 | FACT | S1 glossary, S3, S2; S4 (không có) | **verified** (⚠ 58). Định nghĩa IC có nguyên văn ở S1 và S3. r3 và r2 không có "commander". VO không nói "NIST khuyến nghị". Hai chỗ diễn đạt nhỏ: "mượn" (ai mượn?) và thiếu "Mỹ" → F3. | minor (F3) | Xem F3 |
 | 10 | Sơ đồ: `incident commander` nối `communications` (Cam), `documentation` (ông Lành), `operations` (bác Thiết) | Nhịp 6 (visual/on-screen) | FACT | S1, S4, S6 (B) | **partially.** `documentation` ≈ Documentation Unit (S1), `operations` ≈ Operations Section (S1, S6). `communications` không phải tên vai của NIMS: ở NIMS đó là đơn vị lo thiết bị liên lạc; vai báo tin là PIO/Liaison (S1), còn "Communication" là tên vai của Google SRE (S6, hạng B). Nhịp 6 chưa có chú thích "ví dụ" (chỉ nhịp 7 có). Tag nhịp 6 chưa có S6. | minor (F2) | Xem F2 |
@@ -105,7 +105,7 @@ Tải về `/tmp/fc58dl/` (ngoài repo), chuyển bằng `pdftotext` rồi grep 
 |---|---|---|
 | **58:** NIST SP 800-61r3 không mô tả vai incident commander — dùng NIMS/ICS | Nhịp 6 (VO + on-screen), header, ghi chú | **Đạt.** Tự grep r3 và r2: "commander" = 0, "ICS/NIMS/Incident Command" = 0 trong r3. Vai IC dẫn NIMS/ICS (S1, S3). VO không nói NIST khuyến nghị IC. Có dòng "vai này mượn từ NIMS/ICS (FEMA)" (xem F3 để chỉnh chữ). |
 | Outline 58: "một người chỉ huy; mỗi người chỉ nghe một người" | Nhịp 4, 7, 11 | **Đạt.** Đúng trong phạm vi một thẩm quyền (câu kết = OPINION, có ghi chú Unified Command). |
-| Outline 58: "một người lo báo tin cho các làng; người ghi sổ; người làm" | Nhịp 4, 6, 7 | **Đạt có chỉnh.** Có ghi "ví dụ, không phải danh sách chuẩn" ở nhịp 7 (thêm vào VO: F1; nhịp 6: F2). |
+| Outline 58: "một người lo báo tin cho các xóm; người ghi sổ; người làm" | Nhịp 4, 6, 7 | **Đạt có chỉnh.** Có ghi "ví dụ, không phải danh sách chuẩn" ở nhịp 7 (thêm vào VO: F1; nhịp 6: F2). |
 | Outline 58: "chặn thiệt hại trước, tìm nguyên nhân sau" — không tuyệt đối | Nhịp 8 | **Đạt có chỉnh.** VO dùng "ưu tiên", có giữ bằng chứng; on-screen thiếu chữ "ưu tiên" (F4). Không có chữ "luôn". |
 | Outline 58: "phải tập trước, phải định vai trước" | Nhịp 5, 9 | **Đạt có chỉnh.** Nguồn đủ (GV.RR-02, §2.3, ID.IM-02, S1) nhưng mạnh hơn chữ "can/may" của NIST (F5). |
 | Cái giá được nói rõ (bible §7.3) | Nhịp 5, 9 | **Đạt.** |
@@ -113,7 +113,7 @@ Tải về `/tmp/fc58dl/` (ngoài repo), chuyển bằng `pdftotext` rồi grep 
 | Không con số về thời gian xử lý / tỉ lệ cải thiện / span of control 1:5 | Toàn tập | **Đạt.** Chỉ có mốc dân số (hư cấu). |
 | ⚠ 57 (SLO ≠ SLA, 100%) | Toàn tập | **Đạt.** Không nhắc lại 98/99/100. Hình lời hứa "mọi đơn giao trong ngày" chỉ là cảnh nền, không chữ số. |
 | ⚠ 59 (không đổ lỗi ≠ không ai chịu trách nhiệm) | Nhịp 12 | **Đạt.** Truyện ds58 không có cảnh tìm người có lỗi. Chỉ còn F6 (chéo tập). |
-| Quy ước ẩn dụ | Toàn tập | **Đạt.** "Dấu" = chữ ký: cuộn lệnh có dấu đỏ của cụ Bá = lệnh giao quyền có xác nhận, không lẫn nghĩa khác; không thẻ tre (rate limit), không hòm thư, không số hiệu, không "bảng", không người lạ; tiếng mõ chỉ ở nhịp 6; trống anh Tuần = alerting (ds29); "sổ diễn biến" ≠ "sổ trực". Màu: không có chị Lái/Dừa, bà Lụa/Mít cùng khung. |
+| Quy ước ẩn dụ | Toàn tập | **Đạt.** "Dấu" = chữ ký: cuộn lệnh có dấu đỏ của cụ Bá = lệnh giao quyền có xác nhận, không lẫn nghĩa khác; không thẻ tre (rate limit), không hòm thư, không số hiệu, không "bảng", không người lạ; tiếng mõ chỉ ở nhịp 6; trống anh Tuần = alerting (ds29); "sổ diễn biến" ≠ "sổ trực". Màu: không có chị Lái/Dừa, bà Tơ/Mít cùng khung. |
 
 ## Tiêu chuẩn mùa 2 (season-2 §2)
 - **§2.1 Nguồn A cho từng giải pháp:** một chỉ huy / mỗi người một cấp trên (S1, S3) · giao quyền (S1 Delegation of Authority; S4 GV.RR-02 R2) · báo tin (S1 PIO/Liaison; S4 RS.CO) · ghi sổ diễn biến (S1 Documentation Unit; S4 RS.AN-06) · xử lý theo mục tiêu chỉ huy (S1 Operations) · containment (S4 RS.MI-01) · cái giá định vai, quyền, tập (S4 GV.RR-02, §2.3, ID.IM-02; S1) · Khác với làng (S1, S2, S4 §2.2). **Đạt.** Mình đã tự mở lại tất cả. Chỉ riêng thứ tự "chặn trước, tìm sau" chỉ có hạng B làm câu chốt (F4), đã hạ giọng bằng "ưu tiên".
@@ -125,8 +125,8 @@ Tải về `/tmp/fc58dl/` (ngoài repo), chuyển bằng `pdftotext` rồi grep 
 ## Liên tục series
 - ds57 → ds58: hook và nhịp 2 nối đúng teaser ds57 nhịp 14; dân số 19.000 = ds57. Chi tiết "treo ở trạm" lệch ds57 "cổng chợ" (F7).
 - ds29: anh Tuần, trống dồn (alerting), sổ trực khác "sổ diễn biến": khớp.
-- ds58 → ds59: teaser và tên tập khớp outline; ds59 nhịp 2 ("cái trống đã ngừng, ds58", 19.000 người) khớp. Lệch visual nhân vật bị chỉ (F6).
-- ds60: 20.000 người, không đi lùi.
+- ds58 → ds59: teaser và tên tập khớp outline; ds59 nhịp 2 ("cái trống đã ngừng, ds58") khớp. Lệch visual nhân vật bị chỉ (F6).
+- (Số dân đã bỏ 2026-11-03 ở ds57–ds60.)
 - Nhân vật: anh Tuần, cụ Bá, ông Lành, bác Thiết, Cam (đã lớn) khớp `cast.md` và season-2 §4.
 
 ## Code
@@ -149,6 +149,7 @@ Tải về `/tmp/fc58dl/` (ngoài repo), chuyển bằng `pdftotext` rồi grep 
 
 # Vòng 2 — kiểm lại script v1.1 (sau khi sửa F1–F9)
 
+- **Lưu ý 2026-11-03:** script đã đổi sang v1.2 (concept xóm: bỏ "thị trấn", số dân 19.000; đổi tên nhân vật/xóm; VO nhịp 2 đổi). Kết luận kỹ thuật không đổi; các trích dẫn cũ giữ làm lịch sử. Cần fact-check lại bản v1.2.
 - **Script đã kiểm:** script.vi.md (v1.1), outline-s2.md hàng 58 (đã đồng bộ), `research/sources.md`
 - **Người/agent kiểm:** fact-checker (độc lập, vòng 2)
 - **Ngày:** 2026-11-01

@@ -32,7 +32,7 @@ Câu kết ở đây là bản nháp; scriptwriter có thể chỉnh nhưng gi�
 | 18 | Bảng vừa xoá, cả chợ ùa vào kho | Bảng vừa xoá, hai trăm người cùng chạy vào kho hỏi giá; kho ngập. | Chỉ một người đi hỏi, ai cũng đợi người đó; viết giá mới trước khi xoá giá cũ; các bảng không xoá cùng giờ. | **Cache stampede (thundering herd)** · request coalescing, refresh-ahead, TTL jitter | "Cái bảng không chỉ giúp trả lời nhanh. Nó đang che chắn cho cả cái kho." | Xóm Đông chuyển mười bao gạo sang xóm Đoài. |
 | 19 | Mười bao gạo đi nửa đường | Sổ xóm Đông đã trừ mười bao, xe lật giữa đường, sổ xóm Đoài chưa cộng: mười bao "biến mất" trên giấy. | Chia thành từng bước, bước nào cũng có cách hoàn tác (không nhận được thì xóm Đông ghi hoàn); hoặc hai sổ cùng "giữ chỗ" chờ một người hô "ghi" (chậm, người hô vắng thì cả hai treo). | **Distributed transaction** · atomicity, saga & compensating action, two-phase commit | "Trong một cuốn sổ, ghi là xong. Giữa hai cuốn sổ, phải tính cả lúc đang đi nửa đường." | Lò rèn bác Thiết nhận làm đủ mọi thứ. |
 
-## Chương III — Làng thành thị trấn (tập 20–30): kiến trúc, an toàn, vận hành
+## Chương III — Làng đông lên (tập 20–30): kiến trúc, an toàn, vận hành
 
 | # | Tên tập | Chuyện làng | Làng xoay xở (giá phải trả) | Khái niệm chính · liên quan | Câu kết (nháp) | Mầm tập sau |
 |---|---|---|---|---|---|---|

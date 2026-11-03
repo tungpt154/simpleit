@@ -31,7 +31,7 @@ Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc �
 - Kiểm các ⚠ của tập này trong `outline-s2.md` (hàng 54: rollback khó khi dữ liệu/schema đã đổi; ⚠ sổ dùng chung thì quay lại không trọn).
 - Độ dài: lệnh bible §6 nguyên văn ≤ 330 (đếm tay thường thấp hơn 20–30).
 - Quy ước ẩn dụ: "dấu" = chữ ký số; "mã tóm tắt" = hash; "bảng" = cache; "hòm thư" = message queue; "tráp thư" = thư được TLS bảo vệ; "thẻ bài" = xác thực; "thẻ tre" = rate limit; "số hiệu" chỉ cho idempotency key; "người lạ" = kẻ gian; tiếng mõ chỉ là tín hiệu chuyển phần Engineering.
-- Mốc dân số chương IV: ds53 ≈ 17.000–18.000, không đi lùi → ds54 dùng "mười tám nghìn".
+- Mốc dân số: đã bỏ 2026-11-03 (concept xóm; không số dân ở mùa 2).
 
 ## Ngoài phạm vi
 Canary / chuyển dần theo tỉ lệ (ds53), cách đổi cấu trúc dữ liệu từng bước expand/contract (ds55), feature flag (ds56), tên sản phẩm/hãng cụ thể ngoài ví dụ có nguồn, số liệu thời gian/chi phí, chi tiết Kubernetes. Không hứa "không ngừng chợ chút nào".

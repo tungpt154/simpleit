@@ -12,12 +12,12 @@ Demo **kiểm chứng khái niệm** (brief không có code trên màn hình). M
 - Khoá sinh trong thư mục tạm và bị xoá khi chạy xong; không có khoá nào được lưu.
 
 ## Kết quả chính (khớp notes.md)
-1. `1a`/`1c`: cùng một IdP, cùng một người (`chi-lai`), hai làng đều xác thực được bằng khoá công khai của IdP — không làng nào giữ mật khẩu của chị [S2 §1, §3.2.3].
-2. `1b`: xác thực OK nhưng **bị từ chối ở bước phân quyền** ("vao-kho") — làng tự quyết [S2 §3.8.1].
+1. `1a`/`1c`: cùng một IdP, cùng một người (`chi-lai`), hai xóm đều xác thực được bằng khoá công khai của IdP — không xóm nào giữ mật khẩu của chị [S2 §1, §3.2.3].
+2. `1b`: xác thực OK nhưng **bị từ chối ở bước phân quyền** ("vao-kho") — xóm tự quyết [S2 §3.8.1].
 3. `2a`: token cấp cho `lang-gom` đem sang `lang-che` → từ chối vì `aud` [S2 §3.13.4; S1 §3.1.3.7].
 4. `2b`: sửa một trường trong token → chữ ký không khớp [S2 §3.13.2].
 5. `2c`: token quá `exp` → từ chối [S1 §2; S8 §4.1.4].
-6. `2d`: token ký bởi một IdP mà làng không tin → từ chối [S2 §3.9 "from the expected IdP"].
-7. Mục 3 chỉ in một dòng giải thích cái giá (ai có khoá ký của IdP thì ký được token mọi làng tin) — **không** có code minh hoạ việc đó; nguồn là B1.
+6. `2d`: token ký bởi một IdP mà xóm không tin → từ chối [S2 §3.9 "from the expected IdP"].
+7. Mục 3 chỉ in một dòng giải thích cái giá (ai có khoá ký của IdP thì ký được token mọi xóm tin) — **không** có code minh hoạ việc đó; nguồn là B1.
 
 Giới hạn: không có `nonce`, không chống phát lại, không xoay vòng khoá, không kiểm `alg` từ header (cố định RS256) — những thứ một thư viện thật phải làm (S1 §3.1.3.7, S2 §4.9). Chưa đối chiếu token với một thư viện JWT độc lập (máy không có PyJWT/`cryptography`).

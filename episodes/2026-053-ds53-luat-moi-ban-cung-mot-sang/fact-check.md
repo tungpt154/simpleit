@@ -3,6 +3,7 @@
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
+- **Ghi chú 2026-11-03:** script đổi theo concept xóm (nhịp 1, 2, 3, 11 đổi VO) — cần fact-check lại; kết quả dưới là của v1.
 - **Kết quả:** **passed** (0 blocker · 0 major · 8 minor)
 
 ## Phương pháp
@@ -27,14 +28,14 @@ Mình tự mở lại nguồn, không dựa vào tóm tắt của researcher. T�
 
 - **Độ dài:** chạy đúng lệnh bible §6 trong thư mục tập: `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` → **314** (locale mặc định của máy, `LC_CTYPE=UTF-8`), khớp header, dưới trần ≤ 330. Với `LC_ALL=C` cùng lệnh ra 306 và Python `split()` ra 306. Con số chính thức theo season-2 §2 #4 là kết quả locale mặc định (314). Xem F6.
 - **Liên tục:** đối chiếu bảng kịch bản của ds52 (nhịp 2, 14), ds54 (nhịp 1, 2, 12, 13), ds29 (nhịp 5, 8) và outline hàng 52–54, 56.
-- **Dân số:** ds52 = 17.000 · ds53 = 17.500 · ds54 = 18.000 · ds55 = 18.000 · ds56 gần 19.000 · ds57 = 19.000 · ds60 = 20.000. Không đi lùi, trong khoảng 17.000–20.000 của chương IV.
+- **Dân số:** [bỏ 2026-11-03: concept xóm không dùng mốc dân số].
 
 ## Khẳng định
 
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
-| 1 | "Một sáng, năm chợ cùng đổi quả cân. Chiều đến, cả vùng đã bán sai." | Hook (nhịp 1) | ASSUMPTION | — | Nối đúng hình teaser ds52 nhịp 14 (năm chợ, quả cân mới giống hệt, người đưa tin mang tờ lệnh). Nhịp 3 chứng minh hook. Không hứa điều không có. | — | — |
-| 2 | "Thị trấn Đình Sinh năm ấy có mười bảy nghìn rưỡi người." · cartouche "17.500 người" | Nhịp 2 | ASSUMPTION | season-2 §3 | Khớp mốc chương IV, ≥ ds52 (17.000), ≤ ds54 (18.000). Năm chợ = Đình Sinh + Gốm, Chè, Chài, Lụa khớp bảng thế giới mùa 2. | — | — |
+| 1 | "Một sáng, năm chợ cùng đổi quả cân. Chiều đến, cả năm xóm đã bán sai." (đổi 2026-11-03; trước: "cả vùng") | Hook (nhịp 1) | ASSUMPTION | — | Nối đúng hình teaser ds52 nhịp 14 (năm chợ, quả cân mới giống hệt, người đưa tin mang tờ lệnh). Nhịp 3 chứng minh hook. Không hứa điều không có. | — | — |
+| 2 | [2026-11-03: bỏ câu mốc dân số và cartouche "17.500 người"; VO mới: "Sáng ấy, sau khi nghe các trưởng xóm, cụ Bá ban quả cân mới cho chợ cả năm xóm."] | Nhịp 2 | ASSUMPTION | season-2 §1, §3 | Năm chợ = xóm Chợ + xóm Gốm, Chè, Chài, Lụa khớp bảng thế giới mùa 2. Cần fact-check lại. | — | — |
 | 3 | "Quả cân mới đúc lệch một chút… bà Hai nhẩm tính mới thấy. Cả vùng đã bán sai một ngày." | Nhịp 3 | ASSUMPTION | S9, S12 (ý "all at once") | Hình hư cấu của việc ban cho tất cả cùng lúc. S9 anti-pattern "all of production all at once … all customers are impacted simultaneously"; S12 "any defects will deploy in the same way". Không có số độ lệch. | — | — |
 | 4 | "Lần sau, cụ Bá bảo: thử ở một quầy nhỏ trước. Thầy Phúc bắt mạch quầy ấy, so riêng với quầy dùng cân cũ cùng buổi." · on-screen "bắt mạch (ds29): so riêng, cùng buổi" | Nhịp 4 | ASSUMPTION | S12 (B), S6 (A) | "Cùng buổi" = đối chứng song song, đúng S6 ("in parallel … equal comparison") và S12 (before/after kém tin cậy vì thời gian là nguồn nhiễu). Bắt mạch = metrics (ds29, thầy Phúc) đúng quy ước. Không có chữ "bảng" cho cache trong lời đọc. | — | — |
 | 5 | "Lần này cân lại lệch. Quầy thử tụt khỏi quầy cũ, cụ Bá thu về, bốn chợ kia vẫn bán đúng. Ổn thì mở thêm quầy, lệch thì thu về." | Nhịp 5 | ASSUMPTION | S12, S1, S8, S10 | Hình của "metric canary lệch xa control thì dừng/thu về" (S12). "Ổn → mở dần" (S1, S10). Không nói thu về tức thì hay không tốn công. Có hai chỗ về liên tục truyện (F4). | minor (F4) | Xem F4 |
@@ -49,7 +50,7 @@ Mình tự mở lại nguồn, không dựa vào tóm tắt của researcher. T�
 | 14 | "Canary cũng chưa chắc bắt được mọi lỗi." · on-screen "⚠ chưa chắc bắt mọi lỗi" · hình bóng "lỗi chỉ lộ khi đông khách" lọt qua | Nhịp 9 | FACT | S12 | **verified**, có hedge "chưa chắc". S12: "Performance defects typically manifest only under heavy load, so deploying at an off-peak time likely wouldn't trigger performance-related defects"; "No single testing methodology is a panacea". Hình hơi nói rộng hơn S12 (F5). | minor (F5) | Xem F5 |
 | 15 | "Khác với làng ở chỗ: quầy thử và quầy cũ trong hệ thống có thể dùng chung dữ liệu…" | Nhịp 10 | FACT | S12 (B) | **verified (chỉ B), chấp nhận.** S12: "the canary population and the control may share backends, frontends, networks, data stores, and other infrastructure". Đây là khẳng định kiến trúc/thực hành, không phải số liệu/CVE, nên B dùng được. Mệnh đề dùng "có thể", không tuyệt đối. Lời đọc không nói hệ quả "kéo theo phần còn lại" (an toàn hơn). Nhãn nguồn trong script chưa đúng (F2). | minor (F2) | Xem F2 |
 | 16 | "…và có hệ không chạy nổi hai bản cùng lúc." | Nhịp 10 | FACT | S4 (A) | **verified.** S4: "Not all applications can have different versions running in parallel at the same time … This can be a showstopper for adopting canary deployments". | — | — |
-| 17 | "Luật mới thì thử ở một quầy trước, đừng thử ở cả vùng." | Nhịp 11 | OPINION | — | Đúng nguyên văn outline hàng 53; là lời khuyên, đúng về kỹ thuật, không tuyệt đối hoá (nhịp 10 đã nói có hệ không làm được canary). | — | — |
+| 17 | "Luật mới thì thử ở một quầy trước, đừng thử ở cả năm xóm." (đổi 2026-11-03; trước: "cả vùng") | Nhịp 11 | OPINION | — | Đúng nguyên văn outline hàng 53; là lời khuyên, đúng về kỹ thuật, không tuyệt đối hoá (nhịp 10 đã nói có hệ không làm được canary). | — | — |
 | 18 | "Nhưng rồi… lúc thu lại mới biết quả cân cũ đã cất kho, mất nửa ngày mới lấy ra." · "Tập sau: Không quay lại được" | Nhịp 12 | ASSUMPTION | outline hàng 53/54 | Khớp nguyên văn cột "Mầm tập sau" hàng 53 và tên tập hàng 54. Là truyện; ⚠ về dữ liệu/schema của ds54 để ds54 kiểm. Có chỗ chồng lên nhịp 5 (F4). | minor (F4) | Xem F4 |
 | 19 | Outro "Follow kênh và ấn thích để không bỏ lỡ video mới!" | Đuôi tập | — | outro.vi.txt | Đúng bible §5, không tính vào số âm tiết. | — | — |
 
@@ -87,7 +88,7 @@ Mình tự mở lại nguồn, không dựa vào tóm tắt của researcher. T�
 | So song song với control, không chỉ trước/sau | Nhịp 4 ("cùng buổi") | **Đạt.** Outline hàng 53 ghi "so với các quầy cũ" chưa nói song song; script đã tốt hơn outline (nên sửa outline, ngoài phạm vi). |
 | "Ổn" phải định nghĩa trước bằng số đo | Nhịp 9 ("phải có hệ thống đo") | **Đạt**, không đi vào ngưỡng. |
 | Canary ≠ blue-green ≠ feature flag; không dùng quầy bà Hai làm quầy thử (ds56) | Toàn tập | **Đạt.** Quầy thử là "quầy nhỏ", bà Hai chỉ là người nhẩm tính ở nhịp 3. Không so sánh blue-green/flag. |
-| Không con số %, thời gian, tên công cụ | Toàn tập | **Đạt.** Quét VO và on-screen: không có "%", Argo/Flagger/Kubernetes/AWS/Azure/Google. Chỉ số: 17.500 (dân số truyện). |
+| Không con số %, thời gian, tên công cụ | Toàn tập | **Đạt.** Quét VO và on-screen: không có "%", Argo/Flagger/Kubernetes/AWS/Azure/Google. (Số dân 17.500 đã bỏ 2026-11-03.) |
 | Không nói canary = A/B testing; không kể từ nguyên | Toàn tập | **Đạt.** |
 
 ## Quy ước ẩn dụ
@@ -102,9 +103,9 @@ Mình tự mở lại nguồn, không dựa vào tóm tắt của researcher. T�
 - **§2.5 ⚠:** đã kiểm từng mục ở bảng trên.
 
 ## Liên tục series
-- ds52 → ds53: nhịp 1 nối đúng hình teaser ds52 nhịp 14 (năm chợ cùng đặt quả cân mới giống hệt, người đưa tin mang tờ lệnh); ds52 không vẽ quả cân lệch, ds53 tự mở ở nhịp 3 ✓. Dân số 17.500 ≥ 17.000 ✓.
+- ds52 → ds53: nhịp 1 nối đúng hình teaser ds52 nhịp 14 (năm chợ cùng đặt quả cân mới giống hệt, người đưa tin mang tờ lệnh); ds52 không vẽ quả cân lệch, ds53 tự mở ở nhịp 3 ✓. (mốc dân số đã bỏ 2026-11-03)
 - ds29 → ds53: thầy Phúc bắt mạch, bảng đếm ✓.
-- ds53 → ds54: tên tập sau khớp ("Không quay lại được"); dân số ds54 = 18.000 ≥ 17.500 ✓. Ds54 bắt đầu bằng "Quầy cũ đã dỡ" chứ không nhắc "quả cân cũ cất kho" của teaser ds53 — chuyện nối truyện giữa hai tập, ngoài phạm vi, chỉ báo để lane ds54 biết.
+- ds53 → ds54: tên tập sau khớp ("Không quay lại được"). Ds54 bắt đầu bằng "Quầy cũ đã dỡ" chứ không nhắc "quả cân cũ cất kho" của teaser ds53 — chuyện nối truyện giữa hai tập, ngoài phạm vi, chỉ báo để lane ds54 biết.
 - ds56 nói "không dùng quầy bà Hai làm quầy thử" ✓ (ds53 không dùng).
 - ds56 (gần mười chín nghìn) và ds57 (mười chín nghìn): không ảnh hưởng ds53.
 
@@ -112,7 +113,7 @@ Mình tự mở lại nguồn, không dựa vào tóm tắt của researcher. T�
 - Không có code trên màn hình; `research/code/README.md` ghi rõ. Không có gì để chạy lại. Thuật ngữ trên màn hình (`canary release`, `canary`, `control`, `progressive rollout`, `rollback`, `blast radius`) là tên khái niệm có trong S1, S10, S12.
 
 ## Hook & tiêu đề
-- Hook #1 ("Một sáng, năm chợ cùng đổi quả cân. Chiều đến, cả vùng đã bán sai.") được nhịp 3 chứng minh. Tiêu đề "Luật mới ban cùng một sáng" được nhịp 1–3 chứng minh. Không hứa "thử một quầy là không bao giờ sai"; nhịp 8, 9 nói rõ giới hạn. Không clickbait.
+- Hook #1 ("Một sáng, năm chợ cùng đổi quả cân. Chiều đến, cả vùng đã bán sai" — nay "cả năm xóm") được nhịp 3 chứng minh. Tiêu đề "Luật mới ban cùng một sáng" được nhịp 1–3 chứng minh. Không hứa "thử một quầy là không bao giờ sai"; nhịp 8, 9 nói rõ giới hạn. Không clickbait.
 
 ## Bảo mật, PII, ẩn danh
 - [x] Không có thông tin nhạy cảm hay PII. Không có tên người thật, công ty, sản phẩm. Nhân vật là cast series.
@@ -161,8 +162,8 @@ Các chỗ mới/đổi đã mở lại: vế "nên không cách ly tuyệt đ�
 | F11 | minor | Mục "Lưu ý ngoài tập này" + `outline-s2.md` hàng 53 | (a) Hai gạch đầu của "Lưu ý ngoài tập này" đã **lỗi thời**: outline hàng 53 nay đã ghi "so **song song** … cùng buổi" và cột nguồn đã liệt kê Kubernetes/Argo/Flagger/AWS/Azure/Cloud Deploy + SRE B, "không có RFC/chuẩn". (b) Cột "Làng xoay xở" của outline vẫn còn "(chậm hơn; phải có cách đo để so)", trong khi script đã đổi thành "mất thêm thời gian" (F1). Không sai sự thật, chỉ lệch giữa outline và script. | Xoá hai gạch đầu lỗi thời trong script; đồng bộ cụm "chậm hơn" trong outline hàng 53 thành "mỗi lần phát hành mất thêm thời gian" (người sở hữu outline quyết). |
 
 ## 3. Liên tục series (kiểm lại)
-- **ds52 → ds53:** nhịp 1 vẫn nối đúng hình ds52 nhịp 14 ("năm chợ … mỗi quầy cùng lúc đặt lên bàn một quả cân mới giống hệt … người đưa tin mang tờ lệnh"; "Không vẽ quả cân lệch (để ds53 tự mở)") ✓. Dân số 17.000 → 17.500 ✓. ds52 outro đặt sau nhịp cuối — ds53 cần làm tương tự (F10a).
-- **ds53 → ds54 (hiện tại):** ds54 nhịp 3 nhắc đúng "chú Tào lục sau bao thóc … quả cân cũ nằm cuối kho" ✓ với ds53 nhịp 12; ds54 nhịp 4 phân biệt đúng "không phải một phần khách đang xếp hàng (khác canary ds53)" ✓; ds54 = 18.000 ≥ 17.500 ✓; tên tập sau "Không quay lại được" ✓. ds54 nhịp 8 dùng "rollback" như thuật ngữ đã định nghĩa ở ds53 nhịp 7 ✓.
+- **ds52 → ds53:** nhịp 1 vẫn nối đúng hình ds52 nhịp 14 ("năm chợ … mỗi quầy cùng lúc đặt lên bàn một quả cân mới giống hệt … người đưa tin mang tờ lệnh"; "Không vẽ quả cân lệch (để ds53 tự mở)") ✓. (mốc dân số đã bỏ 2026-11-03.) ds52 outro đặt sau nhịp cuối — ds53 cần làm tương tự (F10a).
+- **ds53 → ds54 (hiện tại):** ds54 nhịp 3 nhắc đúng "chú Tào lục sau bao thóc … quả cân cũ nằm cuối kho" ✓ với ds53 nhịp 12; ds54 nhịp 4 phân biệt đúng "không phải một phần khách đang xếp hàng (khác canary ds53)" ✓;  tên tập sau "Không quay lại được" ✓. ds54 nhịp 8 dùng "rollback" như thuật ngữ đã định nghĩa ở ds53 nhịp 7 ✓.
 - **Outline hàng 52–54:** teaser/hook/câu kết nguyên văn ✓ (hàng 53 cột "Mầm tập sau" và "Câu kết" khớp nhịp 12, 11).
 - **ds29:** thầy Phúc bắt mạch ✓ (không đổi).
 

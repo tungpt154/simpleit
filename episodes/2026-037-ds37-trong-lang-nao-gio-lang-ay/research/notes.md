@@ -30,21 +30,21 @@ Không có khẳng định nào trong brief **unsupported**. Có một chỗ tro
 | Trong làng | Kỹ thuật | Khớp? | Nguồn |
 |---|---|---|---|
 | Mỗi làng đánh trống theo người đánh trống của làng mình | mỗi máy một đồng hồ vật lý riêng | khớp | S3 tr. 563 |
-| Trống làng Chè đánh sớm | đồng hồ máy chạy nhanh (lệch dương) | khớp | S1 §4 |
+| Trống xóm Chè đánh sớm | đồng hồ máy chạy nhanh (lệch dương) | khớp | S1 §4 |
 | Trống mỗi ngày lệch thêm (nếu truyện có) | drift / frequency offset | khớp | S1 §4; S3 tr. 563 |
-| Thư làng Chè ghi giờ Thìn, Đình Sinh ghi giờ Mão; theo giờ thì Đình Sinh trước, thật ra làng Chè trước | timestamp nhiều máy cho thứ tự sai khi chênh lệch đồng hồ > khoảng cách thật | khớp | S3 tr. 562–563; E2 |
-| Các làng định kỳ so trống với trống đình cho đỡ lệch | NTP: máy khách định kỳ hỏi máy chủ giờ (poll interval), chỉnh dần | khớp, có giản lược | S1 §1, §3, §4 |
+| Thư xóm Chè ghi giờ Thìn, Đình Sinh ghi giờ Mão; theo giờ thì Đình Sinh trước, thật ra xóm Chè trước | timestamp nhiều máy cho thứ tự sai khi chênh lệch đồng hồ > khoảng cách thật | khớp | S3 tr. 562–563; E2 |
+| Các xóm định kỳ so trống với trống đình cho đỡ lệch | NTP: máy khách định kỳ hỏi máy chủ giờ (poll interval), chỉnh dần | khớp, có giản lược | S1 §1, §3, §4 |
 | Đỡ lệch chứ không hết lệch | "synchronized" = dưới dung sai, không phải 0 | khớp | S1 §4; E1 |
 | Trạm ở cổng đánh số theo lúc nhận | fixed sequencer | khớp | S4 §7.1 |
-| Số ở trạm = thứ tự cả vùng cùng chấp nhận | total order: mọi nơi nhận theo cùng một thứ tự | khớp | S4 Abstract |
-| Thư làng Chè đi ba ngày vẫn nhận số sau | thứ tự nhận ≠ thứ tự gửi | khớp | S3 tr. 561; E2 |
+| Số ở trạm = thứ tự cả năm xóm cùng chấp nhận | total order: mọi nơi nhận theo cùng một thứ tự | khớp | S4 Abstract |
+| Thư xóm Chè đi ba giờ vẫn nhận số sau | thứ tự nhận ≠ thứ tự gửi | khớp | S3 tr. 561; E2 |
 | Trạm thành chỗ mọi thư phải qua | điểm nghẽn, không chịu lỗi trạm (bản cơ bản) | khớp | S4 §7.1, Note 9 |
-| Mầm tập sau: làng Gốm nhắn thẳng làng Chài — việc nào trước? | "happened before" chỉ là thứ tự **một phần** — có cặp việc không nói được cái nào trước | khớp, nối đúng ds38 | S3 tr. 558 |
+| Mầm tập sau: xóm Gốm nhắn thẳng xóm Chài — việc nào trước? | "happened before" chỉ là thứ tự **một phần** — có cặp việc không nói được cái nào trước | khớp, nối đúng ds38 | S3 tr. 558 |
 
 Giản lược chấp nhận được nhưng nên biết:
 - **Một trống đình = một nguồn giờ.** NTP thật là cây nhiều tầng (stratum) và khuyến nghị máy hỏi **nhiều** nguồn (≥ 4 nếu cần giờ chính xác) để loại nguồn sai [S1 §3, §5; S2 §3.2]. Không cần đưa lên video; chỉ đừng nói "chỉ cần so với một nơi là đúng".
 - **Trống đình cũng không phải "giờ thật".** Nếu truyện ngụ ý trống đình đúng tuyệt đối thì hơi sai: nguồn giờ cũng có sai số; sai ở nguồn truyền sang máy khách [S2 §3.2].
-- Trong truyện, Đình Sinh vừa là một bên gửi thư vừa đặt trạm — thư Đình Sinh tới trạm gần như ngay, thư làng Chè đi ba ngày. Đây chính là điểm "không công bằng" của thứ tự nhận; nói rõ được thì tốt [S3 tr. 561].
+- Trong truyện, Đình Sinh vừa là một bên gửi thư vừa đặt trạm — thư Đình Sinh tới trạm gần như ngay, thư xóm Chè đi ba giờ. Đây chính là điểm "không công bằng" của thứ tự nhận; nói rõ được thì tốt [S3 tr. 561].
 
 ## 4. Nhịp "Khác với làng ở chỗ…" — các phương án có nguồn
 
@@ -57,11 +57,11 @@ Chọn **một** (bible: một câu, 3–5 giây). Khuyến nghị **K1**.
 
 ## 5. Đề xuất sửa brief / outline
 
-1. **[minor→major tuỳ cách đọc] Câu kết nháp ở outline: "Mỗi làng một cái trống. Đừng bắt chúng nói cùng một giờ."** Vế sau dễ hiểu thành "đừng đồng bộ đồng hồ", trong khi chính tập này cho các làng so trống (NTP), và hệ thống thật xếp theo timestamp còn *yêu cầu* đồng bộ giờ [S7: "Cassandra's correctness does depend on these clocks, so make sure a proper time synchronization process is running such as NTP"]. Ý đúng là "đừng **tin** chúng nói cùng một giờ / đừng xếp thứ tự chỉ bằng giờ của từng trống". Gợi ý (scriptwriter chọn): "Mỗi làng một cái trống. So trống cho đỡ lệch, nhưng đừng tin chúng nói cùng một giờ." hoặc "Mỗi làng một cái trống. Đừng tin chúng cùng một giờ."
+1. **[minor→major tuỳ cách đọc] Câu kết nháp ở outline: "Mỗi xóm một cái trống. Đừng bắt chúng nói cùng một giờ."** Vế sau dễ hiểu thành "đừng đồng bộ đồng hồ", trong khi chính tập này cho các xóm so trống (NTP), và hệ thống thật xếp theo timestamp còn *yêu cầu* đồng bộ giờ [S7: "Cassandra's correctness does depend on these clocks, so make sure a proper time synchronization process is running such as NTP"]. Ý đúng là "đừng **tin** chúng nói cùng một giờ / đừng xếp thứ tự chỉ bằng giờ của từng trống". Gợi ý (scriptwriter chọn): "Mỗi xóm một cái trống. So trống cho đỡ lệch, nhưng đừng tin chúng nói cùng một giờ." hoặc "Mỗi xóm một cái trống. Đừng tin chúng cùng một giờ."
 2. **[minor] Brief khẳng định 2 "sai số phụ thuộc mạng".** Đúng nhưng thiếu: RFC 5905 §3 nói phụ thuộc "network path **and** system clock stability", tăng theo số tầng và độ trễ đi–về. Nếu VO chỉ nói "phụ thuộc đường mạng" vẫn chấp nhận được; đừng nói "chỉ phụ thuộc mạng".
 3. **[minor] Brief khẳng định 3.** Ghi "lệch **giữa hai đồng hồ** lớn hơn khoảng cách giữa hai sự việc". Lệch của từng máy so với giờ chuẩn không quyết định; nếu hai máy cùng nhanh 1 giờ thì vẫn xếp đúng.
 4. **[minor] Outline cột nguồn hàng 37 "RFC 5905 (NTPv4); Lamport 1978".** Thêm **Défago, Schiper, Urbán (2003/2004) — fixed sequencer** làm nguồn A cho giải pháp "trạm đánh số" [S4]; Lamport 1978 chỉ có phản ví dụ về điều phối trung tâm [S3 tr. 561], không định nghĩa sequencer. Tùy chọn: Spanner OSDI 2012 [S5] nếu dùng K1.
-5. **[minor] "Trạm lại thành một chỗ phải qua" (outline).** Đúng [S4 Note 9]. Có thể thêm "trạm đóng cửa thì cả vùng không đánh số được" [S4 §7.1: "does not tolerate the failure of the sequencer"] — **chỉ** với bản cơ bản; không nói "mọi hệ thống có sequencer đều chết khi sequencer hỏng" (có biến thể thay trạm, moving sequencer [S4 §7.2]).
+5. **[minor] "Trạm lại thành một chỗ phải qua" (outline).** Đúng [S4 Note 9]. Có thể thêm "trạm đóng cửa thì cả năm xóm không đánh số được" [S4 §7.1: "does not tolerate the failure of the sequencer"] — **chỉ** với bản cơ bản; không nói "mọi hệ thống có sequencer đều chết khi sequencer hỏng" (có biến thể thay trạm, moving sequencer [S4 §7.2]).
 6. **[minor, phần truyện — chưa kiểm nguồn] Giờ can chi và "trống canh".** (a) Truyện chỉ cần giờ Mão đứng trước giờ Thìn; nếu hình/VO ghi quy đổi ra giờ đồng hồ (vd. "Mão 5–7 giờ") thì cần nguồn — research này chưa kiểm. (b) `season-2.md` §3 gọi là "trống canh"; theo hiểu biết chung, "canh" là các phần của **đêm**, trong khi giờ Mão/Thìn rơi vào sáng sớm — nên kiểm hoặc dùng chung "trống" / "trống báo giờ" cho khỏi vướng. Đây là chi tiết văn hoá, không phải khẳng định kỹ thuật; ghi để scriptwriter/chủ series quyết.
 7. **[ghi chú, không sửa] Brief *Ý chính*** khớp nguồn; giữ nguyên cụm "khi không biết sai số" — nó là chỗ nối với K1 và TrueTime.
 
@@ -87,7 +87,7 @@ Chọn **một** (bible: một câu, 3–5 giây). Khuyến nghị **K1**.
 - **"Một đồng hồ tốt thì không trôi."** Mọi đồng hồ đều trôi, kể cả nguyên tử [S3 tr. 563; S5 §3]; khác nhau ở mức độ.
 - **"Giờ trên một máy luôn tăng dần."** Không chắc: giờ hệ thống (CLOCK_REALTIME) có thể bị chỉnh nhảy, kể cả lùi; muốn đo khoảng thời gian thì dùng đồng hồ đơn điệu (CLOCK_MONOTONIC) [S6; S1 §11.2.3, Phụ lục A]. Ngoài phạm vi video, chỉ để biết.
 - **"Lamport clock là cách sửa đồng hồ lệch."** Không phải ý tập này; Lamport clock (ds38) không đo giờ, chỉ giữ thứ tự nhân quả, và chỉ có chiều a→b ⇒ C(a) < C(b) [S3; ⚠ 38]. Teaser ds37 không được hứa "tập sau biết chính xác việc nào trước" — nên giữ dạng câu hỏi như outline.
-- **"Thứ tự một phần" ở mầm tập sau.** Với hai việc không liên quan (làng Gốm nhắn làng Chài, không qua trạm), có thể **không có** câu trả lời "việc nào trước" trong hệ thống [S3 tr. 558]. Teaser dạng câu hỏi là đúng.
+- **"Thứ tự một phần" ở mầm tập sau.** Với hai việc không liên quan (xóm Gốm nhắn xóm Chài, không qua trạm), có thể **không có** câu trả lời "việc nào trước" trong hệ thống [S3 tr. 558]. Teaser dạng câu hỏi là đúng.
 - **Phạm vi:** không nói thuật toán NTP chi tiết, leap second, PTP, giá trị PHI/STEPT, con số độ lệch "điển hình" (brief).
 
 ## 9. Code

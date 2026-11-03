@@ -1,15 +1,15 @@
-id: 2026-046-ds46-nam-lang-nam-cai-the
-title: "Năm làng, năm cái thẻ"
+id: 2026-046-ds46-nam-xom-nam-cai-the
+title: "Năm xóm, năm cái thẻ"
 pillar: "SEC"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
 stage: fact-check        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: passed # pending|failed|passed
+  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại
   qa: pending
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-01
+updated: 2026-11-03
 published:
   tiktok: ""
   youtube_shorts: ""

@@ -36,7 +36,7 @@ Không có khẳng định nào trong brief bị **unsupported** hay **wrong**. 
 |---|---|---|---|
 | Cổng kiểm kỹ, vào trong luỹ tre rồi thì không ai hỏi | perimeter + vùng tin ngầm (implicit trust zone) | khớp (hình lâu đài/sân bay của S5/S1) | S1 §2 tr. 5; S5 |
 | Kẻ gian lọt vào đi khắp nơi | lateral movement | khớp | S1 §1; S4; S7 (B) |
-| Mọi cửa đều kiểm thẻ và quyền, kể cả người trong làng | PEP ở mỗi tài nguyên; không tin theo vị trí mạng | khớp | S1 tenet 2, 3, §2 tr. 5; S4 P5 |
+| Mọi cửa đều kiểm thẻ và quyền, kể cả người trong luỹ | PEP ở mỗi tài nguyên; không tin theo vị trí mạng | khớp | S1 tenet 2, 3, §2 tr. 5; S4 P5 |
 | "Kiểm thẻ" ở mỗi cửa | kiểm credential đã cấp (token) ở mỗi chặng; **không** bắt đăng nhập lại từ đầu mỗi lần | khớp nếu vẽ đúng: người ta **trình** thẻ, cửa **soi** thẻ | S2 ID-SEG-REC-4; S5 |
 | Kiểm quyền mỗi lần | phân quyền cho từng yêu cầu/phiên tới tài nguyên | khớp | S1 tenet 3; S2 ID-SEG-REC-5; S5 "on every request" |
 | Thẻ ngắn hạn | credential/token ngắn hạn, phiên có time-out, xác thực lại định kỳ | khớp | S1 tenet 6, §3, §3.2.1; S2 ID-SEG-REC-2; S5 |

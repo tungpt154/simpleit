@@ -33,9 +33,9 @@
 |---|---|---|---|
 | Trống đánh dồn (anh Tuần) | alerting — phát hiện sự cố (ds29) | (nhắc bằng hình; không giảng lại) | Chỉ là điểm mở đầu; sự kiện "tuyên bố sự cố" ~ S4 DE.AE-08 ("Incidents are declared when adverse events meet the defined incident criteria"). |
 | Mười người ra mười lệnh ngược nhau | thiếu unity of command | S1, S3 | |
-| Các làng không ai được báo | thiếu truyền thông ngoài (incident notification/coordination) | S4 RS.CO N1, RS.CO-02 R1 | Không nêu hậu quả cụ thể bằng số. |
+| Các xóm không ai được báo | thiếu truyền thông ngoài (incident notification/coordination) | S4 RS.CO N1, RS.CO-02 R1 | Không nêu hậu quả cụ thể bằng số. |
 | Cụ Bá giao quyền, một người chỉ huy | designate incident commander; delegation of authority | S1 (Single IC; Delegation of Authority; Establishment of Command) | Trong truyện cụ Bá = thẩm quyền chính (agency executive); trong hệ thống: người/chức danh có thẩm quyền, thường định sẵn trong quy trình (S4 GV.RR-02). |
-| Một người lo báo tin cho các làng | communications / PIO + Liaison | S1; S4 RS.CO | "Các làng" = bên liên quan ngoài đội ứng phó → gần với Liaison/stakeholder notification. Đơn giản hoá: gộp PIO + Liaison thành "người báo tin". |
+| Một người lo báo tin cho các xóm | communications / PIO + Liaison | S1; S4 RS.CO | "Các xóm" = bên liên quan ngoài đội ứng phó → gần với Liaison/stakeholder notification. Đơn giản hoá: gộp PIO + Liaison thành "người báo tin". |
 | Người ghi sổ diễn biến | documentation | S1 (Documentation Unit); S4 RS.AN-06, RS.MA R3 | Dùng hình sổ nhưng **không** gọi là "sổ trực" (sổ trực ds29 = logs); dùng "sổ diễn biến". |
 | Thợ làm theo lệnh | operations | S1 (Operations Section); (S6 B) | Trong truyện thợ chỉ làm việc chỉ huy giao → khớp "objectives established by the Incident Commander" [S1]. |
 | Chặn thiệt hại lan trước | containment | S4 RS.MI-01 N1; S1 (Operations objectives) | |

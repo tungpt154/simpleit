@@ -1,5 +1,7 @@
 # Fact-check — 2026-051-ds51-trong-luy-tre-la-nguoi-nha
 
+> **Ghi chú 2026-11-03 (concept xóm):** các trích dẫn VO/tên cũ bên dưới (thị trấn, mốc dân số, "làng Lụa"...) là lịch sử của lần kiểm trước; script đã đổi (xem "Lịch sử sửa" trong `script.vi.md`). Kết luận kỹ thuật không đổi nhưng cần fact-check lại các câu VO đã đổi.
+
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
@@ -17,11 +19,11 @@ Phương pháp: mình tự mở lại nguồn, không dựa vào phần tóm t�
 
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
-| 1 | "Cổng soi thẻ bài kỹ. Vậy mà người lạ vẫn đi khắp thị trấn." · on-screen "Cổng kiểm kỹ, người lạ vẫn đi khắp nơi" | Hook | ASSUMPTION | — | Được nhịp 3–4 chứng minh (vấn đề) và nhịp 5, 7–8 trả lời (kèm giới hạn). Không hứa "chặn hết". Không clickbait. | — | — |
+| 1 | "Cổng soi thẻ bài kỹ. Vậy mà người lạ vẫn đi khắp xóm Chợ." · on-screen "Cổng kiểm kỹ, người lạ vẫn đi khắp nơi" | Hook | ASSUMPTION | — | Được nhịp 3–4 chứng minh (vấn đề) và nhịp 5, 7–8 trả lời (kèm giới hạn). Không hứa "chặn hết". Không clickbait. | — | — |
 | 2 | "Thị trấn Đình Sinh năm ấy có mười lăm nghìn người." | Nhịp 2 | ASSUMPTION | — | Nằm trong khoảng ~10.000–20.000 của season-2 §3, **nhưng** ds47 và ds50 đã ghi 17.000. Dân số đi lùi. | minor | F5 |
 | 3 | "vào trong luỹ tre rồi thì là người nhà. Đình, phường không hỏi ai. Kho có sổ quyền, nhưng chỉ tra tên tự xưng." | Nhịp 3 (VO + on-screen) | ASSUMPTION | (S1 §2 tr. 5) | Phần kho khớp ds27 (cách (a)) và đúng vùng tin ngầm của S1. **Phần "phường không hỏi ai" mâu thuẫn với ds36**: VO ds36 nhịp 6 "Phường vẫn tự xem sổ quyền", on-screen "Phường vẫn giữ sổ quyền", nhịp 11 "service vẫn nên tự kiểm", và ⚠ 36 (gateway không thay authZ ở service). | **major** | F1 |
 | 4 | "Một hôm, người lạ lọt vào trong luỹ. Xưng một cái tên có trong sổ, vào được kho. Rồi đi khắp đình, phường, chẳng ai hỏi." | Nhịp 4 | ASSUMPTION | (S1 §1, S4 Intro) | Không mô tả cách lọt vào (luật 9, đạt). "Đi khắp phường, chẳng ai hỏi" vướng cùng lỗi với #3. | (gộp F1) | F1 |
-| 5 | "cửa nào cũng soi thẻ bài, tra sổ quyền, kể cả người trong làng. Thẻ bài cấp sẵn, dùng đến hết buổi. Vào được kho chưa chắc vào được phường rèn. Giá: đi đâu cũng trình thẻ." · "Cổng, luỹ vẫn giữ" | Nhịp 5 | ASSUMPTION | (S1 tenet 2, 3, 6; S2 REC-2/4; S4 P5) | Ánh xạ đúng: PEP trước từng tài nguyên, credential đã cấp được soi chứ không cấp lại, ngắn hạn, least privilege, giữ biên, có nói giá. Visual "Người lạ không có thẻ bài" lệch với hình teaser ds50 (người lạ qua cổng "đã soi thẻ bài"). Visual "thẻ bài cấp ở nơi cấp thẻ ở đình (nhắc ds46)": theo outline, ở ds46 nơi cấp viết **tờ** có dấu, không phải thẻ bài. | minor | F4, F6 |
+| 5 | "cửa nào cũng soi thẻ bài, tra sổ quyền, kể cả người trong luỹ. Thẻ bài cấp sẵn, dùng đến hết buổi. Vào được kho chưa chắc vào được phường rèn. Giá: đi đâu cũng trình thẻ." · "Cổng, luỹ vẫn giữ" | Nhịp 5 | ASSUMPTION | (S1 tenet 2, 3, 6; S2 REC-2/4; S4 P5) | Ánh xạ đúng: PEP trước từng tài nguyên, credential đã cấp được soi chứ không cấp lại, ngắn hạn, least privilege, giữ biên, có nói giá. Visual "Người lạ không có thẻ bài" lệch với hình teaser ds50 (người lạ qua cổng "đã soi thẻ bài"). Visual "thẻ bài cấp ở nơi cấp thẻ ở đình (nhắc ds46)": theo outline, ở ds46 nơi cấp viết **tờ** có dấu, không phải thẻ bài. | minor | F4, F6 |
 | 6 | "Trong hệ thống, cách cũ là bảo vệ theo biên, perimeter: ở trong mạng thường được tin ngầm." · on-screen "trong mạng = vùng **thường** được tin ngầm (`implicit trust zone`)" | Nhịp 6 | FACT | S1 §2 tr. 4–5; S3 §7.1; S4 Intro | **verified.** S3: "often assumed to be implicitly trusted"; S1: "broad collection of resources once on the internal network"; S1 §2.2 #1 ngầm cho thấy perimeter coi cả mạng là implicit trust zone. Có chữ "thường" ở cả VO lẫn on-screen. | — | — |
 | 7 | "Kẻ lọt vào dễ đi sang chỗ khác, gọi là lateral movement." · "`lateral movement` = đi ngang sang tài nguyên khác" | Nhịp 6 | FACT | S1 §1; S4 Intro; S3 §7.1; S7 (B) | **verified.** S1 "further lateral movement is unhindered"; S4 "gain a foothold … and then move laterally". Chỉ có định nghĩa, không có kỹ thuật. Chữ "dễ" nhẹ hơn "unhindered", vẫn đúng. | — | — |
 | 8 | "Zero trust: không tin chỉ vì ở trong mạng." · "không tin **chỉ vì** vị trí mạng" | Nhịp 7 | FACT | S1 Abstract ("based solely on"), tenet 2 | **verified.** Có chữ "chỉ vì", không biến thành "vị trí vô nghĩa" (S2 Limitations). | — | — |
@@ -109,7 +111,7 @@ Phương pháp: mình tự mở lại nguồn, không dựa vào phần tóm t�
 |---|---|---|
 | F1 (major) phường "không hỏi ai" | **resolved** | Nhịp 3: "Kho, phường có sổ quyền, nhưng chỉ tra tên tự xưng. Đình không hỏi ai." Nhịp 4: "vào được kho, sang cả phường. Ở đình, chẳng ai hỏi." On-screen và visual theo (người giữ cửa phường dò sổ theo tên, không nhìn thẻ). Khớp ds36 nhịp 6/11 và ⚠ 36, vẫn đúng vùng tin ngầm S1 §2 tr. 5. Hook vẫn được chứng minh. Brief và outline đã sửa theo. |
 | F2 (minor) header | **còn mở → N1** | Header ghi 323 (v1) và nhờ người re-check thay bằng số v2. Số v2 = **321**. |
-| F3 (minor) địa lý | resolved | Một luỹ bao cả thị trấn, cửa ngoài là trạm, ông Cổng ở trạm, cổng làng cũ chỉ là nền. Khớp ds36 nhịp 2, 12 và F4 của ds36. |
+| F3 (minor) địa lý | resolved | Một luỹ bao xóm Chợ (v2.3: không bao cả năm xóm), cửa ngoài là trạm, ông Cổng ở trạm, cổng làng cũ chỉ là nền. Khớp ds36 nhịp 2, 12 và F4 của ds36. |
 | F4 (minor) người lạ "không có thẻ" | resolved (xem N3) | Người lạ đưa thẻ bài mang tên khác, khớp teaser ds50. |
 | F5 (minor) dân số | resolved | 17.000, bằng ds47/ds50, không đi lùi. |
 | F6 (minor) hình credential ds46 | **resolved, kèm ghi chú N2** | Xem phân tích bên dưới. Gian giữ sổ sách ở đình đã tách khỏi bàn nơi cấp; người lạ không tới bàn ông Lành. |

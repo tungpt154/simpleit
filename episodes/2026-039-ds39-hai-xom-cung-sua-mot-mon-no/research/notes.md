@@ -1,4 +1,4 @@
-# Notes — 2026-039-ds39-hai-lang-cung-sua-mot-mon-no
+# Notes — 2026-039-ds39-hai-xom-cung-sua-mot-mon-no
 
 > Researcher, 2026-11-01. Nguồn: `sources.md` (S1–S11, E1). Mọi nguồn đã tải nguyên văn (curl; PDF qua `pdftotext`) và đọc trực tiếp, không qua công cụ tóm tắt. Không viết script ở đây.
 
@@ -11,7 +11,7 @@
   - **Ngay cả đồng hồ đúng, LWW vẫn mất một lần sửa** (E1: không lệch thì giữ 12, mất 7). Đồng hồ lệch chỉ làm tệ hơn: có khi giữ nhầm bản cũ hơn.
 - **Cách 2 — giữ cả hai, đánh dấu "cần xem" (multiple versions / siblings / conflicting revisions).** Hệ thống không vứt bản nào, giữ song song cho ứng dụng hoặc người gộp [S5 "both versions exist on both sides!"; S7 `allow_mult`; S4 §4.4]. Cái giá: phải có người/chương trình gộp; giữa lúc có xung đột và lúc gộp có một "khoảng hở" [S5 §2.3.6]; quên gộp thì coi như mất [S5 §2.3.1 "otherwise they will effectively have been lost"]; gộp kiểu "hợp lại" có thể làm món đã xoá sống lại [S4 §4.4 "deleted items can resurface"].
 - **Cách 3 — gộp theo luật của ứng dụng (Bayou).** Mỗi lần ghi mang theo (a) **dependency check**: câu hỏi + kết quả mong đợi, sai thì là xung đột; (b) **merge procedure**: chương trình tự sửa khi có xung đột [S2 §4.2, §4.3]. Ví dụ ngay trong bài Bayou rất gần truyện: chuyển $100 khỏi tài khoản có $150 — điều kiện thật không phải "số dư vẫn là $150" mà là "còn ít nhất $100" [S2 §4.2]. Không tự gộp được thì ghi vào **sổ lỗi** để người xử lý sau [S2 §4.3]. Luật gộp phải tất định, không được đọc đồng hồ máy [S2 §5].
-- **Vì sao "7" và "12" đều có thể sai.** Nếu nợ gốc là 10 (giả định): Đình Sinh ghi chị Lái trả 3 → 7; làng Chài ghi chị Lái vay thêm 2 → 12. Số đúng là 9 — **không** bản nào bằng 9. Muốn gộp đúng phải biết bản gốc chung và từng thay đổi [S5 §2.3.7 merge kiểu Git dựa trên bản gốc; S2 §4.2; E1]. RFC 677 đã cố ý chỉ cho "gán giá trị", cấm kiểu "X := f(X)" vì sẽ cần khoá toàn hệ thống [S1 The Database]. → mầm tự nhiên cho ds40 (CRDT: mỗi làng ghi phần mình) và ds41 (sổ chỉ ghi thêm).
+- **Vì sao "7" và "12" đều có thể sai.** Nếu nợ gốc là 10 (giả định): Đình Sinh ghi chị Lái trả 3 → 7; xóm Chài ghi chị Lái vay thêm 2 → 12. Số đúng là 9 — **không** bản nào bằng 9. Muốn gộp đúng phải biết bản gốc chung và từng thay đổi [S5 §2.3.7 merge kiểu Git dựa trên bản gốc; S2 §4.2; E1]. RFC 677 đã cố ý chỉ cho "gán giá trị", cấm kiểu "X := f(X)" vì sẽ cần khoá toàn hệ thống [S1 The Database]. → mầm tự nhiên cho ds40 (CRDT: mỗi làng ghi phần mình) và ds41 (sổ chỉ ghi thêm).
 
 ## 2. Khẳng định dự kiến trong brief — kết quả
 
@@ -29,8 +29,8 @@ Không có khẳng định nào **unsupported**. Có ba chỗ diễn đạt cầ
 
 | Trong làng | Kỹ thuật | Khớp? | Nguồn |
 |---|---|---|---|
-| Đường sang làng Chài ngập (ds13) | network partition | khớp | S1 The Model |
-| Làng Chài và Đình Sinh **được phép** cùng ghi sổ nợ chị Lái | multi-leader, bất đồng bộ | khớp | S3, S1, S2 |
+| Đường sang xóm Chài ngập (ds13) | network partition | khớp | S1 The Model |
+| Xóm Chài và Đình Sinh **được phép** cùng ghi sổ nợ chị Lái | multi-leader, bất đồng bộ | khớp | S3, S1, S2 |
 | Cả hai sửa ô "số dư": 7 và 12 | write conflict (update-update) | khớp | S3, S2 §4.2 |
 | Thông đường: hai số khác nhau | phát hiện khi đồng bộ | khớp | S3 |
 | "Ghi sau cùng thì thắng" | LWW | khớp | S1, S3, S6, S7, S8 |
@@ -39,7 +39,7 @@ Không có khẳng định nào **unsupported**. Có ba chỗ diễn đạt cầ
 | "Chậm, tốn người" | cái giá của manual merge | khớp | S5 §2.3.6 (khoảng hở, sweeper dễ bị quên), S3 (dừng chờ người, khuyến nghị dựng lại nút từ bản sao lưu) |
 | Mầm tập sau "cách ghi nào hai bên tự gộp được?" | CRDT (ds40) | khớp | S7 (Riak khuyên dùng Data Types có sẵn luật gộp), S2 §4.3 |
 
-**Ghi chú hình:** mỗi ô sổ nên ghi kèm **trống canh lúc ghi** (giờ trống + tên làng), để cảnh LWW cho thấy "so giờ trống" — đúng hình RFC 677 (giờ, nơi ghi) [S1].
+**Ghi chú hình:** mỗi ô sổ nên ghi kèm **trống canh lúc ghi** (giờ trống + tên xóm/nơi ghi), để cảnh LWW cho thấy "so giờ trống" — đúng hình RFC 677 (giờ, nơi ghi) [S1].
 
 ## 4. Nhịp "Khác với làng ở chỗ…" — các phương án có nguồn
 

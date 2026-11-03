@@ -31,36 +31,36 @@
 
 Không có khẳng định nào **unsupported**. Không có khẳng định nào bị nguồn bác.
 
-## 3. Ánh xạ làng → kỹ thuật (đối chiếu outline hàng 43)
+## 3. Ánh xạ xóm → kỹ thuật (đối chiếu outline hàng 43)
 
 | Trong làng (outline/brief) | Kỹ thuật | Khớp? | Nguồn |
 |---|---|---|---|
 | Chú Tào ghi sổ (kho lương) | ghi database (nguồn sự thật) | khớp | bible §4 |
 | Đưa tin cho đầu mối (ds42) | publish message cho broker / topic | khớp | S1, S6 |
-| Ghi sổ xong, bị gọi đi trước khi đưa tin → sổ đổi, vùng không hay | dual-write, crash sau commit trước publish | khớp | S1, S2, S5, S6; E1 1b |
+| Ghi sổ xong, bị gọi đi trước khi đưa tin → sổ đổi, bốn xóm xa không hay | dual-write, crash sau commit trước publish | khớp | S1, S2, S5, S6; E1 1b |
 | Dòng "cần báo" ghi vào **cùng cuốn sổ** | bảng outbox trong cùng database | khớp | S1, S6 |
 | … **"cùng lúc"** với dòng chính | **cùng transaction** (all-or-nothing) | **lệch ý** — xem §5.1 | S3 |
 | Một người khác đọc dòng "cần báo", đưa cho đầu mối | message relay (polling publisher) | khớp | S1, S2, S6 |
 | Xong thì đánh dấu | đánh dấu processed / xoá dòng | khớp | S2, S5 / S1 |
 | Có thể báo trùng | relay hỏng giữa "gửi" và "đánh dấu" → at-least-once | khớp — nên cho thấy **đúng chỗ** hỏng này | S6, S2; E1 4 |
-| Làng nhận phải nhận ra tin trùng | idempotent consumer / deduplication theo ID | khớp; nối **số hiệu** ds07 (mỗi dòng "cần báo" có một số hiệu riêng) | S1, S6, S7; S2, S8 (ID) |
+| Xóm nhận phải nhận ra tin trùng | idempotent consumer / deduplication theo ID | khớp; nối **số hiệu** ds07 (mỗi dòng "cần báo" có một số hiệu riêng) | S1, S6, S7; S2, S8 (ID) |
 
 Ghi chú quy ước: dùng "số hiệu" cho ID của tin là đúng bảng ẩn dụ (số hiệu = idempotency key / ID để khử trùng). **Không** dùng "dấu", "đóng dấu", "ký" cho việc đánh dấu đã gửi hoặc chốt transaction (dấu = chữ ký số, season-2 §5). Dùng "gạch", "đánh dấu bằng nét bút", "ghi chữ 'đã báo'".
 
 ## 4. Nhịp "Khác với làng ở chỗ…" — các phương án có nguồn
 
-- **K1 (khuyến nghị): Trong sổ của làng, hai dòng vẫn là hai lần viết; trong database, cả hai dòng nằm trong một transaction — hoặc có cả hai, hoặc không dòng nào, kể cả khi hỏng giữa chừng.** Gợi ý câu: "Khác với làng ở chỗ: chú Tào viết hai dòng vẫn có thể bị gọi đi giữa chừng; còn database thì hoặc lưu cả hai dòng, hoặc không lưu dòng nào." Nguồn: S3 ("single, all-or-nothing operation … none of the steps affect the database at all"), S1 ("the entire transaction is rolled back"), S2 ("commits everything or rolls back everything"); E1 kịch bản 2 vs 3a. Lý do chọn: sửa đúng chỗ ẩn dụ "cùng lúc" dễ làm người xem hiểu sai (tưởng chỉ cần viết nhanh, viết liền nhau), và đây là lõi của pattern.
-- **K2: Tin không tới ngay.** Người đọc dòng "cần báo" trong hệ thống thường đi quét theo chu kỳ, nên các làng biết **chậm hơn một nhịp** — chậm nhưng không mất. Nguồn: S1 ("regularly scanning … The polling rate is configurable"), S2 ("periodically queries"; "eventually receive"), S5 ("eventually be consistent"). Hợp nếu muốn nhấn cái giá; nhưng nếu phần "Làng xoay xở" đã nói giá này thì K2 bị lặp.
+- **K1 (khuyến nghị): Trong sổ của xóm, hai dòng vẫn là hai lần viết; trong database, cả hai dòng nằm trong một transaction — hoặc có cả hai, hoặc không dòng nào, kể cả khi hỏng giữa chừng.** Gợi ý câu: "Khác với làng ở chỗ: chú Tào viết hai dòng vẫn có thể bị gọi đi giữa chừng; còn database thì hoặc lưu cả hai dòng, hoặc không lưu dòng nào." Nguồn: S3 ("single, all-or-nothing operation … none of the steps affect the database at all"), S1 ("the entire transaction is rolled back"), S2 ("commits everything or rolls back everything"); E1 kịch bản 2 vs 3a. Lý do chọn: sửa đúng chỗ ẩn dụ "cùng lúc" dễ làm người xem hiểu sai (tưởng chỉ cần viết nhanh, viết liền nhau), và đây là lõi của pattern.
+- **K2: Tin không tới ngay.** Người đọc dòng "cần báo" trong hệ thống thường đi quét theo chu kỳ, nên các xóm biết **chậm hơn một nhịp** — chậm nhưng không mất. Nguồn: S1 ("regularly scanning … The polling rate is configurable"), S2 ("periodically queries"; "eventually receive"), S5 ("eventually be consistent"). Hợp nếu muốn nhấn cái giá; nhưng nếu phần "Xóm xoay xở" đã nói giá này thì K2 bị lặp.
 - **K3: "Cuốn sổ chung" phải thật sự là một cuốn.** Outbox chỉ chạy được khi dòng chính và dòng "cần báo" nằm trong **cùng một database** (cùng transaction); với vài loại database chỉ trong cùng một phần (partition). Nguồn: S6 ("Database - the database that stores the business entities and message outbox"), S2 ("operate on a single logical partition … You can't save two documents in a transactional batch operation in different containers or logical partitions"), S5 ("local transaction against the same database"). Kỹ thuật hơn, khó nói gọn trong 3–5 giây.
 
 Chọn **một** (bible: một câu, 3–5 giây). Khuyến nghị **K1**.
 
 ## 5. Đề xuất sửa brief / outline
 
-1. **[major] Outline cột giải pháp: "vào cùng cuốn sổ, cùng lúc với dòng chính"; bảng ẩn dụ season-2 §5: "Dòng 'cần báo' ghi cùng lúc với dòng chính".** "Cùng lúc" không phải là điều outbox bảo đảm; điều được bảo đảm là **cùng một transaction: hoặc cả hai, hoặc không gì** [S3, S1, S2]. Nếu VO/hình chỉ nói "ghi cùng lúc", người xem dễ hiểu là "viết liền tay cho nhanh" — vẫn hỏng được giữa hai dòng (E1 kịch bản 2). Đề xuất: giữ hình ảnh làng nhưng nói rõ "hai dòng ghi **chung một lần chốt**: chưa chốt thì như chưa viết dòng nào" (tránh từ "dấu"/"ký"), **hoặc** giữ "cùng lúc" trong truyện và bắt buộc dùng K1 ở nhịp "Khác với làng". Phần Engineering phải dùng "cùng transaction" / "hoặc cả hai, hoặc không".
+1. **[major] Outline cột giải pháp: "vào cùng cuốn sổ, cùng lúc với dòng chính"; bảng ẩn dụ season-2 §5: "Dòng 'cần báo' ghi cùng lúc với dòng chính".** "Cùng lúc" không phải là điều outbox bảo đảm; điều được bảo đảm là **cùng một transaction: hoặc cả hai, hoặc không gì** [S3, S1, S2]. Nếu VO/hình chỉ nói "ghi cùng lúc", người xem dễ hiểu là "viết liền tay cho nhanh" — vẫn hỏng được giữa hai dòng (E1 kịch bản 2). Đề xuất: giữ hình ảnh xóm nhưng nói rõ "hai dòng ghi **chung một lần chốt**: chưa chốt thì như chưa viết dòng nào" (tránh từ "dấu"/"ký"), **hoặc** giữ "cùng lúc" trong truyện và bắt buộc dùng K1 ở nhịp "Khác với làng". Phần Engineering phải dùng "cùng transaction" / "hoặc cả hai, hoặc không".
 2. **[minor] Brief khẳng định 3 "sau đó đánh dấu đã gửi".** Đúng [S2, S5], nhưng một nguồn A khác **xoá dòng** thay vì đánh dấu [S1]. Nếu màn hình có chữ, dùng "đánh dấu (hoặc xoá)" hoặc chỉ "đánh dấu" — cả hai chấp nhận được; đừng nói "luôn đánh dấu".
 3. **[minor] Brief khẳng định 5 "Không cần distributed transaction/2PC".** Đúng nếu nói "không cần/không dùng". Tránh "2PC không dùng được" (S6: DB/broker "might not support 2PC" — có thể có). Nguồn A trực tiếp là S5; S6 (B) nói thẳng nhất.
-4. **[minor] Brief *Ý chính* "đổi lại có thể gửi trùng nên bên nhận phải idempotent".** Đúng. Có thể nói rõ hơn chỗ trùng sinh ra: người đưa hộ **đưa xong, chưa kịp đánh dấu** thì hỏng → lần sau đưa lại [S6]. Hình ảnh này nên có trong phần "Làng xoay xở" để cái giá được chứng minh, không chỉ tuyên bố.
+4. **[minor] Brief *Ý chính* "đổi lại có thể gửi trùng nên bên nhận phải idempotent".** Đúng. Có thể nói rõ hơn chỗ trùng sinh ra: người đưa hộ **đưa xong, chưa kịp đánh dấu** thì hỏng → lần sau đưa lại [S6]. Hình ảnh này nên có trong phần "Xóm xoay xở" để cái giá được chứng minh, không chỉ tuyên bố.
 5. **[minor] Outline cột nguồn: "AWS Prescriptive Guidance; microservices.io (B)".** Đã xác nhận cả hai, URL ở S1, S6. Bổ sung nguồn A: S2 (Azure Architecture Center), S5 (.NET microservices guide), S3 (PostgreSQL — atomicity), S4 (Kafka — định nghĩa at-least-once). Lưu ý cho fact-checker: transactional outbox là **design pattern**, không có RFC/đặc tả; nguồn A ở đây là **tài liệu chính thức của nhà cung cấp** mô tả pattern (S1, S2, S5) — hợp hạng A theo bảng `docs/07` ("Docs chính thức"), nhưng nguồn gốc khái niệm là Richardson (S6, hạng B). Không hạ chuẩn ngầm — ghi rõ ở đây để fact-checker quyết.
 6. **[ghi chú, không phải lỗi sự thật] Mầm tập sau (ds44, consistent hashing)** không sinh ra từ giải pháp outbox (bible §1: "cách giải quyết của tập trước sinh ra vấn đề của tập sau"). Đây là lựa chọn biên tập của outline, không trái nguồn; chủ series quyết. Nếu muốn mầm sinh từ outbox, các cái giá có nguồn: bảng "cần báo" phình ra phải dọn [S2]; tin tới chậm [S1, S2]; giữ thứ tự [S1, S6].
 
@@ -74,7 +74,7 @@ Chọn **một** (bible: một câu, 3–5 giây). Khuyến nghị **K1**.
 
 ## 7. Ví dụ thực tế (cho mở đầu / hình nhắc)
 
-- Mở đầu theo series là chuyện làng (brief): chú Tào ghi sổ xong, bị gọi đi, chưa đưa tin — khớp đúng kịch bản "fails after committing the transaction" [S1], "crashes after the database is updated … but before the integration event is published" [S5].
+- Mở đầu theo series là chuyện xóm (brief): chú Tào ghi sổ xong, bị gọi đi, chưa đưa tin — khớp đúng kịch bản "fails after committing the transaction" [S1], "crashes after the database is updated … but before the integration event is published" [S5].
 - Ví dụ hệ thống có trong nguồn chính thức (là **kịch bản minh hoạ**, không phải sự cố có thật):
   - Đặt vé máy bay → dịch vụ thanh toán: ghi chuyến bay xong mà tin không tới thì thanh toán không biết; tin tới mà ghi chuyến bay hỏng thì thanh toán vẫn trừ tiền [S1].
   - Tạo đơn hàng → kho và hoá đơn không được báo [S2].

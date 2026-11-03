@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước.
 
 ## Ví dụ thực tế mở đầu
-Đếm số bao gạo bán ra cả vùng: mỗi làng sửa chung một con số → lệch khi gộp.
+Đếm số bao gạo bán ra ở cả năm xóm: mỗi xóm sửa chung một con số → lệch khi gộp.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. CRDT (Conflict-free Replicated Data Type): các bản sao cập nhật độc lập, gộp theo phép toán giao hoán, kết hợp, luỹ đẳng → hội tụ (strong eventual consistency) (Shapiro et al. 2011).

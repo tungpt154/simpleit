@@ -40,7 +40,7 @@ Danh sách sản phẩm, con số tỉ lệ ngăn chặn.
 - Series / tập liên quan: ds27, ds28, ds45–51 (nhắc bằng hình), ds53 (chương IV)
 
 ## Ghi chú sau research (2026-11-01)
-- Thêm lớp **xử lý/khôi phục** bằng hình (trống báo ds29, bản sao làng bên ds30; IR-4, CP-10), vì bảy lớp cũ chỉ có ngăn + phát hiện.
+- Thêm lớp **xử lý/khôi phục** bằng hình (trống báo ds29, bản sao ở làng bên ds30; IR-4, CP-10), vì bảy lớp cũ chỉ có ngăn + phát hiện.
 - Không nói "lỗ không trùng nhau" tuyệt đối → "lỗ ở những chỗ khác nhau"; sự cố xảy ra khi lỗ tạm thẳng hàng.
 - Các lớp **khác loại** (tránh common-mode failure) nhưng vẫn phải phối hợp — không nói "không liên quan gì nhau".
 - CSF 2.0 chỉ dùng cho nghĩa từng chữ (ngăn/phát hiện/ứng phó/phục hồi), không nói CSF định nghĩa "lớp".

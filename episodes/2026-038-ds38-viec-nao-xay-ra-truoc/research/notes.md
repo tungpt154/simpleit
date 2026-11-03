@@ -15,7 +15,7 @@
 - **Chiều ngược sai.** C(a) < C(b) **không** chứng minh a → b; có thể hai việc đồng thời [S3 §6; S4 §3.2]. E1: 849.660 cặp số nhỏ hơn mà không liên quan. Ví dụ trong E1: "Chài kéo lưới" số 1 < "Gốm đóng lò" số 3, nhưng hai việc không liên quan.
 - **Nhưng số Lamport vẫn nói được hai điều** [S3 §6]: (i) C(a) < C(b) ⇒ b **không thể** đã gây ra a; (ii) hai số **bằng nhau** ⇒ chắc chắn đồng thời. Cái không nói được: số khác nhau thì có liên quan hay không [S3 §6; S4 §3.2].
 - **Vector clock (chỉ nhắc tên).** Mỗi bên giữ một dãy số, một ô cho mỗi bên; nhận thư thì lấy max từng ô [S3 §7]. Với vector: a → b **khi và chỉ khi** V(a) < V(b), nên phân biệt được "liên quan" và "đồng thời" [S3 Thm 10; S4 §3.1; E1]. Giá: mỗi thư mang dãy dài bằng số bên (N) [S4 §4.1, §4.3]. Nguồn gốc: Fidge và Mattern (1988) độc lập; S4 nói khái niệm "không thể gán cho một người" [S3 §10; S4 chú thích 3].
-- **Thứ tự toàn phần.** Xếp theo số; bằng số thì phá hoà bằng một thứ tự **tuỳ chọn** giữa các bên (vd. mã làng) [S1; S4 Def. 3.6]. Thứ tự này **không duy nhất** (đổi đồng hồ khác thì ra thứ tự khác), không phản ánh giờ thật, chỉ bảo đảm không xếp việc bị gây ra lên trước việc gây ra [S1; S4 Def. 3.6]. Lamport dùng nó để giải bài loại trừ lẫn nhau và máy trạng thái phân tán [S1; S2] (ngoài phạm vi video).
+- **Thứ tự toàn phần.** Xếp theo số; bằng số thì phá hoà bằng một thứ tự **tuỳ chọn** giữa các bên (vd. mã xóm) [S1; S4 Def. 3.6]. Thứ tự này **không duy nhất** (đổi đồng hồ khác thì ra thứ tự khác), không phản ánh giờ thật, chỉ bảo đảm không xếp việc bị gây ra lên trước việc gây ra [S1; S4 Def. 3.6]. Lamport dùng nó để giải bài loại trừ lẫn nhau và máy trạng thái phân tán [S1; S2] (ngoài phạm vi video).
 
 ## 2. Khẳng định dự kiến trong brief — kết quả
 
@@ -34,7 +34,7 @@ Không khẳng định nào bị **unsupported** hoàn toàn; khẳng định 4 
 | Trong làng | Kỹ thuật | Khớp? | Nguồn |
 |---|---|---|---|
 | Gốm báo "đã gửi", Chài báo "đã nhận"; theo giờ trống "nhận" sớm hơn "gửi" | lệch đồng hồ vật lý làm sai thứ tự gửi → nhận | khớp | S1; S4 §3.2; E1 |
-| Mỗi làng giữ một con số đếm | mỗi **tiến trình** một bộ đếm Ci | khớp (một "làng" = một bên/tiến trình; thật ra mỗi máy/tiến trình một bộ đếm) | S1 |
+| Mỗi xóm giữ một con số đếm | mỗi **tiến trình** một bộ đếm Ci | khớp (một "xóm" = một bên/tiến trình; thật ra mỗi máy/tiến trình một bộ đếm) | S1 |
 | Mỗi việc cộng một | IR1 / Ci := Ci + 1 | khớp — **việc gửi cũng là một việc**, cộng một trước khi ghi lên thư | S1; S3 §6 |
 | Gửi thư thì ghi số lên thư | IR2(a), timestamp trên thư | khớp | S1; S3 §6 |
 | Nhận thì lấy số lớn hơn giữa mình và thư rồi cộng một | Ci := max(Ci, t) + 1 | khớp | S3 §6; S4 Def. 3.5 |
@@ -59,7 +59,7 @@ Bible: một câu, 3–5 giây — chọn **một**. Khuyến nghị K3 (hoặc 
 2. **[minor] Brief khẳng định 4, "Lamport clock không phát hiện được tính đồng thời".** Quá tuyệt đối: số bằng nhau ⇒ đồng thời [S3 §6]. Sửa: "số Lamport **nói chung** không cho biết hai việc có liên quan hay chỉ tình cờ trước sau" [S4 §3.2]. Mức VO "số nhỏ hơn không chứng minh có liên quan" (như Ý chính) là đúng — giữ.
 3. **[minor] Brief khẳng định 2 / nguồn outline.** "max + 1" không có nguyên văn trong Lamport 1978 (S1 viết "≥ hiện tại và > Tm"). Outline cột nguồn chỉ có Lamport 1978 → nên thêm Mattern 1989 [S3] (và/hoặc Schwarz & Mattern 1994 [S4]) cho công thức. Cách nói trên video không cần đổi.
 4. **[minor, ⚠ ẩn dụ] Outline cột giải pháp + Ý chính: "việc gây ra luôn có số nhỏ hơn việc bị gây ra".** Đúng chiều (đã sửa từ bản nháp sai) [S1]. Nhưng "gây ra" trong hệ thống = "có thể đã ảnh hưởng" [S1; S3 §6] → xử lý bằng K3, hoặc VO nói "việc **có thể** gây ra". Câu kết nháp "chỉ cần việc gây ra luôn đứng trước việc nó gây ra" giữ được nếu K3 có mặt.
-5. **[minor] "Mỗi việc cộng một; gửi thư thì ghi số lên thư".** Phải rõ việc **gửi** cũng cộng một trước khi ghi lên thư [S3 §6; S1 IR2a: Tm = Ci(a) của chính việc gửi]. Nếu script để việc gửi không cộng một thì việc gửi trùng số với việc liền trước ở cùng làng — vi phạm điều kiện C1 của S1 (hai việc liên tiếp ở một bên phải có số tăng). Dùng đúng thứ tự: cộng một → ghi số đó lên thư.
+5. **[minor] "Mỗi việc cộng một; gửi thư thì ghi số lên thư".** Phải rõ việc **gửi** cũng cộng một trước khi ghi lên thư [S3 §6; S1 IR2a: Tm = Ci(a) của chính việc gửi]. Nếu script để việc gửi không cộng một thì việc gửi trùng số với việc liền trước ở cùng xóm — vi phạm điều kiện C1 của S1 (hai việc liên tiếp ở một bên phải có số tăng). Dùng đúng thứ tự: cộng một → ghi số đó lên thư.
 6. **[minor] Câu kết nháp "Không cần biết mấy giờ."** Đúng trong phạm vi thứ tự bên trong hệ thống. Không mở rộng thành "không bao giờ cần đồng hồ thật": chính S1 dùng đồng hồ vật lý để tránh "anomalous behavior" với việc ngoài hệ thống (K2). Không cần nói lên video; chỉ đừng viết VO tuyệt đối hoá.
 7. **[info] "(Fidge/Mattern)".** Được dùng tên theo S3/S4, nhưng không nói "Fidge phát minh" (bài gốc chưa đọc; S4 nói khái niệm không thể gán cho một người). Gợi ý chữ nhỏ trên màn hình: "vector clock" (không ghi người) hoặc "Fidge; Mattern — 1988".
 
@@ -89,7 +89,7 @@ Bible: một câu, 3–5 giây — chọn **một**. Khuyến nghị K3 (hoặc 
 
 ## 9. Code
 
-Brief không có code trên màn hình. Mô phỏng kiểm chứng ở `research/code/` (`lamport_demo.py`, `output.txt`, `README.md`; Python 3.9.6, macOS 15.5; chạy 2026-10-31T21:57Z). Nếu storyboard muốn hiện bảng số của các làng, dùng đúng số trong `output.txt` Phần 1.
+Brief không có code trên màn hình. Mô phỏng kiểm chứng ở `research/code/` (`lamport_demo.py`, `output.txt`, `README.md`; Python 3.9.6, macOS 15.5; chạy 2026-10-31T21:57Z). Nếu storyboard muốn hiện bảng số của các xóm, dùng đúng số trong `output.txt` Phần 1.
 
 ## Không tìm được nguồn (phải bỏ khỏi script)
 

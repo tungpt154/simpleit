@@ -41,7 +41,7 @@ Không có khẳng định nào **unsupported**. Khẳng định 2 cần diễn 
 | Mỗi tháng chốt số dư cho đỡ cộng lại | snapshot | khớp, **với điều kiện** không vẽ/nói là bỏ các trang cũ sau khi chốt | S1 Note, S2 |
 | Sổ dài; tính số dư tốn công | chi phí lưu trữ, chi phí phát lại | khớp | S1, S2, S3 |
 | ⚠ Muốn xoá hẳn một dòng thì khó | xung đột với yêu cầu xoá dữ liệu cá nhân | khớp | S1, S4, S5 |
-| Mầm tập sau: mỗi dòng mới, bốn làng đều muốn biết | sự kiện được phát cho bên đăng ký (dẫn sang pub/sub ds42) | khớp | S1 ("Extra event handlers can listen for specific events"; "decoupled from the systems that subscribe"), S2 ("Events are one-way messages… One or more recipients (subscribers)") |
+| Mầm tập sau: mỗi dòng mới, bốn xóm đều muốn biết | sự kiện được phát cho bên đăng ký (dẫn sang pub/sub ds42) | khớp | S1 ("Extra event handlers can listen for specific events"; "decoupled from the systems that subscribe"), S2 ("Events are one-way messages… One or more recipients (subscribers)") |
 
 Quy ước ẩn dụ (season-2 §5): "Sổ nhật ký chỉ ghi thêm, không tẩy" = event log. **Không** gọi bản chốt số dư là "bảng" (bảng = cache) — gọi "chốt số dư"/"số chốt". Không dùng "dấu", "mã tóm tắt" trong tập này (để ds49–50).
 

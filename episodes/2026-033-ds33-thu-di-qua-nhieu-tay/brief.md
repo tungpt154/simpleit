@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem mùa 1.
 
 ## Ví dụ thực tế mở đầu
-Thư báo giá đi qua lái đò, trạm làng khác; có người mở đọc, có người sửa giá; kẻ giả quầy làng Gốm (seed ds32) nhận thư thay.
+Thư báo giá đi qua lái đò, trạm xóm khác; có người mở đọc, có người sửa giá; kẻ giả quầy xóm Gốm (seed ds32) nhận thư thay.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. TLS cung cấp: bí mật (confidentiality), toàn vẹn (integrity: sửa trên đường bị phát hiện, kết nối thất bại), xác thực server (và tuỳ chọn client).
@@ -41,5 +41,5 @@ Chi tiết cipher suite, phiên bản cũ, mTLS sâu, Let's Encrypt/sản phẩm
 ## Ghi chú sau research (2026-11-01)
 - Dẫn **RFC 9846** (TLS 1.3 hiện hành, thay RFC 8446) — fact-checker xác nhận lại.
 - Không dùng hình "ổ khoá của bên nhận khoá thư" (static RSA, TLS 1.3 đã bỏ); hai bên cùng góp phần tạo khoá chung; khoá riêng của server chỉ để ký lên lần bắt tay. Theo phương án A trong `research/notes.md` §4.
-- Người bảo chứng là người **mỗi bên tự tin**, không phải "cả vùng tin". Giấy chứng nhận ai cũng chép được → phải kiểm thêm dấu riêng trên lần trao đổi và tên trên giấy.
+- Người bảo chứng là người **mỗi bên tự tin**, không phải "cả làng tin". Giấy chứng nhận ai cũng chép được → phải kiểm thêm dấu riêng trên lần trao đổi và tên trên giấy.
 - "Làm chậm" và "tốn tính toán" không có nguồn → không đưa vào FACT.

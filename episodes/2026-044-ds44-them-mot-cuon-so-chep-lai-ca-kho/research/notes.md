@@ -28,7 +28,7 @@
 | 4 | Ít node thì phân bố không đều → mỗi node đặt nhiều điểm (virtual nodes) (Dynamo 2007) | **partially** | S4 §4.2; S3 §4.1, §6.2; S2 §4.2; E1 | Phần "virtual nodes giúp đều hơn" **verified**. Phần "**ít** node thì không đều" không đúng như nguồn nói: nguyên nhân là **mỗi node chỉ một điểm, đặt ngẫu nhiên** [S4]; độ lệch tương đối không mất đi khi nhiều node (tới O(log N) lần trung bình [S3]; S3 §6.2 mô phỏng nhiều node vẫn có node không có khoá). Ít node thì độ lệch dễ **thấy** (E1). Và virtual nodes có từ trước Dynamo (S2, S3). |
 | 5 | Vẫn phải chuyển dữ liệu của phần bị dời | **verified** | S1; S4 §4.9, §6.2 | Sắc thái: với **cache** (bối cảnh gốc của Karger), "dời" = cache miss, không phải chép [S2 §4]; với **kho dữ liệu** (sổ hộ) thì phải chép thật. Tập này là sổ → chép. |
 
-## 3. Ánh xạ làng → kỹ thuật (đối chiếu outline hàng 44)
+## 3. Ánh xạ xóm → kỹ thuật (đối chiếu outline hàng 44)
 
 | Trong làng (outline) | Kỹ thuật | Khớp? | Nguồn |
 |---|---|---|---|
@@ -59,7 +59,7 @@ Chọn **một** (bible: một câu, 3–5 giây). K1 có lợi nhất về đ�
 2. **[minor] Brief khẳng định 2 — gán nguồn.** "Consistent hashing (Karger et al. 1997): … vòng; … chiều kim đồng hồ" → Karger 1997 là nguồn gốc khái niệm; câu "vòng + đầu tiên theo chiều kim đồng hồ" dẫn S3 (Chord) / S4 (Dynamo). Cột nguồn outline hàng 44 nên thêm Chord (SIGCOMM 2001).
 3. **[minor → major nếu lên VO] Brief khẳng định 4 "Ít node thì phân bố không đều".** Đổi thành: "mỗi sổ chỉ một điểm, chỗ đặt lại do mã tóm tắt rải ngẫu nhiên → phần của mỗi sổ to nhỏ rất khác nhau" [S4 §4.2; S3 §4.1]. Nói "ít sổ thì lệch, nhiều sổ thì tự đều" là **sai** theo S3 (lệch tới O(log N) lần, tăng chậm theo N). Và "(Dynamo 2007)" chỉ là nguồn minh hoạ, không phải gốc của virtual nodes (S2, S3 có trước).
 4. **[minor] Brief khẳng định 3 "trung bình khoảng K/N".** Chính xác hơn: trung bình K/(N+1) khi thêm một node vào N node [S2 Thm 4.4]; *Ý chính* của brief đã ghi đúng "1/(N+1)". "Chỉ ảnh hưởng khoảng kề" đúng với một điểm/node; có virtual node thì lấy từ nhiều node (§4 K2). Nếu VO nói "chừng một phần sáu" thì phải kèm "trung bình"/"chừng" (⚠ outline).
-5. **[ghi chú] Teaser ds43 → ds44**: "Các làng mới xin vào sổ chung; … thêm một cuốn là phải chép lại gần hết." — khớp S1/E1 ("gần hết" ≈ 5/6). OK.
+5. **[ghi chú] Teaser ds43 → ds44**: "Các hộ mới xin vào sổ chung; … thêm một cuốn là phải chép lại gần hết." — khớp S1/E1 ("gần hết" ≈ 5/6). OK.
 6. **[ghi chú] Glossary** chưa có "consistent hashing", "virtual node", "rebalancing". Đề xuất thêm (vd. "băm nhất quán (consistent hashing)" — hoặc giữ tiếng Anh trên màn hình như các thuật ngữ khác); scriptwriter/lead quyết.
 
 ## 6. Kiểm ⚠ của tập 44 (outline-s2 "Ghi chú cho người viết")
@@ -70,7 +70,7 @@ Chọn **một** (bible: một câu, 3–5 giây). K1 có lợi nhất về đ�
 
 - **Bài gốc (1997) ra đời từ chuyện cache web** [S2 Abstract, §1, §4]: nhiều máy cache chia nhau trang web bằng hàm băm; đổi số máy thì "almost every item would be hashed to a new location. Suddenly, all cached data is useless". Có thể dùng làm câu đối chiếu: "Năm 1997, những người nghĩ ra cách này cũng gặp đúng chuyện ấy với các máy giữ bản sao trang web." (có nguồn, không cần nêu tên sản phẩm).
 - **Dynamo (2007)** [S4 §4.2, §6.2]: kho khoá–giá trị của Amazon dùng vòng + virtual nodes; ghi rõ cái giá: máy cũ phải quét kho để chuyển khoá; mùa cao điểm việc thêm máy "has taken almost a day to complete" (với cách token ngẫu nhiên lúc đầu). Brief để "sản phẩm cụ thể" ngoài phạm vi → **khuyến nghị không nêu tên** trên video; nếu cần minh hoạ "vẫn phải chép" thì dùng S1 (tài liệu chung) là đủ.
-- Ví dụ mở đầu của tập là chuyện làng (theo series); không tìm/không dùng postmortem sự cố cụ thể.
+- Ví dụ mở đầu của tập là chuyện xóm (theo series); không tìm/không dùng postmortem sự cố cụ thể.
 
 ## 8. Hiểu lầm phổ biến & sắc thái (để không đơn giản hoá sai)
 

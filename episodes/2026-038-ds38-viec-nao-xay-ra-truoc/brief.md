@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước.
 
 ## Ví dụ thực tế mở đầu
-Làng Gốm báo 'đã gửi hàng', làng Chài báo 'đã nhận'; theo giờ trống, 'nhận' lại sớm hơn 'gửi'.
+Xóm Gốm báo 'đã gửi hàng', xóm Chài báo 'đã nhận'; theo giờ trống, 'nhận' lại sớm hơn 'gửi'.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Quan hệ happened-before (→) định nghĩa thứ tự nhân quả giữa sự kiện trong hệ phân tán (Lamport 1978).
@@ -43,5 +43,5 @@ Chi tiết vector clock (chỉ nhắc tên), hybrid logical clock, chứng minh 
 - KĐ4 sửa: hai việc đồng thời có thể mang số bằng, lớn hơn hay nhỏ hơn; số bằng nhau thì chắc chắn đồng thời; nói chung số **không chứng minh được hai việc không liên quan** (S4 §3.2). Không nói "số bất kỳ" hay "không phát hiện được đồng thời" tuyệt đối.
 - a→b nghĩa là a **có thể đã ảnh hưởng** b — xử lý chữ "gây ra" bằng nhịp "Khác với làng" (khuyến nghị K3; có thể gộp K2).
 - Script phải nói rõ: **gửi cũng cộng một** trước khi ghi số lên thư.
-- Không viết "Fidge phát minh vector clock". Phá hoà theo mã làng: thứ tự không duy nhất, không phải giờ thật.
+- Không viết "Fidge phát minh vector clock". Phá hoà theo mã xóm: thứ tự không duy nhất, không phải giờ thật.
 - Nếu hiện bảng số, dùng đúng dãy trong research/code/output.txt Phần 1.

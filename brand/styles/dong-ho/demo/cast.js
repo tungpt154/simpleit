@@ -624,8 +624,8 @@ def('camLon', 'Cam (đã lớn)', 'trưởng trạm thư liên làng', 'khăn đ
   });
 });
 
-// —— Ông Gốm — head of làng Gốm: white áo cánh, black potter's apron with a red border and red waist-tie (no yellow), clay (red) on both hands, a small red pot ——
-def('ongGom', 'Ông Gốm', 'trưởng làng Gốm', 'tạp dề đen viền đỏ · tay dính đất · bình gốm nhỏ', 430, (k, cx, by, s, dir = 1) => {
+// —— Ông Sành — head of xóm Gốm: white áo cánh, black potter's apron with a red border and red waist-tie (no yellow), clay (red) on both hands, a small red pot ——
+def('ongSanh', 'Ông Sành', 'trưởng xóm Gốm', 'tạp dề đen viền đỏ · tay dính đất · bình gốm nhỏ', 430, (k, cx, by, s, dir = 1) => {
   const K = S2k(k), { shape, stroke, cut, dot, face, hand, foot, limb } = K;
   const M = S2map(cx, by, s, dir);
   const clay = (x, y, r) => { const p = [[x - r * .9, y - r * .3], [x - r * .2, y - r * .9], [x + r * .7, y - r * .5], [x + r * .9, y + r * .4], [x + r * .1, y + r * .8], [x - r * .7, y + r * .5]]; shape(p, 'R', { w: LT - 1.4 }); S2over(K, M, p, 'Y'); };   // wet clay: rust = red + yellow overprint
@@ -653,9 +653,9 @@ def('ongGom', 'Ông Gốm', 'trưởng làng Gốm', 'tạp dề đen viền đ�
   });
 });
 
-// —— Bà Chè — head of làng Chè (on the hill): white conical hat (nón lá, paper with black ribs), red áo, black skirt; a bamboo basket of green tea leaves at the hip
+// —— Bà Thơm — head of xóm Chè (on the hill): white conical hat (nón lá, paper with black ribs), red áo, black skirt; a bamboo basket of green tea leaves at the hip
 // (a hand basket on a shoulder strap, not a back basket: no regional dress); a sprig of tea in the other hand. Green = teal block + yellow overprint, framed by black lines. ——
-def('baChe', 'Bà Chè', 'trưởng làng Chè', 'nón lá trắng · giỏ chè xanh lục · áo đỏ', 440, (k, cx, by, s, dir = 1) => {
+def('baThom', 'Bà Thơm', 'trưởng xóm Chè', 'nón lá trắng · giỏ chè xanh lục · áo đỏ', 440, (k, cx, by, s, dir = 1) => {
   const K = S2k(k), { shape, stroke, cut, cutDot, face, hand, foot, limb } = K, M = S2map(cx, by, s, dir);
   k.at(cx, by, s, dir, () => {
     shape([[-96, -22], [-58, -164], [58, -164], [96, -22], [58, -8], [-58, -8]], 'K', { w: LW });
@@ -686,8 +686,8 @@ def('baChe', 'Bà Chè', 'trưởng làng Chè', 'nón lá trắng · giỏ chè
   });
 });
 
-// —— Ông Chài — head of làng Chài (by the lagoon): a wide, low conical hat in teal, black áo, rolled white trousers, bare feet; a fishing net (white mesh, lead weights) over the far shoulder ——
-def('ongChai', 'Ông Chài', 'trưởng làng Chài', 'nón chóp thấp màu chàm · lưới vắt vai · áo đen', 440, (k, cx, by, s, dir = 1) => {
+// —— Ông Kình — head of xóm Chài (by the lagoon): a wide, low conical hat in teal, black áo, rolled white trousers, bare feet; a fishing net (white mesh, lead weights) over the far shoulder ——
+def('ongKinh', 'Ông Kình', 'trưởng xóm Chài', 'nón chóp thấp màu chàm · lưới vắt vai · áo đen', 440, (k, cx, by, s, dir = 1) => {
   const K = S2k(k), { shape, stroke, cut, dot, hand, foot, limb } = K;
   k.at(cx, by, s, dir, () => {
     legs(K, { col: null, rolled: true }); bareFeet(K, 24, -8, 1.05);
@@ -709,9 +709,9 @@ def('ongChai', 'Ông Chài', 'trưởng làng Chài', 'nón chóp thấp màu ch
   });
 });
 
-// —— Bà Lụa — head of làng Lụa: black wound head-wrap (khăn vấn, a thick ring with twist marks, no tails), a red silk sash over the shoulder with carved wave lines,
+// —— Bà Tơ — head of xóm Lụa: black wound head-wrap (khăn vấn, a thick ring with twist marks, no tails), a red silk sash over the shoulder with carved wave lines,
 // long áo in indigo (teal ink; the five inks have no brown, see cast.md), black trousers. Silhouette differs from bà Hai: long áo + trousers, no skirt, no bib, round wrap. ——
-def('baLua', 'Bà Lụa', 'trưởng làng Lụa', 'khăn vấn đen · dải lụa đỏ vắt vai · áo dài chàm', 430, (k, cx, by, s, dir = 1) => {
+def('baTo', 'Bà Tơ', 'trưởng xóm Lụa', 'khăn vấn đen · dải lụa đỏ vắt vai · áo dài chàm', 430, (k, cx, by, s, dir = 1) => {
   const K = S2k(k), { shape, stroke, cut, cutDot, face, hand, foot, limb } = K;
   k.at(cx, by, s, dir, () => {
     legs(K, { col: 'K', hem: -16 }); foot(-22, -8); foot(26, -8);
@@ -735,7 +735,7 @@ def('baLua', 'Bà Lụa', 'trưởng làng Lụa', 'khăn vấn đen · dải l�
 });
 
 // —— Chị Lái — itinerant trader: teal khăn mỏ quạ (the whole head wrapped, beak at the front: not a band with tails like Dừa's scarf), white áo, black trousers,
-// a shoulder pole held in both hands with two baskets (bowls from làng Gốm, goods under a red cloth), and a small BROWN cloth pouch at the waist (her cards, ds45–46).
+// a shoulder pole held in both hands with two baskets (bowls from xóm Gốm, goods under a red cloth), and a small BROWN cloth pouch at the waist (her cards, ds45–46).
 // Brown = red block over a yellow overprint (rust); an indigo bag is Cam's mark. Keep her out of frames with Dừa (teal scarf). ——
 def('chiLai', 'Chị Lái', 'thương lái đi khắp các làng', 'khăn mỏ quạ xanh · đòn gánh hai thúng · túi vải nâu ở thắt lưng', 430, (k, cx, by, s, dir = 1) => {
   const K = S2k(k), { shape, stroke, cut, dot, face, hand, foot, limb } = K, M = S2map(cx, by, s, dir);

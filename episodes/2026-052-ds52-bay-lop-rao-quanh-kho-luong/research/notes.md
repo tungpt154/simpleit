@@ -29,7 +29,7 @@ Không khẳng định nào **unsupported**. Khẳng định 2 chỉ **partially
 
 | Lớp (outline 52) | Tập nhắc bằng hình | Kỹ thuật | Loại (CSF) | Nguồn A |
 |---|---|---|---|---|
-| Cổng | ds25 (thẻ tre), ds27 (ông Cổng), ds36 (trạm ở cổng thị trấn) | boundary protection, gateway, rate limit | PROTECT | S7 SC-7 |
+| Cổng | ds25 (thẻ tre), ds27 (ông Cổng), ds36 (trạm ở cổng Đình Sinh) | boundary protection, gateway, rate limit | PROTECT | S7 SC-7 |
 | Thẻ | ds27 (thẻ bài), ds46 (một nơi cấp thẻ), ds51 (kiểm thẻ mỗi cửa) | xác thực | PROTECT | S7 IA-2; S9 PR.AA-03 |
 | Sổ quyền | ds27 (sổ quyền), ds45 (giấy uỷ quyền), ds51 (chỉ mở đúng cửa) | phân quyền, least privilege | PROTECT | S7 AC-3, AC-6; S9 PR.AA-05 |
 | Khoá kho | ds47 (hòm giữ chìa, không khắc mã lên cột) | secrets / quản lý khoá | PROTECT | S7 IA-5(7), SC-12 |

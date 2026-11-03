@@ -16,13 +16,13 @@ Ghi chú truy xuất:
 - Không mở được: **Fidge, C. J., "Timestamps in Message-Passing Systems That Preserve the Partial Ordering", Proc. 11th Australian Computer Science Conference, 02/1988** (thử hai bản sao, đều 403/timeout). Chỉ biết qua trích dẫn ở S3 (ghi tr. 56–66) và S4 (ghi tr. 55–66 — hai nguồn lệch số trang). **Không** dùng làm căn cứ; vai trò của Fidge chỉ được nêu theo S3 §10 và S4 chú thích 3.
 
 Nguồn hạng A cho từng giải pháp (season-2.md §2.1):
-- Mỗi làng giữ số đếm, mỗi việc cộng một (IR1) → S1 (Logical Clocks, IR1); S3 §6 (1); S4 Def. 3.5 (1).
+- Mỗi xóm giữ số đếm, mỗi việc cộng một (IR1) → S1 (Logical Clocks, IR1); S3 §6 (1); S4 Def. 3.5 (1).
 - Gửi thư thì ghi số lên thư (IR2a) → S1 IR2(a); S3 §6 (2).
 - Nhận thì lấy số lớn hơn rồi cộng một → S3 §6 (3) "Ci := max(Ci, t) + d", d = 1; S4 Def. 3.5 (2); S1 IR2(b) (dạng tổng quát: ≥ hiện tại và > Tm); E1.
 - "Việc gây ra luôn có số nhỏ hơn" (Clock Condition) → S1 (Clock Condition); S3 §5; S4 Def. 3.1/3.5; E1.
 - "Số nhỏ hơn không chứng minh có liên quan; cần vector clock" → S1 ("cannot expect the converse"); S3 §6–§7, Thm 10; S4 §3.1, §3.2; E1.
 - Hook "theo giờ trống, 'nhận' sớm hơn 'gửi'" (vì sao không dùng giờ) → S1 (clocks "not perfectly accurate", định nghĩa → không dùng đồng hồ vật lý); S4 §3.2 (giờ thật lý tưởng cũng không đặc trưng được nhân quả); E1 (minh hoạ với độ lệch giả định).
-- Thứ tự toàn phần, phá hoà bằng mã làng → S1 (Ordering the Events Totally); S4 Def. 3.6.
+- Thứ tự toàn phần, phá hoà bằng mã xóm → S1 (Ordering the Events Totally); S4 Def. 3.6.
 - Nhịp "Khác với làng ở chỗ…" → xem `notes.md` §4: K1 (S1 Logical Clocks; S4 §3.2), K2 (S1 Anomalous Behavior), K3 (S1 Partial Ordering; S3 §6; S4 §1).
 
 ## Không tìm được nguồn (phải bỏ khỏi script)

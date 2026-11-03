@@ -1,6 +1,6 @@
-# Brief — Lời hứa với làng bên
+# Brief — Lời hứa với xóm bên
 
-- **ID:** 2026-057-ds57-loi-hua-voi-lang-ben
+- **ID:** 2026-057-ds57-loi-hua-voi-xom-ben
 - **Series:** Chuyện làng Đình Sinh — mùa 2, tập 57/60, chương IV (vận hành & phát hành) (xem `series/dinh-sinh/bible.md`, `series/dinh-sinh/season-2.md`, `series/dinh-sinh/outline-s2.md` hàng 57)
 - **Pillar:** SYS
 - **Format:** series (explainer dạng truyện ẩn dụ)
@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước.
 
 ## Ví dụ thực tế mở đầu
-Đình Sinh hứa với các làng "mọi đơn giao trong ngày". Hôm mưa to, đò chậm, lò hỏng thì không giữ nổi; các làng mất lòng tin (nối teaser ds56: "Đình Sinh hứa giao hàng trong bao lâu?").
+Đình Sinh hứa với các xóm "mọi đơn giao trong ngày". Hôm mưa to, đò chậm, lò hỏng thì không giữ nổi; các xóm mất lòng tin (nối teaser ds56: "Đình Sinh hứa giao hàng trong bao lâu?").
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. SLI là số đo định lượng của một khía cạnh chất lượng dịch vụ (vd. tỉ lệ yêu cầu thành công/đúng hạn).

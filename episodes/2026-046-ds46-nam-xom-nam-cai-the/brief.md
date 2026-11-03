@@ -1,6 +1,6 @@
-# Brief — Năm làng, năm cái thẻ
+# Brief — Năm xóm, năm cái thẻ
 
-- **ID:** 2026-046-ds46-nam-lang-nam-cai-the
+- **ID:** 2026-046-ds46-nam-xom-nam-cai-the
 - **Series:** Chuyện làng Đình Sinh — mùa 2, tập 46/60 (xem `series/dinh-sinh/bible.md`, `series/dinh-sinh/season-2.md`, `series/dinh-sinh/outline-s2.md` hàng 46)
 - **Pillar:** SEC
 - **Format:** series (explainer dạng truyện ẩn dụ)
@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước.
 
 ## Ví dụ thực tế mở đầu
-Mỗi làng tự cấp thẻ, tự giữ danh sách; chị Lái đi năm làng mang năm cái thẻ; mất thẻ, làng vẫn giữ danh sách cũ.
+Mỗi xóm tự cấp thẻ, tự giữ danh sách; chị Lái đi năm xóm mang năm cái thẻ; mất thẻ, xóm vẫn giữ danh sách cũ.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Federated identity: relying party tin assertion/ID token do identity provider cấp và ký (OpenID Connect Core 1.0, SAML 2.0).
@@ -41,10 +41,10 @@ Chi tiết luồng giao thức, so sánh sản phẩm IdP, tấn công.
 
 ## Ghi chú sau research (2026-11-01)
 - **F1 (major):** không nói "mỗi bên chỉ cần kiểm chữ ký" — RP kiểm chữ ký, issuer, hạn, audience, nonce, chống dùng lại (NIST §4.9).
-- **F2 (major):** **không có "thẻ chung dùng ở mọi làng"**. Người dùng có một tài khoản ở IdP; mỗi làng nhận **một tờ riêng ghi tên làng ấy, hạn ngắn**. Thẻ dùng ở mọi làng chính là loại đe doạ NIST liệt kê.
+- **F2 (major):** **không có "thẻ chung dùng ở mọi xóm"**. Người dùng có một tài khoản ở IdP; mỗi xóm nhận **một tờ riêng ghi tên xóm ấy, hạn ngắn**. Thẻ dùng ở mọi xóm chính là loại đe doạ NIST liệt kê.
 - Phải thoả thuận trước và lấy khoá kiểm (mẫu dấu) qua kênh an toàn.
-- KĐ4: không nói IdP không dính gì tới quyền (IdP gửi thuộc tính; có thể không cấp cho một RP) — chỉ là mỗi làng tự **quyết** quyền.
+- KĐ4: không nói IdP không dính gì tới quyền (IdP gửi thuộc tính; có thể không cấp cho một RP) — chỉ là mỗi xóm tự **quyết** quyền.
 - KĐ5: "bị kẻ gian chiếm thì có thể lan sang các RP" (NIST §6.1). Nửa "IdP ngừng" chỉ có nguồn B → nói nhẹ hoặc bỏ. Không "mọi bên", không "mục tiêu giá trị cao".
-- Không hứa "khoá một chỗ là mọi làng biết ngay" (phiên ở RP tách khỏi IdP).
+- Không hứa "khoá một chỗ là mọi xóm biết ngay" (phiên ở RP tách khỏi IdP).
 - Không nêu tên công ty/sự cố có thật trong video.
 - "Khác với làng": khuyến nghị K1 (sửa luôn F2) hoặc K2.

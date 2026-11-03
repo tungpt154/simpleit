@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước.
 
 ## Ví dụ thực tế mở đầu
-Đình Sinh phải tự nhớ làng nào cần tin gì và tự gửi từng làng; thêm một làng là phải sửa danh sách.
+Đình Sinh phải tự nhớ xóm nào cần tin gì và tự gửi từng xóm; thêm một xóm là phải sửa danh sách.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Pub/sub: publisher gửi message tới topic; subscriber đăng ký topic; mỗi subscriber nhận một bản (fan-out).
@@ -44,5 +44,5 @@ So sánh sản phẩm (Kafka, RabbitMQ…), chi tiết partition/consumer group.
 - Điểm khác với hàng đợi là **một tin tới nhiều bên** vs một tin một người nhận — không phải "tách rời" (hàng đợi cũng tách rời).
 - Nhãn Engineering: mỗi **đăng ký (subscription)** nhận một bản.
 - Giữ "thường/mặc định" cho at-least-once và không bảo đảm thứ tự. "Người gửi không biết", không nói "không ai biết".
-- Cái giá có nguồn: thêm độ trễ & phức tạp, khó lần theo một tin, các làng có thể lệch nhau. Không nói broker là "điểm chết duy nhất". Không số ngày giữ tin/độ trễ.
-- "Khác với làng": khuyến nghị K1 (làng đăng ký muộn thường không nhận được tin cũ, trừ khi hệ thống được đặt để giữ lại).
+- Cái giá có nguồn: thêm độ trễ & phức tạp, khó lần theo một tin, các xóm có thể lệch nhau. Không nói broker là "điểm chết duy nhất". Không số ngày giữ tin/độ trễ.
+- "Khác với làng": khuyến nghị K1 (xóm đăng ký muộn thường không nhận được tin cũ, trừ khi hệ thống được đặt để giữ lại).

@@ -3,6 +3,7 @@
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
+- **Ghi chú 2026-11-03:** script đổi theo concept xóm (nhịp 2, 3, 4, 13 đổi VO) — cần fact-check lại; kết quả dưới là của v1.2.
 - **Kết quả vòng 1:** failed (0 blocker · 1 major · 7 minor) — nội dung bên dưới là vòng 1 (script v1), giữ làm lịch sử.
 - **Kết quả vòng 2 (script v1.1):** **passed** (0 blocker · 0 major · 4 minor không chặn N1–N4). Xem mục "Vòng 2" bên dưới.
 - **Kết quả vòng 3 (script v1.2):** **passed** (0 blocker · 0 major · N1–N4 đã sửa đúng; 1 minor ghi chú N5). Xem mục "Vòng 3" ở cuối file.
@@ -33,10 +34,10 @@ Mình tự mở lại nguồn, không dựa vào phần tóm tắt của researc
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
 | 1 | "Thêm một ô vào sổ nợ. Mà không được đóng chợ." | Nhịp 1 (hook) | ASSUMPTION | — | Truyện. Nhịp 3 chứng minh "không đóng chợ được", nhịp 4–6 chứng minh "đổi từng bước". Không hứa điều nội dung không giữ. | — | — |
-| 2 | "Thị trấn Đình Sinh năm ấy có mười tám nghìn người." · "18.000 người" | Nhịp 2 | ASSUMPTION | season-2 §3 | Khớp mốc chương IV (17.000–20.000) và không đi lùi: ds53 = 17.500, ds54 = 18.000, ds56 "gần 19.000", ds57–59 = 19.000. | — | — |
+| 2 | [2026-11-03: bỏ câu mốc dân số "Thị trấn Đình Sinh năm ấy có mười tám nghìn người" + "18.000 người"; VO mới: "Trong làng có mấy người cùng tên Hai, mà sổ nợ chỉ có một ô tên."] | Nhịp 2 | ASSUMPTION | season-2 §1, §3 | Không còn mốc dân số. | — | — |
 | 3 | "Mấy người cùng tên Hai, mà sổ nợ chỉ có một ô tên." | Nhịp 2 | ASSUMPTION | — | Minh hoạ. Tên "Hai" là tên gọi thông thường, không PII. Trùng chữ với bà Hai nhưng nhịp 12 đã phân biệt (ghi chú của scriptwriter). | — | — |
 | 4 | "Phải tách thành hai ô… Đóng chợ để chép lại sổ thì không được: quầy cũ, quầy mới vẫn cùng đọc, cùng ghi một cuốn sổ." | Nhịp 3 | ASSUMPTION | — | Truyện. Khớp ds54 nhịp 6 (ông Lành ngồi giữa hai dãy, một cuốn sổ) và nhịp 13 (teaser). Lý do "không đóng chợ được" là giả định của truyện; S9 nói đóng hệ thống vẫn là lựa chọn đơn giản và thường đủ, nên câu kết đã giới hạn "khi chợ đang mở" (nhịp 12). | — | — |
-| 5 | "Cụ Bá bảo: đổi từng bước. Trước hết thêm ô 'làng' bên cạnh, để trống. Ô tên giữ nguyên, quầy cũ chẳng hay biết gì." | Nhịp 4 | ASSUMPTION | S10 b1, S11 b1, S9, S13 | Khớp "thêm trước, nullable/default, không đụng cột cũ". "Chẳng hay biết gì" là nói trong truyện; S13 nói chương trình cũ phải chịu được cột lạ ("should ignore fields it can't map"), S11 "in most cases". Xem F7. | minor (F7) | Xem F7 |
+| 5 | "Cụ Bá bảo: đổi từng bước. Trước hết thêm ô 'xóm' bên cạnh, để trống. (đổi 2026-11-03; trước: ô 'làng') Ô tên giữ nguyên, quầy cũ chẳng hay biết gì." | Nhịp 4 | ASSUMPTION | S10 b1, S11 b1, S9, S13 | Khớp "thêm trước, nullable/default, không đụng cột cũ". "Chẳng hay biết gì" là nói trong truyện; S13 nói chương trình cũ phải chịu được cột lạ ("should ignore fields it can't map"), S11 "in most cases". Xem F7. | minor (F7) | Xem F7 |
 | 6 | "Quầy mới ghi cả hai ô. Ông Lành chép dần dòng cũ sang ô mới. Rồi mọi quầy chuyển sang đọc ô mới. Cuối cùng mới bỏ ô cũ." | Nhịp 5 | ASSUMPTION (truyện của FACT nhịp 8) | S10 b2–b5, S11, S7, S13 | Thứ tự khớp S7, S10, S11, Wellhausen. Hình "dòng nào không rõ thì hỏi người nợ" khớp S10 b3 (cảnh báo tách tên). Không hiện số mẻ, thời gian. Thiếu bước "ngừng ghi ô cũ" (xem F3). | minor (F3) | Xem F3 |
 | 7 | "Bước nào quầy cũ cũng dùng được." · on-screen "Bước nào cũng: quầy cũ + quầy mới đều dùng được · bỏ ô cũ **khi không còn quầy dùng**" | Nhịp 6 | ASSUMPTION | S12, S13 | **partially.** Vế "bước nào cũng dùng được" đúng với các bước thêm/ghi/chép/đọc. Với bước bỏ ô cũ, S13 nói "After this removal, the earlier application version is no longer operational" — chữ trên màn hình có điều kiện đúng, lời đọc thì không. Xem M1. | major (M1) | Xem M1 |
 | 8 | "Giá: nhiều bước, kéo dài, sổ giữ cả hai ô một thời gian." | Nhịp 6 | ASSUMPTION | S8, S6; Wellhausen | Khớp ("supplier has to support two different versions"; Wellhausen: "days or weeks", dữ liệu lưu dư). Chỉ có hạng B. Không có số. | — | — |
@@ -52,7 +53,7 @@ Mình tự mở lại nguồn, không dựa vào phần tóm tắt của researc
 | 18 | *(dòng nhỏ)* "ví dụ PostgreSQL: nhiều dạng `ALTER TABLE` xin khoá `ACCESS EXCLUSIVE`" | Nhịp 11 | FACT | S1, S2 | **verified.** S2: "Many forms of ALTER INDEX and ALTER TABLE also acquire a lock at this level". | — | — |
 | 19 | *(dòng nhỏ)* "thêm cột `DEFAULT` không đổi theo từng dòng thì nhanh" | Nhịp 11 | FACT | S1; PG 11 release notes | **verified, diễn đạt dễ hiểu sai.** Xem mục "Điểm researcher để lại" #2 và F2. | minor (F2) | Xem F2 |
 | 20 | "Đổi sổ khi chợ đang mở thì phải đổi từng bước, bước nào cũng dùng được." | Nhịp 12 | OPINION | — | Câu kết của series, nguyên văn outline. Đúng nếu hiểu "khi chợ đang mở" = hệ thống không được dừng (S9 cho phép dừng ở chỗ hợp lý, đã giới hạn ở nhịp 3). Chữ "bước nào cũng dùng được" cần hiểu cùng điều kiện với M1; sau khi sửa M1 thì không cần đổi câu này. | — | — |
-| 21 | "Nhưng rồi… cách bán chịu cho làng khác đã dựng xong ở mọi quầy, mà chưa ai dám mở." · "Tập sau: Công tắc ở quầy bà Hai" | Nhịp 13 | ASSUMPTION | outline hàng 55/56 | Khớp cột "Mầm tập sau" hàng 55 (đổi "nhưng" thứ hai thành "mà") và tên tập hàng 56; khớp ds56 nhịp 1 ("đã dựng xong ở mọi quầy. Chưa quầy nào dám mở"). Không vẽ công tắc. ⚠ của ds56 để ds56 kiểm. | — | — |
+| 21 | "Nhưng rồi… cách bán chịu cho xóm khác đã dựng xong ở mọi quầy, mà chưa ai dám mở." (đổi 2026-11-03; trước: 'làng khác') · "Tập sau: Công tắc ở quầy bà Hai" | Nhịp 13 | ASSUMPTION | outline hàng 55/56 | Khớp cột "Mầm tập sau" hàng 55 (đổi "nhưng" thứ hai thành "mà") và tên tập hàng 56; khớp ds56 nhịp 1 ("đã dựng xong ở mọi quầy. Chưa quầy nào dám mở"). Không vẽ công tắc. ⚠ của ds56 để ds56 kiểm. | — | — |
 | 22 | Outro "Follow kênh và ấn thích để không bỏ lỡ video mới!" | Đuôi tập | — | `outro.vi.txt` | Đúng nguyên văn, không tính vào số âm tiết, đúng bible §5. | — | — |
 
 ## Danh sách lỗi và đề xuất sửa
@@ -100,11 +101,11 @@ Mình tự mở lại nguồn, không dựa vào phần tóm tắt của researc
 - **§2.5 ⚠:** đã kiểm từng mục ở bảng trên.
 
 ## Liên tục series
-- ds54 → ds55: nhịp 13 của ds54 ("muốn thêm ô 'làng' vào sổ nợ, mà hai dãy quầy dùng chung một cuốn sổ"; ô "làng" bỏ trống ở mép trang) nối đúng hook và nhịp 3. Hình ông Lành ngồi giữa hai dãy với một cuốn sổ khớp ds54 nhịp 6. **Mâu thuẫn tiềm tàng:** ds54 nhịp 10 dạy "đổi kiểu bỏ bớt thì bản cũ không chạy được" — ds55 phải giữ nhất quán (M1). ds54 chưa pass fact-check.
+- ds54 → ds55: nhịp 13 của ds54 ("muốn thêm ô 'xóm' vào sổ nợ, mà hai dãy quầy dùng chung một cuốn sổ"; ô "xóm" bỏ trống ở mép trang; bản 2026-11-01 ghi 'làng') nối đúng hook và nhịp 3. Hình ông Lành ngồi giữa hai dãy với một cuốn sổ khớp ds54 nhịp 6. **Mâu thuẫn tiềm tàng:** ds54 nhịp 10 dạy "đổi kiểu bỏ bớt thì bản cũ không chạy được" — ds55 phải giữ nhất quán (M1). ds54 chưa pass fact-check.
 - ds39–ds41: "sổ nợ", chị Lái, nhà ông Thủ Bạ, ông Lành khớp bible. Lưu ý nhỏ: ds41 chuyển sang sổ nhật ký chỉ ghi thêm; ds55 vẫn dùng sổ nợ có ô "Tên" như bảng thường — truyện chấp nhận được, không ảnh hưởng nội dung kỹ thuật.
 - ds22: hình hai mẫu phiếu, nhãn "sắp bỏ" khớp ds22 nhịp 6, 11 (xem F6).
 - ds55 → ds56: teaser khớp outline hàng 55/56 và ds56 nhịp 1. ds56 chưa pass.
-- Dân số 18.000: không đi lùi so với ds53–54, không vượt ds56–59.
+- Dân số: [bỏ 2026-11-03: concept xóm không dùng số dân].
 
 ## Code
 - Không có code trên màn hình. `research/code/README.md` ghi rõ điều này. `ALTER TABLE … ACCESS EXCLUSIVE` chỉ là chữ ở dòng nhỏ nhịp 11, không có câu SQL đầy đủ. Không có gì để chạy lại.
@@ -145,7 +146,7 @@ Mình tự tải lại và bóc văn bản (bản lưu ngoài repo ở `/private
 | F4 | Đã sửa | Nhịp 7: [S4][S6][S14]. Nhịp 8: [S14][S13] cho thêm trước/backfill/bỏ sau, [S8][S10][S11][S15] cho trình tự (B); S4 không còn gắn cho backfill. |
 | F5 | Đã sửa | sources.md có S14, S15; S13 ghi "historical reference only" và không gắn cho "downtime"; S1 ghim `/docs/18/`. |
 | F6 | Đã sửa | Nhịp 3: "nhãn chữ SẮP BỎ (nhãn chữ, không phải con dấu)"; nhịp 13: "tấm biển". "dấu hỏi", "dấu chấm hỏi" ở nhịp 2, 10 là dấu câu, không phải "dấu" = chữ ký số → chấp nhận. VO/on-screen/visual không có "bảng" (cache), "hòm thư", "thẻ", "số hiệu", "mã tóm tắt", "tráp thư". Tiếng mõ chỉ ở nhịp 7. |
-| F7 | Đã ghi | Ghi chú storyboard giữ ô "Làng" để trống; nhịp 4 on-screen có "để trống". |
+| F7 | Đã ghi | Ghi chú storyboard giữ ô "Xóm" để trống (trước: "Làng"); nhịp 4 on-screen có "để trống". |
 
 ## Chữ "phải" ở nhịp 9
 **Giữ được, không cần hạ thành "nên".** (1) S13 (A, dù "historical") viết "Database updates **must** be backward compatible, so the old version of the application can still interact with the data"; S14 "MUST be additive … while the old services are still running"; S15 "requires the ability to run application instances with old code and new code in parallel". (2) S12 chỉ ở mức RECOMMENDED, nhưng đó là mức ưu tiên của một bộ hướng dẫn, không phải luận điểm kỹ thuật; nếu chợ không được đóng (nhịp 3; câu kết giới hạn "khi chợ đang mở") thì hai bản chạy chung là điều kiện cần. (3) "Phải" ở đây là điều kiện để đạt mục tiêu "không dừng hệ thống", không phải luật bắt buộc. Nếu người duyệt muốn nhẹ hơn, đổi "phải" → "nên" không đổi số từ (329) và không sai, nhưng không bắt buộc. Nhãn [S12] đúng ở mức "khuyến nghị" — đừng nâng S12 thành "bắt buộc" trong mô tả video.
@@ -204,13 +205,13 @@ Câu kết nhịp 12 ("bước nào cũng dùng được") giữ nguyên (nguyê
 
 ## Soát lỗi mới do v1.2
 - **Nhãn nguồn đổi:** nhịp 7 [S4][S6][S14] (không S12/S13: đúng); nhịp 8 [S14] + [S8][S10][S11][S15] + [S13][S14]; nhịp 9 như trên; nhịp 11 [S1][S2][S3][S4] + [S16]. Không nhãn nào trỏ sai: S12/S13 không bị gắn cho "downtime". Hạng khai báo (S14 A, S15 B, S16 A) khớp sources.md.
-- **Chữ mới trên màn hình:** "PostgreSQL 11 trở lên" đúng sự thật; "Làng", "Trước hết/Rồi/Cuối cùng" là chữ truyện; không số mẻ, thời gian, tên hãng. Không thêm khẳng định kỹ thuật mới ngoài S16. Dòng nhỏ vẫn không khẳng định "không khoá" (visual: ô lệnh vẫn đi qua thanh khoá).
+- **Chữ mới trên màn hình:** "PostgreSQL 11 trở lên" đúng sự thật; "Xóm" (trước: "Làng"), "Trước hết/Rồi/Cuối cùng" là chữ truyện; không số mẻ, thời gian, tên hãng. Không thêm khẳng định kỹ thuật mới ngoài S16. Dòng nhỏ vẫn không khẳng định "không khoá" (visual: ô lệnh vẫn đi qua thanh khoá).
 - **Nhịp 5 on-screen** có 6 nhãn (Trước hết…Cuối cùng) = khớp 6 ô nhịp 8; tuy "dải sáu ô" ở visual nhịp 8–9 là hình truyện chứ không phải chuẩn, chữ trên màn hình không nêu "6 bước". Chấp nhận.
 - **N5 (minor, ghi chú):** dòng "Lịch sử sửa v1.2" ghi "Đối chiếu ds54 nhịp 3" — thực ra hình hai dãy quầy/người chỉ lối/sổ lớn của ds54 nằm ở nhịp 4–6 (ds54 nhịp 3 là cảnh dựng lại dãy cũ). Visual nhịp 3 của ds55 và ghi chú "Đối chiếu ds54" đã nêu đúng "ds54 nhịp 4–6/nhịp 6". Chỉ là chữ trong lịch sử, không ảnh hưởng nội dung; sửa khi có dịp.
 
 ## Đối chiếu ds54, ds56 hiện tại
 - **ds54 (v1.1, `fact_check: pending`):** nhịp 4 (hai dãy song song, dãy cũ vẫn dựng, người chỉ lối ở đầu chợ), nhịp 6 (ông Lành ngồi giữa hai dãy với một cuốn sổ lớn, gạch một ô → dãy cũ đọc không nổi), nhịp 10 ("đổi kiểu bỏ bớt thì bản cũ không chạy được", "thêm → thường bản cũ vẫn chạy") khớp ds55 nhịp 3, 4, 9 (ô cuối vàng viền đỏ), 10. Nhịp 13 ds54 ("Tập sau: Đổi mẫu sổ khi chợ đang mở"; ô "làng" bỏ trống) khớp hook/tiêu đề ds55. 18.000 khớp ds54 nhịp 2.
-- **ds56 (v1.1, `fact_check: pending`):** nhịp 1 ("đã dựng xong ở mọi quầy. Chưa quầy nào dám mở", tấm biển "bán chịu làng khác" phủ vải) khớp nhịp 13 ds55 (VO + "tấm biển", không vẽ công tắc). "Gần 19.000 người" ở ds56 > 18.000 ds55: không đi lùi.
+- **ds56 (v1.1, `fact_check: pending`):** nhịp 1 ("đã dựng xong ở mọi quầy. Chưa quầy nào dám mở", tấm biển "bán chịu xóm khác" phủ vải) khớp nhịp 13 ds55 (VO + "tấm biển", không vẽ công tắc).
 - ds22: nhãn chữ SẮP BỎ khớp. Không phát hiện mâu thuẫn mới.
 
 ## Ẩn dụ, PII, bảo mật

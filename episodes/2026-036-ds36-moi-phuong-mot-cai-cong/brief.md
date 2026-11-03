@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem mùa 1.
 
 ## Ví dụ thực tế mở đầu
-Khách các làng đổ về thị trấn; bốn phường (ds21) mỗi nơi tự kiểm thẻ bài, tự phát thẻ tre (ds25), tự ghi sổ; người lạ đi lạc; có phường quên kiểm.
+Khách các xóm đổ về xóm Chợ; bốn phường (ds21) mỗi nơi tự kiểm thẻ bài, tự phát thẻ tre (ds25), tự ghi sổ; người lạ đi lạc; có phường quên kiểm.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. API gateway: điểm vào duy nhất cho client, định tuyến request tới service phía sau.

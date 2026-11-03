@@ -21,7 +21,7 @@ Truy cập nguồn: 2026-11-01. ID nguồn xem `sources.md`. Tập này **không
 | Trong làng | Trong hệ thống | Nguồn A |
 |---|---|---|
 | Quầy gốm mở theo mẻ, đóng khi hết hàng | instance được tạo/huỷ liên tục | S5, S1 |
-| Đầu mối ở làng Gốm giữ danh sách quầy | service registry | S1, S14 |
+| Đầu mối ở xóm Gốm giữ danh sách quầy | service registry | S1, S14 |
 | Quầy mở thì tự báo "tôi mở" | self-registration | S4, S9, S14 |
 | Cứ một khắc nhắn "vẫn mở" | heartbeat / lease refresh / TTL check | S3, S9, S15 |
 | Im quá lâu thì bị gạch | hết hạn lease → không trả về nữa / bị xoá | S3 §7, S9, S16 |
@@ -29,7 +29,7 @@ Truy cập nguồn: 2026-11-01. ID nguồn xem `sources.md`. Tập này **không
 | Người đưa tin hỏi đầu mối rồi tự chọn quầy | client-side discovery | S1, S10 |
 | Đưa thư cho người gác bến, người ấy hỏi đầu mối rồi chuyển | server-side discovery (router/LB) | S1, S5 |
 | Danh sách vẫn còn quầy vừa đóng một lúc | registry/cache trễ | S9, S17 |
-| Đầu mối ốm thì cả làng không tìm được quầy | registry là phụ thuộc quan trọng, cần dự phòng | S1, S18 |
+| Đầu mối ốm thì cả xóm không tìm được quầy | registry là phụ thuộc quan trọng, cần dự phòng | S1, S18 |
 | Danh sách nói quầy ở đâu, không nói người đứng quầy là thật | registry ≠ xác thực danh tính khi kết nối | S4, S1 |
 
 Gợi ý hình ảnh "gạch": dùng **gạch ngang dòng** (vẫn đọc được) — khớp cả hai kiểu hệ thống thật: Consul đánh dấu `critical` rồi (tuỳ cấu hình) mới xoá hẳn [S15, S16]; RFC 9664 "MUST NOT return … MAY delete" [S3 §7].

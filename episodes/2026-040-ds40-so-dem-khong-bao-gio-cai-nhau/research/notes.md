@@ -12,7 +12,7 @@
 - **Vì sao gộp không cãi nhau (kiểu gộp trạng thái).** Phép gộp có ba tính chất: **giao hoán** (A gộp B = B gộp A), **kết hợp** (gộp theo nhóm nào trước cũng được), **luỹ đẳng** (gộp lại bản đã gộp không đổi gì) [S1 §2.3; S3 §3]; và mỗi lần ghi chỉ làm trạng thái "lớn thêm" [S1 Def. 4]. Khi đó, miễn mọi lần ghi rồi cũng tới mọi nơi, các bản sao hội tụ [S1 Theorem 1]. Vì thế gửi trùng, lệch thứ tự, mất thư rồi gửi lại đều không làm sai [S3 §3]. E1: 120 thứ tự gộp → 1 kết quả.
 - **G-Counter (bộ đếm chỉ tăng).** Mỗi bản sao một ô; mỗi nơi **chỉ tăng ô của mình**; gộp = lấy **số lớn hơn ở từng ô**; giá trị = **tổng các ô** [S2 Spec. 6; S3 Fig. 1; S1 §4.1]. Lấy max từng ô an toàn vì mỗi ô chỉ một nơi ghi và chỉ tăng — số lớn hơn luôn là bản mới hơn của ô đó.
 - **PN-Counter (đếm cả tăng và giảm).** Không trừ thẳng vào ô được: gộp bằng max sẽ "nuốt" lần trừ [S2 §3.1.3; E1]. Cách làm: hai bộ ô — một bộ ghi tăng, một bộ ghi giảm; giá trị = tổng tăng − tổng giảm [S2 Spec. 7; S3 §7.3; S1 §4.1].
-- **Cái giá 1 — luật toàn cục.** "Không bán quá kho" là luật trên **tổng của cả vùng**, mà mỗi làng chỉ thấy bản của mình (có thể cũ): hai làng cùng thấy "còn 2 bao", cùng bán 2 → gộp lại vượt kho [S4 Claim 12; S2 §3.1.4; E1: 12 > 10]. Nguồn nói thẳng: kiểu ràng buộc này "cannot be evaluated based on local information only" [S2 §3.1.4]; muốn giữ thì phải **phối hợp** — có thể chỉ thỉnh thoảng, vd. **chia trước** cho mỗi làng một phần được bán (escrow) [S2 §3.1.4; S5]; hết phần thì phải hỏi làng khác hoặc từ chối [S5 §II.B; S6 §2.3.2].
+- **Cái giá 1 — luật toàn cục.** "Không bán quá kho" là luật trên **tổng của cả năm xóm**, mà mỗi xóm chỉ thấy bản của mình (có thể cũ): hai xóm cùng thấy "còn 2 bao", cùng bán 2 → gộp lại vượt kho [S4 Claim 12; S2 §3.1.4; E1: 12 > 10]. Nguồn nói thẳng: kiểu ràng buộc này "cannot be evaluated based on local information only" [S2 §3.1.4]; muốn giữ thì phải **phối hợp** — có thể chỉ thỉnh thoảng, vd. **chia trước** cho mỗi xóm một phần được bán (escrow) [S2 §3.1.4; S5]; hết phần thì phải hỏi làng khác hoặc từ chối [S5 §II.B; S6 §2.3.2].
 - **Cái giá 2 — tốn chỗ, phải biết trước ai giữ sổ.** Một con số mà giữ n ô (PN-Counter: 2n ô) với n bản sao [S2 Spec. 6–7; S3 §1]; phải biết trước danh sách bản sao [S2 §3.1.2]; nhiều bản sao quá thì tác giả gợi ý chỉ để một số nút giữ bộ đếm [S2 §3.1.3].
 - **Cái giá 3 — không phải thứ gì cũng làm thế được.** Phải thiết kế riêng cho từng kiểu dữ liệu; vì không dùng đồng thuận nên cách này có "strong limitations" [S2 §1]; vd. giữ hình cây/không vòng của đồ thị thì không làm được bằng CRDT [S2 §3.4.1].
 
@@ -32,8 +32,8 @@ Không có khẳng định nào bị **unsupported**. Khẳng định 4 phải t
 
 | Trong làng (outline) | Kỹ thuật | Khớp? | Nguồn |
 |---|---|---|---|
-| Mỗi làng sửa chung một con số → lệch | một số nguyên nhân bản; gộp max mất lượt, gộp cộng đếm trùng; LWW mất cập nhật | khớp | S2 §3.1.2; S4 §5.2; E1 |
-| Mỗi làng một cột riêng, chỉ tự ghi cột mình | mỗi replica một ô, chỉ `P[myID]` tăng | khớp — với điều kiện **mỗi làng giữ một bản sổ** (cột = bản sao, không phải người bán) | S2 Spec. 6 |
+| Mỗi xóm sửa chung một con số → lệch | một số nguyên nhân bản; gộp max mất lượt, gộp cộng đếm trùng; LWW mất cập nhật | khớp | S2 §3.1.2; S4 §5.2; E1 |
+| Mỗi xóm một cột riêng, chỉ tự ghi cột mình | mỗi replica một ô, chỉ `P[myID]` tăng | khớp — với điều kiện **mỗi xóm giữ một bản sổ** (cột = bản sao, không phải người bán) | S2 Spec. 6 |
 | Gộp hai bản thì lấy số lớn hơn ở từng cột | merge = max từng ô | khớp | S2 Spec. 6; S3 Fig. 1 |
 | Tổng = cộng các cột | value = Σ ô | khớp | S2 Spec. 6; S1 §4.1 |
 | Muốn trừ phải thêm cột | PN-Counter: thêm bộ ô "giảm" | khớp; nên giải thích **vì sao** không trừ thẳng được (max nuốt lần trừ) nếu còn chỗ | S2 §3.1.3; E1 |
@@ -45,7 +45,7 @@ Lưu ý hình ảnh: bán hàng = **tăng** ô (đếm "bao đã bán"). Luật 
 
 ## 4. Nhịp "Khác với làng ở chỗ…" — các phương án có nguồn
 
-- **K1 (khuyến nghị): Các bản có thể tạm lệch nhau.** "Khác với làng ở chỗ: lúc chưa nhận đủ thư, mỗi máy có thể đọc ra một số khác; chỉ khi đã nhận cùng những lần ghi thì mới chắc chắn ra cùng một số." Nguồn: S1 Def. 2–3 ("Correct replicas that have delivered the same updates have equivalent state"); S2 §3.1.3 ("the count may diverge temporarily from its true value, but it will eventually be exact"); E1 (sau 3 và 10 lần trao, các làng còn đọc khác nhau). Lý do chọn: chặn cách hiểu sai **do chính tên tập** gây ra ("không bao giờ cãi nhau" ≠ "lúc nào cũng cùng một số").
+- **K1 (khuyến nghị): Các bản có thể tạm lệch nhau.** "Khác với làng ở chỗ: lúc chưa nhận đủ thư, mỗi máy có thể đọc ra một số khác; chỉ khi đã nhận cùng những lần ghi thì mới chắc chắn ra cùng một số." Nguồn: S1 Def. 2–3 ("Correct replicas that have delivered the same updates have equivalent state"); S2 §3.1.3 ("the count may diverge temporarily from its true value, but it will eventually be exact"); E1 (sau 3 và 10 lần trao, các xóm còn đọc khác nhau). Lý do chọn: chặn cách hiểu sai **do chính tên tập** gây ra ("không bao giờ cãi nhau" ≠ "lúc nào cũng cùng một số").
 - **K2: Mỗi cột là một máy giữ bản sao, và phải biết trước có những máy nào.** "Khác với làng ở chỗ: cột không phải của từng làng mà của từng máy giữ bản sao; hệ thống có hàng trăm máy là hàng trăm cột cho một con số." Nguồn: S2 §3.1.2 ("One entry per replica"; "the set of replicas is well-known"), §3.1.3 ("To avoid excessively large vectors…"); S3 §1.
 - **K3: Không có buổi ngồi gộp sổ — máy tự gửi bản cho nhau, gửi trùng hay lệch thứ tự cũng được.** Nguồn: S1 §2.1 ("Every replica occasionally sends its local state to some other replica, which merges…"); S3 §3 ("working under message loss, duplication, reordering"). Yếu hơn K1 vì là điểm mạnh, ít chống hiểu sai.
 
@@ -54,11 +54,11 @@ Chọn **một** (bible: một câu, 3–5 giây). K1 có lợi nhất về đ�
 ## 5. Đề xuất sửa brief / outline
 
 1. **[major] Phạm vi ⚠ "invariant toàn cục vẫn cần phối hợp" (outline hàng 40, brief khẳng định 4).** Nguồn A cho thấy *không phải mọi* bất biến toàn cục đều cần phối hợp [S4 Bảng 2; S6 §2.3.2], và có CRDT giữ được giới hạn số nhờ chia phần trước [S5]. Đề xuất ghi: "bất biến **kiểu giới hạn** (không vượt kho, không âm) không giữ được nếu mỗi nơi tự quyết theo bản của mình — cần phối hợp (có thể là chia phần trước)". Trên video: nói về **bộ đếm này**, không nói "CRDT không bao giờ giữ được luật nào".
-2. **[major nếu lên VO] Tên tập / câu kết "không bao giờ cãi nhau", "gộp lại không ai cãi ai".** Đúng theo nghĩa "không có xung đột phải phân xử" [S1 §1–2]. Sai nếu hiểu "lúc nào các sổ cũng cùng số" [S2 §3.1.3; E1]. Tên tập là tiêu đề truyện, chấp nhận được; nhưng VO **không** được nói "các làng lúc nào cũng thấy cùng một số" và nên dùng K1. Câu kết nháp "Ai ghi phần nấy thì gộp lại không ai cãi ai" — ổn (nói về lúc gộp).
+2. **[major nếu lên VO] Tên tập / câu kết "không bao giờ cãi nhau", "gộp lại không ai cãi ai".** Đúng theo nghĩa "không có xung đột phải phân xử" [S1 §1–2]. Sai nếu hiểu "lúc nào các sổ cũng cùng số" [S2 §3.1.3; E1]. Tên tập là tiêu đề truyện, chấp nhận được; nhưng VO **không** được nói "các xóm lúc nào cũng thấy cùng một số" và nên dùng K1. Câu kết nháp "Ai ghi phần nấy thì gộp lại không ai cãi ai" — ổn (nói về lúc gộp).
 3. **[minor] "Chỉ hợp vài kiểu dữ liệu"** (outline, brief khẳng định 5) → dễ hiểu thành "chỉ có bộ đếm". Gợi ý: "không phải kiểu dữ liệu nào, luật nào cũng gộp tự động được" [S2 §1, §3.4.1].
 4. **[minor] Brief khẳng định 1** — "gộp theo phép giao hoán, kết hợp, luỹ đẳng" là của kiểu **gộp trạng thái**; kiểu gửi thao tác (op-based) không đòi luỹ đẳng nhưng đòi giao đúng một lần [S1 §2.4]. Video chỉ dùng G-Counter nên giữ ba tính chất là đúng; caption/nguồn ghi đủ.
 5. **[minor] Cột nguồn outline chỉ ghi SSS 2011.** Tên "G-Counter"/"PN-Counter" và đặc tả chi tiết nằm ở **INRIA RR-7506** [S2] và **Almeida et al. JPDC 2018** [S3]; luật kho ở **Bailis et al. PVLDB 2015** [S4] và **Balegas et al. SRDS 2015** [S5]. Caption giữ tối thiểu một link A: đề xuất S1 (HAL).
-6. **[minor] "Hội tụ" có điều kiện**: mọi lần ghi phải tới được mọi bản sao [S1 Theorem 1, §7]. Nếu làng Chài mất liên lạc mãi, số của làng Chài không bao giờ tới. VO "thông đường rồi gộp" là đủ, không nói "tự đúng ngay".
+6. **[minor] "Hội tụ" có điều kiện**: mọi lần ghi phải tới được mọi bản sao [S1 Theorem 1, §7]. Nếu xóm Chài mất liên lạc mãi, số của xóm Chài không bao giờ tới. VO "thông đường rồi gộp" là đủ, không nói "tự đúng ngay".
 
 ## 6. Kiểm các ⚠ của tập 40 (outline-s2 "Ghi chú cho người viết")
 
@@ -77,9 +77,9 @@ Chọn **một** (bible: một câu, 3–5 giây). K1 có lợi nhất về đ�
 - **"Lấy số lớn hơn thì mất số"** → đúng với **một** con số chung [S2 §3.1.2], **sai** với từng ô của G-Counter (mỗi ô một nơi ghi, chỉ tăng).
 - **"Muốn trừ thì cứ trừ vào ô mình"** → sai; max nuốt lần trừ [S2 §3.1.3; E1]. Phải có bộ ô "giảm".
 - **"PN-Counter cấm được số âm"** → sai; giá trị có thể âm, và giữ "không âm" là bất biến toàn cục [S2 §3.1.4].
-- **"Mỗi làng tự kiểm trước khi bán là đủ"** → sai; hai nơi cùng kiểm trên bản cũ vẫn vượt [S2 §3.1.4: "two replicas at value 1 might still concurrently decrement, and the value converges to −1"; S4 Claim 12; E1]. Cách chặt là luật cục bộ đủ mạnh (vd. mỗi làng chỉ bán phần được chia) — có thể "too strong" [S2 §3.1.4].
+- **"Mỗi xóm tự kiểm trước khi bán là đủ"** → sai; hai nơi cùng kiểm trên bản cũ vẫn vượt [S2 §3.1.4: "two replicas at value 1 might still concurrently decrement, and the value converges to −1"; S4 Claim 12; E1]. Cách chặt là luật cục bộ đủ mạnh (vd. mỗi xóm chỉ bán phần được chia) — có thể "too strong" [S2 §3.1.4].
 - **"Bất biến toàn cục nào cũng cần phối hợp"** → quá rộng [S4 Bảng 2]. Quy tắc gọn của S4 §4.3: phối hợp chỉ tránh được khi **mọi quyết định cục bộ đều hợp lệ khi gộp**.
-- **"Chia phần trước (escrow) là không cần phối hợp"** → không hẳn: tránh phối hợp **trong phần lớn trường hợp**, vẫn cần khi hết phần [S5 §I, §II.B; S6 §2.3.2]. Nếu script muốn hé "cách giữ luật kho", chỉ nói "phải hỏi nhau, hoặc chia trước mỗi làng một phần" — không cần tên Bounded Counter.
+- **"Chia phần trước (escrow) là không cần phối hợp"** → không hẳn: tránh phối hợp **trong phần lớn trường hợp**, vẫn cần khi hết phần [S5 §I, §II.B; S6 §2.3.2]. Nếu script muốn hé "cách giữ luật kho", chỉ nói "phải hỏi nhau, hoặc chia trước mỗi xóm một phần" — không cần tên Bounded Counter.
 - **"Ba tính chất giao hoán–kết hợp–luỹ đẳng là định nghĩa CRDT"** → chỉ là điều kiện **đủ** cho kiểu state-based (cùng với "ghi chỉ làm lớn thêm") [S1 §2.3, Def. 4, Theorem 1]; op-based dùng điều kiện khác [S1 §2.4].
 - **"Không cần phối hợp" = không cần mạng** → sai; vẫn phải gửi bản cho nhau cho tới khi mọi lần ghi tới mọi nơi [S1 §2.1, Theorem 1].
 - **"Tràn số"**: đặc tả giả định không tràn [S2 §3.1.2; S1 §1] — chi tiết, không cần lên video.

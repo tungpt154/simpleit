@@ -1,5 +1,6 @@
 # Fact-check — 2026-059-ds59-hop-lang-khong-tim-nguoi-de-phat
 
+- **Lưu ý 2026-11-03:** script đã đổi sang v1.2 (concept xóm: bỏ "thị trấn", số dân 19.000; VO nhịp 2 đổi). Kết luận kỹ thuật không đổi; các trích dẫn cũ giữ làm lịch sử. Cần fact-check lại bản v1.2.
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
@@ -30,14 +31,14 @@ Tải về thư mục tạm ngoài repo (`/private/var/folders/.../opencode/fc59
   - *Atlassian Incident Management Handbook* (mình mở trang atlassian.com/incident-management/handbook/postmortems): "We practice blameless postmortems", "We assume good intentions … never blame people for faults", "why did the system allow them to do this", chuỗi "Who will take the actions and **by when**?", "Priority Action" có SLO 4 hoặc 8 tuần. Đây là nguồn hạng B **độc lập với Google**, củng cố cho thuật ngữ và thực hành, và **có nói tới hạn** (xem mục "Ghi chú cho researcher").
   - ICAO Annex 13 §3.1 ("It is not the purpose of this activity to apportion blame or liability"): mình chỉ thấy câu này được trích trong các tài liệu hosting trên icao.int, ECAC và SKYbrary qua tìm kiếm. **Chưa mở bản Annex gốc** (không tải được). Không ghi vào verdict, chỉ là gợi ý.
 - **Độ dài:** chạy đúng lệnh bible §6 trong thư mục tập, locale mặc định: `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` → **322**, khớp header, dưới trần ≤ 330. Lưu ý: cùng lệnh nếu chạy với `LC_ALL=C` ra 307; cả hai đều dưới trần. Bảng có 13 nhịp. Ước lượng ~88s ở 220 âm tiết/phút (bảng dựng ghi 81s + outro ~3s), nằm trong brief 70–90s. QA sẽ bấm giờ thật.
-- **Liên tục series:** đối chiếu ds58 (tập kề trước, script v1), ds60 (tập kề sau), ds53, ds57, `cast.md`. Dân số "mười chín nghìn" khớp ds57 và ds58 (19.000) và không đi lùi so với ds60 (20.000). Trong `season-2.md` §3, chương IV nằm trong khoảng 17.000–20.000.
+- **Liên tục series:** đối chiếu ds58 (tập kề trước, script v1), ds60 (tập kề sau), ds53, ds57, `cast.md`. (Số dân đã bỏ 2026-11-03 ở ds57–60.) Trong `season-2.md` §3, chương IV nằm trong khoảng 17.000–20.000.
 
 ## Khẳng định
 
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
 | 1 | "Cả làng chỉ vào anh thợ. Chưa ai hỏi: vì sao chuyện này xảy ra được?" · on-screen "Cả làng chỉ một người · chưa ai hỏi 'vì sao'" | Hook (nhịp 1) | ASSUMPTION | — | Nhịp 3–5 chứng minh hook. Không hứa "không bao giờ có lỗi". Hình **không khớp** teaser ds58: ds58 nhịp 12 vẽ **bác Thiết** (thợ rèn trung niên) cúi đầu, còn ds59 vẽ "anh thợ trẻ, không phải nhân vật có sẵn". | minor (F1) | Xem F1 |
-| 2 | "Thị trấn Đình Sinh năm ấy có mười chín nghìn người." · cartouche "19.000 người" | Nhịp 2 | ASSUMPTION | season-2 §3 | Khớp mốc chương IV (17–20 nghìn), khớp ds57 và ds58 (19.000), không đi lùi so với ds60 (20.000). | — | — |
+| 2 | [bản cũ, đã đổi 2026-11-03] "Thị trấn Đình Sinh năm ấy có mười chín nghìn người." · cartouche "19.000 người" → nay: "Làng giờ có năm xóm." (không số dân) | Nhịp 2 | ASSUMPTION | season-2 §3 | Khớp mốc chương IV (17–20 nghìn), khớp ds57 và ds58 (19.000), không đi lùi so với ds60 (20.000). | — | — |
 | 3 | "Họp để tìm người có lỗi. Anh thợ đổi quả cân bị trách trước cả làng. Anh nhận lỗi, chịu phạt. Cả làng hả giận." | Nhịp 3 | ASSUMPTION | — | Truyện hư cấu, đúng ý outline hàng 59. Không vẽ đánh đập (cây gậy tre chỉ là biểu tượng). Visual có chữ "dấu phạt" (xem F4). | minor (F1, F4) | Xem F1, F4 |
 | 4 | "Tháng sau, một người khác thấy lệ cân sai. Anh lặng lẽ sửa, không nói ai. Rồi ai cũng giấu." | Nhịp 4 | ASSUMPTION | — | Truyện hư cấu, đúng outline. "Ai cũng giấu" là chuyện làng, phần FACT ở nhịp 8 đã hạ xuống "dễ giấu". Không có con số. | — | — |
 | 5 | "Cụ Bá đổi cách họp. Hỏi: chuyện gì xảy ra, và vì sao cách làm của làng để nó xảy ra được. Mỗi việc sửa có một người nhận và hạn. Cụ nhớ nhắc. Không ghi để phạt. Giá: tốn một buổi, họp cả khi chuyện đã yên." | Nhịp 5 | ASSUMPTION | outline hàng 59 | Truyện, "hạn" là chi tiết truyện (đồng hồ cát theo ds46/ds51, không số). Phần Engineering không nói "hạn" nên không có khẳng định kỹ thuật nào thiếu nguồn. Cái giá được nêu ngay trong truyện (bible §7.3). | — | — |
@@ -53,7 +54,7 @@ Tải về thư mục tạm ngoài repo (`/private/var/folders/.../opencode/fc59
 | 15 | "Cái giá: tốn thời gian, và phải viết cả khi sự cố đã yên." | Nhịp 10 | FACT | S1, S2 (B) | **verified.** S1 "inherent cost in terms of time or effort"; S2 "Quality postmortems take time to write". "Viết cả khi đã yên" = viết sau khi xử lý xong (S2 "prompt postmortem"; S1 sau sự cố). Không nói "mọi sự cố đều phải có biên bản" (S1: theo tiêu chí định trước). | — | — |
 | 16 | "Khác với làng ở chỗ: không nhờ trí nhớ ai. Biên bản được ghi lại, chia sẻ rộng, và việc sửa được theo dõi đến khi xong." | Nhịp 11 (K1) | FACT | S6, S1, S2 | **partially** về nhãn. "Theo dõi đến khi xong" (S2, B) và "chia sẻ rộng" (S1 "widest possible audience", S2 "as widely as possible", B) có nguồn. **S6 chỉ nói bài học nên được chia sẻ sớm**, không nói "rộng", nên nhãn `[S6]` cho "chia sẻ" đỡ không đúng chỗ. Câu nói như thực hành chung ("trong hệ thống"). | minor (F3, F6) | Xem F3, F6 |
 | 17 | "Phạt một người thì lần sau cả làng giấu. Sửa cách làm thì lần sau cả làng kể." | Câu kết nhịp 12 | OPINION | (S1, S2, S4) | Đúng nguyên văn outline. Đã gắn nhãn OPINION. Đúng về kỹ thuật ở mức khuynh hướng; vế "dễ giấu" là FACT ở nhịp 8, nhịp 9 đã nêu "cố ý gây hại: chuyện khác" nên câu kết không thành "không bao giờ phạt". | — | — |
-| 18 | "Nhưng rồi… chờ có chuyện mới học thì đắt. Sao không tự tạo chuyện nhỏ?" · "Tập sau: Cố tình đóng cây cầu một khắc" | Teaser nhịp 13 | ASSUMPTION | outline hàng 59/60 | Khớp nguyên văn cột "Mầm tập sau" hàng 59 và tên tập hàng 60. Hình cây cầu sang làng Chài, cụ Bá đầu cầu, chưa vẽ cảnh đóng cầu. Khớp ds60 nhịp 1–3 (cầu sang làng Chài, "đợi cầu tự gãy mới biết thì đắt"). ⚠ của ds60 để ds60 kiểm. | — | — |
+| 18 | "Nhưng rồi… chờ có chuyện mới học thì đắt. Sao không tự tạo chuyện nhỏ?" · "Tập sau: Cố tình đóng cây cầu một khắc" | Teaser nhịp 13 | ASSUMPTION | outline hàng 59/60 | Khớp nguyên văn cột "Mầm tập sau" hàng 59 và tên tập hàng 60. Hình cây cầu sang xóm Chài, cụ Bá đầu cầu, chưa vẽ cảnh đóng cầu. Khớp ds60 nhịp 1–3 (cầu sang xóm Chài, "đợi cầu tự gãy mới biết thì đắt"). ⚠ của ds60 để ds60 kiểm. | — | — |
 | 19 | Outro "Follow kênh và ấn thích để không bỏ lỡ video mới!" | Đuôi tập | — | outro.vi.txt | Đúng nguyên văn, không tính vào âm tiết (bible §5). | — | — |
 
 ## Quyết định về hạng nguồn (điểm researcher để lại)
@@ -109,7 +110,7 @@ Tải về thư mục tạm ngoài repo (`/private/var/folders/.../opencode/fc59
 
 - **ds58 → ds59:** đêm giao trễ, trống đã ngừng (ds58 nhịp 1–2 có trống dồn). Teaser ds58 nhịp 12 "Sáng hôm sau, cả làng họp để tìm xem ai có lỗi" khớp nội dung hook ds59. Hình người bị chỉ: ds58 là bác Thiết, ds59 là "anh thợ trẻ" (F1).
 - **ds53 → ds59:** quả cân mới từ ds53, nhắc đúng bằng hình. Câu "lệ cũ không ai kiểm" khớp bài học ds53 (thử ở một quầy trước).
-- **ds59 → ds60:** teaser khớp outline hàng 59/60; ds60 nhịp 1–3 mở đúng bằng cây cầu sang làng Chài, cụ Bá, "đợi cầu tự gãy mới biết thì đắt".
+- **ds59 → ds60:** teaser khớp outline hàng 59/60; ds60 nhịp 1–3 mở đúng bằng cây cầu sang xóm Chài, cụ Bá, "đợi cầu tự gãy mới biết thì đắt".
 - **ds46/ds51:** đồng hồ cát = hạn trong thời gian của làng, đúng.
 
 ## Code
@@ -170,8 +171,8 @@ Mở lại S1 (sre.google/sre-book/postmortem-culture), S2 (sre.google/workbook/
 `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` → **328**; chạy với `LC_ALL=C` cũng ra 328. Header ghi 328, **khớp**. Trần ≤ 330: **đạt** (dư 2). Bảng có 13 nhịp.
 
 ## Liên tục series
-- **ds58 → ds59:** khớp (xem F1). Cả hai ghi "mười chín nghìn người" (ds58 nhịp 2, ds57 nhịp 2); ds59 giữ 19.000.
-- **ds59 → ds60:** teaser nhịp 13 ("chờ có chuyện mới học thì đắt — sao không tự tạo chuyện nhỏ?", "Tập sau: Cố tình đóng cây cầu một khắc") khớp outline hàng 59/60 và nhịp 3 của ds60 ("Đợi cầu tự gãy mới biết, thì đắt"). ds60 nhịp 2 ghi 20.000 người, không đi lùi từ 19.000. Hình cầu ds59 nhịp 13 (chưa đóng cầu) khớp ds60 nhịp 1 (cầu được đóng, tấm chắn "ĐÓNG").
+- **ds58 → ds59:** khớp (xem F1). (Số dân 19.000 đã bỏ 2026-11-03.)
+- **ds59 → ds60:** teaser nhịp 13 ("chờ có chuyện mới học thì đắt — sao không tự tạo chuyện nhỏ?", "Tập sau: Cố tình đóng cây cầu một khắc") khớp outline hàng 59/60 và nhịp 3 của ds60 ("Đợi cầu tự gãy mới biết, thì đắt"). (Số dân đã bỏ 2026-11-03.) Hình cầu ds59 nhịp 13 (chưa đóng cầu) khớp ds60 nhịp 1 (cầu được đóng, tấm chắn "ĐÓNG").
 - **ds53:** quả cân mới: đúng.
 
 ## Quy ước ẩn dụ, PII

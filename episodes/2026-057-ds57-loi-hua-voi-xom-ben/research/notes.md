@@ -1,4 +1,4 @@
-# Notes — 2026-057-ds57-loi-hua-voi-lang-ben
+# Notes — 2026-057-ds57-loi-hua-voi-xom-ben
 
 > Researcher, 2026-11-01. Nguồn: `sources.md` (S1–S10). Mọi nguồn đã tải và đọc nguyên văn trong phiên này. Không viết script ở đây.
 > **Tình trạng hạng nguồn (theo yêu cầu "Hạng B là nguồn gốc khái niệm"):** SRE Book/Workbook (S6–S9) là hạng B. Đã tìm nguồn A **độc lập**: NIST SP 500-307 (S1), NIST glossary SLA (S2), hợp đồng SLA thật của nhà cung cấp (S3), tài liệu chính thức Microsoft (S4) và Google Cloud (S5). **Chưa tìm được** nguồn A của tổ chức tiêu chuẩn (ISO/ITIL) — xem cuối file. **Chỉ riêng chính sách "hết ngân sách thì dừng phát hành" chỉ có hạng B** (S7–S9; S5 chỉ nói "tránh việc rủi ro"): xem §7 #1, để fact-checker quyết.
@@ -37,7 +37,7 @@ Không khẳng định nào **unsupported**; khẳng định 6 chỉ **partially
 |---|---|---|---|
 | Đếm mỗi ngày bao nhiêu đơn giao kịp | SLI (tỉ lệ sự kiện tốt) | S4, S5 (B: S6, S8) | Tỉ lệ "tốt/tổng" là dạng SLI thông dụng: S8 ("SLI ranges from 0% to 100%"). |
 | "99 trên 100 đơn giao trong ngày, tính theo tháng" | SLO = SLI + mục tiêu + kỳ tính | S5 | Con số và "theo tháng" là minh hoạ. Kỳ tính theo tháng là lựa chọn hợp lệ [S5]. |
-| Lời hứa với làng bên, nhẹ hơn mục tiêu, trễ quá thì đền | SLA có hậu quả; SLO chặt hơn SLA | S2, S3, S4, S5 | "Đền" ở S3 là tín dụng cho kỳ sau, phải yêu cầu. Trên video chỉ nói "đền", không nói tiền hay tỉ lệ. |
+| Lời hứa với xóm bên, nhẹ hơn mục tiêu, trễ quá thì đền | SLA có hậu quả; SLO chặt hơn SLA | S2, S3, S4, S5 | "Đền" ở S3 là tín dụng cho kỳ sau, phải yêu cầu. Trên video chỉ nói "đền", không nói tiền hay tỉ lệ. |
 | Phần 1 trên 100 được phép trễ; mỗi đơn trễ xoá một vạch | error budget | S5 (B: S6, S7, S8) | Dùng "thanh gỗ khắc vạch" làm hình — **không** dùng hạt gạo (đã là retry budget, bible §4) và **không** dùng "thẻ tre" (rate limit). |
 | Hết vạch → ngừng đổi luật mới (quả cân, công tắc) lo sửa | chính sách error budget: tạm dừng phát hành | **chỉ B** (S7, S8, S9); S5 một phần | Xem §7 #1. Nhắc ds53 (quả cân) / ds56 (công tắc) bằng hình theo outline. |
 | Không hứa "trọn một trăm" | 100% là mục tiêu sai | S5 (B: S6, S7) | |

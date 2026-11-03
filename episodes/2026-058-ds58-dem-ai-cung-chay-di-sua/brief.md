@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước (nhắc ds29: anh Tuần, trống báo; ds57: lời hứa giao hàng trong ngày — bằng hình, không giảng lại).
 
 ## Ví dụ thực tế mở đầu
-Nối thẳng mầm tập ds57: một đêm giao trễ hàng loạt; cả làng chạy ra, mỗi người sửa một kiểu — người bảo đóng cửa kho, người bảo mở; các làng không ai được báo.
+Nối thẳng mầm tập ds57: một đêm giao trễ hàng loạt; cả làng chạy ra, mỗi người sửa một kiểu — người bảo đóng cửa kho, người bảo mở; các xóm không ai được báo.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Khi nhiều người ứng phó cùng lúc mà không có điều phối thì lệnh chồng chéo; ICS/NIMS đặt nguyên tắc "unity of command" (mỗi người chỉ báo cáo cho một người) để giảm nhầm lẫn do lệnh mâu thuẫn.

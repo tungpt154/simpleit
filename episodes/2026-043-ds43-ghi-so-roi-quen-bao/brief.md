@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước.
 
 ## Ví dụ thực tế mở đầu
-Chú Tào ghi sổ xong, chưa kịp đưa tin cho đầu mối thì bị gọi đi — sổ đã đổi mà cả vùng không hay.
+Chú Tào ghi sổ xong, chưa kịp đưa tin cho đầu mối thì bị gọi đi — sổ đã đổi mà bốn xóm xa không hay.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Dual-write problem: cập nhật DB và publish message không nằm trong cùng transaction nguyên tử → có thể chỉ một việc thành công.

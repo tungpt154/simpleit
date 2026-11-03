@@ -33,7 +33,7 @@ Không khẳng định nào **unsupported**; khẳng định 2 và 3 chỉ **par
 
 | Bước trong truyện (outline) | Kỹ thuật | Giai đoạn | Nguồn A | Nguồn B |
 |---|---|---|---|---|
-| Thêm ô "làng" cạnh ô "tên", để trống | thêm cột mới, nullable/default; không đụng cột cũ | expand | S13, S4, S1, S3 | S10 b1, S11 b1, S9 |
+| Thêm ô "xóm" cạnh ô "tên", để trống | thêm cột mới, nullable/default; không đụng cột cũ | expand | S13, S4, S1, S3 | S10 b1, S11 b1, S9 |
 | Quầy mới ghi cả hai ô; quầy cũ vẫn ghi như cũ | bản mới ghi cả cột cũ và mới (dual write); bản cũ bỏ qua cột lạ | expand (code) | S13 ("ignore fields it can’t map"), S5 (đồng bộ hai biểu diễn) | S10 b2, S11 b2, S7 |
 | Chép dần dòng cũ sang | backfill, chia mẻ | migrate | S4 (backfill nền) | S10 b3, S11 b3, S6, S7 |
 | Chuyển mọi người sang đọc ô mới | đổi đường đọc sang cột mới | migrate | S12 (cả hai phiên bản cùng chạy) | S10 b5, S11 b4, S7 |
@@ -55,7 +55,7 @@ Bible yêu cầu **một** câu (3–5 giây). K1 có nguồn hạng A đầy đ
 1. **[major] Outline hàng 55 "Nguồn hạng A dự kiến" nay có kết quả:** PostgreSQL ALTER TABLE (S1, S2) dùng cho nhịp "Khác với làng" (khoá/viết lại bảng), **không** dùng để chứng minh trình tự expand/contract; trình tự đó A chỉ phủ từng mảnh (S12, S13, S4, S5). Đề xuất: cột nguồn ghi rõ "A cho khoá/tương thích ngược; B cho tên gọi expand/contract".
 2. **[minor] "Cuối cùng mới bỏ ô cũ" — thứ tự.** S10 ghi chú: thứ tự bước 2 (ghi cả hai) và 3 (backfill) có thể đổi tuỳ thiết kế. Script chỉ cần giữ thứ tự của truyện (ghi cả hai trước, rồi chép dần) và **không** nói đó là thứ tự duy nhất.
 3. **[minor] "Mỗi bước tương thích cả quầy cũ lẫn quầy mới".** Đúng ở mức nguyên tắc (S12, S13). Không nói "bảo đảm không bao giờ lỗi": S13 nêu rủi ro "undocumented issue where best practices weren’t followed"; S9 nêu "Make Column Non Nullable" là destructive. Đề xuất giữ "phải dùng được" ở dạng mục tiêu thiết kế.
-4. **[minor] Mầm tập sau:** "Cách bán chịu cho làng khác đã dựng xong ở mọi quầy, nhưng chưa ai dám mở." Khớp ds56 (feature flag). Ngoài phạm vi ds55.
+4. **[minor] Mầm tập sau:** "Cách bán chịu cho xóm khác đã dựng xong ở mọi quầy, nhưng chưa ai dám mở." Khớp ds56 (feature flag). Ngoài phạm vi ds55.
 
 ## 6. Kiểm các ⚠ của tập 55
 

@@ -1,6 +1,7 @@
-# Fact-check — 2026-057-ds57-loi-hua-voi-lang-ben
+# Fact-check — 2026-057-ds57-loi-hua-voi-xom-ben
 
 - **Script đã kiểm:** script.vi.md (v1)
+- **Lưu ý 2026-11-03:** script đã đổi sang v1.2 (concept xóm: bỏ "thị trấn", số dân 19.000; đổi tên nhân vật/xóm; VO nhịp 2, 3, 5 đổi). Kết luận kỹ thuật bên dưới không đổi; các trích dẫn cũ giữ làm lịch sử. Cần fact-check lại bản v1.2.
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
 - **Kết quả:** vòng 1 **passed** (0 blocker · 0 major · 8 minor) · vòng 2 (script v1.1) **passed** (0 blocker · 0 major · 1 minor mới N1 + 3 ghi chú) — xem mục "Vòng 2" cuối file
@@ -32,11 +33,11 @@ Phương pháp: mình tự mở lại cả 10 nguồn, không dựa vào phần 
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
 | 1 | "Hứa giao trong ngày. Mà đơn nằm lại bến tới tối." · "Mọi đơn giao trong ngày" · đơn nằm lại bến | Hook (nhịp 1) | ASSUMPTION | — | Hook được nội dung chứng minh: nhịp 3 cho thấy đơn trễ, nhịp 4–7 cho thấy cách làng sửa. Không hứa "không bao giờ trễ". Không clickbait. | — | — |
-| 2 | "Thị trấn Đình Sinh năm ấy có mười chín nghìn người." · cartouche "19.000 người" | Nhịp 2 | ASSUMPTION | season-2 §3 | Chương IV 17.000–20.000, không đi lùi. Chuỗi ds53 17.500 → ds54 18.000 → ds55 18.000 → ds56 "gần mười chín nghìn" → **ds57 19.000** → ds58 19.000 → ds59 19.000 → ds60 20.000: đơn điệu, không lùi. | — | — |
-| 3 | "Thị trấn hứa với bốn làng: mọi đơn giao trong ngày." | Nhịp 2 | ASSUMPTION | outline hàng 57; script ds56 nhịp 12 | Nối đúng teaser ds56 ("các làng hỏi: Đình Sinh hứa giao hàng trong bao lâu?"; ông Gốm, bà Chè, ông Chài đứng cùng nhau). Cast khớp bảng `season-2.md` §4 (ông Gốm tạp dề đen viền đỏ). Quy ước tránh trùng khung: chị Lái không chung khung Dừa, bà Lụa không chung khung Mít. | — | — |
-| 4 | "Hôm đẹp trời thì giữ được. Hôm mưa, đò chậm. Hôm lò hỏng, thiếu hàng. Đơn trễ, các làng nhớ. Rồi chẳng làng nào tin lời hứa nữa." | Nhịp 3 | ASSUMPTION | — | Là truyện. "Chẳng làng nào" hơi tuyệt đối so với hình (chỉ bà Chè bỏ phiếu quay về), nhưng là hư cấu, không phải khẳng định kỹ thuật. Nhịp 13 đã khôi phục lòng tin (trưởng làng gật đầu). | — | — |
+| 2 | [bản cũ, đã đổi 2026-11-03] "Thị trấn Đình Sinh năm ấy có mười chín nghìn người." · cartouche "19.000 người" → nay: "Làng giờ có năm xóm." (không số dân) | Nhịp 2 | ASSUMPTION | season-2 §3 | Chương IV 17.000–20.000, không đi lùi. Chuỗi ds53 17.500 → ds54 18.000 → ds55 18.000 → ds56 "gần mười chín nghìn" → **ds57 19.000** → ds58 19.000 → ds59 19.000 → ds60 20.000: đơn điệu, không lùi. | — | — |
+| 3 | [nay] "Làng hứa với bốn xóm: mọi đơn giao trong ngày." | Nhịp 2 | ASSUMPTION | outline hàng 57; script ds56 nhịp 12 | Nối đúng teaser ds56 ("các xóm hỏi: Đình Sinh hứa giao hàng trong bao lâu?"; ông Sành, bà Thơm, ông Kình đứng cùng nhau). Cast khớp bảng `season-2.md` §4 (ông Sành tạp dề đen viền đỏ). Quy ước tránh trùng khung: chị Lái không chung khung Dừa, bà Tơ không chung khung Mít. | — | — |
+| 4 | "Hôm đẹp trời thì giữ được. Hôm mưa, đò chậm. Hôm lò hỏng, thiếu hàng. Đơn trễ, các xóm nhớ. Rồi chẳng xóm nào tin lời hứa nữa." [bản cũ: "các làng nhớ… chẳng làng nào"] | Nhịp 3 | ASSUMPTION | — | Là truyện. "Chẳng xóm nào" hơi tuyệt đối so với hình (chỉ bà Thơm bỏ phiếu quay về), nhưng là hư cấu, không phải khẳng định kỹ thuật. Nhịp 13 đã khôi phục lòng tin (trưởng xóm gật đầu). | — | — |
 | 5 | "Cụ Bá bảo: đếm trước đã. Mỗi ngày, anh Tuần ghi vào sổ trực bao nhiêu đơn kịp trong ngày." | Nhịp 4 | ASSUMPTION | S4, S5, S6 (gốc ẩn dụ SLI) | Ánh xạ SLI đúng: "một khía cạnh chất lượng, đo định lượng". Ghi "bao nhiêu đơn kịp" rồi hứa "98 trên 100" ở nhịp 5 là tỉ lệ tốt/tổng, đúng dạng SLI thông dụng (S8 "SLI ranges from 0% to 100%"). Chú ý "sổ trực" so với bảng ẩn dụ bible (xem F6). | minor (F6) | Xem F6 |
-| 6 | "Lời hứa với làng bên thì nhẹ hơn: chín mươi tám trên một trăm đơn, tính theo tháng. Trễ quá mức thì đền." | Nhịp 5 | ASSUMPTION | S5 (kỳ theo tháng hợp lệ), S3/S4/S6 (SLA có hậu quả) | Số 98 và "theo tháng" là minh hoạ, đúng như header ghi. SLA nhẹ hơn SLO, khớp "typically more stringent" (S5). Con dấu đỏ của cụ Bá là chữ ký trưởng làng, đúng quy ước "dấu = chữ ký số" (không dùng cho mã tóm tắt). "Đền" chỉ vẽ thúng gạo, không nói mức: không khái quát mọi SLA (xem F7). | minor (F7) | Xem F7 |
+| 6 | "Lời hứa với xóm bên thì nhẹ hơn: chín mươi tám trên một trăm đơn, tính theo tháng. Trễ quá mức thì đền." | Nhịp 5 | ASSUMPTION | S5 (kỳ theo tháng hợp lệ), S3/S4/S6 (SLA có hậu quả) | Số 98 và "theo tháng" là minh hoạ, đúng như header ghi. SLA nhẹ hơn SLO, khớp "typically more stringent" (S5). Con dấu đỏ của cụ Bá là chữ ký của cụ Bá (trưởng làng), đúng quy ước "dấu = chữ ký số" (không dùng cho mã tóm tắt). "Đền" chỉ vẽ thúng gạo, không nói mức: không khái quát mọi SLA (xem F7). | minor (F7) | Xem F7 |
 | 7 | "Mục tiêu của làng mình chặt hơn: chín mươi chín. Một đơn trên trăm được phép trễ. Mỗi đơn trễ bỏ một vạch trên thanh gỗ. Hết vạch, dừng đổi luật mới, lo sửa." | Nhịp 6 | ASSUMPTION | S5, S8 | 100% − 99% = 1% khớp công thức (1 − SLO) × số sự kiện [S5][S8]. Ngân sách tính từ SLO (99), không từ SLA (98): đúng (notes §5 #4). Vạch = thanh gỗ khắc, không dùng hạt gạo (retry budget) hay thẻ tre (rate limit). Quả cân (ds53) và công tắc/cần gạt (ds56) là hai thứ **có thật** trong các tập đó. Vế "dừng đổi luật mới" trong truyện không có "thường" (hư cấu), vế FACT ở nhịp 10 có hedge. | minor (F5) | Xem F5 |
 | 8 | "Cái giá: ngày nào cũng phải đếm. Hết vạch, việc mới phải chờ." | Nhịp 7 | ASSUMPTION | S4, S5 (đo đều), S6 ("daily or weekly basis") | Có cái giá (bible §7.3). "Ngày nào cũng" là chi tiết truyện; S6 nói theo dõi "daily or weekly". Hình ảnh khớp: anh Tuần ghi mỗi ngày. | — | — |
 | 9 | "Trong hệ thống, đây là SLI, SLO, SLA và error budget." · tiếng mõ | Nhịp 8 | FACT | S4, S5, S6 | **verified.** Đúng câu dẫn cố định của bible; tiếng mõ chỉ dùng một lần ở đây. | — | — |
@@ -93,17 +94,17 @@ Phương pháp: mình tự mở lại cả 10 nguồn, không dựa vào phần 
 - **§2.5 ⚠:** đã kiểm từng mục ở bảng trên.
 
 ## Liên tục series
-- ds56 → ds57: teaser ds56 nhịp 12 (ba trưởng làng đứng cạnh nhau trước quầy bà Hai, hỏi "Đình Sinh hứa giao hàng trong bao lâu?") → hook và nhịp 2 ds57 trả lời đúng ("mọi đơn giao trong ngày"). Ông Gốm xuất hiện ở hook (đứng ngoài cổng), khớp dáng tạp dề đen viền đỏ.
+- ds56 → ds57: teaser ds56 nhịp 12 (ba trưởng xóm đứng cạnh nhau trước quầy bà Hai, hỏi "Đình Sinh hứa giao hàng trong bao lâu?") → hook và nhịp 2 ds57 trả lời đúng ("mọi đơn giao trong ngày"). Ông Sành xuất hiện ở hook (đứng ngoài cổng), khớp dáng tạp dề đen viền đỏ.
 - ds53 / ds56 (hình nhắc ở nhịp 6): quả cân mới (ds53) và công tắc/cần gạt ở quầy bà Hai (ds56) đều đúng là hai thứ có trong tập ấy. Script không ghi tên tập cũ trên màn hình. Lưu ý cho storyboard: ds53 kết thúc bằng canary (quả cân mới được thử ở một quầy, có thu về); "phủ vải đỏ" ở ds57 là hình mới, không mâu thuẫn.
 - ds29: anh Tuần (gậy tre, đèn lồng), sổ trực, điếm canh, trống đều khớp ds29; xem F6.
-- ds57 → ds58: nhịp 14 khớp ds58 nhịp 1–3 (đêm, trống dồn, đơn trễ ùn ở bến đò, lời hứa treo ở trạm, người chạy ra mỗi người một lệnh). ds58 đã dùng đúng mốc 19.000.
+- ds57 → ds58: nhịp 14 khớp ds58 nhịp 1–3 (đêm, trống dồn, đơn trễ ùn ở bến đò, lời hứa treo ở trạm, người chạy ra mỗi người một lệnh). (mốc 19.000 đã bỏ 2026-11-03 ở cả hai tập).
 - Dân số: xem khẳng định #2.
 
 ## Code
 - Không có code trên màn hình. `research/code/README.md` ghi rõ điều này. Không có gì để chạy lại. Thuật ngữ trên màn hình (`SLI`, `SLO`, `SLA`, `error budget`) là tên khái niệm chuẩn, không phải code, không có tên sản phẩm, hãng, con số thật của nhà cung cấp.
 
 ## Hook & tiêu đề
-- Hook #1 ("Hứa giao trong ngày. Mà đơn nằm lại bến tới tối.") được nhịp 3 chứng minh ngay và nhịp 4–7 giải quyết. Tiêu đề "Lời hứa với làng bên" khớp nhịp 5 (lời hứa với các làng, có hậu quả) và nhịp 9. Không có chỗ nào hứa "không bao giờ trễ". Không clickbait.
+- Hook #1 ("Hứa giao trong ngày. Mà đơn nằm lại bến tới tối.") được nhịp 3 chứng minh ngay và nhịp 4–7 giải quyết. Tiêu đề "Lời hứa với xóm bên" khớp nhịp 5 (lời hứa với các xóm, có hậu quả) và nhịp 9. Không có chỗ nào hứa "không bao giờ trễ". Không clickbait.
 
 ## Bảo mật, PII, ẩn danh
 - [x] Không có thông tin nhạy cảm / PII. Không tên người, công ty, khách hàng thật; nhân vật là nhân vật của series (tên theo vai).
@@ -163,8 +164,8 @@ Soát từng ⚠ và sắc thái trên v1.1:
 
 ## 4. Liên tục series (đối chiếu bản hiện tại)
 
-- **ds56 → ds57:** ds56 nhịp 12: ông Gốm (tạp dề đen viền đỏ), bà Chè (nón lá), ông Chài đứng trước quầy bà Hai hỏi "Đình Sinh hứa giao hàng trong bao lâu?", teaser "Lời hứa với làng bên". ds57 nhịp 1–2 trả lời đúng ("mọi đơn giao trong ngày"). Khớp outline hàng 56/57. Công tắc ở quầy bà Hai (ds56) đúng như nhịp 6 nhắc.
-- **ds57 → ds58:** ds58 nhịp 1–3 (đêm, trống dồn, hàng ùn ở bến đò, mười lệnh ngược nhau, các làng không ai báo). Tên tập "Đêm ai cũng chạy đi sửa" khớp hàng 58 và on-screen nhịp 14. **Điểm treo của vòng 1 đã giải quyết:** ds58 nhịp 2 hiện ghi "tấm biển gỗ 'mọi đơn giao trong ngày' ở cổng chợ (như ds57; là cổng chợ quen, không phải trạm ở cổng thị trấn)", khớp nhịp 1 và 14 của ds57. Dân số 19.000 ở cả hai tập; ds58 ghi rõ không thấp hơn ds57.
+- **ds56 → ds57:** ds56 nhịp 12: ông Sành (tạp dề đen viền đỏ), bà Thơm (nón lá), ông Kình đứng trước quầy bà Hai hỏi "Đình Sinh hứa giao hàng trong bao lâu?", teaser "Lời hứa với xóm bên". ds57 nhịp 1–2 trả lời đúng ("mọi đơn giao trong ngày"). Khớp outline hàng 56/57. Công tắc ở quầy bà Hai (ds56) đúng như nhịp 6 nhắc.
+- **ds57 → ds58:** ds58 nhịp 1–3 (đêm, trống dồn, hàng ùn ở bến đò, mười lệnh ngược nhau, các xóm không ai báo). Tên tập "Đêm ai cũng chạy đi sửa" khớp hàng 58 và on-screen nhịp 14. **Điểm treo của vòng 1 đã giải quyết:** ds58 nhịp 2 hiện ghi "tấm biển gỗ 'mọi đơn giao trong ngày' ở cổng chợ (như ds57; là cổng chợ quen, không phải trạm ở cổng thị trấn)", khớp nhịp 1 và 14 của ds57. (Số dân 19.000 đã bỏ 2026-11-03 ở cả hai tập.)
 - **Outline hàng 57** (`series/dinh-sinh/outline-s2.md`): đã đồng bộ ("mục tiêu của mình, thường chặt hơn lời hứa"; cột nguồn A liệt kê NIST SP 500-307, glossary NIST, Azure Well-Architected, Google Cloud Observability; B: SRE Book ch.3–4 và Workbook). Teaser cột "Mầm tập sau" khớp VO nhịp 14. Đề xuất ngoài tập ở vòng 1 về outline: **đã làm**.
 - **pronunciation.tsv:** `SLI`, `SLO`, `SLA`, `error budget` đã có (trạng thái `untested`, thêm 2026-11-01). Ghi chú ở script.vi.md ("chưa có") đã cũ nhưng không ảnh hưởng nội dung; cần kiểm bằng tai trước khi dựng tiếng.
 

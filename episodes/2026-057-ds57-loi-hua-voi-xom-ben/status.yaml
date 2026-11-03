@@ -1,15 +1,15 @@
-id: 2026-057-ds57-loi-hua-voi-lang-ben
-title: "Lời hứa với làng bên"
+id: 2026-057-ds57-loi-hua-voi-xom-ben
+title: "Lời hứa với xóm bên"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
 stage: fact-check             # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: passed # pending|failed|passed
+  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại
   qa: pending
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-01
+updated: 2026-11-03
 published:
   tiktok: ""
   youtube_shorts: ""
