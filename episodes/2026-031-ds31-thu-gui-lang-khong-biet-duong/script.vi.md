@@ -3,7 +3,7 @@
 - **ID:** 2026-031-ds31-thu-gui-lang-khong-biet-duong
 - **Series:** Chuyện làng Đình Sinh — mùa 2, tập 31/60, mở mùa (xem `series/dinh-sinh/bible.md`, `series/dinh-sinh/season-2.md`, `series/dinh-sinh/outline-s2.md` hàng 31)
 - **Phiên bản:** v2
-- **Số âm tiết (VO):** lệnh bible §6 (locale mặc định) cho v2.3 ra **310** (đo 2026-11-03 sau khi đổi sang xóm; trần ≤ 330). Chưa gồm outro. Bấm giờ bằng Thanh Bình ở QA.
+- **Số âm tiết (VO):** lệnh bible §6 (locale mặc định) cho v2.4 ra **318** (đo 2026-11-03 sau khi sửa lời nhịp 3–4 theo chủ series; trần ≤ 330). Chưa gồm outro. Bấm giờ bằng Thanh Bình ở QA.
 - **Ý chính:** Tên (ông Sành) khác địa chỉ (quầy ở đâu). DNS tra tên theo phân cấp: nơi ở trên chỉ nói "hỏi ai", mỗi vùng tự giữ bản ghi của mình. Kết quả được nhớ tạm trong một thời hạn (TTL), nên đổi địa chỉ không có hiệu lực ngay.
 
 ## Phương án hook
@@ -18,8 +18,8 @@
 |---|---|---|---|---|---|
 | 1 | 0–3s | Các xóm bắt đầu buôn bán với nhau. Và thư bắt đầu đi lạc. | **Các xóm buôn với nhau — thư bắt đầu đi lạc** | Xóm Gốm bên kia bến đò: người đưa tin đứng trước một chỗ quầy trống trơn, tay cầm thư ghi "Gửi ông Sành", ngơ ngác nhìn quanh. | ASSUMPTION |
 | 2 | 3–7s | Làng giờ có năm xóm. Cam giờ trông trạm thư. | Cartouche: **Năm xóm** · nhãn nhỏ: Chợ · Gốm · Chè · Chài · Lụa | Toàn cảnh từ trên cao (nối khung teaser ds30): làng Đình Sinh: xóm Chợ ở giữa, bốn xóm quanh (không số dân trên hình), có xe hàng trên đường. Cam đã lớn: vẫn khăn đỏ, túi vải chàm, cao hơn, đứng ở trạm thư thay vì chạy. | ASSUMPTION |
-| 3 | 7–11s | Thư chỉ ghi: gửi ông Sành. Quầy ở đâu, người đưa tin tự nhớ. | **Thư ghi tên — chỗ quầy thì tự nhớ** | Lá thư cận cảnh: chỉ có dòng "Gửi ông Sành". Người đưa tin gõ trán, trong bong bóng ý nghĩ là hình quầy gốm cạnh gốc gạo. | ASSUMPTION |
-| 4 | 11–15s | Rồi xóm Gốm dời quầy. Ai nhớ chỗ cũ thì gặp quầy trống. | **Quầy dời — ai nhớ chỗ cũ thì lạc** | Ông Sành (tạp dề đen + đỏ, tay dính đất) khiêng đồ sang chỗ mới ở đầu bến; ở chỗ cũ, hai người đưa tin cầm thư đứng nhìn nhau. | ASSUMPTION |
+| 3 | 7–11s | Thư chỉ ghi: gửi ông Sành. Ông Sành ở quầy nào, người đưa tin tự nhớ. | **Thư ghi tên — chỗ quầy thì tự nhớ** | Lá thư cận cảnh: chỉ có dòng "Gửi ông Sành". Người đưa tin gõ trán, trong bong bóng ý nghĩ là hình quầy gốm cạnh gốc gạo. | ASSUMPTION |
+| 4 | 11–15s | Rồi ông Sành dời quầy đi chỗ khác. Ai qua chỗ cũ thì gặp quầy trống. | **Quầy dời — ai nhớ chỗ cũ thì lạc** | Ông Sành (tạp dề đen + đỏ, tay dính đất) khiêng đồ sang chỗ mới ở đầu bến; ở chỗ cũ, hai người đưa tin cầm thư đứng nhìn nhau. | ASSUMPTION |
 | 5 | 15–21s | Cam chép chỗ quầy bốn xóm vào một cuốn sổ ở đình. Đổi gì cũng phải báo đình. Sổ chép không kịp. | **Một cuốn sổ chung ở đình** · *xóm nào đổi cũng phải báo đình* | Sân đình: Cam ngồi chép trước một cuốn sổ dày; người từ bốn xóm xếp hàng báo "quầy tôi dời", "thêm quầy mới"; giấy báo chất cao hơn cuốn sổ. | ASSUMPTION |
 | 6 | 21–30s | Sổ đình chỉ ghi: quầy xóm Gốm, hỏi xóm Gốm. Xóm Gốm tự giữ trang ghi chỗ quầy mình, tự ghi "dùng đến ngày…". Người đưa tin chép lại, quá ngày thì hỏi lại. | **Sổ đình: "hỏi xóm nào"** · **Xóm Gốm: chỗ các quầy + "dùng đến ngày…"** · **Người đưa tin: chép lại, quá ngày hỏi lại** | Sổ ở đình mỏng đi, chỉ có bốn dòng kiểu "Quầy xóm Gốm → hỏi xóm Gốm" (**không** có dòng chỗ quầy nào trong sổ đình). Ở xóm Gốm, ông Sành giữ một trang riêng: "Quầy gốm: đầu bến — dùng đến ngày…". Người đưa tin chép vào sổ tay nhỏ. | ASSUMPTION |
 | 7 | 30–35s | Cái giá: hỏi hai nơi thì lâu hơn; ai cầm trang cũ vẫn tìm chỗ cũ tới hết hạn. | *cái giá: hỏi hai nơi lâu hơn · trang cũ còn dùng tới hết hạn* | Người đưa tin đi đình rồi sang xóm Gốm (hai chặng, mặt trời ngả bóng). Bên cạnh, một người khác cầm sổ tay có trang cũ, vẫn đi về chỗ quầy cũ. | ASSUMPTION |
@@ -83,3 +83,5 @@ Tên cho biết tìm ai, địa chỉ cho biết ở đâu. DNS tra tên theo t�
 - **v1 (2026-11-01)** — bản đầu, theo brief (kể cả "Ghi chú sau research"), `research/notes.md` (K1, sửa "địa chỉ ≠ đường đi", câu kết "Nhớ chỗ ở…").
 
 - v2.1 (2026-11-01, theo re-check N1–N2): nhịp 14 bỏ chữ "chỉ" (DNS trả nhiều loại bản ghi, không chỉ địa chỉ); header ghi số đo thật.
+
+- **v2.4 (2026-11-03, theo chủ series):** nhịp 3 VO "Quầy ở đâu, người đưa tin tự nhớ." → "Ông Sành ở quầy nào, người đưa tin tự nhớ."; nhịp 4 VO "Rồi xóm Gốm dời quầy. Ai nhớ chỗ cũ thì gặp quầy trống." → "Rồi ông Sành dời quầy đi chỗ khác. Ai qua chỗ cũ thì gặp quầy trống." Đếm 310 → 318 (≤ 330). Cần thu lại VO, dựng lại, fact-check lại nhịp 3–4.

@@ -5,7 +5,7 @@ format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incid
 languages: [vi]
 stage: qa       # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: passed # re-check v5 2026-11-03: 0 blocker, 0 major (V4-1..V4-3 khac phuc, xac nhan bang khung that tu mp4 18:19), 3 minor moi; 310 am tiet; xem fact-check.md
+  fact_check: passed # re-check v6 2026-11-03: 0 blocker, 0 major; 3 minor moi (V6-1..V6-3); 318 am tiet; xem fact-check.md
   qa: pending
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""

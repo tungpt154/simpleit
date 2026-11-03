@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem mùa 1.
 
 ## Ví dụ thực tế mở đầu
-Mùa 2 mở màn (nối teaser ds30 'làng bắt đầu buôn bán với các làng khác'): thư ghi 'gửi ông Sành', người đưa tin nhớ đường cũ, xóm Gốm dời quầy → đi lạc. Thử một sổ đường đi chung ở đình → chép không kịp.
+Mùa 2 mở màn: thư ghi 'gửi ông Sành', người đưa tin tự nhớ ông Sành ở quầy nào, ông Sành dời quầy đi chỗ khác → ai qua chỗ cũ thì gặp quầy trống. Thử một sổ đường đi chung ở đình → chép không kịp.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Tên miền (name) và địa chỉ (address) là hai thứ khác nhau; DNS ánh xạ tên sang bản ghi (vd. địa chỉ).

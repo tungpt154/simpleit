@@ -7,105 +7,113 @@ Các xóm bắt đầu buôn bán với nhau. Và thư bắt đầu đi lạc.
 Làng giờ có năm xóm. Cam giờ trông trạm thư.
 
 3
-00:00:06,040 --> 00:00:09,480
-Thư chỉ ghi: gửi ông Sành. Quầy ở đâu, người đưa tin tự nhớ.
+00:00:06,040 --> 00:00:07,980
+Thư chỉ ghi: gửi ông Sành. Ông Sành
 
 4
-00:00:09,540 --> 00:00:12,900
-Rồi xóm Gốm dời quầy. Ai nhớ chỗ cũ thì gặp quầy trống.
+00:00:07,980 --> 00:00:09,960
+ở quầy nào, người đưa tin tự nhớ.
 
 5
-00:00:12,960 --> 00:00:15,780
-Cam chép chỗ quầy bốn xóm vào một cuốn sổ ở đình.
+00:00:10,020 --> 00:00:12,540
+Rồi ông Sành dời quầy đi chỗ khác.
 
 6
-00:00:15,780 --> 00:00:18,400
-Đổi gì cũng phải báo đình. Sổ chép không kịp.
+00:00:12,540 --> 00:00:14,340
+Ai qua chỗ cũ thì gặp quầy trống.
 
 7
-00:00:18,460 --> 00:00:21,720
-Sổ đình chỉ ghi: quầy xóm Gốm, hỏi xóm Gốm. Xóm Gốm
+00:00:14,400 --> 00:00:17,220
+Cam chép chỗ quầy bốn xóm vào một cuốn sổ ở đình.
 
 8
-00:00:21,720 --> 00:00:23,660
-tự giữ trang ghi chỗ quầy mình, tự ghi "dùng đến
+00:00:17,220 --> 00:00:19,840
+Đổi gì cũng phải báo đình. Sổ chép không kịp.
 
 9
-00:00:23,660 --> 00:00:26,700
-ngày…". Người đưa tin chép lại, quá ngày thì hỏi lại.
+00:00:19,900 --> 00:00:23,160
+Sổ đình chỉ ghi: quầy xóm Gốm, hỏi xóm Gốm. Xóm Gốm
 
 10
-00:00:26,760 --> 00:00:29,120
-Cái giá: hỏi hai nơi thì lâu hơn; ai cầm
+00:00:23,160 --> 00:00:25,100
+tự giữ trang ghi chỗ quầy mình, tự ghi "dùng đến
 
 11
-00:00:29,120 --> 00:00:31,240
-trang cũ vẫn tìm chỗ cũ tới hết hạn.
+00:00:25,100 --> 00:00:28,140
+ngày…". Người đưa tin chép lại, quá ngày thì hỏi lại.
 
 12
-00:00:31,300 --> 00:00:34,580
-Trong hệ thống, đây là DNS — hệ thống tên miền.
+00:00:28,200 --> 00:00:30,560
+Cái giá: hỏi hai nơi thì lâu hơn; ai cầm
 
 13
-00:00:34,640 --> 00:00:36,680
-Tên cho biết mình tìm ai. Địa chỉ cho
+00:00:30,560 --> 00:00:32,680
+trang cũ vẫn tìm chỗ cũ tới hết hạn.
 
 14
-00:00:36,680 --> 00:00:39,760
-biết nó ở đâu. DNS tra từ tên ra địa chỉ.
+00:00:32,740 --> 00:00:36,020
+Trong hệ thống, đây là DNS — hệ thống tên miền.
 
 15
-00:00:39,820 --> 00:00:42,260
-Internet thời đầu dùng một tệp chung, máy nào cũng
+00:00:36,080 --> 00:00:38,120
+Tên cho biết mình tìm ai. Địa chỉ cho
 
 16
-00:00:42,260 --> 00:00:45,020
-tải về. Đổi gì cũng phải chờ nơi giữ tệp sửa.
+00:00:38,120 --> 00:00:41,200
+biết nó ở đâu. DNS tra từ tên ra địa chỉ.
 
 17
-00:00:45,080 --> 00:00:47,992
-DNS chia theo vùng — zone. Hỏi tên vùng dưới, vùng
+00:00:41,260 --> 00:00:43,700
+Internet thời đầu dùng một tệp chung, máy nào cũng
 
 18
-00:00:47,992 --> 00:00:50,640
-trên chỉ đáp: hỏi chỗ kia — uỷ quyền, delegation.
+00:00:43,700 --> 00:00:46,460
+tải về. Đổi gì cũng phải chờ nơi giữ tệp sửa.
 
 19
-00:00:50,640 --> 00:00:54,040
-Bản ghi gốc do máy chủ authoritative của vùng giữ.
+00:00:46,520 --> 00:00:49,432
+DNS chia theo vùng — zone. Hỏi tên vùng dưới, vùng
 
 20
-00:00:54,100 --> 00:00:57,720
-Mỗi bản ghi có TTL, hạn nhớ tối đa, do bên giữ bản ghi
+00:00:49,432 --> 00:00:52,080
+trên chỉ đáp: hỏi chỗ kia — uỷ quyền, delegation.
 
 21
-00:00:57,720 --> 00:01:01,140
-đặt. Resolver, bên đi hỏi, nhớ tạm trong cache cho nhanh.
+00:00:52,080 --> 00:00:55,480
+Bản ghi gốc do máy chủ authoritative của vùng giữ.
 
 22
-00:01:01,200 --> 00:01:03,480
-Nên đổi địa chỉ không có hiệu lực ngay:
+00:00:55,540 --> 00:00:59,160
+Mỗi bản ghi có TTL, hạn nhớ tối đa, do bên giữ bản ghi
 
 23
-00:01:03,480 --> 00:01:05,520
-nơi đã nhớ bản cũ có thể dùng tới hết hạn.
+00:00:59,160 --> 00:01:02,580
+đặt. Resolver, bên đi hỏi, nhớ tạm trong cache cho nhanh.
 
 24
-00:01:05,580 --> 00:01:07,540
-Khác với làng ở chỗ: DNS cho biết địa
+00:01:02,640 --> 00:01:04,920
+Nên đổi địa chỉ không có hiệu lực ngay:
 
 25
-00:01:07,540 --> 00:01:09,900
-chỉ; chọn đường là việc của định tuyến.
+00:01:04,920 --> 00:01:06,960
+nơi đã nhớ bản cũ có thể dùng tới hết hạn.
 
 26
-00:01:09,960 --> 00:01:13,640
-Nhớ tên thì dễ. Nhớ chỗ ở thì phải biết lúc nào cần hỏi lại.
+00:01:07,020 --> 00:01:08,980
+Khác với làng ở chỗ: DNS cho biết địa
 
 27
-00:01:13,700 --> 00:01:17,140
-Nhưng rồi… quầy xóm Gốm mở theo mẻ lò, hết hàng là đóng.
+00:01:08,980 --> 00:01:11,340
+chỉ; chọn đường là việc của định tuyến.
 
 28
-00:01:17,500 --> 00:01:20,060
+00:01:11,400 --> 00:01:15,080
+Nhớ tên thì dễ. Nhớ chỗ ở thì phải biết lúc nào cần hỏi lại.
+
+29
+00:01:15,140 --> 00:01:18,580
+Nhưng rồi… quầy xóm Gốm mở theo mẻ lò, hết hàng là đóng.
+
+30
+00:01:18,940 --> 00:01:21,500
 Follow kênh và ấn thích để không bỏ lỡ video mới!

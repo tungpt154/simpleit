@@ -15,7 +15,7 @@ Phương pháp: tự tải lại nguyên văn bằng `curl` từ rfc-editor.org:
 |---|---|---|---|---|---|---|---|
 | 1 | "Các xóm bắt đầu buôn bán với nhau. Và thư bắt đầu đi lạc." + on-screen | Hook (nhịp 1) | ASSUMPTION | — | Nhịp 3–4 chứng minh (thư chỉ ghi tên, quầy dời, người nhớ chỗ cũ đi lạc). Vế đầu KHÔNG còn lặp teaser ds30 (quyết định 2026-11-03: giữ ds30, ds31 mở bằng câu khác); teaser ds30 là nhịp 15 | — | — |
 | 2 | "Cam giờ trông trạm thư." | Nhịp 2 | ASSUMPTION | — | Hư cấu. Cam trông trạm thư khớp season-2 §4. Câu không còn mốc dân số hay "thị trấn" (season-2 §1, quy tắc 2026-11-03). "Bốn làng" (nhịp 5, sổ đình 4 dòng) nhất quán với cartouche "Năm làng". Sổ chung ở đình là do các trưởng làng đã thuận (quy tắc quyết định), không phải Đình Sinh tự đặt. Cần fact-checker xác nhận lại sau thay đổi ngày 2026-11-03. | — | — |
-| 3 | Thư chỉ ghi tên; người đưa tin tự nhớ chỗ quầy; quầy dời thì người nhớ chỗ cũ lạc | Nhịp 3–4 | ASSUMPTION | (S6) | Ẩn dụ đúng: tên không gắn cứng với địa chỉ, địa chỉ của một tên có thể đổi (IEN 19: "the address (or addresses) associated with a particular name may change over time"). Chuyện dùng "chỗ quầy", không dùng "đường" | — | — |
+| 3 | v2.4: nhịp 3 "Thư chỉ ghi: gửi ông Sành. Ông Sành ở quầy nào, người đưa tin tự nhớ."; nhịp 4 "Rồi ông Sành dời quầy đi chỗ khác. Ai qua chỗ cũ thì gặp quầy trống." | Nhịp 3–4 | ASSUMPTION | (S6) | Re-check v6: ẩn dụ vẫn đúng. Tên ("gửi ông Sành") tách khỏi địa chỉ ("ông Sành ở quầy nào", người đưa tin tự nhớ = địa chỉ gắn phía người dùng); địa chỉ của một tên đổi được (ông Sành dời quầy) khớp IEN 19 "The name (what we seek) need not be bound to the address (where it is)" và "the address (or addresses) associated with a particular name may change over time" (tự tải lại từ history.rfc-editor.org, dòng 72-74). Không dùng "đường"; không ngụ ý DNS sai (chưa nhắc DNS tới nhịp 8). "Ai qua chỗ cũ" hơi rộng hơn "người nhớ chỗ cũ" (cache cũ): vế cache cũ được nhịp 6-7, 13 gánh | minor (xem V6-1) | Không bắt buộc sửa |
 | 4 | Sổ chung ở đình; xóm nào đổi cũng phải báo đình; sổ chép không kịp | Nhịp 5 | ASSUMPTION | (S1 §2.1) | Ẩn dụ khớp HOSTS.TXT ở NIC | — | — |
 | 5 | Sổ đình chỉ ghi "hỏi xóm Gốm"; xóm Gốm tự giữ trang, tự ghi "dùng đến ngày…"; người đưa tin chép lại, quá ngày thì hỏi lại | Nhịp 6 | ASSUMPTION | (S1 §2.3, §3.6, §4.2, §4.2.1; S3) | Ánh xạ đúng: referral/NS ở vùng cha, dữ liệu authoritative ở vùng con, TTL do **bên giữ bản gốc** đặt (RFC 1034 §2.3 "The distributor sets the timeout value and the recipient … is responsible for performing the refresh"). Visual ghi rõ sổ đình **không** có dòng chỗ quầy nào → đúng ⚠ "không phải sổ trung tâm" | — | — |
 | 6 | "Cái giá: hỏi hai nơi thì lâu hơn; quầy dời rồi, ai cầm trang cũ vẫn tìm chỗ cũ tới hết hạn." | Nhịp 7 | ASSUMPTION | (S1 §2.3, §3.6, §5.1) | Đúng cả hai cái giá. "Hai nơi" là đơn giản hoá (xem mục Đơn giản hoá, S-2). Chữ "vẫn … tới hết hạn" ở phần chuyện; phần Engineering (nhịp 13) đã dùng "có thể" | — | — |
@@ -282,3 +282,29 @@ Nếu muốn giữ "người đưa tin năm nào" ở nhịp 2 (nối mùa 1), b
 - V4-1, V4-2, V4-3 đã khắc phục (xác nhận bằng khung thật). Script/VO/phụ đề/content.json khớp, 310 âm tiết, DNS không đổi so với v4.
 - **Verdict v5: passed.** `gates.fact_check` = passed. QA gate là bước riêng (qa.md chưa chạy lại, vẫn mô tả bản cũ).
 - **Người quyết:** (1) thêm cụ Bá vào hình nhịp 5 hay để nguyên; (2) khi nào cập nhật ds32 (V4-7); (3) có làm đầy các ô trống V5-1/V5-2 không.
+
+
+## Re-check v6, 2026-11-03 (sau sửa lời nhịp 3-4 v2.4, thu lại VO, dựng lại video)
+
+- **Phương pháp:** mốc file (srt 18:41, content.json 18:41, mp4 18:42, art.js 17:42, main.js 17:35: mp4 mới nhất); `ffprobe` mp4 = 82.04s, `content.json.total` = 82.06; tự tải lại IEN 19; so khớp tự động `content.json.beats[].text` với cột VO của script (16 nhịp + outro: khớp từng chữ, khác biệt duy nhất là dấu `**` markdown ở nhịp 8; `tts_text` "đi-en-ét" chỉ cho TTS); trích khung từ mp4 mới ở 3.0, 6.6, 8.0, 9.5 (nhịp 3, mốc 6.04-10.02s), 10.6, 12.0, 13.8 (nhịp 4, mốc 10.02-14.40s), 16.0 (nhịp 5) và NHÌN từng khung.
+- **(1) Ẩn dụ nhịp 3-4:** đạt (xem dòng #3 ở bảng trên). Tên != địa chỉ != đường đi: nhịp 3 tách tên và chỗ quầy; nhịp 4 địa chỉ đổi; "đường" chỉ xuất hiện ở nhịp 14 đúng vai routing. Không ngụ ý sai về DNS. Bản v2.4 còn tốt hơn bản cũ: "ông Sành dời quầy" (thực thể được đặt tên tự đổi chỗ) rõ hơn "xóm Gốm dời quầy", và bỏ được tiền đề "xóm dời cả quầy" dễ lẫn với zone.
+- **(2) Chữ trên hình vs VO nhịp 4:** overlay "Quầy dời — ai nhớ chỗ cũ thì lạc" vs VO "Ai qua chỗ cũ thì gặp quầy trống": lệch nhẹ (hình nói người *nhớ* chỗ cũ, lời nói người *qua* chỗ cũ). Ghi minor V6-1, KHÔNG sửa theo yêu cầu. Không mâu thuẫn: người nhớ chỗ cũ là tập con của người qua chỗ cũ.
+- **(3) Khung hình:** nhịp 3 (6.6/8.0/9.5s): tiêu đề "Thư ghi tên — chỗ quầy thì tự nhớ", lá thư "Gửi ông Sành", người đưa tin, quầy gốm; phụ đề "Thư chỉ ghi: gửi ông Sành. Ông / Sành" rồi "ở quầy nào, người đưa tin tự nhớ." Nhịp 4 (10.6/12.0/13.8s): tiêu đề "Quầy dời — ai nhớ chỗ cũ thì lạc", quầy cũ gạch X, ông Sành (tạp dề đen đỏ) bên quầy mới, phụ đề "Rồi ông Sành dời quầy đi chỗ khác." rồi "Ai qua chỗ cũ thì gặp quầy trống." Chữ đúng chính tả và dấu, không bị xén. Nhịp 5 (16.0s): "Một cuốn sổ chung ở đình", phụ đề đúng; không số dân/"thị trấn".
+- **(4) Captions/content.json:** `ds31.vi.srt` 30 cue; VO nhịp 3-4 khớp script (cue 3-6) và các cue 1-30 khớp VO toàn tập + outro. `content.json` 17 hàng khớp script. Dấu ngoặc kép thẳng/cong không ảnh hưởng.
+- **(5) Lệnh bible §6:** `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` -> **318**; header script ghi 318 (đo 2026-11-03), <= trần 330. Khớp.
+- **(6) Nhịp khác và season-2 §1:** nhịp 1, 2, 5-16 không đổi lời (so khớp content.json); DNS/TTL/zone không bị ảnh hưởng. Grep script/captions/content.json: không "thị trấn", "trưởng làng", "làng bên", "cả vùng", số dân (chỉ chữ "không số dân" trong ghi chú visual). "Làng" chỉ ở "Làng giờ có năm xóm", "Khác với làng"; các nơi khác gọi "xóm". Sổ chung do cụ Bá chốt (ghi chú script); lời/hình không có câu nào cho thấy ai khác quyết.
+
+### Lỗi vòng này
+
+| # | Vị trí | Vấn đề | Mức độ | Đề xuất |
+|---|---|---|---|---|
+| V6-1 | Nhịp 4 | Overlay "ai nhớ chỗ cũ thì lạc" lệch nhẹ VO "Ai qua chỗ cũ" (xem trên) | minor | Người quyết; không sửa theo yêu cầu |
+| V6-2 | Nhịp 3-4 (hình) | Visual trong script mô tả bong bóng ý nghĩ quầy gốm (nhịp 3) và "hai người đưa tin cầm thư nhìn nhau ở chỗ cũ" (nhịp 4); video thật không có: nhịp 3 chỉ có người đưa tin + quầy, nhịp 4 chỉ có quầy cũ gạch X + ông Sành. Ý "người nhớ chỗ cũ đi lạc" chỉ có ở chữ tiêu đề, không có người đi lạc trên hình | minor | Người quyết/QA; không ảnh hưởng độ chính xác |
+| V6-3 | Phụ đề nhịp 3 | Cue 3 kết "Ông" / cue 4 mở "Sành": tên "ông Sành" bị chẻ đôi trên hai khung (6.6s thấy "Ông / Sành" ở dòng cuối) | minor, QA | Ngắt cue sau "Sành." (cùng loại V5-3) |
+| V5-1..V5-3, V4-5..V4-7 | như v5 | V5-1, V5-2 (ô trống), V5-3 (ngắt phụ đề) chưa xử lý, không xem lại vòng này; V4-5 (cụ Bá không hiện hình), V4-6/V4-7 (tài liệu nội bộ cũ, ds32, outline-s2) còn mở | minor | Như v5 |
+
+### Tổng kết v6
+
+- Blocker: **0** · Major: **0** · Minor mới: 3 (V6-1..V6-3) + các minor v5 còn mở.
+- **Verdict v6: passed.** `gates.fact_check` = passed. `qa.md` không bị sửa; QA phải chạy lại (VO/hình nhịp 3-4 đã đổi).
+- **Người quyết:** (1) V6-1: để "ai nhớ chỗ cũ" trên hình hay đồng bộ với VO; (2) V6-2: thêm hình người đưa tin lạc ở nhịp 4 hay để nguyên; (3) các điểm mở từ v5 (cụ Bá nhịp 5, ô trống, ds32).

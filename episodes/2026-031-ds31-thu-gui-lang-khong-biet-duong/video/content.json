@@ -1,5 +1,5 @@
 {
-  "total": 80.61999999999999,
+  "total": 82.06,
   "beats": [
     {
       "beat": 1,
@@ -37,39 +37,43 @@
     {
       "beat": 3,
       "planned": "7–11s",
-      "text": "Thư chỉ ghi: gửi ông Sành. Quầy ở đâu, người đưa tin tự nhớ.",
-      "tts_text": "Thư chỉ ghi: gửi ông Sành. Quầy ở đâu, người đưa tin tự nhớ.",
+      "text": "Thư chỉ ghi: gửi ông Sành. Ông Sành ở quầy nào, người đưa tin tự nhớ.",
+      "tts_text": "Thư chỉ ghi: gửi ông Sành. Ông Sành ở quầy nào, người đưa tin tự nhớ.",
       "start": 6.04,
-      "duration": 3.2,
+      "duration": 3.68,
       "seed": 1,
       "asr_diffs": [
+        [
+          "thư",
+          "cứ"
+        ],
         [
           "quầy",
           "quay"
         ]
       ],
-      "end": 9.54,
+      "end": 10.02,
       "overlay": "Thư ghi tên — chỗ quầy thì tự nhớ"
     },
     {
       "beat": 4,
       "planned": "11–15s",
-      "text": "Rồi xóm Gốm dời quầy. Ai nhớ chỗ cũ thì gặp quầy trống.",
-      "tts_text": "Rồi xóm Gốm dời quầy. Ai nhớ chỗ cũ thì gặp quầy trống.",
-      "start": 9.54,
-      "duration": 3.12,
+      "text": "Rồi ông Sành dời quầy đi chỗ khác. Ai qua chỗ cũ thì gặp quầy trống.",
+      "tts_text": "Rồi ông Sành dời quầy đi chỗ khác. Ai qua chỗ cũ thì gặp quầy trống.",
+      "start": 10.02,
+      "duration": 4.08,
       "seed": 0,
       "asr_diffs": [
         [
-          "rồi xóm gốm dời quầy",
-          "tàu xong cốm rời quay"
+          "rồi ông sành dời",
+          "chỗ xấu xành rời"
         ],
         [
-          "quầy",
-          "quẩy"
+          "trống",
+          "chống"
         ]
       ],
-      "end": 12.96,
+      "end": 14.4,
       "overlay": "Quầy dời — ai nhớ chỗ cũ thì lạc"
     },
     {
@@ -77,7 +81,7 @@
       "planned": "15–21s",
       "text": "Cam chép chỗ quầy bốn xóm vào một cuốn sổ ở đình. Đổi gì cũng phải báo đình. Sổ chép không kịp.",
       "tts_text": "Cam chép chỗ quầy bốn xóm vào một cuốn sổ ở đình. Đổi gì cũng phải báo đình. Sổ chép không kịp.",
-      "start": 12.96,
+      "start": 14.4,
       "duration": 5.2,
       "seed": 1,
       "asr_diffs": [
@@ -90,7 +94,7 @@
           "bún"
         ]
       ],
-      "end": 18.46,
+      "end": 19.9,
       "overlay": "Một cuốn sổ chung ở đình · xóm nào đổi cũng phải báo đình"
     },
     {
@@ -98,7 +102,7 @@
       "planned": "21–30s",
       "text": "Sổ đình chỉ ghi: quầy xóm Gốm, hỏi xóm Gốm. Xóm Gốm tự giữ trang ghi chỗ quầy mình, tự ghi \"dùng đến ngày…\". Người đưa tin chép lại, quá ngày thì hỏi lại.",
       "tts_text": "Sổ đình chỉ ghi: quầy xóm Gốm, hỏi xóm Gốm. Xóm Gốm tự giữ trang ghi chỗ quầy mình, tự ghi \"dùng đến ngày…\". Người đưa tin chép lại, quá ngày thì hỏi lại.",
-      "start": 18.46,
+      "start": 19.9,
       "duration": 8.0,
       "seed": 0,
       "asr_diffs": [
@@ -123,7 +127,7 @@
           "ngay"
         ]
       ],
-      "end": 26.76,
+      "end": 28.2,
       "overlay": "Sổ đình: \"hỏi xóm nào\" · Xóm Gốm: chỗ các quầy + \"dùng đến ngày…\" · Người đưa tin: chép lại, quá ngày hỏi lại"
     },
     {
@@ -131,11 +135,11 @@
       "planned": "30–35s",
       "text": "Cái giá: hỏi hai nơi thì lâu hơn; ai cầm trang cũ vẫn tìm chỗ cũ tới hết hạn.",
       "tts_text": "Cái giá: hỏi hai nơi thì lâu hơn; ai cầm trang cũ vẫn tìm chỗ cũ tới hết hạn.",
-      "start": 26.76,
+      "start": 28.2,
       "duration": 4.24,
       "seed": 0,
       "asr_diffs": [],
-      "end": 31.3,
+      "end": 32.74,
       "overlay": "cái giá: hỏi hai nơi lâu hơn · trang cũ còn dùng tới hết hạn"
     },
     {
@@ -143,7 +147,7 @@
       "planned": "35–38s",
       "text": "Trong hệ thống, đây là DNS — hệ thống tên miền.",
       "tts_text": "Trong hệ thống, đây là đi-en-ét — hệ thống tên miền.",
-      "start": 31.3,
+      "start": 32.74,
       "duration": 3.04,
       "seed": 0,
       "asr_diffs": [
@@ -152,7 +156,7 @@
           "dns"
         ]
       ],
-      "end": 34.64,
+      "end": 36.08,
       "overlay": "DNS · Domain Name System — hệ thống tên miền"
     },
     {
@@ -160,7 +164,7 @@
       "planned": "38–43s",
       "text": "Tên cho biết mình tìm ai. Địa chỉ cho biết nó ở đâu. DNS tra từ tên ra địa chỉ.",
       "tts_text": "Tên cho biết mình tìm ai. Địa chỉ cho biết nó ở đâu. đi-en-ét tra từ tên ra địa chỉ.",
-      "start": 34.64,
+      "start": 36.08,
       "duration": 4.88,
       "seed": 1,
       "asr_diffs": [
@@ -169,7 +173,7 @@
           "dnscha"
         ]
       ],
-      "end": 39.82,
+      "end": 41.26,
       "overlay": "example.com → DNS → địa chỉ IP · tên = tìm ai · địa chỉ = ở đâu"
     },
     {
@@ -177,7 +181,7 @@
       "planned": "43–49s",
       "text": "Internet thời đầu dùng một tệp chung, máy nào cũng tải về. Đổi gì cũng phải chờ nơi giữ tệp sửa.",
       "tts_text": "Internet thời đầu dùng một tệp chung, máy nào cũng tải về. Đổi gì cũng phải chờ nơi giữ tệp sửa.",
-      "start": 39.82,
+      "start": 41.26,
       "duration": 4.96,
       "seed": 1,
       "asr_diffs": [
@@ -186,7 +190,7 @@
           "trung"
         ]
       ],
-      "end": 45.08,
+      "end": 46.52,
       "overlay": "HOSTS.TXT · một tệp chung, mọi máy tải về"
     },
     {
@@ -194,7 +198,7 @@
       "planned": "49–56s",
       "text": "DNS chia theo vùng — zone. Hỏi tên vùng dưới, vùng trên chỉ đáp: hỏi chỗ kia — uỷ quyền, delegation. Bản ghi gốc do máy chủ authoritative của vùng giữ.",
       "tts_text": "đi-en-ét chia theo vùng — zone. Hỏi tên vùng dưới, vùng trên chỉ đáp: hỏi chỗ kia — uỷ quyền, delegation. Bản ghi gốc do máy chủ authoritative của vùng giữ.",
-      "start": 45.08,
+      "start": 46.52,
       "duration": 8.72,
       "seed": 0,
       "asr_diffs": [
@@ -203,7 +207,7 @@
           ""
         ]
       ],
-      "end": 54.1,
+      "end": 55.54,
       "overlay": "zone · delegation = \"hỏi chỗ kia\" · authoritative = nơi giữ bản ghi gốc"
     },
     {
@@ -211,7 +215,7 @@
       "planned": "56–62s",
       "text": "Mỗi bản ghi có TTL, hạn nhớ tối đa, do bên giữ bản ghi đặt. Resolver, bên đi hỏi, nhớ tạm trong cache cho nhanh.",
       "tts_text": "Mỗi bản ghi có TTL, hạn nhớ tối đa, do bên giữ bản ghi đặt. Resolver, bên đi hỏi, nhớ tạm trong cache cho nhanh.",
-      "start": 54.1,
+      "start": 55.54,
       "duration": 6.8,
       "seed": 0,
       "asr_diffs": [
@@ -220,7 +224,7 @@
           "túi"
         ]
       ],
-      "end": 61.2,
+      "end": 62.64,
       "overlay": "TTL = nhớ tối đa bao lâu · do bên giữ bản ghi đặt · resolver · cache"
     },
     {
@@ -228,11 +232,11 @@
       "planned": "62–67s",
       "text": "Nên đổi địa chỉ không có hiệu lực ngay: nơi đã nhớ bản cũ có thể dùng tới hết hạn.",
       "tts_text": "Nên đổi địa chỉ không có hiệu lực ngay: nơi đã nhớ bản cũ có thể dùng tới hết hạn.",
-      "start": 61.2,
+      "start": 62.64,
       "duration": 4.08,
       "seed": 1,
       "asr_diffs": [],
-      "end": 65.58,
+      "end": 67.02,
       "overlay": "Đổi địa chỉ ≠ có hiệu lực ngay ở mọi nơi · nhỏ: định đổi thì hạ TTL từ trước"
     },
     {
@@ -240,7 +244,7 @@
       "planned": "67–72s",
       "text": "Khác với làng ở chỗ: DNS cho biết địa chỉ; chọn đường là việc của định tuyến.",
       "tts_text": "Khác với làng ở chỗ: đi-en-ét cho biết địa chỉ; chọn đường là việc của định tuyến.",
-      "start": 65.58,
+      "start": 67.02,
       "duration": 4.08,
       "seed": 0,
       "asr_diffs": [
@@ -253,7 +257,7 @@
           "dns"
         ]
       ],
-      "end": 69.96,
+      "end": 71.4,
       "overlay": "Khác với làng: DNS cho biết ở đâu — chọn đường là routing (định tuyến)"
     },
     {
@@ -261,11 +265,11 @@
       "planned": "72–77s",
       "text": "Nhớ tên thì dễ. Nhớ chỗ ở thì phải biết lúc nào cần hỏi lại.",
       "tts_text": "Nhớ tên thì dễ. Nhớ chỗ ở thì phải biết lúc nào cần hỏi lại.",
-      "start": 69.96,
+      "start": 71.4,
       "duration": 3.44,
       "seed": 0,
       "asr_diffs": [],
-      "end": 73.7,
+      "end": 75.14,
       "overlay": "Cartouche đỏ son: \"Nhớ tên thì dễ. Nhớ chỗ ở thì phải biết lúc nào cần hỏi lại.\""
     },
     {
@@ -273,7 +277,7 @@
       "planned": "77–81s",
       "text": "Nhưng rồi… quầy xóm Gốm mở theo mẻ lò, hết hàng là đóng.",
       "tts_text": "Nhưng rồi… quầy xóm Gốm mở theo mẻ lò, hết hàng là đóng.",
-      "start": 73.7,
+      "start": 75.14,
       "duration": 3.2,
       "seed": 1,
       "asr_diffs": [
@@ -286,7 +290,7 @@
           "mẹ lo"
         ]
       ],
-      "end": 77.5,
+      "end": 78.94,
       "overlay": "Tập sau: Quầy mở rồi lại đóng"
     },
     {
@@ -295,11 +299,11 @@
       "planned": "outro",
       "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
       "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
-      "start": 77.5,
+      "start": 78.94,
       "duration": 2.32,
       "seed": 0,
       "asr_diffs": [],
-      "end": 80.61999999999999,
+      "end": 82.06,
       "overlay": "Làng hư cấu · Giọng đọc TTS"
     }
   ]
