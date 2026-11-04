@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:02,480
+Một trăm cái bát… một trăm chuyến đò.
+
+2
+00:00:02,540 --> 00:00:05,000
+Làng giờ có năm xóm. Hỏi gì xóm Gốm,
+
+3
+00:00:05,000 --> 00:00:06,940
+phải gửi thư qua đò, chờ thư về.
+
+4
+00:00:07,000 --> 00:00:09,240
+Hỏi một món: một chuyến. Viết
+
+5
+00:00:09,240 --> 00:00:10,920
+thư thì nhanh, ngồi đò mới lâu.
+
+6
+00:00:10,980 --> 00:00:14,340
+Mười món: mười chuyến. Lá này về, lá kia mới đi.
+
+7
+00:00:14,400 --> 00:00:16,560
+Rồi bà Hai đặt một trăm cái bát, mỗi kiểu một lá
+
+8
+00:00:16,560 --> 00:00:20,000
+thư hỏi giá. Một trăm chuyến. Tối rồi, chưa đủ giá.
+
+9
+00:00:20,060 --> 00:00:23,420
+Cam bảo: "Gộp lại." Một lá ghi cả danh sách, xóm Gốm
+
+10
+00:00:23,420 --> 00:00:26,080
+điền giá từng dòng: một chuyến đi về. Cái giá: phải
+
+11
+00:00:26,080 --> 00:00:29,040
+chờ ghi đủ mới gửi; lá có hạn; dòng hỏi nhầm thì
+
+12
+00:00:29,040 --> 00:00:32,060
+có quầy trả cả lá, có quầy ghi rõ dòng nào thiếu.
+
+13
+00:00:32,120 --> 00:00:35,000
+Trong hệ thống, mỗi chuyến đò đi về là một round trip.
+
+14
+00:00:35,060 --> 00:00:36,920
+Mỗi lần hỏi rồi chờ tốn ít nhất một lượt
+
+15
+00:00:36,920 --> 00:00:39,740
+đi về. Đường càng xa càng lâu. Với câu hỏi
+
+16
+00:00:39,740 --> 00:00:42,020
+nhỏ, thời gian đi về chiếm phần đáng kể.
+
+17
+00:00:42,080 --> 00:00:44,780
+Hỏi từng món, chờ xong mới hỏi tiếp: thời gian cộng dồn
+
+18
+00:00:44,780 --> 00:00:48,880
+theo số món. Gọi là chatty I/O. Một dạng: vấn đề N+1.
+
+19
+00:00:48,940 --> 00:00:52,540
+Cách làng làm là batching: ít lần gửi hơn, mỗi lần to hơn.
+
+20
+00:00:52,600 --> 00:00:54,880
+Một món lỗi thì tuỳ nơi: có nơi trả cả lô hoặc
+
+21
+00:00:54,880 --> 00:00:57,960
+không gì; có nơi trả từng món, nói rõ món nào lỗi.
+
+22
+00:00:58,020 --> 00:01:00,180
+Danh sách quá dài thì chia trang, kèm
+
+23
+00:01:00,180 --> 00:01:02,260
+mốc để hỏi trang sau: pagination.
+
+24
+00:01:02,320 --> 00:01:04,620
+Khác với làng ở chỗ: máy không cần chờ lá này
+
+25
+00:01:04,620 --> 00:01:07,200
+về mới gửi lá kia; gửi nhiều lá cùng lúc được,
+
+26
+00:01:07,200 --> 00:01:09,360
+nhưng mở quá nhiều đường thì nơi nhận tốn sức.
+
+27
+00:01:09,420 --> 00:01:11,180
+Thư nhẹ mà đường xa, thì cái đắt
+
+28
+00:01:11,180 --> 00:01:13,180
+là số chuyến, không phải số chữ.
+
+29
+00:01:13,240 --> 00:01:15,200
+Nhưng rồi… gộp rồi vẫn xa: xóm Chè
+
+30
+00:01:15,200 --> 00:01:17,400
+đi về ba giờ, chỉ để xem mẫu hàng.
+
+31
+00:01:17,760 --> 00:01:20,320
+Follow kênh và ấn thích để không bỏ lỡ video mới!

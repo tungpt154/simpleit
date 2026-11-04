@@ -1,0 +1,230 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 1.64,
+    "text": "Bốn phường, bốn chỗ kiểm tra thẻ"
+  },
+  {
+    "beat": 1,
+    "t0": 1.64,
+    "t1": 4.0,
+    "text": "bài… mà người lạ vẫn lọt vào."
+  },
+  {
+    "beat": 2,
+    "t0": 4.06,
+    "t1": 5.5,
+    "text": "Làng Đình Sinh giờ tràn ra ngoài cổng"
+  },
+  {
+    "beat": 2,
+    "t0": 5.5,
+    "t1": 8.66,
+    "text": "làng cũ. Bốn phường than, rèn, nồi, sửa"
+  },
+  {
+    "beat": 2,
+    "t0": 8.66,
+    "t1": 10.86,
+    "text": "xe, mỗi phường mở cổng riêng ra đường."
+  },
+  {
+    "beat": 3,
+    "t0": 10.92,
+    "t1": 13.23,
+    "text": "Mỗi phường tự kiểm tra thẻ bài, phát thẻ"
+  },
+  {
+    "beat": 3,
+    "t0": 13.23,
+    "t1": 15.56,
+    "text": "tre, ghi sổ. Khách thưa thì không sao."
+  },
+  {
+    "beat": 4,
+    "t0": 15.62,
+    "t1": 17.5,
+    "text": "Khách đông: chị Lái đi ba phường,"
+  },
+  {
+    "beat": 4,
+    "t0": 17.5,
+    "t1": 19.94,
+    "text": "trình thẻ bài ba lần, xếp hàng ba lần."
+  },
+  {
+    "beat": 5,
+    "t0": 20.0,
+    "t1": 22.02,
+    "text": "Khách xóm Chè đi lạc. Phường nồi bận, quên"
+  },
+  {
+    "beat": 5,
+    "t0": 22.02,
+    "t1": 24.24,
+    "text": "kiểm tra thẻ bài, người lạ đi thẳng vào."
+  },
+  {
+    "beat": 6,
+    "t0": 24.3,
+    "t1": 26.56,
+    "text": "Cụ Bá dựng một trạm ở cổng Đình Sinh: kiểm tra"
+  },
+  {
+    "beat": 6,
+    "t0": 26.56,
+    "t1": 29.62,
+    "text": "thẻ bài một lần, phát thẻ tre, ghi sổ, chỉ đường."
+  },
+  {
+    "beat": 6,
+    "t0": 29.62,
+    "t1": 32.013,
+    "text": "Phường vẫn tự xem sổ quyền. Giá: khách thêm một"
+  },
+  {
+    "beat": 6,
+    "t0": 32.013,
+    "t1": 34.54,
+    "text": "chặng, trạm thành chỗ khách nào cũng phải qua."
+  },
+  {
+    "beat": 7,
+    "t0": 34.6,
+    "t1": 37.56,
+    "text": "Trong hệ thống, trạm ấy là API gateway, một"
+  },
+  {
+    "beat": 7,
+    "t0": 37.56,
+    "t1": 39.72,
+    "text": "lối vào chung cho các service phía sau."
+  },
+  {
+    "beat": 8,
+    "t0": 39.78,
+    "t1": 41.4,
+    "text": "Mọi yêu cầu từ ngoài vào qua gateway"
+  },
+  {
+    "beat": 8,
+    "t0": 41.4,
+    "t1": 42.88,
+    "text": "trước, rồi được chuyển tới đúng"
+  },
+  {
+    "beat": 8,
+    "t0": 42.88,
+    "t1": 45.62,
+    "text": "service. Gọi là định tuyến, routing."
+  },
+  {
+    "beat": 9,
+    "t0": 45.68,
+    "t1": 47.08,
+    "text": "Việc service nào cũng phải làm: xác"
+  },
+  {
+    "beat": 9,
+    "t0": 47.08,
+    "t1": 49.16,
+    "text": "thực, giới hạn tần suất, ghi log."
+  },
+  {
+    "beat": 9,
+    "t0": 49.16,
+    "t1": 51.12,
+    "text": "Gateway có thể làm thay, một lần."
+  },
+  {
+    "beat": 10,
+    "t0": 51.18,
+    "t1": 53.56,
+    "text": "Cái giá: mọi yêu cầu thêm một chặng."
+  },
+  {
+    "beat": 10,
+    "t0": 53.56,
+    "t1": 55.6,
+    "text": "Một bản gateway thì hỏng là đứng cả,"
+  },
+  {
+    "beat": 10,
+    "t0": 55.6,
+    "t1": 57.5,
+    "text": "quá tải là nghẽn, nên chạy nhiều bản."
+  },
+  {
+    "beat": 11,
+    "t0": 57.56,
+    "t1": 59.88,
+    "text": "Gateway hợp với kiểm tra thô. Ai được làm gì"
+  },
+  {
+    "beat": 11,
+    "t0": 59.88,
+    "t1": 62.76,
+    "text": "với dữ liệu nào, service vẫn nên tự kiểm tra."
+  },
+  {
+    "beat": 12,
+    "t0": 62.82,
+    "t1": 64.9,
+    "text": "Khác với làng ở chỗ: luỹ tre trong hệ thống"
+  },
+  {
+    "beat": 12,
+    "t0": 64.9,
+    "t1": 67.6,
+    "text": "không tự mọc. Service còn mở cửa ra ngoài"
+  },
+  {
+    "beat": 12,
+    "t0": 67.6,
+    "t1": 69.32,
+    "text": "thì người ta đi vòng, nên phải cấu hình"
+  },
+  {
+    "beat": 12,
+    "t0": 69.32,
+    "t1": 71.46,
+    "text": "để yêu cầu từ ngoài chỉ vào qua gateway."
+  },
+  {
+    "beat": 13,
+    "t0": 71.52,
+    "t1": 72.78,
+    "text": "Việc nào phường nào cũng phải"
+  },
+  {
+    "beat": 13,
+    "t0": 72.78,
+    "t1": 74.51,
+    "text": "làm thì nên làm một lần ở cổng."
+  },
+  {
+    "beat": 14,
+    "t0": 75.02,
+    "t1": 76.72,
+    "text": "Nhưng rồi… trạm ghi giờ theo trống Đình"
+  },
+  {
+    "beat": 14,
+    "t0": 76.72,
+    "t1": 79.5,
+    "text": "Sinh, thư xóm Chè ghi theo trống xóm Chè."
+  },
+  {
+    "beat": 15,
+    "t0": 79.86,
+    "t1": 81.06,
+    "text": "Follow kênh và ấn thích"
+  },
+  {
+    "beat": 15,
+    "t0": 81.06,
+    "t1": 82.42,
+    "text": "để không bỏ lỡ video mới!"
+  }
+]

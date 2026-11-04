@@ -3,13 +3,13 @@ title: "Mỗi phường một cái cổng"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: qa # render hoàn tất; chờ nghe duyệt toàn bộ MP4 cuối
 gates:
-  fact_check: pending # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại (trước đó: passed 2026-11-01, re-check v2)
-  qa: pending
+  fact_check: passed # re-check độc lập v3, 2026-11-04; re-check wording 2026-11-05 pass (nghĩa không đổi; lưu ý đếm từ 332 > 330, artifact video chưa đồng bộ). Xem fact-check.md
+  qa: pending # 2026-11-05 (QA bản 83.00s): hình đạt / chờ nghe lại đoạn 72–77s (VO người dùng đã duyệt ở bản trước, bản này chưa ai nghe). Đo máy: im lặng 74.02–74.995, không còn tiếng lạ. Xem qa.md
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-05
 published:
   tiktok: ""
   youtube_shorts: ""

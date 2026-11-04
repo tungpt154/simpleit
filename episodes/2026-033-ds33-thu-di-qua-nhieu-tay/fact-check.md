@@ -1,9 +1,9 @@
 # Fact-check — 2026-033-ds33-thu-di-qua-nhieu-tay
 
-- **Script đã kiểm:** script.vi.md (v1)
+- **Script đã kiểm gần nhất:** script.vi.md v3 (2026-11-03, concept xóm); lịch sử các vòng bên dưới.
 - **Người/agent kiểm:** fact-checker (độc lập)
-- **Ngày:** 2026-11-01
-- **Kết quả:** **passed** (re-check v2, 2026-11-01) — vòng 1 (v1): failed, 0 blocker · 2 major · 6 minor
+- **Ngày kiểm gần nhất:** 2026-11-04
+- **Kết quả hiện tại:** **passed** (re-check v3, 2026-11-04) — 0 blocker · 0 major; vòng 1/v2 giữ làm lịch sử.
 
 Phương pháp: tải lại bản `.txt` gốc từ rfc-editor.org bằng `curl` (RFC 9846, 8446, 5280, 9110, 9112, 3552, 9525) và trang info `rfc8446`; kiểm nguyên văn bằng `grep`/`sed`. Mọi câu trích dùng cho các khẳng định trong video đều có nguyên văn trong nguồn:
 - **RFC 9846:** header "Obsoletes: 5077, 5246, 6961, 7627, 8422, 8446", ngày "July 2026", Standards Track; tóm tắt "This document obsoletes RFC 8446, which specified TLS 1.3." Trang `info/rfc8446` có "Obsoleted by (1)" và trỏ tới RFC 9846. **Đã xác nhận ngày 2026-11-01.**
@@ -136,3 +136,53 @@ Tránh câu kiểu "không có gì bí mật đi trên đường": với KEM (S1
 - Không có. Các FACT nhịp 7–11 không đổi nội dung kỹ thuật so với v1 (đã verified). Bảo mật vẫn thuần giáo dục/phòng thủ; không PII.
 
 **Verdict:** **passed** — 0 blocker · 0 major · 0 minor mới.
+
+
+## Re-check (v3, concept xóm) — 2026-11-04
+
+**Reviewer:** `factcheck_ds32`, độc lập với người dựng. **Verdict: passed** — 0 blocker, 0 major; một ghi chú minor về số mục nguồn cũ, không ảnh hưởng VO/on-screen. Không sửa script.
+
+### Phạm vi và bằng chứng
+
+Đọc lại toàn bộ VO, on-screen, visual, ghi chú v3 cùng bible, season-2 và outline-s2 hiện hành. Tự mở nguồn chính thức để kiểm lại nội dung, đặc biệt kiểm số hiệu RFC trước khi dựa vào hồ sơ cũ. Không có code trên màn hình, không có demo cần chạy.
+
+Lệnh bible §6 đã tự chạy:
+
+```sh
+awk -F'|' '/^\| [0-9]/{print $4}' episodes/2026-033-ds33-thu-di-qua-nhieu-tay/script.vi.md | wc -w
+```
+
+**Kết quả: 318**, khớp header, dưới trần330; chưa gồm outro. Thời gian thật lấy từ TTS khi sản xuất.
+
+### Xác minh nguồn và các FACT
+
+- **S1 hợp lệ:** [RFC9846 chính thức](https://www.rfc-editor.org/rfc/rfc9846.txt) ghi TLS1.3, July2026 và thay RFC8446; [trang trạng thái RFC8446](https://www.rfc-editor.org/info/rfc8446) cũng dẫn sang9846. Không có blocker do số hiệu nguồn.
+- S1 §1, §2, §5.2, F.1/F.2/F.3 hỗ trợ nhịp7–9/12: góp khoá, kín nội dung, phát hiện sửa và kết thúc kết nối; phần kín không chuyển qua người mang. Đọc CertificateVerify và tính riêng biệt của khoá phiên. Phần truyện không mang chìa qua sông; phần kỹ thuật không dùng khoá certificate để mã hoá thư.
+- S1 §2 Figure1 hỗ trợ full handshake thông thường; §2.1/§2.3 có ngoại lệ HRR/0-RTT. “+1 lượt/kết nối” tiếp tục được chấp nhận trong tình huống bắt tay đầy đủ bằng certificate đang minh hoạ, không khẳng định cho mọi chế độ.
+- [RFC5280 §3.1/§3.2/§6](https://www.rfc-editor.org/rfc/rfc5280.txt) (S3): CA ký certificate, chuỗi dẫn về trust anchor theo chính sách bên kiểm. [RFC9110 §4.3.4](https://www.rfc-editor.org/rfc/rfc9110.txt) (S4): kiểm đúng danh tính đích. Nhịp5/10 kiểm dấu người bảo chứng, chữ ký lần bắt tay và tên đúng là đơn giản hoá phù hợp; không nói mọi người buộc tin cùng một CA.
+- [RFC9112 §9.3/§9.7](https://www.rfc-editor.org/rfc/rfc9112.txt) (S5): nhiều request trên cùng kết nối, handshake trước request đầu. Đạt sắc thái bắt tay theo kết nối, không theo từng thư.
+- [RFC3552 §3](https://www.rfc-editor.org/rfc/rfc3552.txt) (S6) cho mô hình đầu cuối chưa bị chiếm và đối phương có thể loại bỏ gói. Kết hợp giới hạn S1 §1, ý không bảo đảm chuyển tới/không lo máy hai đầu là **suy luận giới hạn bảo vệ**, không phải bảo đảm chống DoS; giữ cách dẫn đôi S1+S6 trong mô tả.
+
+### Kiểm concept, ẩn dụ và từng ⚠
+
+| Mục | Kết quả |
+|---|---|
+| Concept xóm / nhân vật | Nhịp2 “Làng giờ có năm xóm”, xóm Gốm/Chài và ông Sành khớp season-2. Không dân số, thị trấn hay vùng Đình Sinh trong nội dung lên video. Cam bày cách làm ăn, không tuyên bố thay cụ Bá quyết việc chung. |
+| Nối ds32 | Kẻ giả quầy ở nhịp3/5 là đáp án cho teaser ds32; không biến lái đò/người xóm Chài thành kẻ gian. |
+| Góp phần tạo khoá, không static RSA | Đạt: chìa hiện ở hai đầu, không nằm trong thư; khoá certificate server dùng ký lần bắt tay. |
+| CA mỗi bên tin + ba phép kiểm | Đạt: không chỉ kiểm bản chép certificate, còn ký lần trao đổi và đúng tên đích. |
+| Phát hiện sửa, không ngăn sửa | Đạt: nhịp9 nói phát hiện/cắt kết nối; câu kết nói bị lộ. |
+| Bí mật nội dung, không tuyên bố giấu mọi metadata | Đạt: nhịp9 đã dùng từ “nội dung”. |
+| Không hứa thư tới / không bảo vệ máy hai đầu | Đạt, giới hạn được nói thẳng ở nhịp11; không được vẽ người lạ không thể giữ tráp lại. |
+| Bắt tay theo kết nối | Đạt: nhịp11 nói rõ không theo mỗi yêu cầu; teaser một trăm chuyến là chuyện hỏi giá, không phải một trăm handshake. |
+| “Khác với làng” | Đạt: nhịp12 nêu phần kín giữ ở mỗi đầu, đối lập mảnh chìa vật lý. Không cần thêm thuật ngữ DH/KEM trên video. |
+| Hook, opinion, PII/bảo mật | Hook được nhịp3 chứng minh; câu kết có nhãn OPINION. Hư cấu có nhãn ASSUMPTION. Không PII, exploit, payload, CVE hay cách dựng tấn công; nội dung giáo dục/phòng thủ. |
+
+### Minor và yêu cầu cho production
+
+- **N1 — số mục nguồn:** hồ sơ cũ gán phần “Major Differences from TLS1.2” và 0-RTT cho S1 §1.2. Trong RFC9846 tự mở hôm nay, §1.2 là “Relationship to RFC8446”; phần soTLS1.2 ở **§1.3**, 0-RTT ở **§2.3**. Nội dung căn cứ vẫn tồn tại; không thay FACT. Khi ghi nguồn/caption dùng mục đúng, không sao lại số mục cũ.
+- Dựng handshake đang mô tả như **full handshake TLS1.3 dùng certificate**. Không thêm chữ “luôn đúng1RTT” hay “mọi TLS đều dùng CA”. Có thể ghi ngữ cảnh này trong mô tả dài mà không đổi lời đọc.
+- Chìa không xuất hiện trong các lá thư trao đổi; chìa phiên và con dấu phải khác hình. Giấy có dấu CA và tập thư có dấu server là hai đối tượng khác nhau; không biến CertificateVerify thành đóng thêm dấu lên certificate.
+- Các hành vi xấu là người lạ mặt trống; lái đò và trạm xóm Chài chỉ vận chuyển. Giữ câu disclaimer hư cấu và TTS, giữ ít nhất URL S1 trong caption. Từ chuyên môn cần kiểm giọng thật ở QA.
+
+**Gate:** `fact_check: passed`; `qa: pending`. Cho phép sang TTS/storyboard/production. Chưa xác nhận thời lượng bản đọc hoặc chất lượng hình/âm thanh; không chuyển publish-ready.

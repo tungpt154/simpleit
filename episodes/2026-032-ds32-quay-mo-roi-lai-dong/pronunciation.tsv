@@ -1,0 +1,9 @@
+# Thuật ngữ tập32. Giữ cách đọc của mô hình; QA phải nghe trước khi chốt.
+term	tts	status	note
+service discovery		ear?	Nhịp8; kiểm ASR và nghe toàn cụm
+service registry		ear?	Nhịp8; kiểm ASR và nghe toàn cụm
+registry		ear?	Nhịp11; không thay chữ phụ đề
+self-registration		ear?	Nhịp9; giữ cách đọc của mô hình
+client-side		ear?	Nhịp10; phân biệt với server-side
+server-side		ear?	Nhịp10; phân biệt với client-side
+third-party registration		not-spoken	Chỉ trên hình

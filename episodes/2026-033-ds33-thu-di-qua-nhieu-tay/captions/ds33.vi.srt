@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:03,040
+Lá thư hỏi giá qua mấy tay… tới nơi, giá đã khác.
+
+2
+00:00:03,100 --> 00:00:05,360
+Làng giờ có năm xóm. Bà Hai hỏi giá xóm
+
+3
+00:00:05,360 --> 00:00:08,060
+Gốm, thư qua lái đò, qua trạm xóm Chài.
+
+4
+00:00:08,120 --> 00:00:10,800
+Qua một tay: bị đọc trộm. Qua hai tay: "mười quan"
+
+5
+00:00:10,800 --> 00:00:13,720
+thành "mười lăm". Có lá vào tay kẻ giả quầy Gốm.
+
+6
+00:00:13,780 --> 00:00:16,140
+Cam bày cách: trước khi làm ăn, mỗi bên gửi
+
+7
+00:00:16,140 --> 00:00:18,160
+một phần, ghép ra một chìa chung khoá tráp
+
+8
+00:00:18,160 --> 00:00:20,900
+thư. Người mang thấy hết, vẫn không ghép được.
+
+9
+00:00:20,960 --> 00:00:23,000
+Xóm Gốm đưa giấy chứng nhận có dấu người bảo chứng bà
+
+10
+00:00:23,000 --> 00:00:26,000
+Hai tin, rồi đóng dấu riêng lên lần trao đổi này. Bà
+
+11
+00:00:26,000 --> 00:00:28,880
+Hai kiểm hai dấu, và tên trên giấy đúng là xóm Gốm.
+
+12
+00:00:28,940 --> 00:00:30,740
+Cái giá: thêm một lượt đi về lúc
+
+13
+00:00:30,740 --> 00:00:33,100
+đầu; thư vẫn có thể bị giữ lại.
+
+14
+00:00:33,160 --> 00:00:35,740
+Trong hệ thống, đây là TLS: bảo
+
+15
+00:00:35,740 --> 00:00:37,160
+vệ dữ liệu trên đường truyền.
+
+16
+00:00:37,220 --> 00:00:40,820
+Lúc bắt tay, handshake, hai bên góp phần tạo khoá chung.
+
+17
+00:00:40,820 --> 00:00:43,140
+Kẻ nghe hết đường mạng vẫn không suy ra được khoá.
+
+18
+00:00:43,200 --> 00:00:47,120
+Sau đó, chỉ hai đầu đọc được nội dung, confidentiality. Sửa
+
+19
+00:00:47,120 --> 00:00:50,320
+trên đường thì bên nhận phát hiện, cắt kết nối, integrity.
+
+20
+00:00:50,380 --> 00:00:54,180
+Server đưa certificate có chữ ký CA, rồi ký lên lần bắt
+
+21
+00:00:54,180 --> 00:00:57,340
+tay. Máy bạn kiểm như bà Hai, theo danh sách CA mình tin.
+
+22
+00:00:57,400 --> 00:01:00,860
+TLS không bảo đảm thư tới nơi, không lo máy ở hai đầu. Cái
+
+23
+00:01:00,860 --> 00:01:04,120
+giá: một lượt đi về khi mở kết nối, không phải mỗi yêu cầu.
+
+24
+00:01:04,180 --> 00:01:07,600
+Khác với làng ở chỗ: chìa không ghép từ mảnh. Mỗi bên giữ
+
+25
+00:01:07,600 --> 00:01:10,420
+kín một phần; người mang thiếu nó, không tính ra chìa.
+
+26
+00:01:10,480 --> 00:01:12,780
+Thư an toàn không phải vì người mang tốt bụng, mà vì
+
+27
+00:01:12,780 --> 00:01:15,680
+người mang không đọc được, và sửa thì bị lộ ngay.
+
+28
+00:01:15,740 --> 00:01:17,720
+Nhưng rồi… bà Hai đặt một trăm món gốm,
+
+29
+00:01:17,720 --> 00:01:19,980
+mỗi món một lá thư, một chuyến đò.
+
+30
+00:01:20,340 --> 00:01:22,900
+Follow kênh và ấn thích để không bỏ lỡ video mới!

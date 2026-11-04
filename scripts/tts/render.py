@@ -26,6 +26,10 @@ ap.add_argument("--voice", default=lib.VOICE)
 ap.add_argument("--gap", type=float, default=0.3, help="giây im lặng giữa các nhịp")
 ap.add_argument("--verify", type=int, default=0, metavar="N",
                 help="thử tối đa N hạt giống cho mỗi nhịp, giữ bản mà nhận dạng giọng nói (Whisper) nghe ra khớp chữ nhất (so từ có dấu)")
+ap.add_argument("--gap-before", action="append", default=[], metavar="NHỊP=GIÂY",
+                help="khoảng lặng RIÊNG trước một nhịp (vd. 14=0.8), thay cho --gap; có thể lặp lại. Mặc định: không dùng")
+ap.add_argument("--trim-tail", action="append", default=[], metavar="NHỊP=GIÂY",
+                help="cắt wav của một nhịp còn GIÂY giây (bỏ khoảng lặng/tiếng thừa ở đuôi do TTS); có thể lặp lại. Mặc định: không dùng")
 ap.add_argument("--outro-gap", type=float, default=0.6, help="giây im lặng trước câu outro")
 ap.add_argument("--outro", dest="outro", action="store_true", default=None)
 ap.add_argument("--no-outro", dest="outro", action="store_false")
@@ -49,6 +53,8 @@ out.mkdir(parents=True, exist_ok=True)
 
 items, chunks, t = [], [], 0.0
 sr = None
+trim_tail = {int(k): float(v) for k, v in (x.split("=") for x in args.trim_tail)}
+gap_before = {int(k): float(v) for k, v in (x.split("=") for x in args.gap_before)}
 
 
 def synth_best(text):
@@ -71,7 +77,12 @@ for b in beats:
         continue
     text = lib.apply_lexicon(b["vo"], pairs)
     wav, sr, seed, diffs = synth_best(text)
+    if b["beat"] in trim_tail:
+        wav = wav[: int(trim_tail[b["beat"]] * sr)]
     dur = len(wav) / sr
+    if b["beat"] in gap_before and chunks:  # khoảng lặng riêng: kéo dài khoảng lặng đã chèn sau nhịp trước
+        chunks[-1] = np.zeros(int(gap_before[b["beat"]] * sr), dtype="float32")
+        t += gap_before[b["beat"]] - args.gap
     sf.write(out / f"beat_{b['beat']:02d}.wav", wav, sr)
     items.append({"beat": b["beat"], "planned": b["time"], "text": b["vo"], "tts_text": text,
                   "start": round(t, 2), "duration": round(dur, 2)})

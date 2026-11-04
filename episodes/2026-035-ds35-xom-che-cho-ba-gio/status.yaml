@@ -3,13 +3,13 @@ title: "Xóm Chè chờ ba giờ"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: qa        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: pending # script đổi 2026-11-03 (concept xóm; ba giờ / cụ Bá chốt) — cần thu lại VO + fact-check lại
-  qa: pending
+  fact_check: passed # re-check độc lập script v4, 2026-11-04; tạo lại VO từ bản hiện hành
+  qa: pending # 2026-11-05 QA lần 2: hình đạt (M1 đã sửa, không chồng hình, 0 blocker/major) / chờ con người nghe VO (Q1, chưa ai nghe); xem qa.md
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-05
 published:
   tiktok: ""
   youtube_shorts: ""

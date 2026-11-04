@@ -1,9 +1,9 @@
 # Fact-check — 2026-032-ds32-quay-mo-roi-lai-dong
 
-- **Script đã kiểm:** script.vi.md (v1)
+- **Script đã kiểm gần nhất:** script.vi.md v3 (2026-11-03, concept xóm); các vòng trước lưu bên dưới.
 - **Người/agent kiểm:** fact-checker (độc lập)
-- **Ngày:** 2026-11-01
-- **Kết quả:** passed (0 blocker · 0 major · 5 minor)
+- **Ngày kiểm gần nhất:** 2026-11-03
+- **Kết quả hiện tại:** passed — re-check v3: 0 blocker · 0 major · 0 minor chặn sản xuất.
 
 Phương pháp: tự tải lại mọi nguồn, không dựa vào phần tóm tắt của researcher, rồi so khớp nguyên văn từng câu trích trong `research/sources.md`.
 - S1 NIST SP 800-204: tải PDF gốc, chạy `pdftotext`, grep nguyên văn. Trang CSRC: "Date Published: August 2019", không thấy ghi chú bị thay thế (superseded) hay rút lại (withdrawn).
@@ -110,3 +110,39 @@ Mọi nhãn FACT chỉ dùng nguồn hạng A. Đạt.
 Không có.
 
 **Verdict:** **passed**: 0 blocker · 0 major · 0 minor còn mở. `gates.fact_check` giữ `passed`.
+
+
+## Re-check (v3, concept xóm) — 2026-11-03
+
+**Reviewer:** `factcheck_ds32`, độc lập với người dựng. **Verdict: passed** — 0 blocker, 0 major; không phát hiện sai kỹ thuật mới. Không sửa script.
+
+### Phạm vi và bằng chứng
+
+Đọc toàn bộ VO, on-screen, visual và ghi chú v3; đọc lại bible, season-2 và outline-s2 hiện hành. Tự mở lại các nguồn gốc dưới đây bằng công cụ web, đọc các đoạn liên quan, không dùng riêng tóm tắt của researcher. RFC 9664 bản `.txt` trả HTTP429, đã chuyển sang bản HTML chính thức cùng RFC và đọc §7 thành công. Không có code trên màn hình hay `research/code/`, nên không có demo cần chạy.
+
+Lệnh nguyên văn bible §6, chạy trong repo:
+
+```sh
+awk -F'|' '/^\| [0-9]/{print $4}' episodes/2026-032-ds32-quay-mo-roi-lai-dong/script.vi.md | wc -w
+```
+
+**Kết quả: 321**, khớp header và dưới trần330. Chưa tính outro; vẫn phải đo thời lượng TTS thật trước storyboard.
+
+| Phần đã đối chiếu | Kết quả v3 / căn cứ đã tự mở |
+|---|---|
+| Thay đổi concept ở nhịp2/6/15 và tên trên hình | “Làng giờ có năm xóm”, “Xóm Gốm”, “ông Sành” khớp season-2 §1/§3/§4. Ông Sành đổi lệ **nội bộ xóm Gốm**, không phủ quyết việc chung của cụ Bá. Không số dân, không thị trấn/vùng Đình Sinh trên VO/on-screen. “Ba quầy”, “hai mươi quầy”, “một khắc” vẫn là ASSUMPTION. Không đổi claim kỹ thuật. |
+| Nhịp8–10: registry, self/third-party, client/server-side | Đối chiếu [NIST SP800-204 §4.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204.pdf) (S1): cơ chế tra vị trí khi instance thay đổi; hai kiểu discovery và đăng ký bên thứ ba. [EndpointSlices](https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/) (S6) xác nhận controller quản lý danh sách. Câu heartbeat chỉ gắn self-registration; câu bên thứ ba riêng biệt. Đạt. |
+| Nhịp6/9: gia hạn, im quá hạn bị gạch, tự gỡ khi đóng có trật tự | [RFC9664 §7](https://www.rfc-editor.org/rfc/rfc9664.html#section-7) (S3): hết lease thì không được trả bản ghi nữa, không bắt buộc xoá hẳn. [Eureka Register/Renew/Cancel](https://github.com/Netflix/eureka/wiki/Understanding-eureka-client-server-communication) (S9): tự đăng ký, gia hạn bằng heartbeat và cancel khi shutdown. Hình **gạch ngang còn đọc được** phù hợp. Không đưa chu kỳ mặc định lên video. |
+| Nhịp7/11: phụ thuộc registry, cần dự phòng, dữ liệu có thể trễ | [NIST §4.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204.pdf) (S1) bàn availability/resilience và rủi ro tập trung. [Eureka Time Lag](https://github.com/Netflix/eureka/wiki/Understanding-eureka-client-server-communication) (S9) xác nhận cập nhật không đồng thời tới mọi client. “Phải luôn sống” là yêu cầu thiết kế, không phải khẳng định registry hỏng là mọi request dừng ngay. Đạt. |
+| Nhịp12: có tên không chứng minh bên trả lời thật | [RFC9665 §1](https://www.rfc-editor.org/rfc/rfc9665.txt) (S4) tách bảo vệ đăng ký khỏi tin cậy dịch vụ; xác thực thuộc giao thức dịch vụ. [NIST §4.3](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204.pdf) (S1) yêu cầu xác thực khi các service giao tiếp. Không nói registry được bỏ kiểm ai đăng ký. Đạt. |
+| Nhịp13: heartbeat không chứng minh phục vụ được | [Spring Cloud Netflix, Eureka’s Health Checks](https://docs.spring.io/spring-cloud-netflix/reference/spring-cloud-netflix.html) (S13, trang5.0.3) phân biệt heartbeat mặc định với health status. [Pod Lifecycle / readiness](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) (S7) là phép kiểm riêng. Dùng “có thể” nên không tuyệt đối hoá; không phủ nhận hệ thống báo kèm health status. Đạt. |
+| TTL ≠ lease | [RFC9665 §5](https://www.rfc-editor.org/rfc/rfc9665.txt) (S4) tách thời hạn lease ở nơi giữ đăng ký khỏi TTL gửi cho bên hỏi. Visual nhịp1–2 **cấm dòng “dùng đến ngày…”**, không nhắc TTL trên hình/VO tập32. Đạt. |
+| Hook, câu kết, teaser, bảo mật | Hook quầy đã đóng được chuyện chép không kịp chứng minh. Câu kết là OPINION của series, không ngụ ý tự đăng ký là cách duy nhất. Teaser khớp ds31 bản hiện tại và tên tập33; kẻ giả quầy chỉ là hư cấu. Không code khai thác, payload, PII hay hệ thống thật. Đạt. |
+
+### Ghi chú bắt buộc cho storyboard/production
+
+- Nhịp10: **tách luồng hỏi danh sách và luồng request**. Client-side: client↔registry (tra), rồi client→máy (request). Server-side: client→router; router↔registry (tra); router→máy (request). Cụm gợi ý trong script “đứng giữa→registry→máy” phải được dựng thành các bước hỏi/chọn, **không** thành request chạy xuyên registry; registry không phải load balancer. Đây là làm rõ hình theo VO đã verified, không sửa nội dung.
+- Nhịp9: nửa third-party xuất hiện riêng, không có heartbeat từ máy ở nửa đó. Nhịp6/9: gạch ngang, không xoá chữ. Nhịp1/2: không tái dùng TTL của ds31.
+- Brief còn vài câu mô tả cũ “làng Gốm/các làng” ở metadata; khi dựng lấy **script v3 và season-2 hiện hành** làm chuẩn. Không cần đổi claim kỹ thuật vì việc này.
+
+**Gate:** đổi `gates.fact_check` từ pending sang **passed**. Giữ `qa: pending`; chưa có kết luận giọng đọc, hình hay độ dài bản render. Không chuyển publish-ready.

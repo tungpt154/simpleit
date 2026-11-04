@@ -174,3 +174,36 @@ VO nhịp 11 là câu khái quát, đúng nhờ S9 (AIP-233 `failed_requests` th
 ### Tổng kết re-check
 - Blocker: 0 · Major: 0 · Minor: 2 (R1, R2; R2 thuộc ds33)
 - **Gate: passed.**
+
+## Re-check độc lập v3.1 — 2026-11-04
+
+- **Phạm vi:** bản script hiện tại (header v3, lịch sử v3.1), SHA-256 `af16d7360543135372e871879361fdf248d433131e428303ad588e19c1a1633e`. Kiểm lại thay đổi sau v2 đã pass, đọc toàn bộ lời đọc và chữ/hình dự kiến; không sửa script.
+- **Độ dài:** chạy nguyên lệnh bible §6 trong thư mục tập: `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` → **313**, đúng header và dưới trần 330. Thời lượng thực tế, phát âm và outro thuộc QA sau khi tạo lại VO.
+- **Tự mở nguồn ngày 2026-11-04:** [S2 — RFC 2681](https://www.rfc-editor.org/rfc/rfc2681.txt), [S4 — RFC 7413](https://www.rfc-editor.org/rfc/rfc7413.txt), [S6 — RFC 9112](https://www.rfc-editor.org/rfc/rfc9112.txt), [S7 — Azure Chatty I/O](https://learn.microsoft.com/en-us/azure/architecture/antipatterns/chatty-io/), [S8 — Rails](https://guides.rubyonrails.org/active_record_querying.html#eager-loading-associations), [S10 — AIP-231](https://google.aip.dev/231), [S11 — AIP-158](https://google.aip.dev/158), [S12 — SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/API_SendMessageBatch.html), [S14 — Kafka source](https://raw.githubusercontent.com/apache/kafka/trunk/clients/src/main/java/org/apache/kafka/clients/producer/ProducerConfig.java), [S16 — Firestore](https://firebase.google.com/docs/firestore/reference/rest/v1/projects.databases.documents/batchGet).
+
+| Khẳng định / thay đổi | Phân loại | Verdict và đối chiếu |
+|---|---|---|
+| Nhịp 2: một làng, năm xóm; hỏi xóm Gốm qua đò | ASSUMPTION | verified về continuity: season-2 §1/§3. Không còn dân số hay gọi các xóm là làng. Tráp thư có khoá chỉ xuất hiện một lần, không lập lại bắt tay theo mỗi lá. |
+| Nhịp 15: xóm Chè đi về ba giờ, bà Thơm mang giỏ chè ở hông | ASSUMPTION | Khớp season-2 §3/§4 và outline-s2 hàng 34–35. Ba giờ là chi tiết hư cấu, không phải latency benchmark. Không cần nguồn ngoài cho con số truyện. |
+| Nhịp 7–8: round trip, một lượt đi về; câu hỏi nhỏ có phần chờ đáng kể | FACT S2/S4 | verified: RTT đo hành trình hai chiều; RFC 2681 phân biệt sàn truyền/lan truyền với nghẽn. RFC 7413 nói RTT bổ sung đáng kể với truyền Web ngắn. Script không đổi thành “phần lớn”, không đưa con số tốc độ. |
+| Nhịp 9–10: hỏi tuần tự cộng dồn; N+1; Rails 11 → 2; batching ít lần hơn/to hơn | FACT S7/S8 | verified: điều kiện tuần tự được nói rõ. Ví dụ Rails là số truy vấn, không phải đo tốc độ. Azure có N+1 và hướng gom dữ liệu để giảm lượt I/O. |
+| Nhịp 6/10–11: có thể chờ gom, gói giới hạn, nguyên khối hoặc từng món | FACT S10/S12/S14/S16 | verified: Kafka cho phép đợi để gom nhưng gửi ngay khi đủ; SQS có giới hạn và báo kết quả từng mục; AIP-231 yêu cầu nguyên khối; Firestore batch đọc có `found`/`missing`, dùng tên món để khớp kết quả, không giả định cùng thứ tự. |
+| Nhịp 12: phân trang với mốc trang sau | FACT S11 | verified ở mức khái quát: token mờ, hết kết quả thì không có token tiếp. Khi dựng phải thể hiện đây là khái niệm phân trang riêng; không gắn nhãn AIP-231 cho batch get có pagination (AIP-231 không hỗ trợ phân trang). |
+| Nhịp 13: không cần đợi từng lá; nhiều kết nối tiêu tốn tài nguyên bên nhận | FACT S6 | verified: RFC 9112 §9.3.2 cho gửi tiếp trước khi nhận từng phản hồi, §9.4 yêu cầu giới hạn kết nối đồng thời. Không hàm ý phải mở một kết nối cho mỗi request. |
+| Nhịp 14: thư nhẹ/đường xa thì chú ý số chuyến | OPINION | Chấp nhận như quy tắc kinh nghiệm có điều kiện; nhịp 10 có giới hạn gói, không biến thành định luật “kích thước không quan trọng”. |
+
+### Kiểm lại toàn bộ ⚠34
+
+| ⚠ | Kết quả |
+|---|---|
+| TLS bắt tay theo kết nối, không theo từng lá | **Đạt ở script:** tráp đầu cảnh một lần; nhịp 13 không vẽ bắt tay. Khi dựng giữ nguyên quy tắc này. |
+| Batch không mặc định thành công từng phần | **Đạt:** nhịp 6/11 có hai cách và nói “tuỳ nơi”. |
+| Số chuyến/số chữ là quy tắc cho yêu cầu nhỏ | **Đạt:** “Với câu hỏi nhỏ”, “Thư nhẹ mà đường xa”, nhãn OPINION. |
+
+### Bằng chứng code và kiểm tra khác
+
+- Chạy lại `python3 -I batch_sim.py` (Python 3, thư viện chuẩn): tuần tự **5,29s**, một lô **0,12s**, song song 10 luồng **0,53s**; 98 món xong/2 món lỗi (index 42 và 77); gom 30ms: món đầu **98ms**, lô 24 món so với gửi ngay khoảng 50ms. Khớp xu hướng mô phỏng đã ghi; thay đổi nhẹ do lịch chạy/sleep. Các số là **ASSUMPTION**, không lên màn hình. Không có code cần chạy trên màn hình.
+- Hook/tiêu đề được nhịp 5 chứng minh. Không có PII, bí mật, trải nghiệm thật hay hướng dẫn tấn công. Giữ nhân vật và xóm theo bible/season-2; không phát sinh ánh xạ thuật toán đồng thuận.
+- **Minor tài liệu duy nhất (không chặn):** ghi chú script nhịp 11 vẫn ghi “Còn chờ” bổ sung nguồn lô đọc, trong khi S16/S17 đã có và nhãn nhịp 11 đã dẫn chúng. Đây là ghi chú cũ; không đưa câu “Còn chờ” vào sản phẩm.
+
+**Kết luận v3.1: blocker 0 · major 0 · minor 1 (ghi chú nội bộ cũ). Gate fact_check: passed.** Việc pass này cho phép làm storyboard/production từ bản đã kiểm; không thay thế QA hình, nghe VO và đo thời lượng.

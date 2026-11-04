@@ -20,22 +20,33 @@ export function makeKit(L, P = 0) {
   const at = (cx, by, s, dir, fn, ox = 0, oy = 0) => { const prev = T; T = { nx: cx, ny: by, s, fx: dir, ox, oy, lw: Math.max(.42, Math.min(1, s * 1.6)) }; try { fn(); } finally { T = prev; } };   // small figures get thinner lines
   const lwk = () => T ? T.lw : 1;
 
+  // Layout registry (for tools/check-layout.mjs): every shape/stroke/dot extends the bbox of the open tag groups.
+  const stack = [], items = [];
+  const grow = (g, pts, m) => { for (const [px, py] of pts) { if (px - m < g.box[0]) g.box[0] = px - m; if (py - m < g.box[1]) g.box[1] = py - m; if (px + m > g.box[2]) g.box[2] = px + m; if (py + m > g.box[3]) g.box[3] = py + m; } };
+  const rec = (pts, m = 0) => { for (const g of stack) grow(g, pts, m); };
+  const tag = (name, fn, o = {}) => {
+    const g = { name, box: [1e9, 1e9, -1e9, -1e9], kids: [], ...o }; stack.push(g);
+    try { fn(); } finally { stack.pop(); }
+    if (g.box[2] > g.box[0]) (stack.length ? stack[stack.length - 1].kids : items).push(g);
+    return g;
+  };
+
   const path = (x, pts, closed = true) => { const d = dense(pts, 7, closed); x.beginPath(); x.moveTo(d[0][0], d[0][1]); for (let i = 1; i < d.length; i++) x.lineTo(d[i][0], d[i][1]); if (closed) x.closePath(); };
   const pathSharp = (x, pts) => { x.beginPath(); x.moveTo(pts[0][0], pts[0][1]); for (let i = 1; i < pts.length; i++) x.lineTo(pts[i][0], pts[i][1]); x.closePath(); };
   const knockT = (pts, sharp) => { for (const k of ALLK) { const x = L[k]; x.save(); x.globalCompositeOperation = 'destination-out'; x.fillStyle = '#000'; (sharp ? pathSharp : path)(x, pts); x.fill(); x.restore(); } };
   const knock = (pts, sharp) => knockT(tp(pts), sharp);
   // opaque shape: carve, colour, outline
   const shape = (pts0, fill, { w = LW, line = true, seed = 1, sharp = false } = {}) => {
-    const pts = tp(pts0);
+    const pts = tp(pts0); rec(pts, line ? w * lwk() / 2 : 0);
     knockT(pts, sharp);
     if (fill) { const x = L[fill]; x.fillStyle = PAL[fill]; (sharp ? pathSharp : path)(x, pts); x.fill(); }
     if (line) carve(L.K, pts, w * lwk(), { closed: true, col: PAL.K, seed, per: sharp ? 1 : 6 });
   };
   const rect = (x0, y0, x1, y1, fill, o = {}) => shape([[x0, y0], [x1, y0], [x1, y1], [x0, y1]], fill, { ...o, sharp: true });
-  const stroke = (pts, w = LT, o = {}) => carve(L.K, tp(pts), w * lwk(), { col: PAL.K, ...o });
+  const stroke = (pts, w = LT, o = {}) => { const tpts = tp(pts); rec(tpts, w * lwk() / 2); carve(L.K, tpts, w * lwk(), { col: PAL.K, ...o }); };
   // white lines carved into a colour block (or the key block)
   const cut = (k, pts, w = 3, closed = false) => { const x = L[k]; x.save(); x.globalCompositeOperation = 'destination-out'; x.strokeStyle = '#000'; x.lineWidth = w * lwk(); x.lineCap = 'round'; x.lineJoin = 'round'; path(x, tp(pts), closed); x.stroke(); x.restore(); };
-  const dot = (k, cx, cy, r) => { const [[X, Y]] = tp([[cx, cy]]); const x = L[k]; x.fillStyle = PAL[k]; x.beginPath(); x.arc(X, Y, ts(r), 0, TAU); x.fill(); };
+  const dot = (k, cx, cy, r) => { const [[X, Y]] = tp([[cx, cy]]); rec([[X, Y]], ts(r)); const x = L[k]; x.fillStyle = PAL[k]; x.beginPath(); x.arc(X, Y, ts(r), 0, TAU); x.fill(); };
   const cutDot = (k, cx, cy, r) => { const [[X, Y]] = tp([[cx, cy]]); const x = L[k]; x.save(); x.globalCompositeOperation = 'destination-out'; x.beginPath(); x.arc(X, Y, ts(r), 0, TAU); x.fill(); x.restore(); };
 
   // —— figure parts ——
@@ -67,5 +78,5 @@ export function makeKit(L, P = 0) {
     for (let i = 0; i < n; i++) { const a = d[Math.max(0, i - 1)], b = d[Math.min(n - 1, i + 1)]; let dx = b[0] - a[0], dy = b[1] - a[1]; const m = Math.hypot(dx, dy) || 1; dx /= m; dy /= m; Lp.push([d[i][0] - dy * wd(i) / 2, d[i][1] + dx * wd(i) / 2]); Rp.push([d[i][0] + dy * wd(i) / 2, d[i][1] - dx * wd(i) / 2]); }
     shape([...Lp.filter((_, i) => i % 2 === 0 || i === n - 1), ...Rp.filter((_, i) => i % 2 === 0 || i === n - 1).reverse()], fill, { w: LW - 2, ...o });
   };
-  return { L, P, at, knock, shape, rect, stroke, cut, dot, cutDot, face, hand, foot, letter, limb };
+  return { L, P, tag, items, at, knock, shape, rect, stroke, cut, dot, cutDot, face, hand, foot, letter, limb };
 }

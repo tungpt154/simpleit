@@ -1,0 +1,188 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 2.56,
+    "text": "Xem một cuốn danh mục… mất ba giờ đường."
+  },
+  {
+    "beat": 2,
+    "t0": 2.62,
+    "t1": 6.2,
+    "text": "Làng giờ có năm xóm. Xóm Chè trên đồi, xa nhất."
+  },
+  {
+    "beat": 2,
+    "t0": 6.2,
+    "t1": 8.62,
+    "text": "Xem danh mục, bà Thơm phải về tận Đình Sinh."
+  },
+  {
+    "beat": 3,
+    "t0": 8.68,
+    "t1": 11.16,
+    "text": "Lúc ít buôn bán: một chuyến, mua cả mùa."
+  },
+  {
+    "beat": 4,
+    "t0": 11.22,
+    "t1": 14.04,
+    "text": "Lúc buôn bán nhiều: hỏi mẫu bát, ba giờ. Gộp"
+  },
+  {
+    "beat": 4,
+    "t0": 14.04,
+    "t1": 16.58,
+    "text": "cả danh sách vào một lá thư rồi — vẫn ba giờ."
+  },
+  {
+    "beat": 5,
+    "t0": 16.64,
+    "t1": 19.52,
+    "text": "Ba giờ ấy không phải để xem hàng. Là để đi đường."
+  },
+  {
+    "beat": 6,
+    "t0": 19.58,
+    "t1": 22.44,
+    "text": "Cụ Bá chốt mở một quầy nhánh ở xóm Chè, giữ sẵn bản"
+  },
+  {
+    "beat": 6,
+    "t0": 22.44,
+    "t1": 25.74,
+    "text": "sao mẫu hàng, danh mục — thứ ít đổi. Còn giá lúc chốt"
+  },
+  {
+    "beat": 6,
+    "t0": 25.74,
+    "t1": 28.62,
+    "text": "đơn và trừ kho vẫn hỏi kho chính: cần đúng từng lúc."
+  },
+  {
+    "beat": 7,
+    "t0": 28.68,
+    "t1": 31.14,
+    "text": "Danh mục đổi thì báo nhánh bỏ bản cũ. Cái"
+  },
+  {
+    "beat": 7,
+    "t0": 31.14,
+    "t1": 33.96,
+    "text": "giá: thêm một quầy phải giữ, báo có khi chậm."
+  },
+  {
+    "beat": 8,
+    "t0": 34.02,
+    "t1": 37.3,
+    "text": "Trong hệ thống, đây là CDN — mạng phân phối nội dung."
+  },
+  {
+    "beat": 9,
+    "t0": 37.36,
+    "t1": 40.12,
+    "text": "Kho chính là origin, nơi giữ bản gốc. Quầy nhánh"
+  },
+  {
+    "beat": 9,
+    "t0": 40.12,
+    "t1": 42.8,
+    "text": "là edge — máy đặt gần người dùng, giữ bản sao."
+  },
+  {
+    "beat": 10,
+    "t0": 42.86,
+    "t1": 45.46,
+    "text": "Tín hiệu đi càng xa càng lâu. Gần lại thì mỗi lượt"
+  },
+  {
+    "beat": 10,
+    "t0": 45.46,
+    "t1": 48.62,
+    "text": "đi về ngắn hơn — latency giảm. Số lượt thì vẫn vậy."
+  },
+  {
+    "beat": 11,
+    "t0": 48.68,
+    "t1": 50.86,
+    "text": "Hợp với thứ ít đổi, ai xem cũng như nhau:"
+  },
+  {
+    "beat": 11,
+    "t0": 50.86,
+    "t1": 53.36,
+    "text": "static content. Thứ đổi từng lúc, hay riêng"
+  },
+  {
+    "beat": 11,
+    "t0": 53.36,
+    "t1": 55.64,
+    "text": "từng người, thường vẫn về tận origin."
+  },
+  {
+    "beat": 12,
+    "t0": 55.7,
+    "t1": 58.6,
+    "text": "Bản ở edge có thể cũ: trong hạn dùng — TTL"
+  },
+  {
+    "beat": 12,
+    "t0": 58.6,
+    "t1": 61.04,
+    "text": "— gốc có đổi, edge vẫn đưa bản cũ. Muốn"
+  },
+  {
+    "beat": 12,
+    "t0": 61.04,
+    "t1": 63.22,
+    "text": "bỏ sớm thì purge, nhưng không xong ngay."
+  },
+  {
+    "beat": 13,
+    "t0": 63.28,
+    "t1": 65.44,
+    "text": "Khác với làng ở chỗ: quầy nhánh thật thường không"
+  },
+  {
+    "beat": 13,
+    "t0": 65.44,
+    "t1": 67.88,
+    "text": "chép sẵn mọi thứ. Người đầu tiên hỏi thì nhánh"
+  },
+  {
+    "beat": 13,
+    "t0": 67.88,
+    "t1": 70.32,
+    "text": "mới về kho lấy, rồi giữ lại cho người sau."
+  },
+  {
+    "beat": 14,
+    "t0": 70.38,
+    "t1": 72.68,
+    "text": "Thứ ít đổi thì nên đến gần người cần. Thứ"
+  },
+  {
+    "beat": 14,
+    "t0": 72.68,
+    "t1": 75.26,
+    "text": "cần đúng từng lúc thì vẫn phải hỏi tận kho."
+  },
+  {
+    "beat": 15,
+    "t0": 75.32,
+    "t1": 77.54,
+    "text": "Nhưng rồi… khách các xóm đổ về xóm Chợ,"
+  },
+  {
+    "beat": 15,
+    "t0": 77.54,
+    "t1": 79.48,
+    "text": "mỗi phường tự kiểm thẻ bài một kiểu."
+  },
+  {
+    "beat": 16,
+    "t0": 79.84,
+    "t1": 82.4,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "option": 1,
+    "tts": "pagination",
+    "text": "Danh sách quá dài thì chia trang, kèm mốc để hỏi trang sau: pagination.",
+    "duration": 4.0,
+    "file": "pagination-1.mp3"
+  },
+  {
+    "option": 2,
+    "tts": "pe-gi-nây-shần",
+    "text": "Danh sách quá dài thì chia trang, kèm mốc để hỏi trang sau: pe-gi-nây-shần.",
+    "duration": 4.48,
+    "file": "pagination-2.mp3"
+  },
+  {
+    "option": 3,
+    "tts": "pe gi nây sần",
+    "text": "Danh sách quá dài thì chia trang, kèm mốc để hỏi trang sau: pe gi nây sần.",
+    "duration": 4.08,
+    "file": "pagination-3.mp3"
+  }
+]

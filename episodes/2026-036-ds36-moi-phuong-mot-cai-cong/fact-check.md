@@ -25,10 +25,10 @@ Phương pháp: tự mở lại toàn bộ nguồn, không dựa vào tóm tắt
 
 | # | Khẳng định (nguyên văn) | Vị trí | Loại | Nguồn | Verdict | Mức độ | Đề xuất |
 |---|---|---|---|---|---|---|---|
-| 1 | "Bốn phường, bốn chỗ kiểm thẻ bài… mà người lạ vẫn lọt vào." | Hook (VO + on-screen) | ASSUMPTION | — | Nhịp 5 chứng minh (phường nồi quên kiểm). Không clickbait. | — | — |
+| 1 | "Bốn phường, bốn chỗ kiểm tra thẻ bài… mà người lạ vẫn lọt vào." | Hook (VO + on-screen) | ASSUMPTION | — | Nhịp 5 chứng minh (phường nồi quên kiểm). Không clickbait. | — | — |
 | 2 | "Làng Đình Sinh giờ có bốn phường nghề: than, rèn, nồi, sửa xe. Khách các xóm đổ về." (bản cũ; VO v3 xem script) · bốn xóm Gốm, Chè, Chài, Lụa | Nhịp 2 | ASSUMPTION | — | Khớp ds21 v2.2 (Than · Rèn · Nồi · Sửa xe) và season-2 §3. Biến thể câu mốc hợp lệ theo bible §5. | — | — |
-| 3 | Mỗi phường tự kiểm thẻ bài, phát thẻ tre, ghi sổ; khách đông thì trình thẻ 3 lần, xếp hàng 3 lần; khách đi lạc; một phường quên kiểm | Nhịp 3–5 | ASSUMPTION | (S1 "Redundant handling of concerns"; S1 "Complex client code… track multiple endpoints"; S3 "Centralization improves consistency") | Truyện ánh xạ đúng các vấn đề có nguồn. Nhưng có một lỗ hổng liên tục với mùa 1 (xem #F4). | minor (F4) | Xem F4 |
-| 4 | Trạm ở cổng: kiểm thẻ bài một lần, phát thẻ tre, ghi sổ, chỉ đường; "phường vẫn tự xem sổ quyền"; "ai cũng thêm một chặng"; "một quầy thì tắc, quầy nghỉ là cả làng đứng — nên trạm mở vài quầy" | Nhịp 6 | ASSUMPTION | (S1, S3, S4, S5) | Ánh xạ đúng: offload authN, rate limit, logging, routing. Cái giá đã được nói (bible §7.3). Trạm không quyết việc của phường, khớp S3 "Never offload business logic". "Thẻ bài" = xác thực (ds27), "thẻ tre" = token (ds25, bible §4), không lẫn. | — | — |
+| 3 | Mỗi phường tự kiểm tra thẻ bài, phát thẻ tre, ghi sổ; khách đông thì trình thẻ 3 lần, xếp hàng 3 lần; khách đi lạc; một phường quên kiểm | Nhịp 3–5 | ASSUMPTION | (S1 "Redundant handling of concerns"; S1 "Complex client code… track multiple endpoints"; S3 "Centralization improves consistency") | Truyện ánh xạ đúng các vấn đề có nguồn. Nhưng có một lỗ hổng liên tục với mùa 1 (xem #F4). | minor (F4) | Xem F4 |
+| 4 | Trạm ở cổng: kiểm tra thẻ bài một lần, phát thẻ tre, ghi sổ, chỉ đường; "phường vẫn tự xem sổ quyền"; "ai cũng thêm một chặng"; "một quầy thì tắc, quầy nghỉ là cả làng đứng — nên trạm mở vài quầy" | Nhịp 6 | ASSUMPTION | (S1, S3, S4, S5) | Ánh xạ đúng: offload authN, rate limit, logging, routing. Cái giá đã được nói (bible §7.3). Trạm không quyết việc của phường, khớp S3 "Never offload business logic". "Thẻ bài" = xác thực (ds27), "thẻ tre" = token (ds25, bible §4), không lẫn. | — | — |
 | 5 | "Trong hệ thống, cái trạm ấy là **API gateway** — một lối vào chung cho các service phía sau." | Nhịp 7 | FACT | S1, S4, S5 (A); S2 (B) | **verified**. S1: "centralized entry point for managing interactions between clients and application services". S5 §2.7.1: "single entry point for all clients". Chọn chữ "một lối vào chung" thay vì "duy nhất" là đúng với S2 ("for certain groups of microservices"; khuyên nên tách thành nhiều gateway). | — | — |
 | 6 | "Mọi yêu cầu qua gateway trước, rồi được chuyển tới đúng service. Gọi là định tuyến — **routing**." | Nhịp 8 VO | FACT | S1, S4, S5 | **verified** cho yêu cầu **từ client** (S5: "All requests from clients first go through the API gateway"). Chữ "mọi yêu cầu" không có giới hạn nên cộng hưởng với lỗi #F1: các service vẫn gọi thẳng nhau, không qua gateway. | minor (F3) | Xem F3 |
 | 7 | On-screen nhỏ: "chia tải giữa nhiều bản của **cùng một** service là việc của `load balancer` — hai việc này hay nằm chung một chỗ" | Nhịp 8 on-screen | FACT | S1, S4, S6 (A); S2 (B) | **verified** ở mức chức năng. S6: "distributes your incoming traffic across multiple targets"; ALB cũng "route requests to the correct service based on the content of the URL". S4: gateway cũng "Expose multiple instances of the same service… for load balancing". S1: API Management "doesn't perform any load balancing", tức là không phải sản phẩm gateway nào cũng có chia tải. Câu "hay nằm chung một chỗ" vì vậy đúng, không tuyệt đối. Bàn phân thư = LB, khớp bible §4. | — | — |
@@ -121,3 +121,60 @@ Phương pháp: tự mở lại toàn bộ nguồn, không dựa vào tóm tắt
 **Nhất quán:** bốn phường, ông Cổng, thẻ bài, thẻ tre, sổ quyền đều đúng bible và mùa 1. Teaser khớp hàng 37; visual nhịp 14 có "lá thư vừa qua trạm" để nối khách sang thư. Không có tên sản phẩm, con số kỹ thuật hay PII. Nội dung bảo mật vẫn chỉ ở mức phòng thủ.
 
 **Verdict:** **passed**, gồm 0 blocker, 0 major, và 4 minor mới (N1–N4). Nên sửa N1 và N3 trước khi dựng VO. QA phải bấm giờ (F8).
+
+
+## Re-check độc lập v3 — 2026-11-04
+
+**Bản đã kiểm:** `script.vi.md` v3 (2026-11-03, concept xóm), toàn bộ VO, on-screen, visual, Takeaway và outro. Reviewer độc lập với người viết/dựng; không sửa script. **Kết luận hiện hành: passed** (0 blocker, 0 major). Các kết luận failed phía trên là lịch sử vòng v1.
+
+### Nguồn đã tự mở lại
+
+Ngày 2026-11-04, mở và đọc trực tiếp các tài liệu chính thống sau bằng web tool; không chỉ dựa trên tóm tắt researcher:
+
+- [S1 — API gateways](https://learn.microsoft.com/en-us/azure/architecture/microservices/design/gateway): lối vào tập trung, reverse proxy/routing, các chức năng chung có thể offload, sản phẩm tầng 7 có thể kiêm chia tải.
+- [S3 — Gateway Offloading](https://learn.microsoft.com/en-us/azure/architecture/patterns/gateway-offloading): khả năng gom việc chung, thêm chặng mạng, nhiều instance, nguy cơ nghẽn, cấu hình chống client đi vòng, giữ logic nghiệp vụ trong ứng dụng. Nội dung hiện hành tiếp tục hỗ trợ script.
+- [S4 — Gateway Routing](https://learn.microsoft.com/en-us/azure/architecture/patterns/gateway-routing): định tuyến nhiều service hoặc nhiều instance, nguy cơ SPOF/nghẽn, hạn chế đường public vào backend.
+- [S5 — NIST SP 800-204, PDF gốc](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204.pdf): MS-SS-2, PDF trang 26–27 (số in 18–19), phân biệt quyền thô ở gateway với quyền chi tiết ở gần/trong microservice; MS-SS-4, PDF trang 30 (số in 22), phân biệt client–gateway và service–service; MS-SS-5 yêu cầu theo dõi ở cả gateway và service.
+- [S6 — AWS Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html): chia lưu lượng tới nhiều target, định tuyến theo nội dung tầng ứng dụng. Không biến gateway/LB thành hai loại sản phẩm loại trừ nhau.
+
+### Đối chiếu khẳng định v3
+
+| Phần | Phân loại / verdict | Căn cứ và giới hạn |
+|---|---|---|
+| Nhịp 1–6: mỗi phường tự kiểm, khách đi lạc, trạm chung, cái giá | ASSUMPTION, đạt | Truyện hư cấu, không có số liệu thật. Bốn phường Than/Rèn/Nồi/Sửa xe đúng series. Cụ Bá quyết việc chung đúng season-2 §1. Ông Cổng chuyển về trạm; thẻ bài = authN, thẻ tre = rate-limit token, sổ quyền = authZ. |
+| Nhịp 7: API gateway là lối vào chung | FACT, verified | S1/S4/S5. Không khẳng định cả hệ thống chỉ được có một gateway. |
+| Nhịp 8: request bên ngoài qua gateway và routing; dòng nhỏ LB | FACT, verified | S1/S4/S5/S6. Dòng nhỏ nói về hai chức năng, có thể cùng một chỗ; không phủ nhận L7 LB định tuyến nhiều service. |
+| Nhịp 9: có thể gom xác thực, rate limiting, logging | FACT, verified | S1/S3/S5. Giữ chữ “có thể”; nhãn trong service chỉ mờ, không xoá hẳn. Log gateway không thay log nghiệp vụ. |
+| Nhịp 10: thêm chặng, một bản có thể thành SPOF/nghẽn, nhiều bản | FACT, verified | S3/S4. Cụm “mọi yêu cầu” đọc trong ngữ cảnh request từ ngoài đã xác định ở nhịp 8; không đổi hình thành mọi lưu lượng nội bộ phải qua gateway. Không có benchmark độ trễ. |
+| Nhịp 11: gateway hợp kiểm thô, service nên kiểm quyền chi tiết | FACT, verified | S5 MS-SS-2 là nguồn A trực tiếp; S3 bổ trợ. Giữ “nên”, không tuyệt đối hoá mọi hệ thống. |
+| Nhịp 12: cấu hình chặn đi vòng từ ngoài | FACT, verified | S3/S4/S5. VO/on-screen đều giới hạn “từ ngoài”; visual giữ Rèn → Than bên trong ranh giới. “Luỹ tre không tự mọc” nói về cấu hình, không phủ nhận ranh giới mạng. |
+| Nhịp 13: câu kết | OPINION, đạt | Khuyến nghị của series, có chữ “nên”; khi dựng giữ ngữ cảnh câu kết, không trình bày như định luật kỹ thuật. |
+| Nhịp 14 và outro | ASSUMPTION / CTA, đạt | Teaser “Trống xóm nào giờ xóm ấy” (người dùng đổi từ “giờ làng ấy” ngày 2026-11-05; đã đổi tên ds37 và outline-s2 hàng 37 cho khớp); outro nguyên văn file series. |
+
+### Kiểm các ⚠ và thay đổi sau vòng v2
+
+- **⚠ 36 authZ:** đạt; service vẫn kiểm quyền chi tiết. **⚠ 36 bypass chỉ cho bên ngoài:** đạt; giữ liên lạc nội bộ Rèn → Than ở nhịp 6/7/8/12. Đây là yêu cầu bắt buộc chuyển tiếp sang storyboard/QA.
+- N1 đã sửa thành “khách nào cũng”; N2 header đã có số đếm; N3 nhịp 9 đã tách danh sách và câu; N4 notes dòng 31/69 đã dùng MS-SS-2 và §3.2 làm căn cứ chính. Bảng notes dòng 17 còn nhắc §2.7.2 nhưng không dùng đơn độc; không ảnh hưởng script.
+- V3 chỉ thay bối cảnh thị trấn/làng khác sang làng và các xóm; các FACT kỹ thuật không đổi. Không có dân số mùa 2; bà Thơm có giỏ đeo hông, không biến người lạ thành người thuộc một xóm cụ thể.
+- Chạy đúng lệnh bible §6, locale mặc định: **326**, đạt trần ≤330. Chưa có VO v3 tại thời điểm kiểm; **độ dài thực và phát âm phải đo/nghe ở production/QA**, không dùng timeline giả định để chứng nhận thời lượng.
+- Hook được nhịp 5 và giải pháp chứng minh; không clickbait. Không code để chạy, không số liệu kỹ thuật, PII, credentials hay ví dụ sự cố thật. Bảo mật chỉ ở mức khái niệm phòng thủ.
+
+**Gate fact-check v3: passed.** Gate QA vẫn pending; chỉ sản xuất bản vi, không tự publish.
+
+## Re-check wording 2026-11-05
+
+Phạm vi: diff `/tmp/ds36-script-before.md` với `script.vi.md`. Chỉ đổi VO: "kiểm" thành "kiểm tra" ở nhịp 1 (+ dòng hình/VO mục hook), 3, 5, 6, 11 (gồm "kiểm tra thô", "tự kiểm tra"). Không có thay đổi nào khác (diff chỉ 5 dòng bảng + 1 dòng hook).
+
+1. **Nghĩa kỹ thuật: không đổi.** "kiểm tra thẻ bài" = xác thực (authN), "kiểm tra thô" = quyền mức thô ở gateway, "tự kiểm tra" = service tự kiểm quyền chi tiết. Phân loại ASSUMPTION (nhịp 1–6) và FACT [S5][S3] (nhịp 11) và các nguồn [S#] giữ nguyên, vẫn đúng. Khuyến nghị "hợp với", "nên" (F5) giữ nguyên.
+2. **Thuật ngữ:** "kiểm tra thô" là dạng đầy đủ của "kiểm thô" trong fact-check (F5, hàng 11, hàng 12) và notes; glossary không có mục riêng cho "kiểm thô". Khác biệt VO "kiểm tra thô" với on-screen nhịp 11 "kiểm thô" và on-screen nhịp 1/5/6 ("kiểm", "kiểm thẻ bài") là khác biệt kiểu chữ rút gọn, không phải khác nghĩa; chữ on-screen ngắn là thông lệ. Khuyến nghị (không bắt buộc, chưa đổi): để đồng bộ có thể đổi on-screen thành "kiểm tra thô", nhưng cần kiểm tra vừa khung chữ. Không phải lỗi.
+3. **Chỗ trích nguyên văn VO cũ cần đồng bộ (minor, chưa sửa):**
+   - `fact-check.md` hàng 1, 3, 4 (trích "kiểm thẻ bài", "tự kiểm", "quên kiểm") và hàng 11/12 ("kiểm thô", "tự kiểm"): là trích cũ, nên cập nhật khi tiện.
+   - `publish.md` dòng 9: "Bốn phường, bốn chỗ kiểm thẻ bài…" (nên khớp VO mới); dòng 13 "tự kiểm quyền chi tiết" là câu caption riêng, không cần.
+   - `storyboard.md` dòng 12, 17: cột on-screen giữ nguyên là đúng; cột VO nếu có trích thì cần cập nhật.
+   - Artifact đã dựng/đã render vẫn mang VO cũ: `video/content.json` (text + tts_text), `assets/audio/vo.vi/vo.json`, `video/words.json`, `video/cues.json`, `captions/ds36.vi.srt`, `exports/*.vi.srt`, và audio TTS đã sinh. Nếu muốn video khớp script mới thì phải sinh lại TTS, align và render lại; ngược lại script và video lệch nhau.
+4. **Độ dài (minor, phát sinh do đổi chữ):** lệnh bible §6 (locale mặc định) nay ra **332** (trước đổi: 326), vượt trần mùa 2 ≤ 330 (season-2 §2.4) 2 từ. Header script dòng 6 vẫn ghi 326, cần cập nhật. Đây không phải lỗi chính xác kỹ thuật; scriptwriter quyết định hoặc chấp nhận (ds25 = 332 đã chạy ~92s) hoặc quay lại một số chỗ "kiểm tra" thành "kiểm" (ví dụ nhịp 6, nhịp 11 câu hai) để về ≤ 330. Bấm giờ vẫn ở QA.
+
+**Kết luận: pass về nội dung/độ chính xác.** `gates.fact_check` giữ `passed`. Hai việc cần xử lý: số đếm 332 và đồng bộ trích dẫn/artifact (mục 3, 4).
+
+## Ghi chú 2026-11-05 — "giờ Mão / giờ Thìn" (nhịp 14)
+Chữ trên hai lá thư ở nhịp 14 là minh hoạ hư cấu (ASSUMPTION), không phải claim kỹ thuật; khớp outline-s2 hàng 37 ("thư xóm Chè ghi giờ Thìn, thư Đình Sinh ghi giờ Mão"). Người dùng quyết định giữ (2026-11-05). Không cần nguồn ở tập này; ds37 chịu trách nhiệm kiểm chứng phần giờ cổ truyền.

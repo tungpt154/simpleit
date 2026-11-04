@@ -1,0 +1,128 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 82.18,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Bốn phường, bốn chỗ kiểm tra thẻ bài… mà người lạ vẫn lọt vào.",
+      "tts_text": "Bốn phường, bốn chỗ kiểm tra thẻ bài… mà người lạ vẫn lọt vào.",
+      "start": 0.0,
+      "duration": 3.76
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng Đình Sinh giờ tràn ra ngoài cổng làng cũ. Bốn phường than, rèn, nồi, sửa xe, mỗi phường mở cổng riêng ra đường.",
+      "tts_text": "Làng Đình Sinh giờ tràn ra ngoài cổng làng cũ. Bốn phường than, rèn, nồi, sửa xe, mỗi phường mở cổng riêng ra đường.",
+      "start": 4.06,
+      "duration": 6.56
+    },
+    {
+      "beat": 3,
+      "planned": "10–14s",
+      "text": "Mỗi phường tự kiểm tra thẻ bài, phát thẻ tre, ghi sổ. Khách thưa thì không sao.",
+      "tts_text": "Mỗi phường tự kiểm tra thẻ bài, phát thẻ tre, ghi sổ. Khách thưa thì không sao.",
+      "start": 10.92,
+      "duration": 4.4
+    },
+    {
+      "beat": 4,
+      "planned": "14–19s",
+      "text": "Khách đông: chị Lái đi ba phường, trình thẻ bài ba lần, xếp hàng ba lần.",
+      "tts_text": "Khách đông: chị Lái đi ba phường, trình thẻ bài ba lần, xếp hàng ba lần.",
+      "start": 15.62,
+      "duration": 4.08
+    },
+    {
+      "beat": 5,
+      "planned": "19–24s",
+      "text": "Khách xóm Chè đi lạc. Phường nồi bận, quên kiểm tra thẻ bài, người lạ đi thẳng vào.",
+      "tts_text": "Khách xóm Chè đi lạc. Phường nồi bận, quên kiểm tra thẻ bài, người lạ đi thẳng vào.",
+      "start": 20.0,
+      "duration": 4.0
+    },
+    {
+      "beat": 6,
+      "planned": "24–36s",
+      "text": "Cụ Bá dựng một trạm ở cổng Đình Sinh: kiểm tra thẻ bài một lần, phát thẻ tre, ghi sổ, chỉ đường. Phường vẫn tự xem sổ quyền. Giá: khách thêm một chặng, trạm thành chỗ khách nào cũng phải qua.",
+      "tts_text": "Cụ Bá dựng một trạm ở cổng Đình Sinh: kiểm tra thẻ bài một lần, phát thẻ tre, ghi sổ, chỉ đường. Phường vẫn tự xem sổ quyền. Giá: khách thêm một chặng, trạm thành chỗ khách nào cũng phải qua.",
+      "start": 24.3,
+      "duration": 10.0
+    },
+    {
+      "beat": 7,
+      "planned": "36–41s",
+      "text": "Trong hệ thống, trạm ấy là API gateway, một lối vào chung cho các service phía sau.",
+      "tts_text": "Trong hệ thống, trạm ấy là ây pi ai ghết uây, một lối vào chung cho các xơ vít phía sau.",
+      "start": 34.6,
+      "duration": 4.88
+    },
+    {
+      "beat": 8,
+      "planned": "41–47s",
+      "text": "Mọi yêu cầu từ ngoài vào qua gateway trước, rồi được chuyển tới đúng service. Gọi là định tuyến, routing.",
+      "tts_text": "Mọi yêu cầu từ ngoài vào qua ghết uây trước, rồi được chuyển tới đúng xơ vít. Gọi là định tuyến, râu ting.",
+      "start": 39.78,
+      "duration": 5.6
+    },
+    {
+      "beat": 9,
+      "planned": "47–53s",
+      "text": "Việc service nào cũng phải làm: xác thực, giới hạn tần suất, ghi log. Gateway có thể làm thay, một lần.",
+      "tts_text": "Việc xơ vít nào cũng phải làm: xác thực, giới hạn tần suất, ghi lóc. ghết uây có thể làm thay, một lần.",
+      "start": 45.68,
+      "duration": 5.2
+    },
+    {
+      "beat": 10,
+      "planned": "53–60s",
+      "text": "Cái giá: mọi yêu cầu thêm một chặng. Một bản gateway thì hỏng là đứng cả, quá tải là nghẽn, nên chạy nhiều bản.",
+      "tts_text": "Cái giá: mọi yêu cầu thêm một chặng. Một bản ghết uây thì hỏng là đứng cả, quá tải là nghẽn, nên chạy nhiều bản.",
+      "start": 51.18,
+      "duration": 6.08
+    },
+    {
+      "beat": 11,
+      "planned": "60–65s",
+      "text": "Gateway hợp với kiểm tra thô. Ai được làm gì với dữ liệu nào, service vẫn nên tự kiểm tra.",
+      "tts_text": "ghết uây hợp với kiểm tra thô. Ai được làm gì với dữ liệu nào, xơ vít vẫn nên tự kiểm tra.",
+      "start": 57.56,
+      "duration": 4.96
+    },
+    {
+      "beat": 12,
+      "planned": "65–75s",
+      "text": "Khác với làng ở chỗ: luỹ tre trong hệ thống không tự mọc. Service còn mở cửa ra ngoài thì người ta đi vòng, nên phải cấu hình để yêu cầu từ ngoài chỉ vào qua gateway.",
+      "tts_text": "Khác với làng ở chỗ: luỹ tre trong hệ thống không tự mọc. xơ vít còn mở cửa ra ngoài thì người ta đi vòng, nên phải cấu hình để yêu cầu từ ngoài chỉ vào qua ghết uây.",
+      "start": 62.82,
+      "duration": 8.4
+    },
+    {
+      "beat": 13,
+      "planned": "75–79s",
+      "text": "Việc nào phường nào cũng phải làm thì nên làm một lần ở cổng.",
+      "tts_text": "Việc nào phường nào cũng phải làm thì nên làm một lần ở cổng.",
+      "start": 71.52,
+      "duration": 2.75
+    },
+    {
+      "beat": 14,
+      "planned": "79–84s",
+      "text": "Nhưng rồi… trạm ghi giờ theo trống Đình Sinh, thư xóm Chè ghi theo trống xóm Chè.",
+      "tts_text": "Nhưng rồi trạm ghi giờ theo trống Đình Sinh, thư xóm Chè ghi theo trống xóm Chè.",
+      "start": 75.02,
+      "duration": 4.24
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 79.86,
+      "duration": 2.32
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:02,560
+Xem một cuốn danh mục… mất ba giờ đường.
+
+2
+00:00:02,620 --> 00:00:06,200
+Làng giờ có năm xóm. Xóm Chè trên đồi, xa nhất.
+
+3
+00:00:06,200 --> 00:00:08,620
+Xem danh mục, bà Thơm phải về tận Đình Sinh.
+
+4
+00:00:08,680 --> 00:00:11,160
+Lúc ít buôn bán: một chuyến, mua cả mùa.
+
+5
+00:00:11,220 --> 00:00:14,040
+Lúc buôn bán nhiều: hỏi mẫu bát, ba giờ. Gộp
+
+6
+00:00:14,040 --> 00:00:16,580
+cả danh sách vào một lá thư rồi — vẫn ba giờ.
+
+7
+00:00:16,640 --> 00:00:19,520
+Ba giờ ấy không phải để xem hàng. Là để đi đường.
+
+8
+00:00:19,580 --> 00:00:22,440
+Cụ Bá chốt mở một quầy nhánh ở xóm Chè, giữ sẵn bản
+
+9
+00:00:22,440 --> 00:00:25,740
+sao mẫu hàng, danh mục — thứ ít đổi. Còn giá lúc chốt
+
+10
+00:00:25,740 --> 00:00:28,620
+đơn và trừ kho vẫn hỏi kho chính: cần đúng từng lúc.
+
+11
+00:00:28,680 --> 00:00:31,140
+Danh mục đổi thì báo nhánh bỏ bản cũ. Cái
+
+12
+00:00:31,140 --> 00:00:33,960
+giá: thêm một quầy phải giữ, báo có khi chậm.
+
+13
+00:00:34,020 --> 00:00:37,300
+Trong hệ thống, đây là CDN — mạng phân phối nội dung.
+
+14
+00:00:37,360 --> 00:00:40,120
+Kho chính là origin, nơi giữ bản gốc. Quầy nhánh
+
+15
+00:00:40,120 --> 00:00:42,800
+là edge — máy đặt gần người dùng, giữ bản sao.
+
+16
+00:00:42,860 --> 00:00:45,460
+Tín hiệu đi càng xa càng lâu. Gần lại thì mỗi lượt
+
+17
+00:00:45,460 --> 00:00:48,620
+đi về ngắn hơn — latency giảm. Số lượt thì vẫn vậy.
+
+18
+00:00:48,680 --> 00:00:50,860
+Hợp với thứ ít đổi, ai xem cũng như nhau:
+
+19
+00:00:50,860 --> 00:00:53,360
+static content. Thứ đổi từng lúc, hay riêng
+
+20
+00:00:53,360 --> 00:00:55,640
+từng người, thường vẫn về tận origin.
+
+21
+00:00:55,700 --> 00:00:58,600
+Bản ở edge có thể cũ: trong hạn dùng — TTL
+
+22
+00:00:58,600 --> 00:01:01,040
+— gốc có đổi, edge vẫn đưa bản cũ. Muốn
+
+23
+00:01:01,040 --> 00:01:03,220
+bỏ sớm thì purge, nhưng không xong ngay.
+
+24
+00:01:03,280 --> 00:01:05,440
+Khác với làng ở chỗ: quầy nhánh thật thường không
+
+25
+00:01:05,440 --> 00:01:07,880
+chép sẵn mọi thứ. Người đầu tiên hỏi thì nhánh
+
+26
+00:01:07,880 --> 00:01:10,320
+mới về kho lấy, rồi giữ lại cho người sau.
+
+27
+00:01:10,380 --> 00:01:12,680
+Thứ ít đổi thì nên đến gần người cần. Thứ
+
+28
+00:01:12,680 --> 00:01:15,260
+cần đúng từng lúc thì vẫn phải hỏi tận kho.
+
+29
+00:01:15,320 --> 00:01:17,540
+Nhưng rồi… khách các xóm đổ về xóm Chợ,
+
+30
+00:01:17,540 --> 00:01:19,480
+mỗi phường tự kiểm thẻ bài một kiểu.
+
+31
+00:01:19,840 --> 00:01:22,400
+Follow kênh và ấn thích để không bỏ lỡ video mới!

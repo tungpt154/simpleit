@@ -1,0 +1,288 @@
+{
+  "total": 85.92,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Trang ghi chỗ quầy vẫn còn quầy này. Quầy đã đóng từ hôm qua.",
+      "tts_text": "Trang ghi chỗ quầy vẫn còn quầy này. Quầy đã đóng từ hôm qua.",
+      "start": 0.0,
+      "duration": 3.44,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 3.74,
+      "overlay": "Trang ghi vẫn còn quầy này — quầy đã đóng"
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Làng giờ có năm xóm. Xóm Gốm tự giữ trang ghi chỗ các quầy của mình, chép tay.",
+      "tts_text": "Làng giờ có năm xóm. Xóm Gốm tự giữ trang ghi chỗ các quầy của mình, chép tay.",
+      "start": 3.74,
+      "duration": 4.16,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "làng",
+          "trang"
+        ],
+        [
+          "ghi",
+          "đi"
+        ]
+      ],
+      "end": 8.2,
+      "overlay": "Cartouche: Làng Đình Sinh · 5 xóm · Xóm Gốm → trang ghi chỗ quầy (chép tay)"
+    },
+    {
+      "beat": 3,
+      "planned": "9–12s",
+      "text": "Lúc ba quầy: cả tháng mới đổi một lần.",
+      "tts_text": "Lúc ba quầy: cả tháng mới đổi một lần.",
+      "start": 8.2,
+      "duration": 2.24,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 10.74,
+      "overlay": "3 quầy — cả tháng mới đổi"
+    },
+    {
+      "beat": 4,
+      "planned": "12–18s",
+      "text": "Lúc hai mươi quầy: mở theo mẻ lò, hết hàng là đóng. Sáng mở, chiều đóng, chép không kịp.",
+      "tts_text": "Lúc hai mươi quầy: mở theo mẻ lò, hết hàng là đóng. Sáng mở, chiều đóng, chép không kịp.",
+      "start": 10.74,
+      "duration": 5.04,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 16.08,
+      "overlay": "20 quầy — sáng mở, chiều đóng"
+    },
+    {
+      "beat": 5,
+      "planned": "18–23s",
+      "text": "Thư hỏi giá của chị Lái tới quầy đã đóng. Quầy mới mở thì không ai biết.",
+      "tts_text": "Thư hỏi giá của chị Lái tới quầy đã đóng. Quầy mới mở thì không ai biết.",
+      "start": 16.08,
+      "duration": 3.92,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "thư",
+          "thứ"
+        ],
+        [
+          "lái tới quầy đã",
+          "lai tứ quê đó"
+        ],
+        [
+          "quầy",
+          "quê"
+        ]
+      ],
+      "end": 20.3,
+      "overlay": "Tới quầy đã đóng · quầy mới thì vắng khách"
+    },
+    {
+      "beat": 6,
+      "planned": "23–33s",
+      "text": "Ông Sành đổi lệ. Quầy mở thì tự báo người đầu mối. Cứ một khắc nhắn: \"vẫn mở\". Dọn hàng thì xin gạch tên. Im quá lâu thì bị gạch ngang.",
+      "tts_text": "Ông Sành đổi lệ. Quầy mở thì tự báo người đầu mối. Cứ một khắc nhắn: \"vẫn mở\". Dọn hàng thì xin gạch tên. Im quá lâu thì bị gạch ngang.",
+      "start": 20.3,
+      "duration": 7.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "đổi",
+          "nổi"
+        ],
+        [
+          "quầy",
+          "quê"
+        ],
+        [
+          "dọn",
+          "dọan"
+        ],
+        [
+          "thì xin",
+          "thí sinh"
+        ]
+      ],
+      "end": 27.96,
+      "overlay": "Lệ mới: mở → tự báo · mỗi khắc: \"vẫn mở\" · dọn hàng → xin gạch tên · im quá lâu → bị gạch · người đưa tin hỏi đầu mối trước"
+    },
+    {
+      "beat": 7,
+      "planned": "33–38s",
+      "text": "Cái giá: đầu mối ốm là không ai tìm được quầy. Quầy sập lò, danh sách vẫn ghi mở một lúc.",
+      "tts_text": "Cái giá: đầu mối ốm là không ai tìm được quầy. Quầy sập lò, danh sách vẫn ghi mở một lúc.",
+      "start": 27.96,
+      "duration": 4.8,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 33.06,
+      "overlay": "Cái giá: đầu mối ốm → không ai tìm được quầy · danh sách trễ một lúc"
+    },
+    {
+      "beat": 8,
+      "planned": "38–45s",
+      "text": "Trong hệ thống, đây là service discovery: tìm xem dịch vụ đang chạy ở những đâu, ngay lúc cần. Danh sách ấy là service registry.",
+      "tts_text": "Trong hệ thống, đây là service discovery: tìm xem dịch vụ đang chạy ở những đâu, ngay lúc cần. Danh sách ấy là service registry.",
+      "start": 33.06,
+      "duration": 7.84,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 41.2,
+      "overlay": "SERVICE DISCOVERY · service registry = danh sách chỗ các máy đang chạy"
+    },
+    {
+      "beat": 9,
+      "planned": "45–52s",
+      "text": "Máy tự báo khi mở là self-registration, rồi gửi heartbeat định kỳ để gia hạn; im quá hạn thì bị gạch. Hoặc có bên khác theo dõi, đăng ký thay.",
+      "tts_text": "Máy tự báo khi mở là self-registration, rồi gửi heartbeat định kỳ để gia hạn; im quá hạn thì bị gạch. Hoặc có bên khác theo dõi, đăng ký thay.",
+      "start": 41.2,
+      "duration": 7.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "tự",
+          "tư"
+        ],
+        [
+          "gia",
+          "ra"
+        ]
+      ],
+      "end": 49.34,
+      "overlay": "Dòng 1: self-registration → heartbeat = nhắn định kỳ để gia hạn · im quá hạn → bị gạch · tắt có trật tự → tự gỡ ngay · Dòng 2 (riêng, hiện sau): hoặc third-party registration = bên khác theo dõi, đăng ký thay"
+    },
+    {
+      "beat": 10,
+      "planned": "52–58s",
+      "text": "Bên gọi tự hỏi danh sách rồi chọn máy: client-side. Hay gửi tới một bộ định tuyến đứng giữa, nó hỏi thay: server-side.",
+      "tts_text": "Bên gọi tự hỏi danh sách rồi chọn máy: client-side. Hay gửi tới một bộ định tuyến đứng giữa, nó hỏi thay: server-side.",
+      "start": 49.34,
+      "duration": 6.48,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bên gọi tự",
+          "quên coi từ"
+        ],
+        [
+          "tuyến",
+          "tuyên"
+        ]
+      ],
+      "end": 56.12,
+      "overlay": "client-side discovery · server-side discovery"
+    },
+    {
+      "beat": 11,
+      "planned": "58–63s",
+      "text": "Cái giá: registry thành chỗ phải luôn sống, cần dự phòng. Danh sách có thể trễ một lúc.",
+      "tts_text": "Cái giá: registry thành chỗ phải luôn sống, cần dự phòng. Danh sách có thể trễ một lúc.",
+      "start": 56.12,
+      "duration": 5.44,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "cái giá",
+          ""
+        ],
+        [
+          "trễ",
+          "chẽ"
+        ]
+      ],
+      "end": 61.86,
+      "overlay": "Cái giá: registry phải luôn sống → cần dự phòng · danh sách có thể trễ (còn máy đã chết, chưa có máy vừa mở)"
+    },
+    {
+      "beat": 12,
+      "planned": "63–69s",
+      "text": "Danh sách chỉ nói máy ở đâu, không chứng minh bên trả lời là thật. Người gọi phải tự kiểm khi kết nối.",
+      "tts_text": "Danh sách chỉ nói máy ở đâu, không chứng minh bên trả lời là thật. Người gọi phải tự kiểm khi kết nối.",
+      "start": 61.86,
+      "duration": 5.52,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "danh sách",
+          "đánh xách"
+        ]
+      ],
+      "end": 67.68,
+      "overlay": "Có tên trong danh sách ≠ là thật · người gọi tự kiểm khi kết nối"
+    },
+    {
+      "beat": 13,
+      "planned": "69–77s",
+      "text": "Khác với làng ở chỗ: máy có thể vẫn nhắn \"vẫn mở\" đều đặn mà không phục vụ được ai. Muốn biết làm được việc không, phải kiểm riêng.",
+      "tts_text": "Khác với làng ở chỗ: máy có thể vẫn nhắn \"vẫn mở\" đều đặn mà không phục vụ được ai. Muốn biết làm được việc không, phải kiểm riêng.",
+      "start": 67.68,
+      "duration": 6.32,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khác",
+          "giao"
+        ]
+      ],
+      "end": 74.3,
+      "overlay": "Khác với làng: vẫn nhắn \"vẫn mở\" ≠ phục vụ được · heartbeat ≠ health check"
+    },
+    {
+      "beat": 14,
+      "planned": "77–82s",
+      "text": "Quầy đổi từng ngày thì danh sách không chép tay được. Mở thì báo, im lâu thì gạch.",
+      "tts_text": "Quầy đổi từng ngày thì danh sách không chép tay được. Mở thì báo, im lâu thì gạch.",
+      "start": 74.3,
+      "duration": 4.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "quầy",
+          "quay"
+        ]
+      ],
+      "end": 78.76,
+      "overlay": "Cartouche đỏ son: \"Quầy đổi từng ngày thì danh sách không chép tay được. Mở thì báo, im lâu thì gạch.\""
+    },
+    {
+      "beat": 15,
+      "planned": "82–86s",
+      "text": "Nhưng rồi… có kẻ đứng đúng chỗ quầy vừa đóng, xưng là quầy xóm Gốm.",
+      "tts_text": "Nhưng rồi… có kẻ đứng đúng chỗ quầy vừa đóng, xưng là quầy xóm Gốm.",
+      "start": 78.76,
+      "duration": 3.44,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xưng",
+          "sưng"
+        ],
+        [
+          "xóm",
+          "sóng"
+        ]
+      ],
+      "end": 82.8,
+      "overlay": "Tập sau: Thư đi qua nhiều tay"
+    },
+    {
+      "beat": 16,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 82.8,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 85.92,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

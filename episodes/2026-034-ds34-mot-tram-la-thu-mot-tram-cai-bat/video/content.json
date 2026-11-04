@@ -1,0 +1,166 @@
+{
+  "total": 80.88,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Một trăm cái bát… một trăm chuyến đò.",
+      "tts_text": "Một trăm cái bát… một trăm chuyến đò.",
+      "start": 0.0,
+      "duration": 2.24,
+      "end": 2.54,
+      "overlay": "Một trăm cái bát — một trăm chuyến đò"
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Làng giờ có năm xóm. Hỏi gì xóm Gốm, phải gửi thư qua đò, chờ thư về.",
+      "tts_text": "Làng giờ có năm xóm. Hỏi gì xóm Gốm, phải gửi thư qua đò, chờ thư về.",
+      "start": 2.54,
+      "duration": 4.16,
+      "end": 7.0,
+      "overlay": "Cartouche: Làng Đình Sinh · 5 xóm · Đình Sinh ⇄ (đò) ⇄ xóm Gốm"
+    },
+    {
+      "beat": 3,
+      "planned": "9–13s",
+      "text": "Hỏi một món: một chuyến. Viết thư thì nhanh, ngồi đò mới lâu.",
+      "tts_text": "Hỏi một món: một chuyến. Viết thư thì nhanh, ngồi đò mới lâu.",
+      "start": 7.0,
+      "duration": 3.68,
+      "end": 10.98,
+      "overlay": "1 món — 1 chuyến"
+    },
+    {
+      "beat": 4,
+      "planned": "13–17s",
+      "text": "Mười món: mười chuyến. Lá này về, lá kia mới đi.",
+      "tts_text": "Mười món: mười chuyến. Lá này về, lá kia mới đi.",
+      "start": 10.98,
+      "duration": 3.12,
+      "end": 14.4,
+      "overlay": "10 món — 10 chuyến · lá này về, lá kia mới đi"
+    },
+    {
+      "beat": 5,
+      "planned": "17–24s",
+      "text": "Rồi bà Hai đặt một trăm cái bát, mỗi kiểu một lá thư hỏi giá. Một trăm chuyến. Tối rồi, chưa đủ giá.",
+      "tts_text": "Rồi bà Hai đặt một trăm cái bát, mỗi kiểu một lá thư hỏi giá. Một trăm chuyến. Tối rồi, chưa đủ giá.",
+      "start": 14.4,
+      "duration": 5.36,
+      "end": 20.06,
+      "overlay": "100 kiểu bát — 100 lá thư — 100 chuyến"
+    },
+    {
+      "beat": 6,
+      "planned": "24–37s",
+      "text": "Cam bảo: \"Gộp lại.\" Một lá ghi cả danh sách, xóm Gốm điền giá từng dòng: một chuyến đi về. Cái giá: phải chờ ghi đủ mới gửi; lá có hạn; dòng hỏi nhầm thì có quầy trả cả lá, có quầy ghi rõ dòng nào thiếu.",
+      "tts_text": "Cam bảo: \"Gộp lại.\" Một lá ghi cả danh sách, xóm Gốm điền giá từng dòng: một chuyến đi về. Cái giá: phải chờ ghi đủ mới gửi; lá có hạn; dòng hỏi nhầm thì có quầy trả cả lá, có quầy ghi rõ dòng nào thiếu.",
+      "start": 20.06,
+      "duration": 11.76,
+      "end": 32.12,
+      "overlay": "Một lá — cả danh sách — một chuyến · cái giá: chờ gom · lá có hạn · dòng lỗi: trả cả lá hoặc ghi rõ dòng nào"
+    },
+    {
+      "beat": 7,
+      "planned": "37–40s",
+      "text": "Trong hệ thống, mỗi chuyến đò đi về là một round trip.",
+      "tts_text": "Trong hệ thống, mỗi chuyến đò đi về là một round trip.",
+      "start": 32.12,
+      "duration": 2.64,
+      "end": 35.06,
+      "overlay": "ROUND TRIP · một lượt đi về (khứ hồi)"
+    },
+    {
+      "beat": 8,
+      "planned": "40–48s",
+      "text": "Mỗi lần hỏi rồi chờ tốn ít nhất một lượt đi về. Đường càng xa càng lâu. Với câu hỏi nhỏ, thời gian đi về chiếm phần đáng kể.",
+      "tts_text": "Mỗi lần hỏi rồi chờ tốn ít nhất một lượt đi về. Đường càng xa càng lâu. Với câu hỏi nhỏ, thời gian đi về chiếm phần đáng kể.",
+      "start": 35.06,
+      "duration": 6.72,
+      "end": 42.08,
+      "overlay": "request → response = ≥ 1 round trip · đường xa → mỗi lượt lâu hơn"
+    },
+    {
+      "beat": 9,
+      "planned": "48–55s",
+      "text": "Hỏi từng món, chờ xong mới hỏi tiếp: thời gian cộng dồn theo số món. Gọi là chatty I/O. Một dạng: vấn đề N+1.",
+      "tts_text": "Hỏi từng món, chờ xong mới hỏi tiếp: thời gian cộng dồn theo số món. Gọi là chát ti ai ô. Một dạng: vấn đề en cộng một.",
+      "start": 42.08,
+      "duration": 6.56,
+      "end": 48.94,
+      "overlay": "chatty I/O · N+1 · ví dụ Rails: 1 + 10 = 11 lần hỏi → gộp còn 2"
+    },
+    {
+      "beat": 10,
+      "planned": "55–58s",
+      "text": "Cách làng làm là batching: ít lần gửi hơn, mỗi lần to hơn.",
+      "tts_text": "Cách làng làm là bát ching: ít lần gửi hơn, mỗi lần to hơn.",
+      "start": 48.94,
+      "duration": 3.36,
+      "end": 52.6,
+      "overlay": "batching · ít lần gửi, mỗi lần to hơn · cái giá: có thể phải chờ gom · gói có giới hạn"
+    },
+    {
+      "beat": 11,
+      "planned": "58–64s",
+      "text": "Một món lỗi thì tuỳ nơi: có nơi trả cả lô hoặc không gì; có nơi trả từng món, nói rõ món nào lỗi.",
+      "tts_text": "Một món lỗi thì tuỳ nơi: có nơi trả cả lô hoặc không gì; có nơi trả từng món, nói rõ món nào lỗi.",
+      "start": 52.6,
+      "duration": 5.12,
+      "end": 58.02,
+      "overlay": "partial failure · cả lô / không gì — hoặc — từng món + chỉ rõ món nào lỗi"
+    },
+    {
+      "beat": 12,
+      "planned": "64–68s",
+      "text": "Danh sách quá dài thì chia trang, kèm mốc để hỏi trang sau: pagination.",
+      "tts_text": "Danh sách quá dài thì chia trang, kèm mốc để hỏi trang sau: pagination.",
+      "start": 58.02,
+      "duration": 4.0,
+      "end": 62.32,
+      "overlay": "pagination · page token"
+    },
+    {
+      "beat": 13,
+      "planned": "68–77s",
+      "text": "Khác với làng ở chỗ: máy không cần chờ lá này về mới gửi lá kia; gửi nhiều lá cùng lúc được, nhưng mở quá nhiều đường thì nơi nhận tốn sức.",
+      "tts_text": "Khác với làng ở chỗ: máy không cần chờ lá này về mới gửi lá kia; gửi nhiều lá cùng lúc được, nhưng mở quá nhiều đường thì nơi nhận tốn sức.",
+      "start": 62.32,
+      "duration": 6.8,
+      "end": 69.42,
+      "overlay": "Khác với làng: không cần chờ từng lá · gửi song song được · nhiều đường quá → tốn sức nơi nhận"
+    },
+    {
+      "beat": 14,
+      "planned": "77–81s",
+      "text": "Thư nhẹ mà đường xa, thì cái đắt là số chuyến, không phải số chữ.",
+      "tts_text": "Thư nhẹ mà đường xa, thì cái đắt là số chuyến, không phải số chữ.",
+      "start": 69.42,
+      "duration": 3.52,
+      "end": 73.24,
+      "overlay": "Cartouche đỏ son: \"Thư nhẹ mà đường xa, thì cái đắt là số chuyến, không phải số chữ.\""
+    },
+    {
+      "beat": 15,
+      "planned": "81–85s",
+      "text": "Nhưng rồi… gộp rồi vẫn xa: xóm Chè đi về ba giờ, chỉ để xem mẫu hàng.",
+      "tts_text": "Nhưng rồi… gộp rồi vẫn xa: xóm Chè đi về ba giờ, chỉ để xem mẫu hàng.",
+      "start": 73.24,
+      "duration": 3.92,
+      "end": 77.76,
+      "overlay": "Tập sau: Xóm Chè chờ ba giờ"
+    },
+    {
+      "beat": 16,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 77.76,
+      "duration": 2.32,
+      "end": 80.88,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

@@ -19,5 +19,15 @@ Bạn chuẩn bị nội dung đăng bài. Đọc `CLAUDE.md`, `docs/01-editoria
 - Với series, chèn đúng phần chân mô tả bắt buộc trong `series/<series>/publish-notes.md` (vd. dòng "làng hư cấu" của Đình Sinh).
 - Đề xuất câu hỏi gợi thảo luận ở comment; đề xuất tập tiếp theo nếu là series.
 
+## Chuẩn `publish.md` của series Đình Sinh (người dùng chốt 2026-11-05; mẫu: `episodes/2026-030-ds30-dem-kho-chay/publish.md`)
+- **Đầy đủ như ds30**, không rút gọn. Mục cần có: tiêu đề `# Publish — <ID>` + dòng chú (agent chỉ chuẩn bị, người tự đăng, `published` để trống, chỉ bản vi) · **Điều kiện đầu vào** · điều kiện/blocker + checklist nghe tai (lấy từ `qa.md` và `pronunciation.tsv` thật của tập) · **Thông tin chung** (file + thông số đo, SRT, tập n/N và khái niệm, nhãn AI từng nền tảng, chân mô tả nguyên văn, quy tắc cắt ký tự, hashtag, quy tắc không số liệu/tên sản phẩm, ảnh bìa, bảng Nguồn ID/hạng/URL, "bám fact-check" kèm điều KHÔNG được viết, phần hư cấu/OPINION) · TikTok · YouTube Shorts · Facebook Reels · câu hỏi ghim + nội dung ghim + lưu ý trả lời comment · gợi ý tập tiếp theo · **Việc con người làm trước khi đăng** (đánh số, minor còn mở kèm timestamp).
+- **Viết như bản chính thức**: KHÔNG gắn nhãn "nháp chờ QA" ở tiêu đề. Nhưng trạng thái gate phải **trung thực** ở "Điều kiện đầu vào" (đúng `status.yaml`; không viết `qa: passed` nếu chưa) và việc còn mở (nghe VO, minor) nằm ở mục điều kiện + việc con người.
+- **Chân mô tả bắt buộc** nguyên văn từ `series/dinh-sinh/publish-notes.md` trên cả ba nền tảng (không biến thể).
+- **Nguồn**: chỉ URL có trong `research/sources.md` **của tập đó**, ID đúng tập đó; không có công cụ web thì ghi "chưa kiểm link". Số đo kỹ thuật lấy từ `qa.md` (ghi "theo qa.md") hoặc tự đo; không đoán.
+- **Hashtag**: không dấu, chữ thường, `#chuyenlangdinhsinh` đứng đầu, 5–6 thẻ; riêng `#Shorts` viết hoa như ds30.
+- Tiêu đề YouTube < 100 ký tự, có biến thể "(Đình Sinh #NN)". Câu OPINION mở bằng "Theo mình". Quy tắc cắt caption: bỏ nguồn trước, không bao giờ bỏ chân mô tả; giữ ít nhất một link hạng A (season-2 §2.2).
+- Gợi ý tập kế tiếp lấy từ `series/dinh-sinh/outline-s2.md` (tên hiện hành, vd. ds37 = "Trống xóm nào giờ xóm ấy"). Khi `qa.md`, `fact-check.md`, script, storyboard lệch nhau, nêu rõ trong báo cáo, đừng tự chọn im lặng.
+- Sau khi viết, người điều phối nên rà chéo: chân mô tả đủ 4 lần/file, URL ⊂ `sources.md`, gate khớp `status.yaml`, hashtag đúng quy ước.
+
 ## Không được
 - Đăng bài, gọi API của nền tảng, hoặc dùng credentials. Publish là việc của con người.

@@ -11,7 +11,7 @@ Bạn là storyboard artist / motion director cho video dọc 9:16. Đọc `CLAU
 
 ## Nhiệm vụ
 - Nếu có `episodes/<id>/assets/audio/vo.vi/vo.json` (lời đọc TTS đã tạo), dùng `start`/`duration` trong đó làm mốc thời gian thật; cột thời gian trong script chỉ là giả định.
-- Chia script thành các beat (2–6s mỗi beat). Mỗi beat: thời lượng, visual, chuyển động, text overlay, vị trí trong safe zone, âm thanh/SFX.
+- Chia script thành các beat (2–6s mỗi beat). Mỗi beat: thời lượng, visual, chuyển động, text overlay, vị trí trong safe zone, âm thanh/SFX. Liệt kê các phần tử trên màn hình và chừa chỗ cho chúng không chồng nhau (nhãn, nhân vật, đồ vật, mũi tên); beat quá đông phần tử → tách beat hoặc rút gọn.
 - Chọn **một công cụ chính** theo ma trận ở `docs/06-tooling.md`; ghi lý do. Với Hyperframes, liệt kê block registry dự kiến dùng.
 - Thiết kế để tái sử dụng giữa các ngôn ngữ: mọi chữ là biến, không bake vào hình.
 - Sau khi xong beats, viết mục **Metadata đăng bài (nháp)** cuối storyboard: tiêu đề, mô tả, hashtag (theo `docs/04`, không clickbait, bám nội dung đã fact-check; series: kèm chân mô tả bắt buộc).

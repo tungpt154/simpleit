@@ -1,0 +1,206 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 1.48,
+    "text": "Trang ghi chỗ quầy vẫn còn quầy"
+  },
+  {
+    "beat": 1,
+    "t0": 1.48,
+    "t1": 3.68,
+    "text": "này. Quầy đã đóng từ hôm qua."
+  },
+  {
+    "beat": 2,
+    "t0": 3.74,
+    "t1": 6.1,
+    "text": "Làng giờ có năm xóm. Xóm Gốm tự giữ trang"
+  },
+  {
+    "beat": 2,
+    "t0": 6.1,
+    "t1": 8.14,
+    "text": "ghi chỗ các quầy của mình, chép tay."
+  },
+  {
+    "beat": 3,
+    "t0": 8.2,
+    "t1": 10.68,
+    "text": "Lúc ba quầy: cả tháng mới đổi một lần."
+  },
+  {
+    "beat": 4,
+    "t0": 10.74,
+    "t1": 13.38,
+    "text": "Lúc hai mươi quầy: mở theo mẻ lò, hết hàng là"
+  },
+  {
+    "beat": 4,
+    "t0": 13.38,
+    "t1": 16.02,
+    "text": "đóng. Sáng mở, chiều đóng, chép không kịp."
+  },
+  {
+    "beat": 5,
+    "t0": 16.08,
+    "t1": 17.62,
+    "text": "Thư hỏi giá của chị Lái tới quầy đã"
+  },
+  {
+    "beat": 5,
+    "t0": 17.62,
+    "t1": 20.24,
+    "text": "đóng. Quầy mới mở thì không ai biết."
+  },
+  {
+    "beat": 6,
+    "t0": 20.3,
+    "t1": 22.78,
+    "text": "Ông Sành đổi lệ. Quầy mở thì tự báo người đầu"
+  },
+  {
+    "beat": 6,
+    "t0": 22.78,
+    "t1": 25.43,
+    "text": "mối. Cứ một khắc nhắn: \"vẫn mở\". Dọn hàng thì"
+  },
+  {
+    "beat": 6,
+    "t0": 25.43,
+    "t1": 27.9,
+    "text": "xin gạch tên. Im quá lâu thì bị gạch ngang."
+  },
+  {
+    "beat": 7,
+    "t0": 27.96,
+    "t1": 30.72,
+    "text": "Cái giá: đầu mối ốm là không ai tìm được quầy."
+  },
+  {
+    "beat": 7,
+    "t0": 30.72,
+    "t1": 33.0,
+    "text": "Quầy sập lò, danh sách vẫn ghi mở một lúc."
+  },
+  {
+    "beat": 8,
+    "t0": 33.06,
+    "t1": 36.06,
+    "text": "Trong hệ thống, đây là service discovery:"
+  },
+  {
+    "beat": 8,
+    "t0": 36.06,
+    "t1": 37.98,
+    "text": "tìm xem dịch vụ đang chạy ở những đâu, ngay"
+  },
+  {
+    "beat": 8,
+    "t0": 37.98,
+    "t1": 41.14,
+    "text": "lúc cần. Danh sách ấy là service registry."
+  },
+  {
+    "beat": 9,
+    "t0": 41.2,
+    "t1": 43.9,
+    "text": "Máy tự báo khi mở là self-registration, rồi gửi"
+  },
+  {
+    "beat": 9,
+    "t0": 43.9,
+    "t1": 46.34,
+    "text": "heartbeat định kỳ để gia hạn; im quá hạn thì bị"
+  },
+  {
+    "beat": 9,
+    "t0": 46.34,
+    "t1": 49.28,
+    "text": "gạch. Hoặc có bên khác theo dõi, đăng ký thay."
+  },
+  {
+    "beat": 10,
+    "t0": 49.34,
+    "t1": 52.56,
+    "text": "Bên gọi tự hỏi danh sách rồi chọn máy: client-side. Hay gửi"
+  },
+  {
+    "beat": 10,
+    "t0": 52.56,
+    "t1": 56.06,
+    "text": "tới một bộ định tuyến đứng giữa, nó hỏi thay: server-side."
+  },
+  {
+    "beat": 11,
+    "t0": 56.12,
+    "t1": 59.04,
+    "text": "Cái giá: registry thành chỗ phải luôn sống,"
+  },
+  {
+    "beat": 11,
+    "t0": 59.04,
+    "t1": 61.8,
+    "text": "cần dự phòng. Danh sách có thể trễ một lúc."
+  },
+  {
+    "beat": 12,
+    "t0": 61.86,
+    "t1": 64.14,
+    "text": "Danh sách chỉ nói máy ở đâu, không chứng minh bên"
+  },
+  {
+    "beat": 12,
+    "t0": 64.14,
+    "t1": 67.62,
+    "text": "trả lời là thật. Người gọi phải tự kiểm khi kết nối."
+  },
+  {
+    "beat": 13,
+    "t0": 67.68,
+    "t1": 69.8,
+    "text": "Khác với làng ở chỗ: máy có thể vẫn nhắn \"vẫn"
+  },
+  {
+    "beat": 13,
+    "t0": 69.8,
+    "t1": 72.2,
+    "text": "mở\" đều đặn mà không phục vụ được ai. Muốn"
+  },
+  {
+    "beat": 13,
+    "t0": 72.2,
+    "t1": 74.24,
+    "text": "biết làm được việc không, phải kiểm riêng."
+  },
+  {
+    "beat": 14,
+    "t0": 74.3,
+    "t1": 75.89,
+    "text": "Quầy đổi từng ngày thì danh sách không chép"
+  },
+  {
+    "beat": 14,
+    "t0": 75.89,
+    "t1": 78.7,
+    "text": "tay được. Mở thì báo, im lâu thì gạch."
+  },
+  {
+    "beat": 15,
+    "t0": 78.76,
+    "t1": 80.32,
+    "text": "Nhưng rồi… có kẻ đứng đúng chỗ quầy"
+  },
+  {
+    "beat": 15,
+    "t0": 80.32,
+    "t1": 82.44,
+    "text": "vừa đóng, xưng là quầy xóm Gốm."
+  },
+  {
+    "beat": 16,
+    "t0": 82.8,
+    "t1": 85.36,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

@@ -1,0 +1,7 @@
+# Từ điển tập33; QA nghe toàn cụm trước chốt. Chữ phụ đề giữ nguyên.
+term	tts	status	note
+TLS	ti-el-ét	ear-ok	Đọc từng chữ; xác nhận bằng ASR và nghe lại; Người dùng nghe và xác nhận ok 2026-11-05
+CA	xi-ây	ear-ok	Certificate Authority, không đọc như từ ca; Người dùng nghe và xác nhận ok 2026-11-05
+handshake		ear-ok	Nhịp8; Người dùng nghe và xác nhận ok 2026-11-05
+confidentiality		ear-ok	Nhịp9; Người dùng nghe và xác nhận ok 2026-11-05
+certificate		ear-ok	Nhịp10; Người dùng nghe và xác nhận ok 2026-11-05

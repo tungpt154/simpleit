@@ -118,3 +118,44 @@ Chấp nhận S5 ở hạng A **bổ trợ**: là tài liệu chính thức đã
 | N1 | header script | Ghi 328 (tính toán) thay vì số đo 326 | minor | Sửa header thành 326 (đo bằng lệnh bible §6, 2026-11-01). |
 
 **Verdict:** **passed** — 0 blocker · 0 major · 1 minor mới (N1, không chặn).
+
+
+## Re-check độc lập (v4) — 2026-11-04
+
+- **Script đã kiểm:** `script.vi.md`, v4 (2026-11-03), SHA-256 `371043cd5571c9c2398f824f2da1c92724ea09c9e101373d9b2c61896aa93541`.
+- **Người/agent kiểm:** fact-checker độc lập với người dựng; không sửa script.
+- **Verdict hiện hành: passed** — 0 blocker · 0 major · 0 minor mới trong nội dung sản xuất. Các bảng v1/v2 phía trên là lịch sử, không phải phiên bản hiện hành.
+
+### Nguồn tự mở lại
+
+Ngày 2026-11-04, mở và đọc trực tiếp RFC 3466 §2.4/§3, RFC 6707 §1.1, RFC 9111 §4.1/§4.2/§5.2.2.7, RFC 8007 §2.1/§4.1 (bản `.txt`, bản HTML bị 429), Microsoft CDN guidance và Caching guidance, CloudFront HowCloudFrontWorks, Azure Front Door Cache purging, ITU-T G.114 (05/2003), PDF Annex A Table A.1 và Note 1. URL tương ứng là S1–S7, S9, S11 trong `research/sources.md`. S11 chuyển hướng sang [trang Cache purge mới](https://learn.microsoft.com/en-us/azure/frontdoor/cache-purge); nội dung về thời gian lan truyền vẫn còn. S8 và S10 không cần cho kết luận vòng này: không dùng ví dụ Steam, không có phát biểu về cache trình duyệt/proxy trong VO hay overlay.
+
+### Đối chiếu mọi nhóm khẳng định VO và on-screen
+
+| Nhịp | Loại | Khẳng định được kiểm | Nguồn / kết quả |
+|---|---|---|---|
+| 1–2 | ASSUMPTION | Ba giờ đi đường; năm xóm; bà Thơm ở xóm Chè xa nhất | verified về tính nhất quán với season-2 §1/§3 và outline-s2 hàng 35. Con số hư cấu, không phải benchmark. Hook được nội dung chứng minh. |
+| 3–5 | ASSUMPTION | Một chuyến mua cả mùa; buôn nhiều vẫn mất ba giờ mỗi chuyến; gộp thư không rút ngắn con đường | Không có tuyên bố số liệu thật. Phân biệt đúng batching (số lượt) và khoảng cách (thời gian mỗi lượt). |
+| 6 | ASSUMPTION / ánh xạ FACT | Cụ Bá chốt quầy nhánh giữ bản sao ít đổi; giá chốt đơn và trừ kho về kho chính | S1 §3 cho phép đưa bản sao tới trước; S6 cho phép cache chọn lọc và giữ dữ liệu có thẩm quyền ở nguồn. Đây là lựa chọn để đáp ứng độ đúng, không phải luật rằng giá không được cache. Cụ Bá quyết, bà Thơm góp ý: khớp quy tắc ngày 03/11. |
+| 7 | ASSUMPTION / ánh xạ FACT | Thêm quầy để quản lý; bỏ bản cũ có khi chậm; hỏi giá vẫn chờ | S5 phần Challenges; S4 §2.1/§4.1 và S11: việc xoá có thời gian thực hiện/lan truyền. S7 cho yêu cầu động về origin. verified. |
+| 8–9 | FACT | CDN, tên mở rộng, origin giữ bản gốc, edge gần người dùng giữ bản sao | S1 §2.4/§3, S2 §1.1, S5. verified. CDN có cả hai cách mở rộng Delivery/Distribution; cách dùng trên hình hợp lệ. |
+| 10 | FACT | Quãng đường ảnh hưởng thời gian truyền; bản sao gần làm mỗi lượt ngắn hơn, số lượt không đổi; gần theo độ trễ | S9 Table A.1 là cơ sở độ trễ truyền phụ thuộc chiều dài, không đưa hệ số lên phim. S7 chọn POP theo độ trễ; S1 §2.4 còn xét điều kiện mạng và tải. verified trong phép so sánh cùng yêu cầu, không nói khoảng cách là nguyên nhân duy nhất. |
+| 11 | FACT | Nội dung ít đổi, dùng chung thích hợp cho edge; nội dung động/riêng thường về origin | S5, S6, S7, S3 private. verified; chữ “thường” giữ sắc thái, không phủ định khả năng cache nội dung động hay tăng tốc kết nối. |
+| 12 | FACT | TTL là hạn dùng; bản sao có thể khác gốc khi còn hạn; purge xoá sớm nhưng không tức thì | S3 §4.2 cho phép dùng bản fresh không hỏi lại gốc; S5 dùng thuật ngữ TTL; S4 phân biệt purge với invalidate; S11 xác nhận thời gian lan truyền. verified. “Có thể cũ” không đồng nghĩa HTTP-stale: bản còn fresh theo cache vẫn có thể khác trạng thái origin hiện tại. |
+| 13 | FACT | Edge thường lấy khi người đầu tiên hỏi rồi giữ cho người sau | S1 §3 có cả pre-positioning và fetch on demand; S2 §1.1 và S7 mô tả lấy theo yêu cầu. verified; không nói mọi CDN đều bắt buộc theo một cơ chế. |
+| 14 | OPINION | Ít đổi đặt gần; cần đúng từng lúc hỏi kho | Được đánh dấu là câu kết series; khớp S6 và lựa chọn ở nhịp 6, không thành quy tắc cấm cache giá. |
+| 15 | ASSUMPTION | Khách các xóm tới xóm Chợ; mỗi phường kiểm thẻ một kiểu | Khớp outline-s2 hàng 35–36 và tên tập sau. |
+| Outro | CTA | Câu follow/ấn thích | Khớp nguyên văn outro.vi.txt; render.py thêm một lần. |
+
+### Từng cảnh báo bắt buộc của tập 35
+
+- **CDN không làm dữ liệu động gần hơn nếu vẫn về origin:** đạt ở nhịp 6/11; hình phiếu chốt đơn phải giữ đường về kho.
+- **Không được nói CDN vô dụng với dữ liệu động:** đạt; không có câu tuyệt đối này, vẫn giữ “thường”.
+- **Gần lại giảm thời gian mỗi lượt, không giảm số lượt:** đạt ở nhịp 4/10. Hình phải so cùng số lượt và tránh tự thêm số mili giây.
+- **Purge không tức thì:** đạt ở nhịp 7/12; không được dựng xoá đồng thời mọi bản sao ngay khi gõ lệnh.
+
+### Độ dài, thuật ngữ, mã và an toàn
+
+Lệnh chuẩn mùa 2 chạy nguyên văn tại repo: `awk -F'|' '/^\| [0-9]/{print $4}' episodes/2026-035-ds35-xom-che-cho-ba-gio/script.vi.md | wc -w` → **319**, đạt trần 330, khớp header v4. Chưa đo lời đọc thật; production phải lấy timeline từ VO mới và QA phải nghe toàn bộ, không coi phép đếm là bằng chứng 90 giây. Không có code, API, benchmark, phiên bản sản phẩm, dữ liệu thật hay PII trên hình. Thuật ngữ đều có diễn giải hoặc ánh xạ hình theo script; khi dựng cần giữ đầy đủ nhãn tiếng Việt, nhất là latency = độ trễ. Metadata số đếm v1/v2 còn ở phần lịch sử script chỉ là ghi chú cũ, header v4 là hiện hành.
+
+Không thay đổi nội dung kỹ thuật sau v2: v3/v4 sửa thế giới xóm, ba ngày thành ba giờ, chủ thể bà Thơm và cụ Bá chốt. Mọi sửa đều được kiểm lại như trên. Đủ điều kiện chuyển sang storyboard/production; QA vẫn pending và chỉ được pass sau kiểm bản xuất.

@@ -1,0 +1,151 @@
+1
+00:00:00,000 --> 00:00:01,640
+Bốn phường, bốn chỗ kiểm tra thẻ
+
+2
+00:00:01,640 --> 00:00:04,000
+bài… mà người lạ vẫn lọt vào.
+
+3
+00:00:04,060 --> 00:00:05,500
+Làng Đình Sinh giờ tràn ra ngoài cổng
+
+4
+00:00:05,500 --> 00:00:08,660
+làng cũ. Bốn phường than, rèn, nồi, sửa
+
+5
+00:00:08,660 --> 00:00:10,860
+xe, mỗi phường mở cổng riêng ra đường.
+
+6
+00:00:10,920 --> 00:00:13,230
+Mỗi phường tự kiểm tra thẻ bài, phát thẻ
+
+7
+00:00:13,230 --> 00:00:15,560
+tre, ghi sổ. Khách thưa thì không sao.
+
+8
+00:00:15,620 --> 00:00:17,500
+Khách đông: chị Lái đi ba phường,
+
+9
+00:00:17,500 --> 00:00:19,940
+trình thẻ bài ba lần, xếp hàng ba lần.
+
+10
+00:00:20,000 --> 00:00:22,020
+Khách xóm Chè đi lạc. Phường nồi bận, quên
+
+11
+00:00:22,020 --> 00:00:24,240
+kiểm tra thẻ bài, người lạ đi thẳng vào.
+
+12
+00:00:24,300 --> 00:00:26,560
+Cụ Bá dựng một trạm ở cổng Đình Sinh: kiểm tra
+
+13
+00:00:26,560 --> 00:00:29,620
+thẻ bài một lần, phát thẻ tre, ghi sổ, chỉ đường.
+
+14
+00:00:29,620 --> 00:00:32,013
+Phường vẫn tự xem sổ quyền. Giá: khách thêm một
+
+15
+00:00:32,013 --> 00:00:34,540
+chặng, trạm thành chỗ khách nào cũng phải qua.
+
+16
+00:00:34,600 --> 00:00:37,560
+Trong hệ thống, trạm ấy là API gateway, một
+
+17
+00:00:37,560 --> 00:00:39,720
+lối vào chung cho các service phía sau.
+
+18
+00:00:39,780 --> 00:00:41,400
+Mọi yêu cầu từ ngoài vào qua gateway
+
+19
+00:00:41,400 --> 00:00:42,880
+trước, rồi được chuyển tới đúng
+
+20
+00:00:42,880 --> 00:00:45,620
+service. Gọi là định tuyến, routing.
+
+21
+00:00:45,680 --> 00:00:47,080
+Việc service nào cũng phải làm: xác
+
+22
+00:00:47,080 --> 00:00:49,160
+thực, giới hạn tần suất, ghi log.
+
+23
+00:00:49,160 --> 00:00:51,120
+Gateway có thể làm thay, một lần.
+
+24
+00:00:51,180 --> 00:00:53,560
+Cái giá: mọi yêu cầu thêm một chặng.
+
+25
+00:00:53,560 --> 00:00:55,600
+Một bản gateway thì hỏng là đứng cả,
+
+26
+00:00:55,600 --> 00:00:57,500
+quá tải là nghẽn, nên chạy nhiều bản.
+
+27
+00:00:57,560 --> 00:00:59,880
+Gateway hợp với kiểm tra thô. Ai được làm gì
+
+28
+00:00:59,880 --> 00:01:02,760
+với dữ liệu nào, service vẫn nên tự kiểm tra.
+
+29
+00:01:02,820 --> 00:01:04,900
+Khác với làng ở chỗ: luỹ tre trong hệ thống
+
+30
+00:01:04,900 --> 00:01:07,600
+không tự mọc. Service còn mở cửa ra ngoài
+
+31
+00:01:07,600 --> 00:01:09,320
+thì người ta đi vòng, nên phải cấu hình
+
+32
+00:01:09,320 --> 00:01:11,460
+để yêu cầu từ ngoài chỉ vào qua gateway.
+
+33
+00:01:11,520 --> 00:01:12,780
+Việc nào phường nào cũng phải
+
+34
+00:01:12,780 --> 00:01:14,510
+làm thì nên làm một lần ở cổng.
+
+35
+00:01:15,020 --> 00:01:16,720
+Nhưng rồi… trạm ghi giờ theo trống Đình
+
+36
+00:01:16,720 --> 00:01:19,500
+Sinh, thư xóm Chè ghi theo trống xóm Chè.
+
+37
+00:01:19,860 --> 00:01:21,060
+Follow kênh và ấn thích
+
+38
+00:01:21,060 --> 00:01:22,420
+để không bỏ lỡ video mới!

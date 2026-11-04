@@ -1,0 +1,319 @@
+{
+  "total": 83.46,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Lá thư hỏi giá qua mấy tay… tới nơi, giá đã khác.",
+      "tts_text": "Lá thư hỏi giá qua mấy tay… tới nơi, giá đã khác.",
+      "start": 0.0,
+      "duration": 2.8,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "lá thư",
+          "đã cứ"
+        ]
+      ],
+      "end": 3.1,
+      "overlay": "Qua mấy tay — tới nơi, giá đã khác"
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng giờ có năm xóm. Bà Hai hỏi giá xóm Gốm, thư qua lái đò, qua trạm xóm Chài.",
+      "tts_text": "Làng giờ có năm xóm. Bà Hai hỏi giá xóm Gốm, thư qua lái đò, qua trạm xóm Chài.",
+      "start": 3.1,
+      "duration": 4.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "giá",
+          "ra"
+        ],
+        [
+          "thư",
+          "khư"
+        ],
+        [
+          "đò",
+          "đỏ"
+        ],
+        [
+          "trạm",
+          "chặng"
+        ]
+      ],
+      "end": 8.12,
+      "overlay": "Cartouche: Làng Đình Sinh · 5 xóm · Bà Hai → lái đò → trạm xóm Chài → quầy xóm Gốm"
+    },
+    {
+      "beat": 3,
+      "planned": "10–16s",
+      "text": "Qua một tay: bị đọc trộm. Qua hai tay: \"mười quan\" thành \"mười lăm\". Có lá vào tay kẻ giả quầy Gốm.",
+      "tts_text": "Qua một tay: bị đọc trộm. Qua hai tay: \"mười quan\" thành \"mười lăm\". Có lá vào tay kẻ giả quầy Gốm.",
+      "start": 8.12,
+      "duration": 5.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "đọc",
+          "độc"
+        ]
+      ],
+      "end": 13.78,
+      "overlay": "1 tay: bị đọc trộm · 2 tay: bị sửa giá · Kẻ giả quầy nhận thay"
+    },
+    {
+      "beat": 4,
+      "planned": "16–24s",
+      "text": "Cam bày cách: trước khi làm ăn, mỗi bên gửi một phần, ghép ra một chìa chung khoá tráp thư. Người mang thấy hết, vẫn không ghép được.",
+      "tts_text": "Cam bày cách: trước khi làm ăn, mỗi bên gửi một phần, ghép ra một chìa chung khoá tráp thư. Người mang thấy hết, vẫn không ghép được.",
+      "start": 13.78,
+      "duration": 6.88,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cam bày",
+          "trong bảy"
+        ],
+        [
+          "ghép",
+          "gép"
+        ],
+        [
+          "chìa chung",
+          "chia trung"
+        ],
+        [
+          "tráp",
+          "chắp"
+        ],
+        [
+          "ghép",
+          "gép"
+        ]
+      ],
+      "end": 20.96,
+      "overlay": "Hai bên cùng góp → một chìa chung · người mang: thấy hết, không ghép được"
+    },
+    {
+      "beat": 5,
+      "planned": "24–35s",
+      "text": "Xóm Gốm đưa giấy chứng nhận có dấu người bảo chứng bà Hai tin, rồi đóng dấu riêng lên lần trao đổi này. Bà Hai kiểm hai dấu, và tên trên giấy đúng là xóm Gốm.",
+      "tts_text": "Xóm Gốm đưa giấy chứng nhận có dấu người bảo chứng bà Hai tin, rồi đóng dấu riêng lên lần trao đổi này. Bà Hai kiểm hai dấu, và tên trên giấy đúng là xóm Gốm.",
+      "start": 20.96,
+      "duration": 7.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xóm",
+          "sông"
+        ],
+        [
+          "xóm",
+          "sông"
+        ]
+      ],
+      "end": 28.94,
+      "overlay": "Bà Hai kiểm 3 thứ: ① dấu người bảo chứng ② dấu riêng xóm Gốm trên lần trao đổi này ③ tên trên giấy = \"xóm Gốm\""
+    },
+    {
+      "beat": 6,
+      "planned": "35–39s",
+      "text": "Cái giá: thêm một lượt đi về lúc đầu; thư vẫn có thể bị giữ lại.",
+      "tts_text": "Cái giá: thêm một lượt đi về lúc đầu; thư vẫn có thể bị giữ lại.",
+      "start": 28.94,
+      "duration": 3.92,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cái giá",
+          ""
+        ]
+      ],
+      "end": 33.16,
+      "overlay": "Cái giá: +1 lượt đi về lúc bắt đầu · thư vẫn có thể bị giữ lại"
+    },
+    {
+      "beat": 7,
+      "planned": "39–43s",
+      "text": "Trong hệ thống, đây là TLS: bảo vệ dữ liệu trên đường truyền.",
+      "tts_text": "Trong hệ thống, đây là ti-el-ét: bảo vệ dữ liệu trên đường truyền.",
+      "start": 33.16,
+      "duration": 3.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ti el ét",
+          "tls"
+        ],
+        [
+          "đường",
+          "bường"
+        ]
+      ],
+      "end": 37.22,
+      "overlay": "TLS · Transport Layer Security · bảo vệ dữ liệu trên đường truyền"
+    },
+    {
+      "beat": 8,
+      "planned": "43–49s",
+      "text": "Lúc bắt tay, handshake, hai bên góp phần tạo khoá chung. Kẻ nghe hết đường mạng vẫn không suy ra được khoá.",
+      "tts_text": "Lúc bắt tay, handshake, hai bên góp phần tạo khoá chung. Kẻ nghe hết đường mạng vẫn không suy ra được khoá.",
+      "start": 37.22,
+      "duration": 5.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lúc",
+          "cũng"
+        ],
+        [
+          "góp",
+          "có"
+        ],
+        [
+          "kẻ nghe",
+          "kể ngày"
+        ]
+      ],
+      "end": 43.2,
+      "overlay": "handshake · mỗi bên gửi một phần → cùng một khoá phiên · mỗi lần bắt tay một khoá mới"
+    },
+    {
+      "beat": 9,
+      "planned": "49–55s",
+      "text": "Sau đó, chỉ hai đầu đọc được nội dung, confidentiality. Sửa trên đường thì bên nhận phát hiện, cắt kết nối, integrity.",
+      "tts_text": "Sau đó, chỉ hai đầu đọc được nội dung, confidentiality. Sửa trên đường thì bên nhận phát hiện, cắt kết nối, integrity.",
+      "start": 43.2,
+      "duration": 6.88,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 50.38,
+      "overlay": "confidentiality = chỉ hai đầu đọc được nội dung · integrity = bị sửa → phát hiện → cắt kết nối"
+    },
+    {
+      "beat": 10,
+      "planned": "55–62s",
+      "text": "Server đưa certificate có chữ ký CA, rồi ký lên lần bắt tay. Máy bạn kiểm như bà Hai, theo danh sách CA mình tin.",
+      "tts_text": "Server đưa certificate có chữ ký xi-ây, rồi ký lên lần bắt tay. Máy bạn kiểm như bà Hai, theo danh sách xi-ây mình tin.",
+      "start": 50.38,
+      "duration": 6.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xi ây",
+          "ca"
+        ],
+        [
+          "lên",
+          "liên"
+        ],
+        [
+          "bắt tay",
+          "bà tài"
+        ],
+        [
+          "xi ây",
+          "ca"
+        ]
+      ],
+      "end": 57.4,
+      "overlay": "certificate (chữ ký của CA) · khoá riêng của server → chỉ để ký lên handshake · kiểm: CA có trong danh sách máy bạn tin · chữ ký khớp · tên đúng nơi cần tới"
+    },
+    {
+      "beat": 11,
+      "planned": "62–69s",
+      "text": "TLS không bảo đảm thư tới nơi, không lo máy ở hai đầu. Cái giá: một lượt đi về khi mở kết nối, không phải mỗi yêu cầu.",
+      "tts_text": "ti-el-ét không bảo đảm thư tới nơi, không lo máy ở hai đầu. Cái giá: một lượt đi về khi mở kết nối, không phải mỗi yêu cầu.",
+      "start": 57.4,
+      "duration": 6.48,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "ti el ét",
+          "els"
+        ]
+      ],
+      "end": 64.18,
+      "overlay": "⚠ Không bảo đảm tới nơi · Không lo máy ở hai đầu · Cái giá: +1 lượt đi về / kết nối (không phải / yêu cầu)"
+    },
+    {
+      "beat": 12,
+      "planned": "69–76s",
+      "text": "Khác với làng ở chỗ: chìa không ghép từ mảnh. Mỗi bên giữ kín một phần; người mang thiếu nó, không tính ra chìa.",
+      "tts_text": "Khác với làng ở chỗ: chìa không ghép từ mảnh. Mỗi bên giữ kín một phần; người mang thiếu nó, không tính ra chìa.",
+      "start": 64.18,
+      "duration": 6.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khác với làng ở chỗ chìa",
+          "chỉa"
+        ],
+        [
+          "chìa",
+          "chỉa"
+        ]
+      ],
+      "end": 70.48,
+      "overlay": "Khác với làng: mỗi bên giữ kín một phần · trên đường chỉ có phần công khai"
+    },
+    {
+      "beat": 13,
+      "planned": "76–83s",
+      "text": "Thư an toàn không phải vì người mang tốt bụng, mà vì người mang không đọc được, và sửa thì bị lộ ngay.",
+      "tts_text": "Thư an toàn không phải vì người mang tốt bụng, mà vì người mang không đọc được, và sửa thì bị lộ ngay.",
+      "start": 70.48,
+      "duration": 4.96,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "thư",
+          "thứ"
+        ]
+      ],
+      "end": 75.74,
+      "overlay": "Cartouche đỏ son: \"Thư an toàn không phải vì người mang tốt bụng, mà vì người mang không đọc được, và sửa thì bị lộ ngay.\""
+    },
+    {
+      "beat": 14,
+      "planned": "83–88s",
+      "text": "Nhưng rồi… bà Hai đặt một trăm món gốm, mỗi món một lá thư, một chuyến đò.",
+      "tts_text": "Nhưng rồi… bà Hai đặt một trăm món gốm, mỗi món một lá thư, một chuyến đò.",
+      "start": 75.74,
+      "duration": 4.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nhưng rồi",
+          "hình dồi"
+        ],
+        [
+          "gốm",
+          "cốm"
+        ],
+        [
+          "đò",
+          "đỏ"
+        ]
+      ],
+      "end": 80.34,
+      "overlay": "Tập sau: Một trăm lá thư cho một trăm cái bát"
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 80.34,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 83.46,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

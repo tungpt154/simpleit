@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:01,480
+Trang ghi chỗ quầy vẫn còn quầy
+
+2
+00:00:01,480 --> 00:00:03,680
+này. Quầy đã đóng từ hôm qua.
+
+3
+00:00:03,740 --> 00:00:06,100
+Làng giờ có năm xóm. Xóm Gốm tự giữ trang
+
+4
+00:00:06,100 --> 00:00:08,140
+ghi chỗ các quầy của mình, chép tay.
+
+5
+00:00:08,200 --> 00:00:10,680
+Lúc ba quầy: cả tháng mới đổi một lần.
+
+6
+00:00:10,740 --> 00:00:13,380
+Lúc hai mươi quầy: mở theo mẻ lò, hết hàng là
+
+7
+00:00:13,380 --> 00:00:16,020
+đóng. Sáng mở, chiều đóng, chép không kịp.
+
+8
+00:00:16,080 --> 00:00:17,620
+Thư hỏi giá của chị Lái tới quầy đã
+
+9
+00:00:17,620 --> 00:00:20,240
+đóng. Quầy mới mở thì không ai biết.
+
+10
+00:00:20,300 --> 00:00:22,780
+Ông Sành đổi lệ. Quầy mở thì tự báo người đầu
+
+11
+00:00:22,780 --> 00:00:25,430
+mối. Cứ một khắc nhắn: "vẫn mở". Dọn hàng thì
+
+12
+00:00:25,430 --> 00:00:27,900
+xin gạch tên. Im quá lâu thì bị gạch ngang.
+
+13
+00:00:27,960 --> 00:00:30,720
+Cái giá: đầu mối ốm là không ai tìm được quầy.
+
+14
+00:00:30,720 --> 00:00:33,000
+Quầy sập lò, danh sách vẫn ghi mở một lúc.
+
+15
+00:00:33,060 --> 00:00:36,060
+Trong hệ thống, đây là service discovery:
+
+16
+00:00:36,060 --> 00:00:37,980
+tìm xem dịch vụ đang chạy ở những đâu, ngay
+
+17
+00:00:37,980 --> 00:00:41,140
+lúc cần. Danh sách ấy là service registry.
+
+18
+00:00:41,200 --> 00:00:43,900
+Máy tự báo khi mở là self-registration, rồi gửi
+
+19
+00:00:43,900 --> 00:00:46,340
+heartbeat định kỳ để gia hạn; im quá hạn thì bị
+
+20
+00:00:46,340 --> 00:00:49,280
+gạch. Hoặc có bên khác theo dõi, đăng ký thay.
+
+21
+00:00:49,340 --> 00:00:52,560
+Bên gọi tự hỏi danh sách rồi chọn máy: client-side. Hay gửi
+
+22
+00:00:52,560 --> 00:00:56,060
+tới một bộ định tuyến đứng giữa, nó hỏi thay: server-side.
+
+23
+00:00:56,120 --> 00:00:59,040
+Cái giá: registry thành chỗ phải luôn sống,
+
+24
+00:00:59,040 --> 00:01:01,800
+cần dự phòng. Danh sách có thể trễ một lúc.
+
+25
+00:01:01,860 --> 00:01:04,140
+Danh sách chỉ nói máy ở đâu, không chứng minh bên
+
+26
+00:01:04,140 --> 00:01:07,620
+trả lời là thật. Người gọi phải tự kiểm khi kết nối.
+
+27
+00:01:07,680 --> 00:01:09,800
+Khác với làng ở chỗ: máy có thể vẫn nhắn "vẫn
+
+28
+00:01:09,800 --> 00:01:12,200
+mở" đều đặn mà không phục vụ được ai. Muốn
+
+29
+00:01:12,200 --> 00:01:14,240
+biết làm được việc không, phải kiểm riêng.
+
+30
+00:01:14,300 --> 00:01:15,890
+Quầy đổi từng ngày thì danh sách không chép
+
+31
+00:01:15,890 --> 00:01:18,700
+tay được. Mở thì báo, im lâu thì gạch.
+
+32
+00:01:18,760 --> 00:01:20,320
+Nhưng rồi… có kẻ đứng đúng chỗ quầy
+
+33
+00:01:20,320 --> 00:01:22,440
+vừa đóng, xưng là quầy xóm Gốm.
+
+34
+00:01:22,800 --> 00:01:25,360
+Follow kênh và ấn thích để không bỏ lỡ video mới!

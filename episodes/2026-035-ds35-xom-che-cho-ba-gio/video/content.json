@@ -1,0 +1,166 @@
+{
+  "total": 82.96,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Xem một cuốn danh mục… mất ba giờ đường.",
+      "tts_text": "Xem một cuốn danh mục… mất ba giờ đường.",
+      "start": 0.0,
+      "duration": 2.32,
+      "end": 2.62,
+      "overlay": "Bà Thơm xem danh mục — mất ba giờ đường"
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Làng giờ có năm xóm. Xóm Chè trên đồi, xa nhất. Xem danh mục, bà Thơm phải về tận Đình Sinh.",
+      "tts_text": "Làng giờ có năm xóm. Xóm Chè trên đồi, xa nhất. Xem danh mục, bà Thơm phải về tận Đình Sinh.",
+      "start": 2.62,
+      "duration": 5.76,
+      "end": 8.68,
+      "overlay": "Cartouche: Làng Đình Sinh · 5 xóm · Xóm Chè → (đi về ~3 giờ) → Đình Sinh"
+    },
+    {
+      "beat": 3,
+      "planned": "9–12s",
+      "text": "Lúc ít buôn bán: một chuyến, mua cả mùa.",
+      "tts_text": "Lúc ít buôn bán: một chuyến, mua cả mùa.",
+      "start": 8.68,
+      "duration": 2.24,
+      "end": 11.22,
+      "overlay": "Ít buôn — một chuyến là đủ"
+    },
+    {
+      "beat": 4,
+      "planned": "12–18s",
+      "text": "Lúc buôn bán nhiều: hỏi mẫu bát, ba giờ. Gộp cả danh sách vào một lá thư rồi — vẫn ba giờ.",
+      "tts_text": "Lúc buôn bán nhiều: hỏi mẫu bát, ba giờ. Gộp cả danh sách vào một lá thư rồi — vẫn ba giờ.",
+      "start": 11.22,
+      "duration": 5.12,
+      "end": 16.64,
+      "overlay": "Buôn nhiều — câu nào cũng ba giờ"
+    },
+    {
+      "beat": 5,
+      "planned": "18–22s",
+      "text": "Ba giờ ấy không phải để xem hàng. Là để đi đường.",
+      "tts_text": "Ba giờ ấy không phải để xem hàng. Là để đi đường.",
+      "start": 16.64,
+      "duration": 2.64,
+      "end": 19.58,
+      "overlay": "Không phải xem hàng — mà là đi đường"
+    },
+    {
+      "beat": 6,
+      "planned": "22–32s",
+      "text": "Cụ Bá chốt mở một quầy nhánh ở xóm Chè, giữ sẵn bản sao mẫu hàng, danh mục — thứ ít đổi. Còn giá lúc chốt đơn và trừ kho vẫn hỏi kho chính: cần đúng từng lúc.",
+      "tts_text": "Cụ Bá chốt mở một quầy nhánh ở xóm Chè, giữ sẵn bản sao mẫu hàng, danh mục — thứ ít đổi. Còn giá lúc chốt đơn và trừ kho vẫn hỏi kho chính: cần đúng từng lúc.",
+      "start": 19.58,
+      "duration": 8.8,
+      "end": 28.68,
+      "overlay": "Cụ Bá chốt quầy nhánh ở xóm Chè: mẫu hàng, danh mục (ít đổi) · Giá lúc chốt đơn, trừ kho: hỏi kho chính"
+    },
+    {
+      "beat": 7,
+      "planned": "32–38s",
+      "text": "Danh mục đổi thì báo nhánh bỏ bản cũ. Cái giá: thêm một quầy phải giữ, báo có khi chậm.",
+      "tts_text": "Danh mục đổi thì báo nhánh bỏ bản cũ. Cái giá: thêm một quầy phải giữ, báo có khi chậm.",
+      "start": 28.68,
+      "duration": 5.04,
+      "end": 34.02,
+      "overlay": "Cái giá: thêm quầy phải giữ · báo bỏ bản cũ có khi chậm · hỏi giá vẫn phải chờ"
+    },
+    {
+      "beat": 8,
+      "planned": "38–42s",
+      "text": "Trong hệ thống, đây là CDN — mạng phân phối nội dung.",
+      "tts_text": "Trong hệ thống, đây là xi đi en — mạng phân phối nội dung.",
+      "start": 34.02,
+      "duration": 3.04,
+      "end": 37.36,
+      "overlay": "CDN · content delivery network · mạng phân phối nội dung"
+    },
+    {
+      "beat": 9,
+      "planned": "42–48s",
+      "text": "Kho chính là origin, nơi giữ bản gốc. Quầy nhánh là edge — máy đặt gần người dùng, giữ bản sao.",
+      "tts_text": "Kho chính là origin, nơi giữ bản gốc. Quầy nhánh là edge — máy đặt gần người dùng, giữ bản sao.",
+      "start": 37.36,
+      "duration": 5.2,
+      "end": 42.86,
+      "overlay": "origin = bản gốc · edge = bản sao, gần người dùng"
+    },
+    {
+      "beat": 10,
+      "planned": "48–55s",
+      "text": "Tín hiệu đi càng xa càng lâu. Gần lại thì mỗi lượt đi về ngắn hơn — latency giảm. Số lượt thì vẫn vậy.",
+      "tts_text": "Tín hiệu đi càng xa càng lâu. Gần lại thì mỗi lượt đi về ngắn hơn — latency giảm. Số lượt thì vẫn vậy.",
+      "start": 42.86,
+      "duration": 5.52,
+      "end": 48.68,
+      "overlay": "latency (độ trễ) ↓ · mỗi lượt ngắn hơn, số lượt không đổi · gần = đi về nhanh, không hẳn gần nhất trên bản đồ"
+    },
+    {
+      "beat": 11,
+      "planned": "55–62s",
+      "text": "Hợp với thứ ít đổi, ai xem cũng như nhau: static content. Thứ đổi từng lúc, hay riêng từng người, thường vẫn về tận origin.",
+      "tts_text": "Hợp với thứ ít đổi, ai xem cũng như nhau: static content. Thứ đổi từng lúc, hay riêng từng người, thường vẫn về tận origin.",
+      "start": 48.68,
+      "duration": 6.72,
+      "end": 55.7,
+      "overlay": "static content → edge · dynamic content / riêng từng người → thường về origin"
+    },
+    {
+      "beat": 12,
+      "planned": "62–70s",
+      "text": "Bản ở edge có thể cũ: trong hạn dùng — TTL — gốc có đổi, edge vẫn đưa bản cũ. Muốn bỏ sớm thì purge, nhưng không xong ngay.",
+      "tts_text": "Bản ở edge có thể cũ: trong hạn dùng — TTL — gốc có đổi, edge vẫn đưa bản cũ. Muốn bỏ sớm thì purge, nhưng không xong ngay.",
+      "start": 55.7,
+      "duration": 7.28,
+      "end": 63.28,
+      "overlay": "TTL = hạn dùng của bản sao · purge = xoá bản sao — không tức thì"
+    },
+    {
+      "beat": 13,
+      "planned": "70–78s",
+      "text": "Khác với làng ở chỗ: quầy nhánh thật thường không chép sẵn mọi thứ. Người đầu tiên hỏi thì nhánh mới về kho lấy, rồi giữ lại cho người sau.",
+      "tts_text": "Khác với làng ở chỗ: quầy nhánh thật thường không chép sẵn mọi thứ. Người đầu tiên hỏi thì nhánh mới về kho lấy, rồi giữ lại cho người sau.",
+      "start": 63.28,
+      "duration": 6.8,
+      "end": 70.38,
+      "overlay": "Khác với làng: edge thường không chép sẵn mọi thứ · người đầu tiên hỏi → edge về origin lấy → giữ lại cho người sau"
+    },
+    {
+      "beat": 14,
+      "planned": "78–83s",
+      "text": "Thứ ít đổi thì nên đến gần người cần. Thứ cần đúng từng lúc thì vẫn phải hỏi tận kho.",
+      "tts_text": "Thứ ít đổi thì nên đến gần người cần. Thứ cần đúng từng lúc thì vẫn phải hỏi tận kho.",
+      "start": 70.38,
+      "duration": 4.64,
+      "end": 75.32,
+      "overlay": "Cartouche đỏ son: \"Thứ ít đổi thì nên đến gần người cần. Thứ cần đúng từng lúc thì vẫn phải hỏi tận kho.\""
+    },
+    {
+      "beat": 15,
+      "planned": "83–87s",
+      "text": "Nhưng rồi… khách các xóm đổ về xóm Chợ, mỗi phường tự kiểm thẻ bài một kiểu.",
+      "tts_text": "Nhưng rồi… khách các xóm đổ về xóm Chợ, mỗi phường tự kiểm thẻ bài một kiểu.",
+      "start": 75.32,
+      "duration": 3.92,
+      "end": 79.84,
+      "overlay": "Tập sau: Mỗi phường một cái cổng"
+    },
+    {
+      "beat": 16,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 79.84,
+      "duration": 2.32,
+      "end": 82.96,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

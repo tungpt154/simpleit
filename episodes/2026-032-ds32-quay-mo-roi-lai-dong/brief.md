@@ -17,7 +17,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem mùa 1.
 
 ## Ví dụ thực tế mở đầu
-Quầy gốm mở theo mẻ lò, đóng khi hết hàng; trang đường đi chép tay chậm; người đưa tin tới quầy đã đóng.
+Quầy gốm mở theo mẻ lò, đóng khi hết hàng; trang ghi chỗ quầy chép tay chậm; người đưa tin tới quầy đã đóng.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Service discovery: client tìm vị trí các instance đang chạy của một service, vì instance thay đổi động.
@@ -38,7 +38,7 @@ So sánh sản phẩm (Consul, etcd, Eureka…), Kubernetes chi tiết, gossip.
 ## Ràng buộc
 - Nội dung kinh nghiệm cần ẩn danh? không
 - Nội dung bảo mật? không
-- Series / tập liên quan: ds02 (health check, bàn phân thư), ds11 (heartbeat), ds31 (sổ đường đi), ds33 (kẻ giả quầy)
+- Series / tập liên quan: ds02 (health check, bàn phân thư), ds11 (heartbeat), ds31 (trang ghi chỗ quầy), ds33 (kẻ giả quầy)
 
 ## Ghi chú sau research (2026-11-01)
 - NIST SP 800-204 khuyên đăng ký bên thứ ba hơn tự đăng ký → phần Engineering thêm "hoặc có bên khác đăng ký thay".
