@@ -1,17 +1,17 @@
 == Tinh huong brief: lech 90 phut, hai viec cach nhau 30 phut
 gap= 30 phut, lech trong lang Che= +90 phut
-  gui that       : ['lang Che', 'Dinh Sinh']
-  theo gio tren thu: ['Dinh Sinh', 'lang Che']  (che ghi 07:30 gio Thin, ds ghi 06:30 gio Mao)  -> SAI
-  so tai tram    : 1=Dinh Sinh, 2=lang Che  -> KHAC thu tu gui that
+  gui that       : ['lang Che', 'xom Cho']
+  theo gio tren thu: ['xom Cho', 'lang Che']  (che ghi 07:30 gio Thin, ds ghi 06:30 gio Mao)  -> SAI
+  so tai tram    : 1=xom Cho, 2=lang Che  -> KHAC thu tu gui that
 
 == Lech nho hon khoang cach: lech 20 phut, cach nhau 30 phut
 gap= 30 phut, lech trong lang Che= +20 phut
-  gui that       : ['lang Che', 'Dinh Sinh']
-  theo gio tren thu: ['lang Che', 'Dinh Sinh']  (che ghi 06:20 gio Mao, ds ghi 06:30 gio Mao)  -> DUNG
-  so tai tram    : 1=Dinh Sinh, 2=lang Che  -> KHAC thu tu gui that
+  gui that       : ['lang Che', 'xom Cho']
+  theo gio tren thu: ['lang Che', 'xom Cho']  (che ghi 06:20 gio Mao, ds ghi 06:30 gio Mao)  -> DUNG
+  so tai tram    : 1=xom Cho, 2=lang Che  -> KHAC thu tu gui that
 
 == Lech bang 0 nhung thu lang Che van di 3 ngay
 gap= 30 phut, lech trong lang Che=  +0 phut
-  gui that       : ['lang Che', 'Dinh Sinh']
-  theo gio tren thu: ['lang Che', 'Dinh Sinh']  (che ghi 06:00 gio Mao, ds ghi 06:30 gio Mao)  -> DUNG
-  so tai tram    : 1=Dinh Sinh, 2=lang Che  -> KHAC thu tu gui that
+  gui that       : ['lang Che', 'xom Cho']
+  theo gio tren thu: ['lang Che', 'xom Cho']  (che ghi 06:00 gio Mao, ds ghi 06:30 gio Mao)  -> DUNG
+  so tai tram    : 1=xom Cho, 2=lang Che  -> KHAC thu tu gui that

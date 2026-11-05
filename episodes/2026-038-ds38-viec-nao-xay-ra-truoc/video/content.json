@@ -1,0 +1,295 @@
+{
+  "total": 79.08,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Theo trống xóm, hàng tới xóm Chài trước cả lúc xóm Gốm gửi đi.",
+      "tts_text": "Theo trống xóm, hàng tới xóm Chài trước cả lúc xóm Gốm gửi đi.",
+      "start": 0,
+      "duration": 3.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "theo trống",
+          "sống trong"
+        ],
+        [
+          "chài",
+          "trai"
+        ],
+        [
+          "gốm gửi",
+          "gỗ người"
+        ]
+      ],
+      "end": 3.82,
+      "overlay": "Nhận trước khi gửi?"
+    },
+    {
+      "beat": 2,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "làng",
+          "sáng"
+        ],
+        [
+          "chài",
+          "trải"
+        ],
+        [
+          "trạm",
+          "chạm"
+        ]
+      ],
+      "text": "Làng giờ có năm xóm. Xóm Gốm gửi hàng thẳng sang xóm Chài, không qua trạm. Mỗi xóm ghi sổ theo giờ của mình.",
+      "tts_text": "Làng giờ có năm xóm. Xóm Gốm gửi hàng thẳng sang xóm Chài, không qua trạm. Mỗi xóm ghi sổ theo giờ của mình.",
+      "planned": "3–10s",
+      "start": 3.82,
+      "duration": 6.24,
+      "end": 10.36,
+      "overlay": "Cartouche: Năm xóm · Gốm → Chài · không qua trạm"
+    },
+    {
+      "beat": 3,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "hàng giờ tỵ",
+          "hang giơ tị"
+        ],
+        [
+          "chài",
+          "chạy"
+        ],
+        [
+          "hàng giờ",
+          "hang giơ"
+        ],
+        [
+          "giờ xóm",
+          "giơ sóng"
+        ],
+        [
+          "giờ xóm chài",
+          "giơ sóng chạy"
+        ],
+        [
+          "ghép",
+          "kép"
+        ]
+      ],
+      "text": "Sổ Gốm: gửi hàng giờ Tỵ. Sổ Chài: nhận hàng giờ Thìn. Giờ xóm Gốm nhanh, giờ xóm Chài chậm. Ghép sổ lại, nhận đứng trước gửi.",
+      "tts_text": "Sổ Gốm: gửi hàng giờ Tỵ. Sổ Chài: nhận hàng giờ Thìn. Giờ xóm Gốm nhanh, giờ xóm Chài chậm. Ghép sổ lại, nhận đứng trước gửi.",
+      "planned": "10–17s",
+      "start": 10.36,
+      "duration": 6.8,
+      "end": 17.46,
+      "overlay": "gửi: giờ Tỵ · nhận: giờ Thìn · (dòng nhỏ) giờ Thìn sớm hơn giờ Tỵ · Giờ xóm Gốm nhanh · giờ xóm Chài chậm"
+    },
+    {
+      "beat": 4,
+      "planned": "17–20s",
+      "text": "Thư qua lại hàng trăm lá, chẳng ai biết việc nào trước.",
+      "tts_text": "Thư qua lại hàng trăm lá, chẳng ai biết việc nào trước.",
+      "start": 17.46,
+      "duration": 2.64,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 20.4,
+      "overlay": "Hàng trăm lá thư · việc nào trước?"
+    },
+    {
+      "beat": 5,
+      "planned": "20–31s",
+      "text": "Cam bày cách: mỗi xóm giữ một số đếm. Làm việc gì cũng cộng một. Gửi thư cũng là một việc: cộng một, rồi ghi số lên thư. Nhận thư thì lấy số lớn hơn giữa mình và thư, rồi cộng một.",
+      "tts_text": "Cam bày cách: mỗi xóm giữ một số đếm. Làm việc gì cũng cộng một. Gửi thư cũng là một việc: cộng một, rồi ghi số lên thư. Nhận thư thì lấy số lớn hơn giữa mình và thư, rồi cộng một.",
+      "start": 20.4,
+      "duration": 9.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cam bày cách",
+          ""
+        ]
+      ],
+      "end": 30.06,
+      "overlay": "Mỗi xóm một số đếm · ① việc thường / gửi: C := C + 1 · ② gửi thư: ghi số vừa cộng lên thư · ③ nhận thư: lấy số lớn hơn (mình / thư) + 1"
+    },
+    {
+      "beat": 6,
+      "planned": "31–40s",
+      "text": "Gốm nung xong mẻ: một. Gửi hàng: hai, ghi lên thư. Chài kéo lưới: một, bán cá: hai. Nhận thư số hai: lấy hai cộng một, thành ba. Gửi hai, nhận ba: gửi đứng trước.",
+      "tts_text": "Gốm nung xong mẻ: một. Gửi hàng: hai, ghi lên thư. Chài kéo lưới: một, bán cá: hai. Nhận thư số hai: lấy hai cộng một, thành ba. Gửi hai, nhận ba: gửi đứng trước.",
+      "start": 30.06,
+      "duration": 8.64,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "nung xong",
+          "đung sông"
+        ],
+        [
+          "chài",
+          "trải"
+        ]
+      ],
+      "end": 39.0,
+      "overlay": "Bảng số (đúng dãy E1 Phần 1): Gốm: nung xong mẻ 1 · gửi hàng 2 · đóng lò 3 · Chài: kéo lưới 1 · bán cá 2 · nhận hàng 3 · max(2, 2) + 1 = 3 · gửi 2 < nhận 3"
+    },
+    {
+      "beat": 7,
+      "planned": "40–43s",
+      "text": "Giá: thư nào cũng phải mang số, và số không nói mấy giờ.",
+      "tts_text": "Giá: thư nào cũng phải mang số, và số không nói mấy giờ.",
+      "start": 39.0,
+      "duration": 3.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "giá",
+          "dạ"
+        ]
+      ],
+      "end": 42.5,
+      "overlay": "Giá: thư nào cũng mang số · số ≠ giờ"
+    },
+    {
+      "beat": 8,
+      "planned": "43–47s",
+      "text": "Trong hệ thống, số đếm ấy là đồng hồ logic Lamport, logical clock.",
+      "tts_text": "Trong hệ thống, số đếm ấy là đồng hồ logic Lamport, logical clock.",
+      "start": 42.5,
+      "duration": 4.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "đếm",
+          "đêm"
+        ]
+      ],
+      "end": 47.2,
+      "overlay": "LOGICAL CLOCK (Lamport, 1978) · việc thường / gửi: C := C + 1 · nhận thư số t: C := max(C, t) + 1 · (dòng nhỏ) dạng max + 1: Mattern 1989"
+    },
+    {
+      "beat": 9,
+      "planned": "47–51s",
+      "text": "Quan hệ trước sau qua thư, hay trong cùng một máy, gọi là happened-before.",
+      "tts_text": "Quan hệ trước sau qua thư, hay trong cùng một máy, gọi là happened-before.",
+      "start": 47.2,
+      "duration": 3.68,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "happened",
+          "happen"
+        ]
+      ],
+      "end": 51.18,
+      "overlay": "happened-before (→) · cùng một máy: việc trước → việc sau · gửi → nhận · a → b, b → c ⇒ a → c"
+    },
+    {
+      "beat": 10,
+      "planned": "51–59s",
+      "text": "Việc trước theo nghĩa ấy luôn mang số nhỏ hơn. Chiều ngược lại thì không: kéo lưới số một, đóng lò số ba, mà hai việc chẳng liên quan.",
+      "tts_text": "Việc trước theo nghĩa ấy luôn mang số nhỏ hơn. Chiều ngược lại thì không: kéo lưới số một, đóng lò số ba, mà hai việc chẳng liên quan.",
+      "start": 51.18,
+      "duration": 6.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lò",
+          "lỏ"
+        ]
+      ],
+      "end": 58.12,
+      "overlay": "a → b ⇒ C(a) < C(b) (đúng) · C(a) < C(b) ⇒ a → b (KHÔNG đúng) · ví dụ: kéo lưới 1 < đóng lò 3, không có → · (dòng nhỏ) số bằng nhau ⇒ chắc chắn đồng thời (concurrent: không việc nào ảnh hưởng được việc kia)"
+    },
+    {
+      "beat": 11,
+      "planned": "59–63s",
+      "text": "Muốn biết hai việc có liên quan không, cần cách khác, như vector clock.",
+      "tts_text": "Muốn biết hai việc có liên quan không, cần cách khác, như vector clock.",
+      "start": 58.12,
+      "duration": 3.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cần",
+          "tần"
+        ]
+      ],
+      "end": 62.1,
+      "overlay": "vector clock · biết được \"liên quan\" hay \"đồng thời\""
+    },
+    {
+      "beat": 12,
+      "planned": "63–68s",
+      "text": "Khác với làng ở chỗ: \"trước\" ở đây chỉ là có thể đã ảnh hưởng, không chắc đã gây ra.",
+      "tts_text": "Khác với làng ở chỗ: \"trước\" ở đây chỉ là có thể đã ảnh hưởng, không chắc đã gây ra.",
+      "start": 62.1,
+      "duration": 3.92,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "làng",
+          "lần"
+        ],
+        [
+          "ra",
+          "dạ"
+        ]
+      ],
+      "end": 66.32,
+      "overlay": "Khác với làng: → nghĩa là có thể đã ảnh hưởng, không phải đã gây ra"
+    },
+    {
+      "beat": 13,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "gửi",
+          "người"
+        ]
+      ],
+      "text": "Giờ có thể lệch. Nhưng thứ tự phải đúng: gửi trước, nhận sau.",
+      "tts_text": "Giờ có thể lệch. Nhưng thứ tự phải đúng: gửi trước, nhận sau.",
+      "planned": "68–72s",
+      "start": 66.32,
+      "duration": 3.36,
+      "end": 69.98,
+      "overlay": "Cartouche đỏ son: \"Giờ có thể lệch. Nhưng thứ tự phải đúng: gửi trước, nhận sau.\""
+    },
+    {
+      "beat": 14,
+      "planned": "72–78s",
+      "text": "Nhưng rồi… đường sang xóm Chài ngập. Xóm Chợ và xóm Chài cùng sửa một món nợ, không bên nào biết bên kia.",
+      "tts_text": "Nhưng rồi… đường sang xóm Chài ngập. Xóm Chợ và xóm Chài cùng sửa một món nợ, không bên nào biết bên kia.",
+      "start": 69.98,
+      "duration": 5.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "sửa",
+          "xửa"
+        ]
+      ],
+      "end": 76.26,
+      "overlay": "Tập sau: Hai xóm cùng sửa một món nợ"
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 76.26,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 79.08,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

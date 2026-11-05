@@ -1,0 +1,25 @@
+Python 3.9.6; independent recheck 2026-11-05; exit=0
+=== Phần 1: kịch bản làng ===
+sự kiện                  giờ thật  giờ trống ghi  số Lamport  vector
+Gốm: nung xong mẻ             6.0            9.0           1  [1, 0]
+Chài: kéo lưới                6.5            5.5           1  [0, 1]
+Gốm: gửi hàng (thư)           7.0           10.0           2  [2, 0]
+Chài: bán cá                  8.0            7.0           2  [0, 2]
+Gốm: đóng lò                  9.0           12.0           3  [3, 0]
+Chài: nhận hàng              10.0            9.0           3  [2, 3]
+
+Theo giờ trống: gửi=10.0, nhận=9.0 -> 'nhận' ghi SỚM hơn 'gửi': True
+Theo số Lamport: gửi=2, nhận=3 -> gửi < nhận: True
+'Chài: kéo lưới' số 1 < 'Gốm: đóng lò' số 3: True; có quan hệ happened-before? False  (số nhỏ hơn nhưng KHÔNG liên quan)
+  vector: [0, 1] vs [3, 0] -> so được? False (vector clock thấy là đồng thời)
+Thứ tự toàn phần (số Lamport, rồi mã làng Gốm=0 < Chài=1):
+  1:Gốm: nung xong mẻ | 1:Chài: kéo lưới | 2:Gốm: gửi hàng (thư) | 2:Chài: bán cá | 3:Gốm: đóng lò | 3:Chài: nhận hàng
+
+=== Phần 2: kiểm tra ngẫu nhiên (2000 lần chạy, seed=38) ===
+cặp có thứ tự đã xét: 3120000, trong đó a->b: 622516
+(a) vi phạm 'a->b => L(a)<L(b)': 0
+(b) cặp L(a)<L(b) nhưng KHÔNG a->b (phản ví dụ chiều ngược): 849660
+(c) cặp L(a)==L(b) mà không đồng thời: 0
+(d) cặp mà [a->b] khác [V(a)<V(b)]: 0
+(e) cặp a->b bị thứ tự toàn phần (L, pid) xếp ngược: 0
+KẾT QUẢ: OK

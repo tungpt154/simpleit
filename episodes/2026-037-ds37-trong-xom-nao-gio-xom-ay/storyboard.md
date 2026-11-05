@@ -1,0 +1,29 @@
+# Storyboard — Trống xóm nào giờ xóm ấy
+
+Đông Hồ, 1080×1920, 24 fps. Timeline VO Thanh Bình v1.5 (2026-11-05). Bên gửi thư: xóm Chè / xóm Chợ; Đình Sinh là tên làng gồm năm xóm.
+
+|Nhịp|Bắt đầu|Lời đọc|Hình và chữ theo script|
+|---|---|---|---|
+|1|0.00s|Hai lá thư đều ghi giờ, mà không biết ai gửi trước.|Bàn trong kho lương; chú Tào cầm hai lá thư, một lá dòng "giờ Thìn", một lá dòng "giờ Mão"; ông nhìn qua nhìn lại, gãi đầu.|
+|2|2.94s|Làng giờ có năm xóm. Mỗi xóm một trống điểm giờ, người xóm mình đánh.|Từ trên cao: làng Đình Sinh: xóm Chợ ở giữa, bốn xóm Gốm, Chè, Chài, Lụa quanh (không số dân trên hình). Ở mỗi xóm một người đánh trống điểm giờ, dùi trống giơ lên ở năm nhịp hơi khác nhau.|
+|3|6.92s|Mười bao gạo cuối, ai đặt trước thì được. Thư xóm Chè ghi giờ Thìn, thư xóm Chợ ghi giờ Mão. Theo giờ, xóm Chợ trước.|Mười bao gạo xếp ở kho. Hai lá thư hiện lên cạnh nhau; một dải nhỏ hai ô "Mão → Thìn" (chỉ tên giờ, không có giờ đồng hồ). Chú Tào đặt lá xóm Chợ lên trên. Góc khung: sổ của trạm ở cổng (ds36) mở ra, cột "giờ" ghi theo trống đình, hai dòng chép đúng tên giờ trên hai lá thư.|
+|4|13.70s|Thật ra xóm Chè gửi trước, vì trống xóm Chè đánh sớm.|Quay lui: trên đồi xóm Chè, người đánh trống đã đánh trống giờ Thìn; bà Thơm (nón lá, gùi chè) viết thư ghi "giờ Thìn" rồi trao cho người đưa tin. Sau đó mới tới cảnh ở xóm Chợ: trống đình vừa đánh giờ Mão, người viết thư ghi "giờ Mão". Hai nhãn chữ nhỏ "gửi trước" (xóm Chè) và "gửi sau" (xóm Chợ) hiện cạnh hai cảnh, nối bằng một mũi tên thời gian; **không** dùng chữ số (chữ số để dành cho số của trạm ở nhịp 6–7).|
+|5|17.04s|Trống lại mỗi ngày lệch thêm. Cụ Bá cho các xóm định kỳ so trống với trống đình: đỡ lệch, nhưng vẫn còn lệch.|Ba ngày nối nhau: khoảng cách giữa nhịp trống xóm Chè và trống đình rộng dần. Cụ Bá vuốt râu; người đưa tin mang tin "trống đình đánh giờ…" lên các xóm; người đánh trống các xóm chỉnh lại nhịp. Khoảng cách thu nhỏ lại nhưng **không** khép hẳn. Trống đình không được vẽ như "giờ thật" (không có hào quang, không có nhãn "đúng").|
+|6|22.46s|Thứ tự thì để trạm ở cổng ghi số lúc thư tới: xóm Chợ số một, xóm Chè số hai. Cụ Bá chốt: cả năm xóm theo số ấy.|Trạm ở cổng Đình Sinh (ds36), ông Cổng ngồi ghế tre. Trong sổ của trạm, cột "giờ" bị gạch một nét mực, bên cạnh kẻ thêm cột "số" (chỉ có hình). Lá thư xóm Chợ tới trước (đường ngắn), người ở trạm viết số "1" lên thư **ngay tại trạm**; lá thư xóm Chè tới sau, được viết số "2". Cụ Bá chỉ vào tờ danh sách số; bốn trưởng xóm đứng nghe, gật đầu.|
+|7|29.80s|Giá: đó là thứ tự tới trạm, không phải thứ tự gửi. Xóm Chè đường xa, gửi trước vẫn số hai.|Đường xóm Chè dài, uốn qua đồi, người đưa tin còn đang đi; bà Thơm đứng nhìn số "2" trên lá thư của mình. Rồi cảnh từ trên cao: mọi con đường của năm xóm đều dồn về một trạm, hàng thư dày lên trước quầy (chỉ có hình).|
+|8|35.62s|Trong hệ thống, trống lệch nhau là clock skew: mỗi máy một đồng hồ, lệch nhau và trôi dần.|Tờ giấy lật sang mặt sau: năm ô máy, mỗi ô một mặt đồng hồ nhỏ chỉ hơi khác nhau; một ô đỏ "clock skew" (điểm nhấn đỏ duy nhất) giữa hai mặt đồng hồ; biểu tượng trống xóm cạnh mỗi ô máy. Kim của một đồng hồ chạy nhanh dần ra xa các kim khác (trôi).|
+|9|41.12s|Đồng bộ giờ qua mạng, NTP, làm lệch nhỏ đi, nhưng không xoá hẳn. Sai số tuỳ đường mạng và độ ổn định đồng hồ.|Mũi tên hỏi–đáp giữa ô máy và một ô "máy chủ giờ" (biểu tượng trống đình); khoảng lệch giữa hai mặt đồng hồ co lại nhưng vẫn còn một khe nhỏ. Không có con số nào trên màn hình.|
+|10|47.98s|Lệch giữa hai đồng hồ lớn hơn khoảng cách giữa hai việc thì xếp theo giờ ghi có thể đảo thứ tự.|Hai dòng thời gian song song (máy A, máy B). Việc A xảy ra trước việc B; nhãn giờ của A bị đẩy ra sau vì đồng hồ A nhanh; hai nhãn giờ đổi chỗ. Biểu tượng hai lá thư Thìn/Mão cạnh hai nhãn.|
+|11|52.92s|Trạm đánh số lúc nhận là sequencer: mọi nơi theo cùng một thứ tự, nhưng là thứ tự nhận, không phải thứ tự gửi. Một trạm cố định thì hỏng là ngừng đánh số, và dễ nghẽn.|Các mũi tên tin từ năm ô máy dồn vào một ô "sequencer" (biểu tượng trạm ở cổng), ra khỏi ô thì mỗi tin mang một số 1, 2, 3 và đi tới mọi ô máy theo đúng thứ tự số. Một mũi tin đi đường dài tới sau, nhận số lớn hơn dù rời đi sớm hơn. Rồi ô sequencer chuyển xám, các mũi tên đứng lại; hàng tin phình trước ô.|
+|12|61.86s|Khác với làng ở chỗ: mỗi lần so giờ, máy còn ước được mình có thể sai tối đa bao nhiêu. Có hệ thống chờ hết khoảng sai ấy.|Nửa trái: một ô máy đọc giờ ra một con số, kèm vệt mờ "± sai tối đa". Nửa phải, nhãn "có hệ thống": mặt đồng hồ biến thành một đoạn có hai vạch "sớm nhất" và "muộn nhất"; một biểu tượng đồng hồ cát chờ cho qua đoạn đó. Không có giờ đồng hồ cụ thể. Bên cạnh, biểu tượng trống xóm kèm dấu "?" (làng không biết trống mình lệch bao nhiêu).|
+|13|68.48s|Mỗi xóm một cái trống. So trống cho đỡ lệch, nhưng đừng tin chúng nói cùng một giờ.|Quay về mặt trước: năm người đánh trống ở năm xóm cùng giơ dùi, nhịp gần nhau nhưng không trùng hẳn; trạm ở cổng vẫn ghi số lên thư; con ấn đỏ góc tranh.|
+|14|72.94s|Nhưng rồi… xóm Gốm nhắn thẳng xóm Chài, không qua trạm. Việc nào trước?|Ông Sành (tạp dề, đen + đỏ) chất hàng gốm (bát, chum) lên một chiếc thuyền; thuyền men theo đầm sang xóm Chài, vòng ngoài trạm ở cổng (khớp hook ds38); ông Kình (nón, vó) nhận hàng. Hai lá giấy nhỏ "đã gửi hàng" và "đã nhận hàng" lơ lửng, mỗi lá một tên giờ của trống làng mình (chỉ tên giờ, không có giờ đồng hồ), kèm dấu "?".|
+
+Outro: 77.14s — làng hư cấu, giọng đọc TTS, CTA cố định.
+
+## Metadata đăng bài (nháp)
+Tiêu đề: Trống xóm nào giờ xóm ấy | Chuyện làng Đình Sinh 37.
+Mô tả: Đồng bộ giảm lệch giờ; trạm đánh số cho thứ tự nhận chung, không tái tạo thứ tự gửi.
+Hashtag: #ChuyenLangDinhSinh #ClockSkew #NTP #DistributedSystems
+
+Phát âm NTP: override riêng tập `pronunciation.tsv` → “en ti pi”. Chữ trên hình/phụ đề vẫn NTP. Timeline tái tạo từ VO79.46s.

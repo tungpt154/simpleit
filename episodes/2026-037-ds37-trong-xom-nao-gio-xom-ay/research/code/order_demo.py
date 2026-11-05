@@ -6,12 +6,12 @@ Tinh huong theo brief ds37 (don vi: phut tinh tu nua dem, gio "that" la gio
 chung tuong tuong; gio Mao = 5-7h, gio Thin = 7-9h theo cach chia 12 gio):
   - Lang Che gui thu luc 6:00 (gio that). Trong lang Che nhanh hon 90 phut
     -> thu ghi 7:30 = gio Thin.
-  - Dinh Sinh gui thu luc 6:30 (gio that). Trong Dinh Sinh dung -> thu ghi
+  - xom Cho gui thu luc 6:30 (gio that). Trong xom Cho dung -> thu ghi
     6:30 = gio Mao.
-  - Thu lang Che di lau (duong xa), thu Dinh Sinh toi tram nhanh.
+  - Thu lang Che di lau (duong xa), thu xom Cho toi tram nhanh.
 Ket qua mong doi:
-  1) Xep theo gio ghi tren thu -> Dinh Sinh truoc (SAI so voi thu tu gui that).
-  2) Tram danh so khi nhan -> Dinh Sinh so 1, lang Che so 2: mot thu tu ma ai
+  1) Xep theo gio ghi tren thu -> xom Cho truoc (SAI so voi thu tu gui that).
+  2) Tram danh so khi nhan -> xom Cho so 1, lang Che so 2: mot thu tu ma ai
      cung dung chung, nhung cung KHONG phai thu tu gui that.
   3) Dieu kien de gio ghi xep dung: do lech < khoang cach that giua hai viec
      (y cua Lamport 1978: epsilon/(1-kappa) <= mu, o day bo qua kappa).
@@ -51,7 +51,7 @@ def order(letters, key):
 
 def run(gap: int, skew: int):
     che = Letter("lang Che", sent_true=360, clock_offset=skew, travel=3 * 24 * 60)
-    ds = Letter("Dinh Sinh", sent_true=360 + gap, clock_offset=0, travel=10)
+    ds = Letter("xom Cho", sent_true=360 + gap, clock_offset=0, travel=10)
     letters = [che, ds]
     truth = order(letters, key=lambda l: l.sent_true)
     by_stamp = order(letters, key=lambda l: l.stamped)

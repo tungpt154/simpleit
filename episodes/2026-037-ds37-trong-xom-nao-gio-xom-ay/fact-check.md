@@ -1,6 +1,6 @@
 # Fact-check — 2026-037-ds37-trong-xom-nao-gio-xom-ay
 
-- **Script đã kiểm:** script.vi.md (v1)
+- **Script đã kiểm:** script.vi.md (v1.5, kiểm lại delta 2026-11-05)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
 - **Kết quả:** **passed** (0 blocker · 0 major · 7 minor)
@@ -92,3 +92,45 @@ Phương pháp: tự mở lại nguồn, không dựa vào tóm tắt của rese
 ## Tổng kết
 - Blocker: 0 · Major: 0 · Minor: 7 (F1–F7)
 - **Verdict: passed.** Nên sửa F1 (thêm S8 và nhãn nhịp 8), F2 (bố cục on-screen nhịp 12) và F3 (header) trước storyboard. F4–F6 là việc của visual/storyboard. F7 chỉ sửa ở sources/notes.
+
+
+## Kiểm lại thay đổi sau gate — 2026-11-05
+
+- Người kiểm: agent `fact_check`, độc lập với người viết/dựng. Phạm vi: toàn bộ VO/on-screen hiện có so báo cáo v1, đặc biệt thay đổi thế giới xóm, quyền cụ Bá và ba giờ. Không sửa script.
+- SHA-256 script hiện tại: `3caf324365523cf07fd9712a65df1b37595fbd89336c303ff22230d2857a27d5`.
+- Mở lại trực tiếp [RFC 5905](https://www.rfc-editor.org/rfc/rfc5905.txt) §4: đồng bộ là giảm sai lệch xuống dung sai, không bảo đảm lệch bằng không; root synchronization distance là ước lượng sai số. Mở lại [Lamport 1978](https://lamport.azurewebsites.net/pubs/time-clocks.pdf) tr.561,563: thứ tự tới bộ điều phối có thể khác thứ tự gửi; đồng hồ khác nhau có xu hướng trôi. Các khẳng định FACT không thay đổi so bản đã kiểm trước.
+- Thử mở lại S4, S5 và S8 qua web: S4/S5 lỗi truy cập, S8 HTTP 429. Không tuyên bố đã đọc lại các nguồn này trong vòng delta; kế thừa kiểm chứng bản v1 cho nội dung không đổi.
+
+| Thay đổi / kiểm tra | Phân loại | Bằng chứng | Kết quả |
+|---|---|---|---|
+| “Làng giờ có năm xóm”; xóm Gốm/Chè/Chài/Lụa và xóm Chợ | ASSUMPTION | season-2 §1,3; không số dân, không biến xóm thành làng khác | verified |
+| “Cụ Bá chốt: cả năm xóm theo số ấy” | ASSUMPTION | season-2 §1: cụ Bá quyết việc chung; trưởng xóm thi hành | verified; không gán thành consensus |
+| Xóm Chè đường xa, gửi trước nhưng nhận số hai | ASSUMPTION / mô phỏng | Chạy lại `order_demo.py`: cả ba trường hợp đúng output cũ. Chạy riêng cùng lớp Letter với travel=180 phút thay 3 ngày: Chè gửi 360, đến 540; Đình Sinh gửi 390, đến 400; thứ tự gửi Chè→Đình Sinh, thứ tự nhận Đình Sinh→Chè | verified; logic vẫn đúng khi rút thời gian đường đi |
+| “~3 giờ” trong ghi chú | ASSUMPTION | season-2 §3 nói đi về ~3 giờ. VO không nêu số giờ; cả khi dùng 90 phút một chiều vẫn đến sau Đình Sinh | verified; không đưa phút mô phỏng lên video |
+| Trạm là thứ tự nhận, không phải gửi; trạm cố định hỏng thì ngừng đánh số | FACT | S3 tr.561 mở lại; S4 đã kiểm vòng trước, VO không đổi | verified |
+| NTP giảm lệch, không xoá hẳn; skew/drift; ước sai số và một số hệ thống chờ | FACT | S1/S3 mở lại; S5/S8 kế thừa vòng trước; không thay nội dung | verified |
+| Hook, tiêu đề, câu kết, teaser | ASSUMPTION / OPINION | Đúng hiện tượng được chứng minh; teaser gửi/nhận gốm khớp ds38 | verified |
+
+- ⚠37a đạt: VO nhịp 5,9 vẫn nói còn lệch. ⚠37b đạt: VO nhịp 6,7,11 phân biệt nhận/gửi và cụ Bá chốt thứ tự dùng chung.
+- F1/F2/F4/F5/F6/F7 từ vòng trước đã có trong script hiện tại và nguồn. Minor còn lại: header v1.3 nhưng changelog nhắc v1.4; không ảnh hưởng nội dung. Code kỹ thuật vẫn dùng tên `lang Che` và 3 ngày, được ghi rõ là mô phỏng độc lập; không dùng nhãn đó trên video.
+- Không PII, bí mật, số liệu thực nghiệm mới trên màn hình; không nội dung tấn công.
+- Kết quả delta: **passed**, 0 blocker, 0 major, 1 minor về header phiên bản; cho phép chuyển storyboard/production với script có hash trên. QA phải kiểm VO tạo lại và các ràng buộc visual F4–F6.
+
+
+## Delta v1.5 — bên gửi là xóm Chợ (2026-11-05)
+
+- Người kiểm: agent `fact_check`, độc lập; không sửa kịch bản. Script SHA-256: `106e2998b000ff3da260583a570568016f4b87f1a367b18efcdf87bf302e6c5b`.
+- Phạm vi chỉ thay tên bên gửi tương đương xóm Chè: **xóm Chợ**. Đình Sinh tiếp tục là tên làng gồm năm xóm; tên series, trạm ở cổng Đình Sinh và trống đình giữ nguyên. Các khẳng định kỹ thuật không thay đổi, kế thừa vòng kiểm trước.
+
+| Mục kiểm | Loại | Kết quả |
+|---|---|---|
+| Nhịp 3: thư xóm Chợ ghi giờ Mão, xếp trước theo giờ trên thư | ASSUMPTION | verified, cùng logic cũ và phù hợp season-2 §1,3 |
+| Nhịp 4: cảnh và nhãn gửi sau đều là xóm Chợ | ASSUMPTION | verified sau khi người dựng sửa nhãn còn sót; không thay tên làng |
+| Nhịp 6: xóm Chợ số một; trạm ở cổng Đình Sinh | ASSUMPTION | verified; phân biệt cấp làng/xóm đúng yêu cầu chủ series |
+| Brief, nhãn art.js, research/notes và code đổi bên gửi | ASSUMPTION | verified; art nhịp 1,3,4,6 dùng xóm Chợ |
+| Mô phỏng đổi tên `Dinh Sinh` thành `xom Cho` | Minh hoạ | Chạy lại `python3 -I research/code/order_demo.py`; output trùng từng ký tự output-order.txt; thứ tự theo timestamp sai khi skew=90/gap=30 và số tại trạm vẫn khác thứ tự gửi |
+| Độ dài VO | Kiểm tra biên tập | Lệnh bible §6 cho 311, không vượt 330 |
+
+- Không có đổi FACT, số liệu thật, PII hay nội dung bảo mật. ⚠37a/b tiếp tục đạt.
+- **Verdict v1.5: passed — 0 blocker, 0 major, 0 minor mới.** Minor header phiên bản từ vòng trước đã sửa thành v1.5.
+- Phạm vi gate là script hiện tại. `video/content.json`, `cues.json`, storyboard, VO và phụ đề từ bản dựng trước cần tái tạo theo script v1.5; không coi bản render cũ là đã QA cho thay đổi này.

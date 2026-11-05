@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:01,680
+Hai lá thư đều ghi giờ, mà
+
+2
+00:00:01,680 --> 00:00:02,880
+không biết ai gửi trước.
+
+3
+00:00:02,940 --> 00:00:04,920
+Làng giờ có năm xóm. Mỗi xóm một
+
+4
+00:00:04,920 --> 00:00:06,860
+trống điểm giờ, người xóm mình đánh.
+
+5
+00:00:06,920 --> 00:00:09,280
+Mười bao gạo cuối, ai đặt trước thì được.
+
+6
+00:00:09,280 --> 00:00:11,020
+Thư xóm Chè ghi giờ Thìn, thư xóm Chợ
+
+7
+00:00:11,020 --> 00:00:13,640
+ghi giờ Mão. Theo giờ, xóm Chợ trước.
+
+8
+00:00:13,700 --> 00:00:14,920
+Thật ra xóm Chè gửi trước,
+
+9
+00:00:14,920 --> 00:00:16,980
+vì trống xóm Chè đánh sớm.
+
+10
+00:00:17,040 --> 00:00:18,820
+Trống lại mỗi ngày lệch thêm. Cụ Bá
+
+11
+00:00:18,820 --> 00:00:20,320
+cho các xóm định kỳ so trống với trống
+
+12
+00:00:20,320 --> 00:00:22,400
+đình: đỡ lệch, nhưng vẫn còn lệch.
+
+13
+00:00:22,460 --> 00:00:24,280
+Thứ tự thì để trạm ở cổng ghi số lúc
+
+14
+00:00:24,280 --> 00:00:26,840
+thư tới: xóm Chợ số một, xóm Chè số
+
+15
+00:00:26,840 --> 00:00:29,740
+hai. Cụ Bá chốt: cả năm xóm theo số ấy.
+
+16
+00:00:29,800 --> 00:00:32,600
+Giá: đó là thứ tự tới trạm, không phải thứ tự
+
+17
+00:00:32,600 --> 00:00:35,560
+gửi. Xóm Chè đường xa, gửi trước vẫn số hai.
+
+18
+00:00:35,620 --> 00:00:38,320
+Trong hệ thống, trống lệch nhau là clock skew:
+
+19
+00:00:38,320 --> 00:00:41,060
+mỗi máy một đồng hồ, lệch nhau và trôi dần.
+
+20
+00:00:41,120 --> 00:00:43,780
+Đồng bộ giờ qua mạng, NTP, làm lệch
+
+21
+00:00:43,780 --> 00:00:46,110
+nhỏ đi, nhưng không xoá hẳn. Sai số
+
+22
+00:00:46,110 --> 00:00:47,920
+tuỳ đường mạng và độ ổn định đồng hồ.
+
+23
+00:00:47,980 --> 00:00:49,820
+Lệch giữa hai đồng hồ lớn hơn khoảng cách giữa
+
+24
+00:00:49,820 --> 00:00:52,860
+hai việc thì xếp theo giờ ghi có thể đảo thứ tự.
+
+25
+00:00:52,920 --> 00:00:55,380
+Trạm đánh số lúc nhận là sequencer: mọi nơi
+
+26
+00:00:55,380 --> 00:00:57,640
+theo cùng một thứ tự, nhưng là thứ tự nhận,
+
+27
+00:00:57,640 --> 00:00:59,440
+không phải thứ tự gửi. Một trạm cố định
+
+28
+00:00:59,440 --> 00:01:01,800
+thì hỏng là ngừng đánh số, và dễ nghẽn.
+
+29
+00:01:01,860 --> 00:01:04,400
+Khác với làng ở chỗ: mỗi lần so giờ, máy
+
+30
+00:01:04,400 --> 00:01:05,980
+còn ước được mình có thể sai tối đa bao
+
+31
+00:01:05,980 --> 00:01:08,420
+nhiêu. Có hệ thống chờ hết khoảng sai ấy.
+
+32
+00:01:08,480 --> 00:01:11,080
+Mỗi xóm một cái trống. So trống cho đỡ lệch,
+
+33
+00:01:11,080 --> 00:01:12,880
+nhưng đừng tin chúng nói cùng một giờ.
+
+34
+00:01:12,940 --> 00:01:14,747
+Nhưng rồi… xóm Gốm nhắn thẳng xóm
+
+35
+00:01:14,747 --> 00:01:16,780
+Chài, không qua trạm. Việc nào trước?
+
+36
+00:01:17,140 --> 00:01:18,340
+Follow kênh và ấn thích
+
+37
+00:01:18,340 --> 00:01:19,700
+để không bỏ lỡ video mới!

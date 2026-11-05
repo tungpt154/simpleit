@@ -3,13 +3,13 @@ title: "Việc nào xảy ra trước?"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check    # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: qa
 gates:
-  fact_check: pending # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại
-  qa: pending
+  fact_check: passed # independent delta recheck v1.5, 2026-11-05
+  qa: pending # v1.5 delta verified; full viewing/listening required
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-05
 published:
   tiktok: ""
   youtube_shorts: ""

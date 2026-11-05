@@ -1,0 +1,128 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 79.46,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Hai lá thư đều ghi giờ, mà không biết ai gửi trước.",
+      "tts_text": "Hai lá thư đều ghi giờ, mà không biết ai gửi trước.",
+      "start": 0.0,
+      "duration": 2.64
+    },
+    {
+      "beat": 2,
+      "planned": "3–8s",
+      "text": "Làng giờ có năm xóm. Mỗi xóm một trống điểm giờ, người xóm mình đánh.",
+      "tts_text": "Làng giờ có năm xóm. Mỗi xóm một trống điểm giờ, người xóm mình đánh.",
+      "start": 2.94,
+      "duration": 3.68
+    },
+    {
+      "beat": 3,
+      "planned": "8–15s",
+      "text": "Mười bao gạo cuối, ai đặt trước thì được. Thư xóm Chè ghi giờ Thìn, thư xóm Chợ ghi giờ Mão. Theo giờ, xóm Chợ trước.",
+      "tts_text": "Mười bao gạo cuối, ai đặt trước thì được. Thư xóm Chè ghi giờ Thìn, thư xóm Chợ ghi giờ Mão. Theo giờ, xóm Chợ trước.",
+      "start": 6.92,
+      "duration": 6.48
+    },
+    {
+      "beat": 4,
+      "planned": "15–18s",
+      "text": "Thật ra xóm Chè gửi trước, vì trống xóm Chè đánh sớm.",
+      "tts_text": "Thật ra xóm Chè gửi trước, vì trống xóm Chè đánh sớm.",
+      "start": 13.7,
+      "duration": 3.04
+    },
+    {
+      "beat": 5,
+      "planned": "18–25s",
+      "text": "Trống lại mỗi ngày lệch thêm. Cụ Bá cho các xóm định kỳ so trống với trống đình: đỡ lệch, nhưng vẫn còn lệch.",
+      "tts_text": "Trống lại mỗi ngày lệch thêm. Cụ Bá cho các xóm định kỳ so trống với trống đình: đỡ lệch, nhưng vẫn còn lệch.",
+      "start": 17.04,
+      "duration": 5.12
+    },
+    {
+      "beat": 6,
+      "planned": "25–32s",
+      "text": "Thứ tự thì để trạm ở cổng ghi số lúc thư tới: xóm Chợ số một, xóm Chè số hai. Cụ Bá chốt: cả năm xóm theo số ấy.",
+      "tts_text": "Thứ tự thì để trạm ở cổng ghi số lúc thư tới: xóm Chợ số một, xóm Chè số hai. Cụ Bá chốt: cả năm xóm theo số ấy.",
+      "start": 22.46,
+      "duration": 7.04
+    },
+    {
+      "beat": 7,
+      "planned": "32–37s",
+      "text": "Giá: đó là thứ tự tới trạm, không phải thứ tự gửi. Xóm Chè đường xa, gửi trước vẫn số hai.",
+      "tts_text": "Giá: đó là thứ tự tới trạm, không phải thứ tự gửi. Xóm Chè đường xa, gửi trước vẫn số hai.",
+      "start": 29.8,
+      "duration": 5.52
+    },
+    {
+      "beat": 8,
+      "planned": "37–43s",
+      "text": "Trong hệ thống, trống lệch nhau là clock skew: mỗi máy một đồng hồ, lệch nhau và trôi dần.",
+      "tts_text": "Trong hệ thống, trống lệch nhau là clock skiu: mỗi máy một đồng hồ, lệch nhau và trôi dần.",
+      "start": 35.62,
+      "duration": 5.2
+    },
+    {
+      "beat": 9,
+      "planned": "43–50s",
+      "text": "Đồng bộ giờ qua mạng, NTP, làm lệch nhỏ đi, nhưng không xoá hẳn. Sai số tuỳ đường mạng và độ ổn định đồng hồ.",
+      "tts_text": "Đồng bộ giờ qua mạng, en ti pi, làm lệch nhỏ đi, nhưng không xoá hẳn. Sai số tuỳ đường mạng và độ ổn định đồng hồ.",
+      "start": 41.12,
+      "duration": 6.56
+    },
+    {
+      "beat": 10,
+      "planned": "50–56s",
+      "text": "Lệch giữa hai đồng hồ lớn hơn khoảng cách giữa hai việc thì xếp theo giờ ghi có thể đảo thứ tự.",
+      "tts_text": "Lệch giữa hai đồng hồ lớn hơn khoảng cách giữa hai việc thì xếp theo giờ ghi có thể đảo thứ tự.",
+      "start": 47.98,
+      "duration": 4.64
+    },
+    {
+      "beat": 11,
+      "planned": "56–66s",
+      "text": "Trạm đánh số lúc nhận là sequencer: mọi nơi theo cùng một thứ tự, nhưng là thứ tự nhận, không phải thứ tự gửi. Một trạm cố định thì hỏng là ngừng đánh số, và dễ nghẽn.",
+      "tts_text": "Trạm đánh số lúc nhận là sequencer: mọi nơi theo cùng một thứ tự, nhưng là thứ tự nhận, không phải thứ tự gửi. Một trạm cố định thì hỏng là ngừng đánh số, và dễ nghẽn.",
+      "start": 52.92,
+      "duration": 8.64
+    },
+    {
+      "beat": 12,
+      "planned": "66–74s",
+      "text": "Khác với làng ở chỗ: mỗi lần so giờ, máy còn ước được mình có thể sai tối đa bao nhiêu. Có hệ thống chờ hết khoảng sai ấy.",
+      "tts_text": "Khác với làng ở chỗ: mỗi lần so giờ, máy còn ước được mình có thể sai tối đa bao nhiêu. Có hệ thống chờ hết khoảng sai ấy.",
+      "start": 61.86,
+      "duration": 6.32
+    },
+    {
+      "beat": 13,
+      "planned": "74–79s",
+      "text": "Mỗi xóm một cái trống. So trống cho đỡ lệch, nhưng đừng tin chúng nói cùng một giờ.",
+      "tts_text": "Mỗi xóm một cái trống. So trống cho đỡ lệch, nhưng đừng tin chúng nói cùng một giờ.",
+      "start": 68.48,
+      "duration": 4.16
+    },
+    {
+      "beat": 14,
+      "planned": "79–83s",
+      "text": "Nhưng rồi… xóm Gốm nhắn thẳng xóm Chài, không qua trạm. Việc nào trước?",
+      "tts_text": "Nhưng rồi… xóm Gốm nhắn thẳng xóm Chài, không qua trạm. Việc nào trước?",
+      "start": 72.94,
+      "duration": 3.6
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 77.14,
+      "duration": 2.32
+    }
+  ]
+}

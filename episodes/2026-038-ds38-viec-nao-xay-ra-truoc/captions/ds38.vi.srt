@@ -1,0 +1,151 @@
+1
+00:00:00,000 --> 00:00:01,760
+Theo trống xóm, hàng tới xóm Chài
+
+2
+00:00:01,760 --> 00:00:03,760
+trước cả lúc xóm Gốm gửi đi.
+
+3
+00:00:03,820 --> 00:00:05,840
+Làng giờ có năm xóm. Xóm Gốm gửi hàng
+
+4
+00:00:05,840 --> 00:00:08,500
+thẳng sang xóm Chài, không qua trạm.
+
+5
+00:00:08,500 --> 00:00:10,300
+Mỗi xóm ghi sổ theo giờ của mình.
+
+6
+00:00:10,360 --> 00:00:12,780
+Sổ Gốm: gửi hàng giờ Tỵ. Sổ Chài: nhận hàng
+
+7
+00:00:12,780 --> 00:00:15,040
+giờ Thìn. Giờ xóm Gốm nhanh, giờ xóm Chài
+
+8
+00:00:15,040 --> 00:00:17,400
+chậm. Ghép sổ lại, nhận đứng trước gửi.
+
+9
+00:00:17,460 --> 00:00:19,000
+Thư qua lại hàng trăm lá,
+
+10
+00:00:19,000 --> 00:00:20,340
+chẳng ai biết việc nào trước.
+
+11
+00:00:20,400 --> 00:00:23,160
+Cam bày cách: mỗi xóm giữ một số đếm. Làm việc
+
+12
+00:00:23,160 --> 00:00:25,340
+gì cũng cộng một. Gửi thư cũng là một việc:
+
+13
+00:00:25,340 --> 00:00:27,700
+cộng một, rồi ghi số lên thư. Nhận thư thì lấy
+
+14
+00:00:27,700 --> 00:00:30,000
+số lớn hơn giữa mình và thư, rồi cộng một.
+
+15
+00:00:30,060 --> 00:00:32,340
+Gốm nung xong mẻ: một. Gửi hàng: hai, ghi
+
+16
+00:00:32,340 --> 00:00:34,840
+lên thư. Chài kéo lưới: một, bán cá: hai.
+
+17
+00:00:34,840 --> 00:00:36,750
+Nhận thư số hai: lấy hai cộng một, thành
+
+18
+00:00:36,750 --> 00:00:38,940
+ba. Gửi hai, nhận ba: gửi đứng trước.
+
+19
+00:00:39,000 --> 00:00:40,460
+Giá: thư nào cũng phải mang
+
+20
+00:00:40,460 --> 00:00:42,440
+số, và số không nói mấy giờ.
+
+21
+00:00:42,500 --> 00:00:44,280
+Trong hệ thống, số đếm ấy là đồng
+
+22
+00:00:44,280 --> 00:00:47,140
+hồ logic Lamport, logical clock.
+
+23
+00:00:47,200 --> 00:00:49,040
+Quan hệ trước sau qua thư, hay trong
+
+24
+00:00:49,040 --> 00:00:51,120
+cùng một máy, gọi là happened-before.
+
+25
+00:00:51,180 --> 00:00:53,380
+Việc trước theo nghĩa ấy luôn mang số nhỏ hơn.
+
+26
+00:00:53,380 --> 00:00:55,600
+Chiều ngược lại thì không: kéo lưới số một,
+
+27
+00:00:55,600 --> 00:00:58,060
+đóng lò số ba, mà hai việc chẳng liên quan.
+
+28
+00:00:58,120 --> 00:00:59,660
+Muốn biết hai việc có liên quan không,
+
+29
+00:00:59,660 --> 00:01:02,040
+cần cách khác, như vector clock.
+
+30
+00:01:02,100 --> 00:01:03,980
+Khác với làng ở chỗ: "trước" ở đây chỉ là
+
+31
+00:01:03,980 --> 00:01:06,260
+có thể đã ảnh hưởng, không chắc đã gây ra.
+
+32
+00:01:06,320 --> 00:01:08,040
+Giờ có thể lệch. Nhưng thứ tự
+
+33
+00:01:08,040 --> 00:01:09,920
+phải đúng: gửi trước, nhận sau.
+
+34
+00:01:09,980 --> 00:01:12,340
+Nhưng rồi… đường sang xóm Chài ngập.
+
+35
+00:01:12,340 --> 00:01:13,900
+Xóm Chợ và xóm Chài cùng sửa một
+
+36
+00:01:13,900 --> 00:01:15,900
+món nợ, không bên nào biết bên kia.
+
+37
+00:01:16,260 --> 00:01:17,460
+Follow kênh và ấn thích
+
+38
+00:01:17,460 --> 00:01:18,820
+để không bỏ lỡ video mới!

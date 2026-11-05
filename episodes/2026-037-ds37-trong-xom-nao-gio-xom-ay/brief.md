@@ -16,7 +16,7 @@
 Người không học IT lẫn kỹ sư mới vào nghề. Không bắt buộc đã xem các tập trước.
 
 ## Ví dụ thực tế mở đầu
-Còn mười bao gạo cuối; thư xóm Chè ghi giờ Thìn, thư Đình Sinh ghi giờ Mão; theo giờ trên thư Đình Sinh trước, thật ra xóm Chè gửi trước vì trống xóm Chè đánh sớm.
+Còn mười bao gạo cuối; thư xóm Chè ghi giờ Thìn, thư xóm Chợ ghi giờ Mão; theo giờ trên thư xóm Chợ trước, thật ra xóm Chè gửi trước vì trống xóm Chè đánh sớm.
 
 ## Khẳng định dự kiến (cần researcher kiểm chứng)
 1. Đồng hồ vật lý của các máy lệch nhau (offset) và trôi (drift) theo thời gian.

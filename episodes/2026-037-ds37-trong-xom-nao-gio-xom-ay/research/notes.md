@@ -32,7 +32,7 @@ Không có khẳng định nào trong brief **unsupported**. Có một chỗ tro
 | Mỗi làng đánh trống theo người đánh trống của làng mình | mỗi máy một đồng hồ vật lý riêng | khớp | S3 tr. 563 |
 | Trống xóm Chè đánh sớm | đồng hồ máy chạy nhanh (lệch dương) | khớp | S1 §4 |
 | Trống mỗi ngày lệch thêm (nếu truyện có) | drift / frequency offset | khớp | S1 §4; S3 tr. 563 |
-| Thư xóm Chè ghi giờ Thìn, Đình Sinh ghi giờ Mão; theo giờ thì Đình Sinh trước, thật ra xóm Chè trước | timestamp nhiều máy cho thứ tự sai khi chênh lệch đồng hồ > khoảng cách thật | khớp | S3 tr. 562–563; E2 |
+| Thư xóm Chè ghi giờ Thìn, xóm Chợ ghi giờ Mão; theo giờ thì xóm Chợ trước, thật ra xóm Chè trước | timestamp nhiều máy cho thứ tự sai khi chênh lệch đồng hồ > khoảng cách thật | khớp | S3 tr. 562–563; E2 |
 | Các xóm định kỳ so trống với trống đình cho đỡ lệch | NTP: máy khách định kỳ hỏi máy chủ giờ (poll interval), chỉnh dần | khớp, có giản lược | S1 §1, §3, §4 |
 | Đỡ lệch chứ không hết lệch | "synchronized" = dưới dung sai, không phải 0 | khớp | S1 §4; E1 |
 | Trạm ở cổng đánh số theo lúc nhận | fixed sequencer | khớp | S4 §7.1 |
@@ -44,7 +44,7 @@ Không có khẳng định nào trong brief **unsupported**. Có một chỗ tro
 Giản lược chấp nhận được nhưng nên biết:
 - **Một trống đình = một nguồn giờ.** NTP thật là cây nhiều tầng (stratum) và khuyến nghị máy hỏi **nhiều** nguồn (≥ 4 nếu cần giờ chính xác) để loại nguồn sai [S1 §3, §5; S2 §3.2]. Không cần đưa lên video; chỉ đừng nói "chỉ cần so với một nơi là đúng".
 - **Trống đình cũng không phải "giờ thật".** Nếu truyện ngụ ý trống đình đúng tuyệt đối thì hơi sai: nguồn giờ cũng có sai số; sai ở nguồn truyền sang máy khách [S2 §3.2].
-- Trong truyện, Đình Sinh vừa là một bên gửi thư vừa đặt trạm — thư Đình Sinh tới trạm gần như ngay, thư xóm Chè đi ba giờ. Đây chính là điểm "không công bằng" của thứ tự nhận; nói rõ được thì tốt [S3 tr. 561].
+- Trong truyện, xóm Chợ vừa là một bên gửi thư vừa đặt trạm — thư xóm Chợ tới trạm gần như ngay, thư xóm Chè đi ba giờ. Đây chính là điểm "không công bằng" của thứ tự nhận; nói rõ được thì tốt [S3 tr. 561].
 
 ## 4. Nhịp "Khác với làng ở chỗ…" — các phương án có nguồn
 

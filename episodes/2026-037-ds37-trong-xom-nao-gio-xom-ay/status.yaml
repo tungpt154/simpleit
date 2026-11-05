@@ -3,10 +3,10 @@ title: "Trống xóm nào giờ xóm ấy"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: qa # bản NTP en ti pi 80.25s đã kiểm delta; chờ nghe tai theo qa.md
 gates:
-  fact_check: pending # script đổi 2026-11-03 (concept xóm; ba giờ / cụ Bá chốt) — cần thu lại VO + fact-check lại
-  qa: pending
+  fact_check: passed # script v1.5, delta xóm Chợ kiểm độc lập 2026-11-05; xem fact-check.md
+  qa: pending # bản NTP en ti pi kiểm máy đạt; cần nghe xác nhận phát âm và toàn bộ bản cuối
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
 updated: 2026-11-05 # đổi tên tập "giờ làng ấy" → "giờ xóm ấy" (tiêu đề + slug) theo ds36

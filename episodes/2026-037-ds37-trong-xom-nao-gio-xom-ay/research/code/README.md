@@ -20,6 +20,6 @@ Demo **kiểm chứng** (brief không có code trên màn hình). Không đưa t
 2. Ba máy chủ cho offset gần như nhau (~+79 → +83 ms) nhưng **delay khác nhau** (≈ 6 ms tới ≈ 64 ms), nên khoảng sai số `δ/2` cũng khác nhau (≈ 3 ms tới ≈ 32 ms) → sai số phụ thuộc đường mạng [S1 §3, §4, §8].
 3. Lần 1 tới `pool.ntp.org`: delay 107 ms, offset +131 ms — lệch ~50 ms so với các lần sau, nhưng vẫn nằm trong `δ/2 ≈ 54 ms`. Minh hoạ: một lần đo qua đường mạng chậm/không đều cho ước lượng kém hơn; NTP lọc nhiều lần đo, nhiều máy chủ [S1 §10, §11; S2 §3.2].
 4. `sntp` của hệ thống cho cùng offset (+0,080 s) với "±" khác nhau theo máy chủ. Man page của `sntp` trên macOS **không** định nghĩa con số "±" — không diễn giải nó; dùng `output-ntp.txt` (công thức có nguồn) làm bằng chứng.
-5. `order_demo.py`: lệch 90 phút, hai việc cách nhau 30 phút → xếp theo giờ trên thư **SAI**; lệch 20 phút → **ĐÚNG**; trạm đánh số khi nhận luôn cho "Đình Sinh số 1" vì thư xóm Chè đi 3 ngày (giả định) — **khác** thứ tự gửi thật [S3 tr. 561, 563; S4 §7.1].
+5. `order_demo.py`: lệch 90 phút, hai việc cách nhau 30 phút → xếp theo giờ trên thư **SAI**; lệch 20 phút → **ĐÚNG**; trạm đánh số khi nhận luôn cho "xóm Chợ số 1" vì thư xóm Chè đi 3 ngày (giả định) — **khác** thứ tự gửi thật [S3 tr. 561, 563; S4 §7.1].
 
 Không có thông tin định danh nào trong output ngoài tên/IP máy chủ NTP công cộng.

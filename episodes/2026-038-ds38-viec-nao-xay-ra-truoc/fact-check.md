@@ -1,3 +1,86 @@
+# Fact-check hiện hành — script v1.5
+
+- **Ngày:** 2026-11-05.
+- **Agent:** fact-checker độc lập; không sửa script/video.
+- **Script:** `script.vi.md` v1.5; SHA-256 `bc60ec03d77f7358cf976a5c786f9fbe9368164b2447ab40a9532fe6ff3b88bc`.
+- **Kết quả:** **passed** — 0 blocker, 0 major, 0 minor còn mở.
+- **Phạm vi:** tái kiểm ba delta theo phản hồi người xem. Các nội dung không đổi kế thừa vòng v1.4 bên dưới; S1/S3/S4 đã được reviewer trực tiếp mở và kiểm trong cùng phiên.
+
+| Delta | Loại | Đối chiếu | Verdict |
+|---|---|---|---|
+| Nhịp 2: “Mỗi xóm ghi sổ theo giờ của mình.” | ASSUMPTION ánh xạ clock skew | S1 phần Partial Ordering/Logical Clocks; E1 dùng hai độ lệch giờ riêng. Trống vẫn là dấu hiệu điểm giờ trong visual, khớp season-2 §3. Không đổi từ đồng hồ vật lý sang số Lamport. | verified; diễn đạt rõ hơn, không thêm khẳng định mới. |
+| Nhịp 3 VO và overlay: “Giờ xóm Gốm nhanh, giờ xóm Chài chậm.” | ASSUMPTION | E1 dùng offset Gốm +3, Chài −1; số cụ thể không lên hình. “Nhanh/chậm” trong ngữ cảnh hai sổ ghi giờ là đi trước/đi sau so với giờ thật. Không khẳng định gửi thật xảy ra sau nhận. | verified. |
+| Nhịp 13 VO/cartouche: “Giờ có thể lệch. Nhưng thứ tự phải đúng: gửi trước, nhận sau.” | OPINION của series | S1 định nghĩa gửi→nhận và Clock Condition; S3 §6, S4 Def. 3.5; ví dụ E1 gửi2<nhận3. Chỉ chốt cặp gửi/nhận đang kể. Nhịp 10 vẫn giữ phản ví dụ chiều ngược và nhịp 12 vẫn giới hạn khả năng ảnh hưởng, nên không hứa xác định toàn bộ thứ tự hay thứ tự thời gian vật lý giữa mọi cặp. | verified trong phạm vi ví dụ; nhãn OPINION đúng. |
+| Bỏ gap thêm ở 8/9/10, giữ nghỉ 0,3s | Nhịp dựng | Không đổi câu, công thức, số hoặc quan hệ. Tác động thời gian đọc/khả năng xem thuộc QA sau render. | Không phát sinh thay đổi sự thật; QA cần xem lại. |
+
+- Đã chạy lại nguyên lệnh bible §6: **316**, khớp header, ≤330 (chưa gồm outro theo quy ước).
+- Không thay code, không cần chạy lại mô phỏng: các số gửi2/nhận3 và luật đều không đổi so với bằng chứng `research/code/fact-check-output-2026-11-05.txt`.
+- Không thêm tên thật, dữ liệu riêng, credentials hoặc nội dung tấn công.
+- Gate fact-check được mở lại thành **passed** cho đúng hash trên. QA vẫn pending vì lời đọc và timeline phải render/kiểm lại.
+
+---
+
+# Lịch sử v1.4 (được thay thế bởi kết quả v1.5 bên trên)
+
+# Fact-check — 2026-038-ds38-viec-nao-xay-ra-truoc
+
+- **Script đã kiểm:** `script.vi.md` v1.4 (2026-11-05, teaser xóm Chợ–xóm Chài).
+- **SHA-256:** `9cac5665bb98f3c69b5d03df38840a5c1eb7f2a793328bf8773959905e03d0da`.
+- **Agent kiểm:** fact-checker độc lập, không viết/sửa script hoặc dựng video.
+- **Ngày:** 2026-11-05.
+- **Kết quả hiện hành:** **passed** — 0 blocker, 0 major, 0 minor còn mở.
+
+## Tái kiểm sau đổi concept xóm
+
+Tự mở lại bản gốc [S1](https://lamport.azurewebsites.net/pubs/time-clocks.pdf), [S3](https://www.vs.inf.ethz.ch/publ/papers/VirtTimeGlobStates.pdf), [S4](https://www.vs.inf.ethz.ch/publ/papers/holygrail.pdf) bằng web, đọc định nghĩa happened-before, Clock Condition, S3 §6/Thm 10 và S4 Def. 3.5; không dựa riêng vào tóm tắt researcher. S2 chỉ bổ trợ, không khẳng định nào phụ thuộc riêng S2. Tất cả nguồn cho giải pháp là hạng A; bản S3 là bản tác giả chỉnh nhẹ, có S4 đối chứng.
+
+| Nhịp | Nội dung lời đọc / chữ / hình đã kiểm | Phân loại | Nguồn / verdict |
+|---|---|---|---|
+| 1, 3 | Theo trống xóm, nhận giờ Thìn đứng trước gửi giờ Tỵ; trống Gốm nhanh, Chài chậm | ASSUMPTION | verified trong mô hình lệch giờ E1; không nói nhận thật xảy ra trước gửi. Tên giờ chỉ là nhãn văn hoá, không quy đổi giờ đồng hồ trên video. |
+| 2, 4 | Năm xóm; gửi Gốm→Chài không qua trạm; nhiều thư gây rối sổ | ASSUMPTION | Khớp season-2 và teaser ds37; không số dân, không gọi xóm là làng khác. |
+| 5 | Việc thường/gửi cộng 1; thư mang số vừa cộng; nhận lấy max rồi cộng 1 | ASSUMPTION ánh xạ FACT | verified S1 IR1/IR2, S3 §6, S4 Def. 3.5. Hai nhánh luật tách rõ; nhận chỉ cộng một lần. |
+| 6 | Gốm 1,2,3; Chài 1,2,3; thư 2, nhận max(2,2)+1=3 | ASSUMPTION, số tính | verified E1 chạy lại. Gửi 2 < nhận 3. Đóng lò 3 ở Gốm không liên quan kéo lưới 1 ở Chài. |
+| 7 | Mỗi thư mang số; số không cho biết giờ thật | FACT, trong truyện | verified S1/S4. Có nêu cái giá. |
+| 8 | Logical clock, Lamport 1978; dạng max+1 Mattern 1989; pseudo-code | FACT | verified S1, S3 §6, S4 Def. 3.5. Không nhận công thức nguyên văn max+1 là của S1. |
+| 9 | Happened-before: cùng tiến trình, gửi→nhận, bắc cầu | FACT | verified S1 Definition. Hình biểu diễn cả ba luật. “Máy” là giản lược của process. |
+| 10 | a→b ⇒ C(a)<C(b); chiều ngược không đúng; phản ví dụ kéo lưới 1/đóng lò 3 | FACT | verified S1 Clock Condition, S3 §6, S4; E1. ⚠ Không đảo chiều điều kiện. |
+| 10 | Hai sự kiện phân biệt có số bằng nhau ⇒ concurrent | FACT | verified S3 §6 và E1. Có chú thích không việc nào ảnh hưởng được việc kia; không ngụ ý cùng thời điểm vật lý. |
+| 11 | Vector clock phân biệt liên quan/concurrent | FACT | verified S3 Thm 10, S4 §3.1. Không phát biểu “Fidge phát minh”, không thêm sản phẩm. |
+| 12 | “Trước” là có thể ảnh hưởng, không chắc gây ra; gửi2→nhận3→vá lưới4 | FACT + ASSUMPTION | verified S1/S3/S4; phải tô đường bắc cầu qua nhận, không vẽ thư mới từ gửi thẳng tới vá lưới. |
+| 13 | Câu kết không cần biết giờ để giữ thứ tự ảnh hưởng | OPINION của series | Chấp nhận trong phạm vi đã giới hạn ở nhịp 9–12, không hứa xác định toàn bộ thứ tự thực. |
+| 14 | Xóm Chợ và Chài cùng sửa món nợ khi đường ngập; ông Lành ở xóm Chợ | ASSUMPTION | verified tính liên tục theo season-2 §3. Tác giả đã sửa dư âm “Đình Sinh và xóm Chài” theo đề xuất reviewer trước thu VO. |
+| Outro | Câu kêu gọi cố định | Lời kênh | Khớp `outro.vi.txt`; giữ nguyên. |
+
+## Bằng chứng chạy lại
+
+- Lệnh: `python3 -I research/code/lamport_demo.py`; Python 3.9.6; 2026-11-05; exit 0.
+- Output lưu ở `research/code/fact-check-output-2026-11-05.txt`; kết quả thuật toán khớp output cũ sau bỏ metadata môi trường.
+- 2.000 lần, 3.120.000 cặp; 622.516 cặp happened-before; 0 vi phạm Clock Condition; 849.660 phản ví dụ chiều ngược; 0 cặp số bằng nhau không concurrent; 0 sai khác vector/happened-before; 0 đảo quan hệ khi xếp (L,pid).
+- Lệnh nguyên văn bible §6 đo **317**, khớp header và ≤330. Outro chưa tính, đúng quy ước.
+- Pseudo-code chỉ là ký hiệu luật; mô phỏng chạy được nằm trong research/code.
+
+## Đóng các lỗi của vòng trước
+
+F1: header đã ghi số đo thật 317. F2: OS đã tách việc thường/gửi và nhận. F3: đã chú thích concurrent. F4: đã ghi rõ đi qua nhận3. F5: số ở lề sổ/bó que, không mượn bảng giá cache. Tất cả đã xử lý trong v1.3/v1.4.
+
+## Kiểm từng ⚠ và an toàn
+
+- a→b ⇒ số nhỏ hơn, không có chiều ngược: đạt.
+- a→b chỉ khả năng ảnh hưởng, không khẳng định nguyên nhân thực: đạt.
+- Hai số bằng nhau (hai việc phân biệt) ⇒ concurrent: đạt.
+- Gửi cộng 1 trước khi gắn số: đạt.
+- Không “số bất kỳ”, không nói Lamport không bao giờ phát hiện concurrent: đạt.
+- Hook/tiêu đề được nhịp 3, 6, 10 trả lời với giới hạn rõ: đạt.
+- Không credentials, PII, hệ thống riêng, hay nội dung tấn công; EXPERIENCE không áp dụng.
+
+## Lưu ý cho storyboard/QA (không chặn gate)
+
+Giữ đúng nhãn số, các mũi tên và chú thích của script; không biến số Lamport thành thời gian vật lý. Nhịp 10 nhiều chữ cần chia lần xuất hiện để đọc được. Nhịp 12 chỉ tô sáng đường gửi2→nhận3→vá lưới4. Tên giờ chỉ nhãn, không thêm quy đổi trên hình. Bản ghi vòng trước bên dưới chỉ là lịch sử; kết quả hiện hành là phần tái kiểm này.
+
+---
+
+# Lịch sử vòng 2026-11-01 (script v1, đã được thay thế)
+
 # Fact-check — 2026-038-ds38-viec-nao-xay-ra-truoc
 
 - **Script đã kiểm:** script.vi.md (v1)
