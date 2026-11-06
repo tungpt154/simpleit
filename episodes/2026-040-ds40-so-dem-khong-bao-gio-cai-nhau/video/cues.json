@@ -1,0 +1,218 @@
+[
+  {
+    "beat": 1,
+    "t0": 0,
+    "t1": 1.9,
+    "text": "xóm Chợ bán ba bao, xóm Gốm bán"
+  },
+  {
+    "beat": 1,
+    "t0": 1.9,
+    "t1": 4.32,
+    "text": "năm. Gộp sổ, lấy số lớn hơn: năm."
+  },
+  {
+    "beat": 2,
+    "t0": 4.38,
+    "t1": 6.36,
+    "text": "Làng giờ có năm xóm, cùng bán gạo kho"
+  },
+  {
+    "beat": 2,
+    "t0": 6.36,
+    "t1": 8.94,
+    "text": "lương, mỗi xóm một sổ đếm bao bán ra."
+  },
+  {
+    "beat": 3,
+    "t0": 9.0,
+    "t1": 11.88,
+    "text": "Sổ chỉ có một con số. Cộng lại ra tám,"
+  },
+  {
+    "beat": 3,
+    "t0": 11.88,
+    "t1": 13.96,
+    "text": "nhưng thư xóm Gốm tới lần nữa là mười ba."
+  },
+  {
+    "beat": 4,
+    "t0": 14.02,
+    "t1": 16.14,
+    "text": "Cụ Bá kẻ sổ: mỗi xóm một cột, chỉ"
+  },
+  {
+    "beat": 4,
+    "t0": 16.14,
+    "t1": 18.48,
+    "text": "ghi cột mình. Gộp: lấy số lớn hơn"
+  },
+  {
+    "beat": 4,
+    "t0": 18.48,
+    "t1": 20.26,
+    "text": "từng cột, tổng là cộng các cột."
+  },
+  {
+    "beat": 5,
+    "t0": 20.32,
+    "t1": 21.86,
+    "text": "Cột nào chỉ một xóm ghi, chỉ"
+  },
+  {
+    "beat": 5,
+    "t0": 21.86,
+    "t1": 23.76,
+    "text": "tăng, nên số lớn hơn là số mới."
+  },
+  {
+    "beat": 6,
+    "t0": 23.82,
+    "t1": 25.66,
+    "text": "Bao trả lại không trừ vào cột được: số"
+  },
+  {
+    "beat": 6,
+    "t0": 25.66,
+    "t1": 28.46,
+    "text": "lớn hơn nuốt lần trừ. Phải thêm cột trừ."
+  },
+  {
+    "beat": 7,
+    "t0": 28.52,
+    "t1": 30.62,
+    "text": "Cái giá: kho còn hai bao, xóm Chợ và xóm Chè"
+  },
+  {
+    "beat": 7,
+    "t0": 30.62,
+    "t1": 34.2,
+    "text": "xem sổ mình, cùng bán hai. Gộp lại: vượt kho."
+  },
+  {
+    "beat": 8,
+    "t0": 34.26,
+    "t1": 37.3,
+    "text": "Trong hệ thống, kiểu sổ ấy gọi là CRDT: mỗi"
+  },
+  {
+    "beat": 8,
+    "t0": 37.3,
+    "t1": 39.62,
+    "text": "bản sao nhận ghi ngay, không cần hỏi bản khác."
+  },
+  {
+    "beat": 9,
+    "t0": 39.68,
+    "t1": 41.86,
+    "text": "Phép gộp của sổ này giao hoán, kết hợp, luỹ"
+  },
+  {
+    "beat": 9,
+    "t0": 41.86,
+    "t1": 44.4,
+    "text": "đẳng: thứ tự nào, mấy lần cũng thế. Các"
+  },
+  {
+    "beat": 9,
+    "t0": 44.4,
+    "t1": 46.04,
+    "text": "bản đã nhận cùng những lần ghi thì ra cùng"
+  },
+  {
+    "beat": 9,
+    "t0": 46.04,
+    "t1": 48.24,
+    "text": "kết quả; chưa nhận đủ thì có thể lệch."
+  },
+  {
+    "beat": 10,
+    "t0": 48.3,
+    "t1": 50.61,
+    "text": "Mỗi bản sao một ô, chỉ tăng:"
+  },
+  {
+    "beat": 10,
+    "t0": 50.61,
+    "t1": 53.42,
+    "text": "G-Counter. Thêm bộ ô trừ: PN-Counter."
+  },
+  {
+    "beat": 11,
+    "t0": 53.48,
+    "t1": 56.12,
+    "text": "Cái giá: mỗi bản sao một ô, bản sao càng"
+  },
+  {
+    "beat": 11,
+    "t0": 56.12,
+    "t1": 58.34,
+    "text": "nhiều, bộ đếm càng dài. Không phải kiểu"
+  },
+  {
+    "beat": 11,
+    "t0": 58.34,
+    "t1": 60.52,
+    "text": "dữ liệu nào, luật nào cũng tự gộp được."
+  },
+  {
+    "beat": 12,
+    "t0": 60.58,
+    "t1": 62.32,
+    "text": "Bộ đếm này không giữ được luật không bán"
+  },
+  {
+    "beat": 12,
+    "t0": 62.32,
+    "t1": 64.7,
+    "text": "quá kho. Muốn giữ phải phối hợp, ví dụ"
+  },
+  {
+    "beat": 12,
+    "t0": 64.7,
+    "t1": 66.82,
+    "text": "chia trước mỗi bản một phần được bán."
+  },
+  {
+    "beat": 13,
+    "t0": 66.88,
+    "t1": 69.16,
+    "text": "Khác với làng ở chỗ: mỗi cột là một máy giữ"
+  },
+  {
+    "beat": 13,
+    "t0": 69.16,
+    "t1": 71.52,
+    "text": "bản sao, không phải một xóm hay người bán."
+  },
+  {
+    "beat": 14,
+    "t0": 71.58,
+    "t1": 76.7,
+    "text": "Ai ghi phần nấy thì gộp lại không ai cãi ai."
+  },
+  {
+    "beat": 15,
+    "t0": 76.78,
+    "t1": 78.68,
+    "text": "Nhưng rồi… chị Lái hỏi: \"Sao nợ tôi"
+  },
+  {
+    "beat": 15,
+    "t0": 78.68,
+    "t1": 81.02,
+    "text": "ra số này?\" Sổ chỉ ghi số cuối."
+  },
+  {
+    "beat": 16,
+    "t0": 81.38,
+    "t1": 82.58,
+    "text": "Follow kênh và ấn thích"
+  },
+  {
+    "beat": 16,
+    "t0": 82.58,
+    "t1": 83.94,
+    "text": "để không bỏ lỡ video mới!"
+  }
+]

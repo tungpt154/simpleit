@@ -1,0 +1,224 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 1.52,
+    "text": "Một món nợ, hai cuốn sổ, hai"
+  },
+  {
+    "beat": 1,
+    "t0": 1.52,
+    "t1": 3.84,
+    "text": "con số. Và cả hai đều sai."
+  },
+  {
+    "beat": 2,
+    "t0": 3.9,
+    "t1": 6.067,
+    "text": "Làng giờ có năm xóm. Chị Lái nợ mười"
+  },
+  {
+    "beat": 2,
+    "t0": 6.067,
+    "t1": 7.62,
+    "text": "quan. xóm Chợ và xóm Chài đều giữ sổ"
+  },
+  {
+    "beat": 2,
+    "t0": 7.62,
+    "t1": 9.66,
+    "text": "nợ, đều được ghi trước, báo nhau sau."
+  },
+  {
+    "beat": 3,
+    "t0": 9.72,
+    "t1": 12.36,
+    "text": "Rồi đường sang xóm Chài ngập. Ở xóm Chợ, người"
+  },
+  {
+    "beat": 3,
+    "t0": 12.36,
+    "t1": 14.92,
+    "text": "nhà chị trả ba quan: sổ ghi bảy. Sau đó ở"
+  },
+  {
+    "beat": 3,
+    "t0": 14.92,
+    "t1": 17.72,
+    "text": "xóm Chài, chị vay thêm hai: sổ ghi mười hai."
+  },
+  {
+    "beat": 4,
+    "t0": 17.78,
+    "t1": 21.14,
+    "text": "Thông đường: hai sổ, hai số. Mà nợ thật là chín."
+  },
+  {
+    "beat": 5,
+    "t0": 21.2,
+    "t1": 23.1,
+    "text": "Luật thứ nhất: ô nào ghi giờ trống muộn hơn"
+  },
+  {
+    "beat": 5,
+    "t0": 23.1,
+    "t1": 26.7,
+    "text": "thì giữ: giữ bảy, mất hai quan vừa vay. Mà trống"
+  },
+  {
+    "beat": 5,
+    "t0": 26.7,
+    "t1": 29.12,
+    "text": "xóm Chài chậm, ghi sau mà giờ lại sớm hơn."
+  },
+  {
+    "beat": 6,
+    "t0": 29.18,
+    "t1": 31.36,
+    "text": "Luật thứ hai: giữ cả hai, ghi chữ cần người"
+  },
+  {
+    "beat": 6,
+    "t0": 31.36,
+    "t1": 33.633,
+    "text": "xem. Người xem lần lại: mười, trả ba,"
+  },
+  {
+    "beat": 6,
+    "t0": 33.633,
+    "t1": 36.14,
+    "text": "vay hai, ra chín. Giá: chậm, tốn người."
+  },
+  {
+    "beat": 7,
+    "t0": 36.2,
+    "t1": 37.94,
+    "text": "Trong hệ thống, nhiều nơi cùng nhận"
+  },
+  {
+    "beat": 7,
+    "t0": 37.94,
+    "t1": 40.1,
+    "text": "ghi, thường ghi trước, báo nhau sau,"
+  },
+  {
+    "beat": 7,
+    "t0": 40.1,
+    "t1": 42.2,
+    "text": "gọi là multi-master replication."
+  },
+  {
+    "beat": 8,
+    "t0": 42.26,
+    "t1": 44.98,
+    "text": "Đây là thiết kế cố ý, không phải split brain."
+  },
+  {
+    "beat": 9,
+    "t0": 45.04,
+    "t1": 47.1,
+    "text": "Hai nơi sửa cùng một mục mà không bên nào"
+  },
+  {
+    "beat": 9,
+    "t0": 47.1,
+    "t1": 49.82,
+    "text": "thấy bên kia sửa: write conflict. Lúc ghi,"
+  },
+  {
+    "beat": 9,
+    "t0": 49.82,
+    "t1": 52.72,
+    "text": "bên nào cũng báo xong. Đồng bộ mới lộ ra."
+  },
+  {
+    "beat": 10,
+    "t0": 52.78,
+    "t1": 55.04,
+    "text": "Luật thứ nhất là last write wins: giữ"
+  },
+  {
+    "beat": 10,
+    "t0": 55.04,
+    "t1": 57.34,
+    "text": "bản có mốc giờ lớn hơn, bản kia mất."
+  },
+  {
+    "beat": 10,
+    "t0": 57.34,
+    "t1": 58.94,
+    "text": "Mà đồng hồ từng máy có thể lệch."
+  },
+  {
+    "beat": 11,
+    "t0": 59.0,
+    "t1": 61.24,
+    "text": "Luật thứ hai: giữ nhiều phiên bản."
+  },
+  {
+    "beat": 11,
+    "t0": 61.24,
+    "t1": 62.82,
+    "text": "Ứng dụng có thể tự gộp theo luật riêng;"
+  },
+  {
+    "beat": 11,
+    "t0": 62.82,
+    "t1": 64.44,
+    "text": "không tự gộp được mới cần người."
+  },
+  {
+    "beat": 12,
+    "t0": 64.5,
+    "t1": 66.98,
+    "text": "Khác với làng ở chỗ: làng thấy hai số."
+  },
+  {
+    "beat": 12,
+    "t0": 66.98,
+    "t1": 69.46,
+    "text": "Máy dùng last write wins chỉ giữ một,"
+  },
+  {
+    "beat": 12,
+    "t0": 69.46,
+    "t1": 70.98,
+    "text": "bản thua thường lặng lẽ biến mất."
+  },
+  {
+    "beat": 13,
+    "t0": 71.04,
+    "t1": 72.76,
+    "text": "Hai nơi cùng được ghi thì sẽ có lúc ghi"
+  },
+  {
+    "beat": 13,
+    "t0": 72.76,
+    "t1": 74.88,
+    "text": "khác nhau. Phải định trước cách gộp."
+  },
+  {
+    "beat": 14,
+    "t0": 74.94,
+    "t1": 76.48,
+    "text": "Nhưng rồi… có cách ghi nào hai"
+  },
+  {
+    "beat": 14,
+    "t0": 76.48,
+    "t1": 78.62,
+    "text": "bên tự gộp, không cần người xem?"
+  },
+  {
+    "beat": 15,
+    "t0": 78.98,
+    "t1": 80.18,
+    "text": "Follow kênh và ấn thích"
+  },
+  {
+    "beat": 15,
+    "t0": 80.18,
+    "t1": 81.54,
+    "text": "để không bỏ lỡ video mới!"
+  }
+]

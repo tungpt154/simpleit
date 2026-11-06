@@ -36,3 +36,31 @@ Chính sách các nền tảng thay đổi thường xuyên. Hãy kiểm tra l�
 
 ## Câu chốt kênh trong video (2026-10-26)
 Từ ds05, đuôi mỗi tập có câu thoại cố định "Follow kênh và ấn thích để không bỏ lỡ video mới!" (file [outro.vi.txt](outro.vi.txt)), đọc lúc hiện `disclaimer_fiction` + `disclaimer_tts`. Phụ đề/SRT phải có câu này. Chân mô tả bắt buộc ở trên vẫn giữ nguyên.
+
+## Cấu trúc `publish.md` bắt buộc
+
+Chốt theo yêu cầu người dùng 2026-11-07: dùng [publish.md tập 39](../../episodes/2026-039-ds39-hai-xom-cung-sua-mot-mon-no/publish.md) làm **mẫu cấu trúc và mức độ đầy đủ** cho các tập sau. Không rút thành ba caption. Template chung `templates/episode/publish.md` không thay thế chuẩn riêng này.
+
+Giữ thứ tự và tên các mục:
+
+1. `# Publish — <ID>` và dòng chú: agent chỉ chuẩn bị, con người tự đăng, `published` để trống, chỉ bản vi khi EN còn tạm dừng.
+2. `## Điều kiện đầu vào`: gate thật theo `status.yaml`, đối chiếu `fact-check.md`/`qa.md`; ghi rõ bản/hash hiện hành và điều kiện chưa được chuyển publish-ready.
+3. `## Điều kiện còn mở và checklist nghe tai`: checklist theo từng khoảng lời đọc của bản hiện hành; điểm ASR cần nghe và thuật ngữ `ear?` từ `pronunciation.tsv`; không coi ASR là nghe xác nhận.
+4. `## Thông tin chung`: tập n/60, mùa, khái niệm, file/thông số có bằng chứng, SRT, VO/license, bìa, nhãn AI từng nền tảng, lịch do người chọn, hai dòng chân mô tả nguyên văn, quy tắc rút caption/hashtag và số liệu minh hoạ. Có `### Nguồn` (bảng ID/hạng/tên/URL/phạm vi hỗ trợ) và `### Bám fact-check` (điều kiện kỹ thuật, cách hiểu sai không được viết, ASSUMPTION/OPINION).
+5. `## TikTok`: caption vi hoàn chỉnh trong khối `text`, nguồn A, hai dòng chân mô tả, hashtag; ghi chú nhãn AI và EN tạm dừng.
+6. `## YouTube Shorts`: tiêu đề chính và biến thể có `(Đình Sinh #NN)`, mỗi tiêu đề dưới 100 ký tự; mô tả vi đầy đủ trong khối `text`, nguồn, disclaimer, hashtag; lưu ý SRT/AI.
+7. `## Facebook Reels`: caption vi hoàn chỉnh trong khối `text`, nguồn A, disclaimer, hashtag; lưu ý nhãn AI.
+8. `## Câu hỏi ghim và nội dung ghim`: cả câu hỏi lẫn câu trả lời/nội dung ghim có nguồn và giới hạn khi trả lời comment.
+9. `## Gợi ý tập tiếp theo`: tên và nội dung theo outline hiện hành, không hứa ngày phát hành.
+10. `## Việc con người làm trước khi đăng`: danh sách đánh số, gồm gate/nghe xem toàn bộ, lỗi còn mở kèm timestamp, preview, nguồn, nhãn AI, bìa/SRT và việc con người tự đăng.
+
+Chỉ mượn **cấu trúc**, viết lại nội dung theo tập đang làm. Không sao chép gate, số đo, nguồn/ID, timestamp, lỗi hay teaser của tập mẫu. Nếu được yêu cầu sửa metadata khi QA còn pending, vẫn hoàn thiện file và ghi trung thực việc còn mở; không tự nâng gate/stage.
+
+Trước khi giao, đối chiếu:
+
+- Timestamp checklist từ `assets/audio/vo.vi/vo.json` hiện hành, khớp storyboard; tách rõ báo cáo QA lịch sử/hash cũ và bản mới. Số đo lấy từ QA hoặc đo trực tiếp, ghi nguồn bằng chứng; chưa có thì ghi chưa đo.
+- URL đúng nguyên văn trong `research/sources.md` của chính tập; chưa kiểm link ở lượt làm này thì ghi rõ. Không bịa ID/nguồn hoặc chuyển URL sang biến thể khác mà chưa có trong sources.
+- Hai dòng chân mô tả nguyên văn xuất hiện **4 lần**: Thông tin chung và từng caption trong ba nền tảng.
+- Khi giới hạn ký tự: cắt diễn giải và bớt nguồn phụ trước; **không bao giờ bỏ hết nguồn**, giữ ít nhất một link hạng A và cả hai dòng chân mô tả (season-2 §2.2). Nguồn đầy đủ ở YouTube/comment ghim.
+- Hashtag 5–6 thẻ, không dấu, chữ thường; `#chuyenlangdinhsinh` đầu tiên, riêng `#Shorts` viết hoa. Câu OPINION trong caption mở bằng “Theo mình”.
+- Đủ mục và đúng thứ tự như tập 39; nội dung khớp video/script/fact-check hiện hành. Nếu các tài liệu lệch nhau, nêu rõ thay vì tự coi bản cũ là bản cuối.

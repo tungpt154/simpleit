@@ -1,0 +1,18 @@
+Re-check 2026-11-06 · Python 3.9.6 · exit 0
+
+Ban dau ca hai noi: so du = 10 quan, vv={'dinh-sinh': 1}
+Duong ngap. Hai noi ghi doc lap, khong noi nao thay ban cua noi kia.
+
+dinh-sinh  ghi  7 quan | gio that=110 | gio theo trong cua minh=110 | vv={'dinh-sinh': 2}
+lang-chai  ghi 12 quan | gio that=120 | gio theo trong cua minh=90 | vv={'dinh-sinh': 1, 'lang-chai': 1}
+
+Thong duong, dong bo:
+  Hai lan ghi dong thoi (vv khong so sanh duoc)? True
+
+[LWW] giu: 7 quan (cua dinh-sinh); mat: 12 quan (cua lang-chai)
+      lan ghi that su sau cung la cua lang-chai -> LWW chon NHAM vi trong lech
+      (neu trong khong lech: LWW giu 12 quan — van mat mot lan sua)
+
+[Giu ca hai] siblings = [7, 12] -> can nguoi/ung dung gop
+  Gop theo nghiep vu (biet ban goc 10: tra 3, vay them 2) = 9 quan
+  -> ca 7 lan 12 deu khong phai so dung; can biet ban goc va tung thay doi.

@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:01,520
+Một món nợ, hai cuốn sổ, hai
+
+2
+00:00:01,520 --> 00:00:03,840
+con số. Và cả hai đều sai.
+
+3
+00:00:03,900 --> 00:00:06,067
+Làng giờ có năm xóm. Chị Lái nợ mười
+
+4
+00:00:06,067 --> 00:00:07,620
+quan. xóm Chợ và xóm Chài đều giữ sổ
+
+5
+00:00:07,620 --> 00:00:09,660
+nợ, đều được ghi trước, báo nhau sau.
+
+6
+00:00:09,720 --> 00:00:12,360
+Rồi đường sang xóm Chài ngập. Ở xóm Chợ, người
+
+7
+00:00:12,360 --> 00:00:14,920
+nhà chị trả ba quan: sổ ghi bảy. Sau đó ở
+
+8
+00:00:14,920 --> 00:00:17,720
+xóm Chài, chị vay thêm hai: sổ ghi mười hai.
+
+9
+00:00:17,780 --> 00:00:21,140
+Thông đường: hai sổ, hai số. Mà nợ thật là chín.
+
+10
+00:00:21,200 --> 00:00:23,100
+Luật thứ nhất: ô nào ghi giờ trống muộn hơn
+
+11
+00:00:23,100 --> 00:00:26,700
+thì giữ: giữ bảy, mất hai quan vừa vay. Mà trống
+
+12
+00:00:26,700 --> 00:00:29,120
+xóm Chài chậm, ghi sau mà giờ lại sớm hơn.
+
+13
+00:00:29,180 --> 00:00:31,360
+Luật thứ hai: giữ cả hai, ghi chữ cần người
+
+14
+00:00:31,360 --> 00:00:33,633
+xem. Người xem lần lại: mười, trả ba,
+
+15
+00:00:33,633 --> 00:00:36,140
+vay hai, ra chín. Giá: chậm, tốn người.
+
+16
+00:00:36,200 --> 00:00:37,940
+Trong hệ thống, nhiều nơi cùng nhận
+
+17
+00:00:37,940 --> 00:00:40,100
+ghi, thường ghi trước, báo nhau sau,
+
+18
+00:00:40,100 --> 00:00:42,200
+gọi là multi-master replication.
+
+19
+00:00:42,260 --> 00:00:44,980
+Đây là thiết kế cố ý, không phải split brain.
+
+20
+00:00:45,040 --> 00:00:47,100
+Hai nơi sửa cùng một mục mà không bên nào
+
+21
+00:00:47,100 --> 00:00:49,820
+thấy bên kia sửa: write conflict. Lúc ghi,
+
+22
+00:00:49,820 --> 00:00:52,720
+bên nào cũng báo xong. Đồng bộ mới lộ ra.
+
+23
+00:00:52,780 --> 00:00:55,040
+Luật thứ nhất là last write wins: giữ
+
+24
+00:00:55,040 --> 00:00:57,340
+bản có mốc giờ lớn hơn, bản kia mất.
+
+25
+00:00:57,340 --> 00:00:58,940
+Mà đồng hồ từng máy có thể lệch.
+
+26
+00:00:59,000 --> 00:01:01,240
+Luật thứ hai: giữ nhiều phiên bản.
+
+27
+00:01:01,240 --> 00:01:02,820
+Ứng dụng có thể tự gộp theo luật riêng;
+
+28
+00:01:02,820 --> 00:01:04,440
+không tự gộp được mới cần người.
+
+29
+00:01:04,500 --> 00:01:06,980
+Khác với làng ở chỗ: làng thấy hai số.
+
+30
+00:01:06,980 --> 00:01:09,460
+Máy dùng last write wins chỉ giữ một,
+
+31
+00:01:09,460 --> 00:01:10,980
+bản thua thường lặng lẽ biến mất.
+
+32
+00:01:11,040 --> 00:01:12,760
+Hai nơi cùng được ghi thì sẽ có lúc ghi
+
+33
+00:01:12,760 --> 00:01:14,880
+khác nhau. Phải định trước cách gộp.
+
+34
+00:01:14,940 --> 00:01:16,480
+Nhưng rồi… có cách ghi nào hai
+
+35
+00:01:16,480 --> 00:01:18,620
+bên tự gộp, không cần người xem?
+
+36
+00:01:18,980 --> 00:01:20,180
+Follow kênh và ấn thích
+
+37
+00:01:20,180 --> 00:01:21,540
+để không bỏ lỡ video mới!

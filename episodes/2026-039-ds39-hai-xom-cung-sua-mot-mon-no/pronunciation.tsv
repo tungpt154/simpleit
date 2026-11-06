@@ -1,0 +1,4 @@
+# term	replacement	status	note
+multi-master replication		ear?	Thuật ngữ mới; ASR hỗ trợ, cần nghe xác nhận.
+write conflict		ear?	Thuật ngữ mới; cần nghe xác nhận.
+last write wins		ear?	Thuật ngữ mới; cần nghe xác nhận.

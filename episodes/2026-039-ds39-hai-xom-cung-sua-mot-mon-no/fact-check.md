@@ -1,8 +1,8 @@
 # Fact-check — 2026-039-ds39-hai-xom-cung-sua-mot-mon-no
 
-- **Script đã kiểm:** script.vi.md (v1)
+- **Script đã kiểm:** script.vi.md v2.2 (2026-11-03); lịch sử v1/v2 giữ bên dưới
 - **Người/agent kiểm:** fact-checker (độc lập)
-- **Ngày:** 2026-11-01
+- **Ngày:** 2026-11-06 (vòng mới nhất)
 - **Kết quả:** v1 **failed** (0 blocker · 1 major · 5 minor) → re-check v2 **passed** (0 blocker · 0 major · 3 minor)
 
 Phương pháp: tự tải lại nguồn, không dựa vào tóm tắt của researcher.
@@ -110,3 +110,58 @@ Phương pháp: tự tải lại nguồn, không dựa vào tóm tắt của res
 **Nhất quán:** ds38 → ds39 (trống Chài chậm, đường ngập, cùng sửa một món nợ) đã khớp. ds12 và ds13 vẫn khớp. Nhân vật và quy ước ẩn dụ không đổi. Không có số liệu tỉ lệ, không có tên sản phẩm trên video, không có PII.
 
 **Verdict:** **passed**, gồm 0 blocker, 0 major, và 3 minor mới (R1–R3). F6 hoãn sang ds40. Nên sửa R2 và R3 trước storyboard. QA bấm giờ bằng Thanh Bình.
+
+
+## Re-check v2.2 — 2026-11-06 (concept năm xóm, trước production)
+
+**Reviewer:** fact-checker độc lập với người viết/dựng. **Verdict: passed** — 0 blocker, 0 major, 1 minor tài liệu (R4). Không sửa script.
+
+Phạm vi: đọc toàn bộ VO, on-screen, hình gợi ý và ghi chú v2.2; đối chiếu canon mùa 2 đã duyệt, outline hàng 39 và các ⚠; kiểm nối ds38 → ds39 → ds40. Các bảng v1/v2 phía trên là lịch sử, không phải lỗi đang mở của v2.2.
+
+### Nguồn tự mở lại
+
+Mở và đọc trực tiếp ngày 2026-11-06: [S2 Bayou §4.2–4.3](https://people.eecs.berkeley.edu/~brewer/cs262b/update-conflicts.pdf), [S3 SQL Server P2P](https://learn.microsoft.com/en-us/sql/relational-databases/replication/transactional/peer-to-peer-conflict-detection-in-peer-to-peer-replication?view=sql-server-ver17), [S5 CouchDB §2.3](https://docs.couchdb.org/en/stable/replication/conflicts.html), [S7 Riak conflict resolution](https://docs.riak.com/riak/kv/latest/developing/usage/conflict-resolution/index.html), [S8 DynamoDB global tables](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/V2globaltables_HowItWorks.html), [S11 PostgreSQL failover](https://www.postgresql.org/docs/current/warm-standby-failover.html). Dùng các nguồn này đủ kiểm chứng nội dung hiện tại; không dựa riêng vào tóm tắt của researcher.
+
+### Bảng khẳng định hiện tại
+
+| Nhịp | Loại | Kết quả / bằng chứng |
+|---|---|---|
+| 1 | ASSUMPTION | Hook được chứng minh: 7 và 12 đều khác số đúng 9; E1 chạy lại thành công. |
+| 2 | ASSUMPTION | Năm xóm, cụ Bá quyết việc chung, ông Lành/ông Kình giữ hai sổ được phép ghi: khớp season-2 §1/§3/§4. Đình Sinh là cách gọi lõi xóm Chợ trong outline; hình cần thể hiện Chài thuộc cùng một làng. Không dân số, không làng mới. |
+| 3 | ASSUMPTION | Hai nơi ghi mà chưa nhận thay đổi của nhau. Trả 3: 10−3=7; vay 2: 10+2=12. Chài ghi sau nhưng trống chậm, giờ Mão sớm hơn Thìn; khớp chiều lệch ds38 và E1. Không quy đổi tên giờ ra giờ đồng hồ. |
+| 4 | ASSUMPTION | 7≠12; tổng nợ sau cả hai giao dịch là 10−3+2=9. |
+| 5 | ASSUMPTION | Mốc giờ lớn hơn giữ 7, bỏ lần vay thêm 2 khỏi số dư. E1: giờ thật 110/120, timestamp 110/90. “Mất” là mất cập nhật trong sổ, không làm biến mất tiền thật. |
+| 6 | ASSUMPTION | Có số gốc và từng thay đổi mới gộp được 9; không cộng trực tiếp 7+12. Chờ người là chi phí của cách làng chọn. |
+| 7 | FACT | S5 xác nhận tên multi-master; S3 và S8 xác nhận nhận ghi tại nhiều nơi rồi truyền thay đổi. On-screen giữ giới hạn “loại bất đồng bộ”; không biến mọi multi-master thành bất đồng bộ. |
+| 8 | FACT | S11: lỗi khi hai hệ cùng tưởng mình là primary; đối chiếu thiết kế cố ý nhiều nơi ghi ở S3/S5. Đúng phạm vi split brain của ds12. |
+| 9 | FACT | S2 §4.2: sửa cùng mục mà chưa thấy sửa đổi của nhau; S3: từng nơi commit trước, xung đột được phát hiện khi áp dụng thay đổi đã truyền. Đúng loại bất đồng bộ ở nhịp 7. |
+| 10 | FACT | S8: chọn timestamp nội bộ mới nhất cho LWW; S7: có lần ghi đồng thời bị bỏ. S3 xác nhận ảnh hưởng đồng hồ lệch và ví dụ một máy chậm một tuần. Đây là ví dụ nguồn, không benchmark hay tần suất. |
+| 11 | FACT | S5: merge phụ thuộc ứng dụng, có thể dựa vào bản chung và thay đổi; S7: giữ các bản để ứng dụng xử lý; S2 §4.3: khi không giải tự động được, ghi lỗi cho người xử lý sau. |
+| 12 | FACT | S7/S8 hỗ trợ LWW chỉ giữ kết quả thắng. Chữ “thường” phải giữ vì S3 có cơ chế cảnh báo và xem xung đột. Không dùng CouchDB làm ví dụ LWW: S5 giữ bản xung đột, chỉ ẩn trong truy vấn mặc định. |
+| 13 | OPINION | Bài học series đã đánh dấu, không quảng bá công nghệ cụ thể. Cần định luật gộp phù hợp ngữ nghĩa ứng dụng (S2/S5). |
+| 14 + outro | ASSUMPTION / CTA | Teaser cụ Bá kẻ cột nay khớp ds40 nhịp 4 “Cụ Bá kẻ sổ”, nên F6 cũ đã resolved. Outro đúng bible. |
+
+### Các ⚠ và quy tắc mùa 2
+
+- Multi-master cố ý khác split brain: **đạt**, nhịp 2/8; dùng hai sổ được ghi, không tranh một sổ chính.
+- Không định nghĩa multi-master là đứt đường vẫn ghi được: **đạt**, chuyện thuộc loại bất đồng bộ; S8 còn có MRSC đồng bộ.
+- Không phải hệ nào cũng chọn bằng giờ: **đạt**, luật giờ chỉ gắn LWW; giữ nhiều bản là cách khác.
+- Bản thua “thường” mất lặng lẽ: **đạt**, chữ “thường” có cả VO và on-screen.
+- Không dùng số liệu tỉ lệ, không gọi Cassandra/Dynamo là multi-master, không tên sản phẩm trên video: **đạt**.
+- Mỗi giải pháp và nhịp giới hạn ẩn dụ có nguồn A: **đạt** theo bảng trên.
+- Chuyện hư cấu, không PII/credentials/công ty thật; không exploit: **đạt**.
+- Các thay đổi “năm xóm” không đổi cơ chế kỹ thuật hay thẩm quyền cụ Bá; Cam đã lớn đi thay vì chạy; dùng thẻ chữ “được ghi”, không dùng con dấu làm quyền: **đạt**.
+
+### Bằng chứng chạy lại và minor còn lại
+
+- `python3 -I research/code/lww_demo.py`: exit **0**, Python **3.9.6**. Output lưu tại `research/code/output-recheck-2026-11-06.txt`: hai lần ghi đồng thời theo vector, LWW giữ **7**, đồng hồ đúng vẫn bỏ một lần sửa, gộp nghiệp vụ **9**.
+- Lệnh bible §6 chạy nguyên văn trên script v2.2: **311 ≤ 330**, đúng header. Thời lượng thực cần VO/QA, chưa suy ra từ số từ.
+- **R2 cũ resolved** ở header; **R3 cũ resolved**: hình nhịp 5 đã nói trống điểm giờ trễ, không chỉ đánh thong thả. **R1** chỉ là gợi ý thuật ngữ tuỳ chọn, không bắt buộc.
+- **R4 (minor, tài liệu nội bộ):** phần “Ghi chú cho fact-checker — Độ dài” vẫn giữ ghi chú v2 319/chưa chạy, và lịch sử chưa có dòng v2.2; header hiện tại 311 đúng. Code/output cũ vẫn dùng nhãn nội bộ `lang-chai`. Không đưa các ghi chú/nhãn nội bộ này lên hình; có thể dọn sau, không chặn production.
+
+**Gate:** `fact_check: passed`; `qa: pending`. Chỉ pass nội dung; VO, timing, bố cục và export vẫn cần QA độc lập.
+
+## Chỉnh hình do người dùng 2026-11-06
+Nhịp2 đổi nhãn hai ô thành Xóm Chợ · 10 quan và Xóm Chài · 10 quan, bỏ nhãn rời. VO không đổi. Gate pending để reviewer xác nhận thay đổi sau vòng đã passed.
+
+2026-11-06: người dùng yêu cầu đồng bộ cả VO/phụ đề nhịp 2–3: Đình Sinh → xóm Chợ. Gate pending; kỹ thuật và số không đổi.

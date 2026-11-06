@@ -1,0 +1,151 @@
+1
+00:00:00,000 --> 00:00:01,600
+“Sao nợ tôi ra số này?”
+
+2
+00:00:01,600 --> 00:00:03,200
+Lật sổ, chỉ thấy vết tẩy.
+
+3
+00:00:03,260 --> 00:00:06,700
+Làng giờ có năm xóm. Sổ nợ chỉ ghi một ô: số dư.
+
+4
+00:00:06,760 --> 00:00:09,880
+Chị Lái trả ba quan: tẩy số cũ, viết số mới.
+
+5
+00:00:09,940 --> 00:00:12,720
+Buôn khắp năm xóm, ghi nhầm rồi tẩy lại. Cãi
+
+6
+00:00:12,720 --> 00:00:15,300
+nhau thì chỉ còn số cuối, không ai lần lại được.
+
+7
+00:00:15,360 --> 00:00:16,980
+Ông Lành mở sổ nhật ký, chỉ ghi thêm
+
+8
+00:00:16,980 --> 00:00:18,960
+từng việc: chị Lái vay mười quan, trả
+
+9
+00:00:18,960 --> 00:00:21,440
+ba quan. Số dư là cộng lại từ đầu.
+
+10
+00:00:21,500 --> 00:00:23,660
+Ghi nhầm trả bốn, thật ra trả hai?
+
+11
+00:00:23,660 --> 00:00:25,100
+Không tẩy. Ghi thêm dòng đính
+
+12
+00:00:25,100 --> 00:00:26,860
+chính: trả hai chứ không phải bốn.
+
+13
+00:00:26,920 --> 00:00:28,700
+Sổ dày, cuối tháng chốt số dư cho đỡ
+
+14
+00:00:28,700 --> 00:00:31,720
+cộng. Cái giá: sổ dài, tính tốn công,
+
+15
+00:00:31,720 --> 00:00:33,320
+muốn xoá hẳn một dòng cũng khó.
+
+16
+00:00:33,380 --> 00:00:35,660
+Trong hệ thống, đó là event sourcing:
+
+17
+00:00:35,660 --> 00:00:37,220
+lưu mọi việc đã xảy ra vào một kho
+
+18
+00:00:37,220 --> 00:00:39,220
+chỉ ghi thêm, không chỉ số cuối.
+
+19
+00:00:39,280 --> 00:00:41,160
+Mỗi việc là một event. Trạng thái
+
+20
+00:00:41,160 --> 00:00:42,580
+hiện tại suy ra bằng cách phát lại
+
+21
+00:00:42,580 --> 00:00:44,960
+các event theo thứ tự: replay.
+
+22
+00:00:45,020 --> 00:00:47,280
+Theo nguyên tắc, không sửa event cũ.
+
+23
+00:00:47,280 --> 00:00:49,320
+Sai thì thêm một event bù; event gốc
+
+24
+00:00:49,320 --> 00:00:51,420
+vẫn còn. Sổ kế toán cũng làm vậy.
+
+25
+00:00:51,480 --> 00:00:54,280
+Phát lại dài thì tốn, nên chụp snapshot: trạng
+
+26
+00:00:54,280 --> 00:00:56,680
+thái tại một điểm, rồi chỉ phát lại phần sau.
+
+27
+00:00:56,740 --> 00:00:59,000
+Cái giá: phức tạp hơn, và xoá hẳn dữ liệu
+
+28
+00:00:59,000 --> 00:01:01,060
+cá nhân khi luật yêu cầu thì khó hơn.
+
+29
+00:01:01,120 --> 00:01:03,020
+Khác với làng ở chỗ: snapshot không
+
+30
+00:01:03,020 --> 00:01:05,400
+ghi vào sổ như một dòng. Nó nằm riêng,
+
+31
+00:01:05,400 --> 00:01:07,180
+chỉ để tính cho nhanh; gốc vẫn là các
+
+32
+00:01:07,180 --> 00:01:09,440
+event, tạo lại lúc nào cũng được.
+
+33
+00:01:09,500 --> 00:01:11,640
+Giữ lại từng việc đã xảy ra thì con
+
+34
+00:01:11,640 --> 00:01:13,420
+số cuối lúc nào cũng lần lại được.
+
+35
+00:01:13,480 --> 00:01:15,960
+Nhưng rồi… mỗi dòng mới, bốn xóm đều muốn
+
+36
+00:01:15,960 --> 00:01:18,120
+biết, người đưa tin chạy tới từng xóm.
+
+37
+00:01:18,480 --> 00:01:19,680
+Follow kênh và ấn thích
+
+38
+00:01:19,680 --> 00:01:21,040
+để không bỏ lỡ video mới!

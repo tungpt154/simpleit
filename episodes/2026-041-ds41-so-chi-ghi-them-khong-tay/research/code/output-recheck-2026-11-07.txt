@@ -1,0 +1,14 @@
+Cac dong cua chi Lai:
+  #1 vay        +10  (vay 10 quan)
+  #2 tra        -3  (tra 3 quan)
+  #4 tra        -4  (ghi nham: thuc ra tra 2 quan)
+  #5 dinh_chinh +2  (dinh chinh dong 4: tra 2 chu khong phai 4)
+  #6 vay        +6  (vay 6 quan)
+  #7 tra        -1  (tra 1 quan)
+So du phat lai tu dau      : 10
+So du tu snapshot (#5=5) : 10
+Khop nhau                  : True
+So du tai dong #2          : 7
+Dong ghi nham van con      : True
+Thu sua dong cu            : FrozenInstanceError
+So dong ca so / cua chi Lai: 7 / 6

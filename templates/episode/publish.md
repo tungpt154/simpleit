@@ -1,6 +1,7 @@
 # Publish — {{ID}}
 
 > Agent chỉ chuẩn bị. Con người kiểm tra lại và tự đăng.
+> Với series Đình Sinh: bắt buộc dùng cấu trúc đầy đủ trong `series/dinh-sinh/publish-notes.md`, lấy tập 39 làm ví dụ; không dùng bản rút gọn bên dưới. Chỉ làm bản vi khi EN còn tạm dừng.
 
 ## Thông tin chung
 - Nhãn nội dung AI cần bật: có / không — lý do: …

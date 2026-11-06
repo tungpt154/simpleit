@@ -106,3 +106,34 @@ Sau khi hạ S2: mọi nhãn có [S2] (nhịp 8, 9, 10, 11, 13) vẫn còn S1 h�
 ## Tổng kết
 - Blocker: 0 · Major: 0 · Minor: 5 (F1–F5) · Nit: 2 (F6–F7)
 - **Verdict: passed.** Nên sửa F1 và F2 (header, nhãn, hạng S2) trước storyboard. F4 và F5 xử lý ở storyboard (F5 phối hợp với ds42). F3 là tuỳ chọn.
+
+
+## Re-check trước production — 2026-11-07
+
+- Reviewer: agent fact-check độc lập với producer; đọc toàn bộ script hiện tại và bảng khẳng định/lỗi vòng trước.
+- Script: **v1.3**, concept xóm (2026-11-03).
+- SHA-256 của script được duyệt: `af7f95c9f37a2ec7d5dd26475dadc64f62c3703f19bf86bbc6de808666934675`.
+- Lệnh đếm nguyên văn bible §6: **313** ≤ 330, chưa gồm outro. Thời lượng phải đo bằng VO thật.
+
+### Kiểm lại nội dung và nguồn
+
+| Phần | Kết quả |
+|---|---|
+| Nhịp 1–7, 15: chuyện làng và số minh hoạ | ASSUMPTION; giữ một làng, năm xóm. Dòng #3 của bà Hai hiện mờ giải thích số dòng bị xen; dòng bù #5 sửa tác động #4, không xoá #4. Teaser ở kho với chú Tào và bốn người đưa tin khớp ds42; không để Cam chạy. |
+| Nhịp 8–9: event sourcing và replay | verified: tự mở [Azure S1](https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing), phần Solution. Event là việc đã xảy ra; thứ tự thuộc stream của đối tượng; không ngụ ý đọc lần nào cũng phát lại từ đầu. |
+| Nhịp 10: event bù và kế toán | verified: S1 Versioning events; tự mở [sách S2](https://learn.microsoft.com/en-us/previous-versions/msp-n-p/jj591559(v=pandp.10)), phần Why should I use event sourcing. Nhãn nguồn đã tách đúng ví dụ kế toán hạng B. |
+| “Theo nguyên tắc, không sửa” | verified: tự mở [paper S4](https://arxiv.org/html/2104.01146), §4.2 và phần so sánh blockchain: bất biến là quy ước của pattern, không phải bảo đảm chống sửa. Script không vẽ khoá/niêm phong. |
+| Nhịp 11 và 13: snapshot | verified: S1 Entity state re-creation + Note; S2 Event stores. Snapshot giúp giảm replay, nằm riêng ngoài chuỗi event trong mô hình đang giải thích; eventstream vẫn là gốc. Không nêu tần suất “chuẩn”. |
+| Nhịp 12: chi phí và quyền xoá | verified: S1 Important, Personal data; S4 phần thách thức và Privacy. Chỉ nói khó hơn, không nói bất khả thi. Tự mở [GDPR bản gốc EUR-Lex, Điều 17](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679): quyền xoá có căn cứ áp dụng và ngoại lệ; on-screen ghi rõ sắc thái này. Không đưa luật Việt Nam hoặc lời khuyên pháp lý. |
+| Nhịp 14, hook và tiêu đề | Câu kết OPINION của series nói khả năng tái dựng từ các dòng đã lưu, không bảo đảm mỗi event đúng. Hook được trả lời ở nhịp 5–6/9–10; tiêu đề chỉ mô tả quy ước ghi. |
+| Bảo mật/PII | Không có dữ liệu thật, thông tin nội bộ, trải nghiệm cần ẩn danh hoặc nội dung tấn công. |
+
+### Lỗi vòng trước
+
+F1 header đã ghi số đo thật. F2 nhãn kế toán và S2 hạng B đã sửa. F3 snapshot nằm riêng được nói rõ trong VO. F4 số dòng và số #6/#7 có visual giải thích. F5 teaser chuyển sang chú Tào và bốn người đưa tin. F6 README nguồn S4 đã đúng. F7 hook khớp nguyên văn teaser ds40. Không phát hiện blocker/major mới do concept xóm.
+
+### Chạy lại demo
+
+`python3 -I research/code/event_log_demo.py` thoát 0 (Python 3.9.6). Lưu `research/code/output-recheck-2026-11-07.txt`; mọi dòng không rỗng của output mới có trong output gốc. Phát lại đầy đủ = 10; snapshot #5 (=5) rồi #6 (+6), #7 (−1) cũng =10; số dư tại #2 =7; dòng sai vẫn còn. FrozenInstanceError chỉ mô tả bản demo, không được dùng để hứa event thực tế không sửa được.
+
+**Verdict hiện tại: passed — 0 blocker, 0 major.** Ghi chú production: giữ event cũ khi dựng snapshot/bù và đo thời lượng bằng TTS; đây chưa phải QA video.

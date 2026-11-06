@@ -1,0 +1,4 @@
+term	tts	status	note
+CRDT		ear?	giữ nguyên; ASR đọc thành C R D T, cần nghe QA
+G-Counter		ear?	giữ nguyên; cần nghe QA
+PN-Counter	P N Counter	ear?	tách P N để giảm đọc nhầm; cần nghe QA

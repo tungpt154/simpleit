@@ -3,13 +3,13 @@ title: "Sổ đếm không bao giờ cãi nhau"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: qa
 gates:
-  fact_check: pending # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại
-  qa: pending
+  fact_check: passed # tên xóm nhịp1/7 re-check độc lập 2026-11-07
+  qa: pending # nghe/xem bản đổi xóm Chợ; xem qa.md
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-07
 published:
   tiktok: ""
   youtube_shorts: ""

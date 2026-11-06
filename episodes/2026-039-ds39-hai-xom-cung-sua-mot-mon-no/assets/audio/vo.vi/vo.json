@@ -1,0 +1,257 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 81.3,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–4s",
+      "text": "Một món nợ, hai cuốn sổ, hai con số. Và cả hai đều sai.",
+      "tts_text": "Một món nợ, hai cuốn sổ, hai con số. Và cả hai đều sai.",
+      "start": 0.0,
+      "duration": 3.6,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "4–12s",
+      "text": "Làng giờ có năm xóm. Chị Lái nợ mười quan. xóm Chợ và xóm Chài đều giữ sổ nợ, đều được ghi trước, báo nhau sau.",
+      "tts_text": "Làng giờ có năm xóm. Chị Lái nợ mười quan. xóm Chợ và xóm Chài đều giữ sổ nợ, đều được ghi trước, báo nhau sau.",
+      "start": 3.9,
+      "duration": 5.52,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "làng giờ có năm",
+          "đặc sở còn nằm"
+        ],
+        [
+          "lái",
+          "lánh"
+        ],
+        [
+          "mười",
+          "mươi"
+        ],
+        [
+          "ghi",
+          "ký"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "12–19s",
+      "text": "Rồi đường sang xóm Chài ngập. Ở xóm Chợ, người nhà chị trả ba quan: sổ ghi bảy. Sau đó ở xóm Chài, chị vay thêm hai: sổ ghi mười hai.",
+      "tts_text": "Rồi đường sang xóm Chài ngập. Ở xóm Chợ, người nhà chị trả ba quan: sổ ghi bảy. Sau đó ở xóm Chài, chị vay thêm hai: sổ ghi mười hai.",
+      "start": 9.72,
+      "duration": 7.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chài",
+          "trải"
+        ],
+        [
+          "chài",
+          "trải"
+        ],
+        [
+          "vay",
+          "vai"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "19–22s",
+      "text": "Thông đường: hai sổ, hai số. Mà nợ thật là chín.",
+      "tts_text": "Thông đường: hai sổ, hai số. Mà nợ thật là chín.",
+      "start": 17.78,
+      "duration": 3.12,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "thông",
+          "trong"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "22–31s",
+      "text": "Luật thứ nhất: ô nào ghi giờ trống muộn hơn thì giữ: giữ bảy, mất hai quan vừa vay. Mà trống xóm Chài chậm, ghi sau mà giờ lại sớm hơn.",
+      "tts_text": "Luật thứ nhất: ô nào ghi giờ trống muộn hơn thì giữ: giữ bảy, mất hai quan vừa vay. Mà trống xóm Chài chậm, ghi sau mà giờ lại sớm hơn.",
+      "start": 21.2,
+      "duration": 7.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "luật",
+          "một"
+        ],
+        [
+          "ô",
+          "hôm"
+        ],
+        [
+          "bảy",
+          "bẩy"
+        ],
+        [
+          "vay",
+          "vầy"
+        ],
+        [
+          "chài",
+          "chạy"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "31–38s",
+      "text": "Luật thứ hai: giữ cả hai, ghi chữ cần người xem. Người xem lần lại: mười, trả ba, vay hai, ra chín. Giá: chậm, tốn người.",
+      "tts_text": "Luật thứ hai: giữ cả hai, ghi chữ cần người xem. Người xem lần lại: mười, trả ba, vay hai, ra chín. Giá: chậm, tốn người.",
+      "start": 29.18,
+      "duration": 6.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "luật",
+          "tập"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "38–44s",
+      "text": "Trong hệ thống, nhiều nơi cùng nhận ghi, thường ghi trước, báo nhau sau, gọi là multi-master replication.",
+      "tts_text": "Trong hệ thống, nhiều nơi cùng nhận ghi, thường ghi trước, báo nhau sau, gọi là multi-master replication.",
+      "start": 36.2,
+      "duration": 5.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "multi master",
+          "multimaster"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "44–47s",
+      "text": "Đây là thiết kế cố ý, không phải split brain.",
+      "tts_text": "Đây là thiết kế cố ý, không phải split brain.",
+      "start": 42.26,
+      "duration": 2.48,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cố",
+          "của"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "47–54s",
+      "text": "Hai nơi sửa cùng một mục mà không bên nào thấy bên kia sửa: write conflict. Lúc ghi, bên nào cũng báo xong. Đồng bộ mới lộ ra.",
+      "tts_text": "Hai nơi sửa cùng một mục mà không bên nào thấy bên kia sửa: write conflict. Lúc ghi, bên nào cũng báo xong. Đồng bộ mới lộ ra.",
+      "start": 45.04,
+      "duration": 7.44,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "nơi",
+          "nối"
+        ],
+        [
+          "write",
+          "right"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "54–61s",
+      "text": "Luật thứ nhất là last write wins: giữ bản có mốc giờ lớn hơn, bản kia mất. Mà đồng hồ từng máy có thể lệch.",
+      "tts_text": "Luật thứ nhất là last write wins: giữ bản có mốc giờ lớn hơn, bản kia mất. Mà đồng hồ từng máy có thể lệch.",
+      "start": 52.78,
+      "duration": 5.92,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "luật",
+          "và"
+        ],
+        [
+          "write",
+          "ride"
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "planned": "61–67s",
+      "text": "Luật thứ hai: giữ nhiều phiên bản. Ứng dụng có thể tự gộp theo luật riêng; không tự gộp được mới cần người.",
+      "tts_text": "Luật thứ hai: giữ nhiều phiên bản. Ứng dụng có thể tự gộp theo luật riêng; không tự gộp được mới cần người.",
+      "start": 59.0,
+      "duration": 5.2,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 12,
+      "planned": "67–74s",
+      "text": "Khác với làng ở chỗ: làng thấy hai số. Máy dùng last write wins chỉ giữ một, bản thua thường lặng lẽ biến mất.",
+      "tts_text": "Khác với làng ở chỗ: làng thấy hai số. Máy dùng last write wins chỉ giữ một, bản thua thường lặng lẽ biến mất.",
+      "start": 64.5,
+      "duration": 6.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "last write wins",
+          "lastridewinds"
+        ]
+      ]
+    },
+    {
+      "beat": 13,
+      "planned": "74–79s",
+      "text": "Hai nơi cùng được ghi thì sẽ có lúc ghi khác nhau. Phải định trước cách gộp.",
+      "tts_text": "Hai nơi cùng được ghi thì sẽ có lúc ghi khác nhau. Phải định trước cách gộp.",
+      "start": 71.04,
+      "duration": 3.6,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 14,
+      "planned": "79–83s",
+      "text": "Nhưng rồi… có cách ghi nào hai bên tự gộp, không cần người xem?",
+      "tts_text": "Nhưng rồi… có cách ghi nào hai bên tự gộp, không cần người xem?",
+      "start": 74.94,
+      "duration": 3.44,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nhưng",
+          "chương"
+        ]
+      ]
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 78.98,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

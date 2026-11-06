@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:01,900
+xóm Chợ bán ba bao, xóm Gốm bán
+
+2
+00:00:01,900 --> 00:00:04,320
+năm. Gộp sổ, lấy số lớn hơn: năm.
+
+3
+00:00:04,380 --> 00:00:06,360
+Làng giờ có năm xóm, cùng bán gạo kho
+
+4
+00:00:06,360 --> 00:00:08,940
+lương, mỗi xóm một sổ đếm bao bán ra.
+
+5
+00:00:09,000 --> 00:00:11,880
+Sổ chỉ có một con số. Cộng lại ra tám,
+
+6
+00:00:11,880 --> 00:00:13,960
+nhưng thư xóm Gốm tới lần nữa là mười ba.
+
+7
+00:00:14,020 --> 00:00:16,140
+Cụ Bá kẻ sổ: mỗi xóm một cột, chỉ
+
+8
+00:00:16,140 --> 00:00:18,480
+ghi cột mình. Gộp: lấy số lớn hơn
+
+9
+00:00:18,480 --> 00:00:20,260
+từng cột, tổng là cộng các cột.
+
+10
+00:00:20,320 --> 00:00:21,860
+Cột nào chỉ một xóm ghi, chỉ
+
+11
+00:00:21,860 --> 00:00:23,760
+tăng, nên số lớn hơn là số mới.
+
+12
+00:00:23,820 --> 00:00:25,660
+Bao trả lại không trừ vào cột được: số
+
+13
+00:00:25,660 --> 00:00:28,460
+lớn hơn nuốt lần trừ. Phải thêm cột trừ.
+
+14
+00:00:28,520 --> 00:00:30,620
+Cái giá: kho còn hai bao, xóm Chợ và xóm Chè
+
+15
+00:00:30,620 --> 00:00:34,200
+xem sổ mình, cùng bán hai. Gộp lại: vượt kho.
+
+16
+00:00:34,260 --> 00:00:37,300
+Trong hệ thống, kiểu sổ ấy gọi là CRDT: mỗi
+
+17
+00:00:37,300 --> 00:00:39,620
+bản sao nhận ghi ngay, không cần hỏi bản khác.
+
+18
+00:00:39,680 --> 00:00:41,860
+Phép gộp của sổ này giao hoán, kết hợp, luỹ
+
+19
+00:00:41,860 --> 00:00:44,400
+đẳng: thứ tự nào, mấy lần cũng thế. Các
+
+20
+00:00:44,400 --> 00:00:46,040
+bản đã nhận cùng những lần ghi thì ra cùng
+
+21
+00:00:46,040 --> 00:00:48,240
+kết quả; chưa nhận đủ thì có thể lệch.
+
+22
+00:00:48,300 --> 00:00:50,610
+Mỗi bản sao một ô, chỉ tăng:
+
+23
+00:00:50,610 --> 00:00:53,420
+G-Counter. Thêm bộ ô trừ: PN-Counter.
+
+24
+00:00:53,480 --> 00:00:56,120
+Cái giá: mỗi bản sao một ô, bản sao càng
+
+25
+00:00:56,120 --> 00:00:58,340
+nhiều, bộ đếm càng dài. Không phải kiểu
+
+26
+00:00:58,340 --> 00:01:00,520
+dữ liệu nào, luật nào cũng tự gộp được.
+
+27
+00:01:00,580 --> 00:01:02,320
+Bộ đếm này không giữ được luật không bán
+
+28
+00:01:02,320 --> 00:01:04,700
+quá kho. Muốn giữ phải phối hợp, ví dụ
+
+29
+00:01:04,700 --> 00:01:06,820
+chia trước mỗi bản một phần được bán.
+
+30
+00:01:06,880 --> 00:01:09,160
+Khác với làng ở chỗ: mỗi cột là một máy giữ
+
+31
+00:01:09,160 --> 00:01:11,520
+bản sao, không phải một xóm hay người bán.
+
+32
+00:01:11,580 --> 00:01:16,700
+Ai ghi phần nấy thì gộp lại không ai cãi ai.
+
+33
+00:01:16,780 --> 00:01:18,680
+Nhưng rồi… chị Lái hỏi: "Sao nợ tôi
+
+34
+00:01:18,680 --> 00:01:21,020
+ra số này?" Sổ chỉ ghi số cuối.
+
+35
+00:01:21,380 --> 00:01:22,580
+Follow kênh và ấn thích
+
+36
+00:01:22,580 --> 00:01:23,940
+để không bỏ lỡ video mới!

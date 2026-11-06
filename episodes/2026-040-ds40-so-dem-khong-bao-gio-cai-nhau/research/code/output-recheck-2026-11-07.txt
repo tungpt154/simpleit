@@ -1,0 +1,33 @@
+Python 3.9.6
+
+== Phần 1: mọi làng sửa chung một con số ==
+Thật sự đã bán: 3 + 5 = 8
+(a) gộp = max(3, 5)         -> 5   (mất 3 bao của Đình Sinh)
+(b) gộp = cộng: lần 1       -> 8
+    nhận lại bản làng Gốm   -> 13  (đếm trùng; phép cộng không luỹ đẳng)
+
+== Phần 2: G-Counter — mỗi làng một ô ==
+Mỗi làng chỉ ghi ô của mình: {'DinhSinh': 8, 'Gom': 9, 'Che': 1, 'Chai': 4, 'Lua': 5} -> tổng thật 27
+Gộp theo 120 thứ tự khác nhau -> số kết quả khác nhau: 1
+Kết quả gộp: {'Chai': 4, 'Che': 1, 'DinhSinh': 8, 'Gom': 9, 'Lua': 5} giá trị = 27
+Giao hoán  merge(a,b) == merge(b,a): True
+Kết hợp    merge(merge(a,b),c) == merge(a,merge(b,c)): True
+Luỹ đẳng   merge(a,a) == a: True
+Gộp cả bản trùng, bản đã gộp -> giá trị: 27 (vẫn 27 )
+  sau   3 lần trao ngẫu nhiên, mỗi làng đọc được: {'DinhSinh': 12, 'Gom': 9, 'Che': 1, 'Chai': 4, 'Lua': 15}
+  sau  10 lần trao ngẫu nhiên, mỗi làng đọc được: {'DinhSinh': 12, 'Gom': 27, 'Che': 27, 'Chai': 19, 'Lua': 15}
+  sau  17 lần trao ngẫu nhiên, mỗi làng đọc được: {'DinhSinh': 27, 'Gom': 27, 'Che': 27, 'Chai': 27, 'Lua': 27}
+  -> trước khi nhận đủ, các làng đọc ra số khác nhau (tạm lệch); nhận đủ rồi thì như nhau.
+
+== Phần 3: muốn trừ (vd. trả lại hàng) ==
+Trừ thẳng vào ô rồi gộp bằng max -> ô Gốm = 5 (lần trừ 2 bị mất; RR-7506 §3.1.3)
+PN-Counter: thêm ô 'giảm' -> gộp ra 3 (= 5 - 2)
+
+== Phần 4: luật 'không bán quá kho' (kho có 10 bao) ==
+Mỗi làng tự kiểm 'đã bán 8 + 2 <= 10' -> cả hai đều bán: ['DinhSinh', 'Che']
+Gộp lại: đã bán 12 > kho 10  -> gộp vẫn hội tụ, nhưng luật toàn cục bị phá
+
+== Phần 5: kích thước theo số bản sao ==
+     5 bản sao -> G-Counter giữ 5 ô; PN-Counter giữ 10 ô (dù chỉ cần một con số)
+    50 bản sao -> G-Counter giữ 50 ô; PN-Counter giữ 100 ô (dù chỉ cần một con số)
+   500 bản sao -> G-Counter giữ 500 ô; PN-Counter giữ 1000 ô (dù chỉ cần một con số)

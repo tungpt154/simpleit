@@ -124,3 +124,44 @@ Phương pháp: tự mở lại toàn bộ nguồn, không dựa vào tóm tắt
 **Kiểm lại các ⚠ 40:** luật kho phát biểu theo phạm vi hẹp và cần phối hợp: đạt. Không có câu "CRDT không giữ được luật nào": đạt. Không ngụ ý chỉ phép trừ mới phá luật kho: đạt. "Không cãi nhau" ≠ cùng số (lời đọc nhịp 9): đạt. Tên G-/PN-Counter dẫn S2/S3: đạt. Ba tính chất ghi rõ là của kiểu state-based: đạt. Mọi giải pháp vẫn có nguồn A. Nhịp "Khác với làng" có nguồn A (S2, S3) và đạt bible §7.5. Không có tên sản phẩm, không có số liệu kỹ thuật, không có PII.
 
 **Verdict v2: passed.** 0 blocker, 0 major, 2 minor (R1, R2).
+
+
+## Re-check trước production — 2026-11-07
+
+- Reviewer: agent fact-check độc lập với producer; đọc toàn bộ script hiện tại, bảng khẳng định và lỗi vòng trước.
+- Script: v2.2 (concept xóm), gồm sửa nhãn do producer thực hiện ngày 2026-11-07: nhịp 2/4 dùng **Chợ · Gốm · Chè · Chài · Lụa**.
+- SHA-256 của script được duyệt: `d65e3ed3888edec9c33ce139e5e6ad0e521907ce7b4f1007ead01eeee3d1398a`.
+- Lệnh đếm nguyên văn bible §6: **318** ≤ 330, chưa gồm outro. Thời lượng phải đo lại bằng VO thật.
+
+### Kiểm lại nội dung và nguồn
+
+| Phần | Kết quả |
+|---|---|
+| Nhịp 1–7, 15: chuyện làng, số minh hoạ | ASSUMPTION; phép tính khớp demo. Kho tập trung, các xóm chỉ nhận đơn nên cảnh vượt kho hợp lý. Không chia trước hàng trước khi giải thích escrow. |
+| Nhịp 8–10: CRDT, merge, G-/PN-Counter | verified: tự mở [S3 bản HTML](https://arxiv.org/html/1603.01529), §3, Fig.1, §7.3. Một ô theo replica, cộng tổng, gộp max từng ô; PN dùng hai bộ đếm tăng. Các tính chất gộp được giới hạn rõ cho kiểu state-based. Giữ câu tạm lệch khi chưa nhận đủ. |
+| Nhịp 11: chi phí và phạm vi | verified: S3 §1 về kích thước tăng theo số replica. Câu không phải mọi luật đều tự gộp được được minh hoạ cụ thể ở nhịp sau, không tuyệt đối hoá mọi bất biến. |
+| Nhịp 12: không vượt kho, phối hợp, escrow | verified: tự mở [S4 §4–5, Claim 12](https://arxiv.org/html/1402.2237) và [S5 §I–II](https://arxiv.org/html/1503.09052). Bộ đếm thường không tự bảo đảm trần khi nhận ghi đồng thời; chia quyền trước cho phép ghi cục bộ trong phần được cấp, thiếu quyền cần liên hệ bản khác. |
+| Nhịp 13: giới hạn ẩn dụ | verified: S3 Fig.1 dùng định danh replica, không định danh người bán hay xóm. Nhịp này vẫn sửa đúng giới hạn của ẩn dụ. |
+| Nhịp 14, tiêu đề và hook | OPINION/câu chốt series; hook được nhịp 3–5 giải thích. Tiêu đề không hứa luôn đọc cùng số vì nhịp 9 chặn rõ. |
+| Concept xóm, quyền cụ Bá, liên tục | Không có làng mới hay dân số. Cụ Bá quyết cách kẻ sổ; năm xóm không phủ quyết. Nhãn cột lõi đã sửa sang Chợ. VO “Đình Sinh” được hiểu là lõi xóm Chợ, storyboard cần thể hiện rõ. Teaser khớp hook ds41. |
+| Bảo mật/PII | Không có dữ liệu thật, sản phẩm, trải nghiệm cần ẩn danh hay nội dung tấn công. |
+
+S1/S2 HAL được thử mở lại nhưng bị Anubis chặn; không tuyên bố đã đọc lại hai PDF trong lượt này. Nội dung cần duyệt được kiểm trực tiếp bằng S3/S4/S5 kể trên; bảng nguồn và kiểm chứng PDF vòng trước vẫn giữ nguyên để truy vết.
+
+### Chạy lại demo
+
+`python3 -I research/code/gcounter_demo.py` thoát 0 (Python 3.9.6). Lưu `research/code/output-recheck-2026-11-07.txt`; mọi dòng không rỗng của output mới có trong output gốc. 120 thứ tự gộp cho một kết quả; ba tính chất đều đúng; có tạm lệch rồi hội tụ; PN ra 3; đơn nhận gộp 12 vượt kho 10. Không có code thực thi lên màn hình.
+
+**Verdict hiện tại: passed — 0 blocker, 0 major.** Ghi chú minor cho production: làm rõ lõi xóm Chợ trong hình, đo thời lượng bằng TTS, giữ câu tạm lệch. Các ghi chú độ dài và tên cột của vòng trước đã xử lý. Đây là gate nội dung, chưa phải QA video.
+
+
+## Re-check tên xóm theo yêu cầu người dùng — 2026-11-07
+
+- Reviewer độc lập, chỉ kiểm thay đổi vừa yêu cầu ở nhịp1/7; không sửa source.
+- SHA-256 script hiện tại: `5326bc0c1101523a4a9fa8cf48ca8d5f34b473720720eb817f1f5ac29d7f4ff8`.
+- Nhịp1: VO, sổ và bao gạo đổi từ Đình Sinh sang **xóm Chợ**. Nhịp7: VO, nhãn nhận đơn và người bán đổi sang **xóm Chợ**. `video/art.js` hai nhãn tương ứng cũng đã là **xóm Chợ**.
+- Đối chiếu `series/dinh-sinh/season-2.md` §1/§3: xóm Chợ là lõi cũ của làng Đình Sinh, đúng tên một trong năm xóm. Không còn dùng tên cả làng làm tên xóm ở hai nhịp này.
+- Phép tính3+5 và tình huống8+2 tại hai bản vẫn giữ nguyên; cơ chế CRDT, bất biến kho, nguồn và các nhịp kỹ thuật không đổi. Không cần nghiên cứu nguồn mới cho thay đổi tên hư cấu này.
+- Hai nhãn **Chợ · Gốm · Chè · Chài · Lụa** ở nhịp2/4 đã được duyệt vòng trước, vẫn giữ đúng.
+
+**Verdict phần thay đổi: passed — 0 blocker,0 major,0 minor mới.** Gate fact-check có thể tiếp tục production. QA cũ gắn hash MP4 cũ; sau retake phải căn lại phụ đề và kiểm nhịp1/7 trên MP4 mới. Chưa duyệt âm thanh/MP4 mới trong lượt fact-check này.

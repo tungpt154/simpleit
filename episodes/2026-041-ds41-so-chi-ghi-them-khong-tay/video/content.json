@@ -1,0 +1,246 @@
+{
+  "total": 81.3,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "“Sao nợ tôi ra số này?” Lật sổ, chỉ thấy vết tẩy.",
+      "tts_text": "“Sao nợ tôi ra số này?” Lật sổ, chỉ thấy vết tẩy.",
+      "start": 0,
+      "duration": 2.96,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 3.26,
+      "overlay": "“Sao nợ tôi ra số này?”"
+    },
+    {
+      "beat": 2,
+      "planned": "3–7s",
+      "text": "Làng giờ có năm xóm. Sổ nợ chỉ ghi một ô: số dư.",
+      "tts_text": "Làng giờ có năm xóm. Sổ nợ chỉ ghi một ô: số dư.",
+      "start": 3.26,
+      "duration": 3.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "làng",
+          "nàng"
+        ]
+      ],
+      "end": 6.76,
+      "overlay": "Cartouche: Năm xóm · Sổ nợ: một ô số dư"
+    },
+    {
+      "beat": 3,
+      "planned": "7–10s",
+      "text": "Chị Lái trả ba quan: tẩy số cũ, viết số mới.",
+      "tts_text": "Chị Lái trả ba quan: tẩy số cũ, viết số mới.",
+      "start": 6.76,
+      "duration": 2.88,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chị lái",
+          "chư lãi"
+        ]
+      ],
+      "end": 9.94,
+      "overlay": "10 → (tẩy) → 7"
+    },
+    {
+      "beat": 4,
+      "planned": "10–15s",
+      "text": "Buôn khắp năm xóm, ghi nhầm rồi tẩy lại. Cãi nhau thì chỉ còn số cuối, không ai lần lại được.",
+      "tts_text": "Buôn khắp năm xóm, ghi nhầm rồi tẩy lại. Cãi nhau thì chỉ còn số cuối, không ai lần lại được.",
+      "start": 9.94,
+      "duration": 5.12,
+      "seed": 5,
+      "asr_diffs": [
+        [
+          "cãi",
+          "trãi"
+        ]
+      ],
+      "end": 15.36,
+      "overlay": "Chỉ còn số cuối · không ai lần lại được"
+    },
+    {
+      "beat": 5,
+      "planned": "15–22s",
+      "text": "Ông Lành mở sổ nhật ký, chỉ ghi thêm từng việc: chị Lái vay mười quan, trả ba quan. Số dư là cộng lại từ đầu.",
+      "tts_text": "Ông Lành mở sổ nhật ký, chỉ ghi thêm từng việc: chị Lái vay mười quan, trả ba quan. Số dư là cộng lại từ đầu.",
+      "start": 15.36,
+      "duration": 5.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mở",
+          "mờ"
+        ]
+      ],
+      "end": 21.5,
+      "overlay": "Sổ nhật ký: chỉ ghi thêm · #1 vay 10 · #2 trả 3 · số dư = cộng lại từ đầu"
+    },
+    {
+      "beat": 6,
+      "planned": "22–27s",
+      "text": "Ghi nhầm trả bốn, thật ra trả hai? Không tẩy. Ghi thêm dòng đính chính: trả hai chứ không phải bốn.",
+      "tts_text": "Ghi nhầm trả bốn, thật ra trả hai? Không tẩy. Ghi thêm dòng đính chính: trả hai chứ không phải bốn.",
+      "start": 21.5,
+      "duration": 5.12,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 26.92,
+      "overlay": "#4 trả 4 (ghi nhầm) · #5 đính chính dòng 4: trả 2, không phải 4 (+2)"
+    },
+    {
+      "beat": 7,
+      "planned": "27–33s",
+      "text": "Sổ dày, cuối tháng chốt số dư cho đỡ cộng. Cái giá: sổ dài, tính tốn công, muốn xoá hẳn một dòng cũng khó.",
+      "tts_text": "Sổ dày, cuối tháng chốt số dư cho đỡ cộng. Cái giá: sổ dài, tính tốn công, muốn xoá hẳn một dòng cũng khó.",
+      "start": 26.92,
+      "duration": 6.16,
+      "seed": 4,
+      "asr_diffs": [],
+      "end": 33.38,
+      "overlay": "Chốt số dư cuối tháng · Giá: sổ dài · tính tốn công · khó xoá hẳn một dòng"
+    },
+    {
+      "beat": 8,
+      "planned": "33–40s",
+      "text": "Trong hệ thống, đó là event sourcing: lưu mọi việc đã xảy ra vào một kho chỉ ghi thêm, không chỉ số cuối.",
+      "tts_text": "Trong hệ thống, đó là event sourcing: lưu mọi việc đã xảy ra vào một kho chỉ ghi thêm, không chỉ số cuối.",
+      "start": 33.38,
+      "duration": 5.6,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 39.28,
+      "overlay": "EVENT SOURCING · append-only = chỉ ghi thêm · không chỉ lưu trạng thái cuối"
+    },
+    {
+      "beat": 9,
+      "planned": "40–45s",
+      "text": "Mỗi việc là một event. Trạng thái hiện tại suy ra bằng cách phát lại các event theo thứ tự: replay.",
+      "tts_text": "Mỗi việc là một event. Trạng thái hiện tại suy ra bằng cách phát lại các event theo thứ tự: replay.",
+      "start": 39.28,
+      "duration": 5.44,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mỗi",
+          "bối"
+        ],
+        [
+          "trạng",
+          "trang"
+        ],
+        [
+          "suy",
+          "xuy"
+        ]
+      ],
+      "end": 45.02,
+      "overlay": "event · replay = phát lại → current state"
+    },
+    {
+      "beat": 10,
+      "planned": "45–51s",
+      "text": "Theo nguyên tắc, không sửa event cũ. Sai thì thêm một event bù; event gốc vẫn còn. Sổ kế toán cũng làm vậy.",
+      "tts_text": "Theo nguyên tắc, không sửa event cũ. Sai thì thêm một event bù; event gốc vẫn còn. Sổ kế toán cũng làm vậy.",
+      "start": 45.02,
+      "duration": 6.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "sổ",
+          "số"
+        ]
+      ],
+      "end": 51.48,
+      "overlay": "compensating event = event bù · event gốc vẫn còn · có sẵn lịch sử (audit trail) · (dòng nhỏ) sổ kế toán: không xoá, ghi thêm bút toán điều chỉnh"
+    },
+    {
+      "beat": 11,
+      "planned": "51–56s",
+      "text": "Phát lại dài thì tốn, nên chụp snapshot: trạng thái tại một điểm, rồi chỉ phát lại phần sau.",
+      "tts_text": "Phát lại dài thì tốn, nên chụp snapshot: trạng thái tại một điểm, rồi chỉ phát lại phần sau.",
+      "start": 51.48,
+      "duration": 4.96,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 56.74,
+      "overlay": "snapshot · #5 = 5 + phát lại #6 vay +6 · #7 trả −1 → 10"
+    },
+    {
+      "beat": 12,
+      "planned": "56–61s",
+      "text": "Cái giá: phức tạp hơn, và xoá hẳn dữ liệu cá nhân khi luật yêu cầu thì khó hơn.",
+      "tts_text": "Cái giá: phức tạp hơn, và xoá hẳn dữ liệu cá nhân khi luật yêu cầu thì khó hơn.",
+      "start": 56.74,
+      "duration": 4.08,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "cái",
+          "kẻ"
+        ]
+      ],
+      "end": 61.12,
+      "overlay": "Giá: phức tạp hơn · nhiều phiên bản event (event versioning) · xoá hẳn dữ liệu cá nhân khó hơn, không phải không thể (vd. GDPR Điều 17, có điều kiện, ngoại lệ) · (dòng nhỏ) nhiều hệ thống dùng cách lưu thường là đủ"
+    },
+    {
+      "beat": 13,
+      "planned": "61–69s",
+      "text": "Khác với làng ở chỗ: snapshot không ghi vào sổ như một dòng. Nó nằm riêng, chỉ để tính cho nhanh; gốc vẫn là các event, tạo lại lúc nào cũng được.",
+      "tts_text": "Khác với làng ở chỗ: snapshot không ghi vào sổ như một dòng. Nó nằm riêng, chỉ để tính cho nhanh; gốc vẫn là các event, tạo lại lúc nào cũng được.",
+      "start": 61.12,
+      "duration": 8.08,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 69.5,
+      "overlay": "Khác với làng: snapshot không phải một dòng trong sổ · nằm riêng, chỉ để tính nhanh · gốc là các event · tạo lại được bất cứ lúc nào"
+    },
+    {
+      "beat": 14,
+      "planned": "69–74s",
+      "text": "Giữ lại từng việc đã xảy ra thì con số cuối lúc nào cũng lần lại được.",
+      "tts_text": "Giữ lại từng việc đã xảy ra thì con số cuối lúc nào cũng lần lại được.",
+      "start": 69.5,
+      "duration": 3.68,
+      "seed": 2,
+      "asr_diffs": [],
+      "end": 73.48,
+      "overlay": "Cartouche đỏ son: \"Giữ lại từng việc đã xảy ra thì con số cuối lúc nào cũng lần lại được.\""
+    },
+    {
+      "beat": 15,
+      "planned": "74–79s",
+      "text": "Nhưng rồi… mỗi dòng mới, bốn xóm đều muốn biết, người đưa tin chạy tới từng xóm.",
+      "tts_text": "Nhưng rồi… mỗi dòng mới, bốn xóm đều muốn biết, người đưa tin chạy tới từng xóm.",
+      "start": 73.48,
+      "duration": 4.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "đưa tin",
+          "đầu tiên"
+        ]
+      ],
+      "end": 78.48,
+      "overlay": "Tập sau: Một tin, bốn hòm thư"
+    },
+    {
+      "beat": 16,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 78.48,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 81.3,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

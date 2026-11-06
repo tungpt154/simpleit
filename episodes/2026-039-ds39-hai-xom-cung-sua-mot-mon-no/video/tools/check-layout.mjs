@@ -1,0 +1,58 @@
+// Layout gate: subtitle line count / cue timing / overlap (text) + bounding-box collisions between every picture element, label,
+// title plate and subtitle plate, for every beat and every drawing phase (window.LAYOUT() in main.js; boxes are in sheet pixels).
+// Violations:  overlap = boxes intersect and neither contains the other (contained label/part allowed if it keeps INSIDE px of margin);
+//              tight   = clear gap smaller than GAP px between two separate elements;
+//              zone    = element leaves the art zone (safe zone: left 70, right 900, below the title plate, above the subtitle plate).
+import {openDemo,closeServer} from '/Users/tungpt/lemo-opuscar/core/render/page.mjs';
+import fs from 'node:fs';
+const here=new URL('..',import.meta.url).pathname;
+const GAP=12,INSIDE=16,ZONE={x0:66,x1:900,y1:1288},TITLE_GAP=12;
+const inter=(a,b)=>Math.min(a[2],b[2])-Math.max(a[0],b[0])>0&&Math.min(a[3],b[3])-Math.max(a[1],b[1])>0;
+const gap=(a,b)=>{const dx=Math.max(a[0]-b[2],b[0]-a[2],0),dy=Math.max(a[1]-b[3],b[1]-a[3],0);return Math.hypot(dx,dy);};
+const inside=(a,b,m=0)=>a[0]>=b[0]+m&&a[1]>=b[1]+m&&a[2]<=b[2]-m&&a[3]<=b[3]-m;   // a inside b
+const r=b=>b.map(v=>Math.round(v));
+const {browser,page}=await openDemo(here,{w:1080,h:1920,warnings:true});
+try{
+ const subs=await page.evaluate(()=>window.SUBLINES());
+ const bad=subs.filter(s=>s.lines>2);
+ const cues=JSON.parse(fs.readFileSync(new URL('../cues.json',import.meta.url)));
+ const short=cues.filter(s=>s.t1-s.t0<1.199);
+ const overlaps=cues.filter((s,i)=>i&&s.t0<cues[i-1].t1-.001);
+ const data=JSON.parse(fs.readFileSync(new URL('../content.json',import.meta.url)));
+ for(const b of data.beats){await page.evaluate(t=>window.render(t),b.start+.5);}
+ const frames=await page.evaluate(()=>window.LAYOUT());
+ const issues=new Map();
+ const note=(f,kind,msg)=>{const key=`${kind}|beat ${f.beat}|${msg}`;const e=issues.get(key)||{kind,beat:f.beat,msg,phases:[]};e.phases.push(f.phase);issues.set(key,e);};
+ for(const f of frames){
+  const els=[];   // {id,box,kind,kids}
+  for(const it of f.items)if(!it.bg)els.push({id:it.name,box:it.box,kids:it.kids,kind:'art'});
+  f.labels.forEach(l=>els.push({id:`label “${l.text}”`,box:l.box,kids:[],kind:'label'}));
+  const fixed=[{id:'title plate',box:f.title},{id:'subtitle plate',box:f.sub}];
+  for(const e of els){
+   if(e.box[0]<ZONE.x0+(f.pad||0)||e.box[2]>ZONE.x1-(f.pad||0)||e.box[3]>ZONE.y1||e.box[1]<f.title[3]+TITLE_GAP)note(f,'zone',`${e.id} ${r(e.box)} leaves art zone (x ${ZONE.x0}-${ZONE.x1}, y ${Math.round(f.title[3]+TITLE_GAP)}-${ZONE.y1})`);
+  }
+  for(let i=0;i<els.length;i++){
+   for(const o of fixed){if(inter(els[i].box,o.box))note(f,'overlap',`${els[i].id} ${r(els[i].box)} x ${o.id} ${r(o.box)}`);}
+   for(let j=i+1;j<els.length;j++){
+    const A=els[i],B=els[j];let c=[A,B];
+    if(A.kind==='label'&&B.kind==='label'){if(inter(A.box,B.box))note(f,'overlap',`${A.id} x ${B.id}`);continue;}
+    const [lab,art]=A.kind==='label'?[A,B]:B.kind==='label'?[B,A]:[null,null];
+    if(lab&&inside(lab.box,art.box,INSIDE)){   // text printed on a page: must also avoid the page's own parts (seal, strokes...)
+     for(const k of art.kids)if(!['page','node','pubpage'].includes(k.name)&&inter(lab.box,k.box))note(f,'overlap',`${lab.id} ${r(lab.box)} x ${art.id}/${k.name} ${r(k.box)}`);
+     continue;}
+    if(inter(A.box,B.box)){
+     if(A.kind==='art'&&B.kind==='art'&&(inside(A.box,B.box,INSIDE)||inside(B.box,A.box,INSIDE)))continue;
+     note(f,'overlap',`${A.id} ${r(A.box)} x ${B.id} ${r(B.box)}`);
+    }else if(gap(A.box,B.box)<GAP)note(f,'tight',`${A.id} ${r(A.box)} ~ ${B.id} ${r(B.box)} gap ${gap(A.box,B.box).toFixed(1)}px`);
+   }
+  }
+ }
+ const list=[...issues.values()].map(e=>({...e,phases:e.phases.length>=16?'all':e.phases.join(',')}));
+ const errors=list.filter(e=>e.kind!=='tight'),warns=list.filter(e=>e.kind==='tight');
+ const report={caption_count:cues.length,more_than_two_lines:bad,under_1_2s:short,overlaps,rendered_beats:data.beats.length,duration:data.total,
+  layout_frames_checked:frames.length,layout_params:{GAP,INSIDE,ZONE,TITLE_GAP},layout_errors:errors,layout_tight:warns};
+ fs.writeFileSync(new URL('../../exports/layout-check.json',import.meta.url),JSON.stringify(report,null,2));
+ for(const e of [...errors,...warns])console.log(`[${e.kind}] beat ${e.beat} phases ${e.phases}: ${e.msg}`);
+ console.log(`captions ${cues.length}; >2 lines ${bad.length}; <1.2s ${short.length}; cue overlaps ${overlaps.length}; layout frames ${frames.length}; layout errors ${errors.length}; tight ${warns.length}`);
+ if(bad.length||short.length||overlaps.length||errors.length||warns.length)process.exitCode=1;
+}finally{await browser.close();closeServer();}

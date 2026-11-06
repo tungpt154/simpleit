@@ -1,0 +1,251 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 83.7,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–4s",
+      "text": "xóm Chợ bán ba bao, xóm Gốm bán năm. Gộp sổ, lấy số lớn hơn: năm.",
+      "tts_text": "xóm Chợ bán ba bao, xóm Gốm bán năm. Gộp sổ, lấy số lớn hơn: năm.",
+      "start": 0,
+      "duration": 4.08,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "xóm",
+          "sống"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "4–9s",
+      "text": "Làng giờ có năm xóm, cùng bán gạo kho lương, mỗi xóm một sổ đếm bao bán ra.",
+      "tts_text": "Làng giờ có năm xóm, cùng bán gạo kho lương, mỗi xóm một sổ đếm bao bán ra.",
+      "start": 4.38,
+      "duration": 4.32,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "9–14s",
+      "text": "Sổ chỉ có một con số. Cộng lại ra tám, nhưng thư xóm Gốm tới lần nữa là mười ba.",
+      "tts_text": "Sổ chỉ có một con số. Cộng lại ra tám, nhưng thư xóm Gốm tới lần nữa là mười ba.",
+      "start": 9.0,
+      "duration": 4.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "sổ",
+          "tôi"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "14–21s",
+      "text": "Cụ Bá kẻ sổ: mỗi xóm một cột, chỉ ghi cột mình. Gộp: lấy số lớn hơn từng cột, tổng là cộng các cột.",
+      "tts_text": "Cụ Bá kẻ sổ: mỗi xóm một cột, chỉ ghi cột mình. Gộp: lấy số lớn hơn từng cột, tổng là cộng các cột.",
+      "start": 14.02,
+      "duration": 6.0,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "21–25s",
+      "text": "Cột nào chỉ một xóm ghi, chỉ tăng, nên số lớn hơn là số mới.",
+      "tts_text": "Cột nào chỉ một xóm ghi, chỉ tăng, nên số lớn hơn là số mới.",
+      "start": 20.32,
+      "duration": 3.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xóm",
+          "sóng"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "25–30s",
+      "text": "Bao trả lại không trừ vào cột được: số lớn hơn nuốt lần trừ. Phải thêm cột trừ.",
+      "tts_text": "Bao trả lại không trừ vào cột được: số lớn hơn nuốt lần trừ. Phải thêm cột trừ.",
+      "start": 23.82,
+      "duration": 4.4,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "bao",
+          "sau"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "30–36s",
+      "text": "Cái giá: kho còn hai bao, xóm Chợ và xóm Chè xem sổ mình, cùng bán hai. Gộp lại: vượt kho.",
+      "tts_text": "Cái giá: kho còn hai bao, xóm Chợ và xóm Chè xem sổ mình, cùng bán hai. Gộp lại: vượt kho.",
+      "start": 28.52,
+      "duration": 5.44,
+      "seed": 4,
+      "asr_diffs": [
+        [
+          "xóm chợ",
+          "gióng trợ"
+        ],
+        [
+          "xóm chè",
+          "gióng trẻ"
+        ],
+        [
+          "gộp",
+          "vụt"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "36–41s",
+      "text": "Trong hệ thống, kiểu sổ ấy gọi là CRDT: mỗi bản sao nhận ghi ngay, không cần hỏi bản khác.",
+      "tts_text": "Trong hệ thống, kiểu sổ ấy gọi là CRDT: mỗi bản sao nhận ghi ngay, không cần hỏi bản khác.",
+      "start": 34.26,
+      "duration": 5.12,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "crdt",
+          "c r d t"
+        ],
+        [
+          "sao",
+          "so"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "41–50s",
+      "text": "Phép gộp của sổ này giao hoán, kết hợp, luỹ đẳng: thứ tự nào, mấy lần cũng thế. Các bản đã nhận cùng những lần ghi thì ra cùng kết quả; chưa nhận đủ thì có thể lệch.",
+      "tts_text": "Phép gộp của sổ này giao hoán, kết hợp, luỹ đẳng: thứ tự nào, mấy lần cũng thế. Các bản đã nhận cùng những lần ghi thì ra cùng kết quả; chưa nhận đủ thì có thể lệch.",
+      "start": 39.68,
+      "duration": 8.32,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "gộp",
+          "group"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "50–54s",
+      "text": "Mỗi bản sao một ô, chỉ tăng: G-Counter. Thêm bộ ô trừ: PN-Counter.",
+      "tts_text": "Mỗi bản sao một ô, chỉ tăng: G-Counter. Thêm bộ ô trừ: P N Counter.",
+      "start": 48.3,
+      "duration": 4.88,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "mỗi",
+          "nối"
+        ],
+        [
+          "p",
+          "phê"
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "planned": "54–61s",
+      "text": "Cái giá: mỗi bản sao một ô, bản sao càng nhiều, bộ đếm càng dài. Không phải kiểu dữ liệu nào, luật nào cũng tự gộp được.",
+      "tts_text": "Cái giá: mỗi bản sao một ô, bản sao càng nhiều, bộ đếm càng dài. Không phải kiểu dữ liệu nào, luật nào cũng tự gộp được.",
+      "start": 53.48,
+      "duration": 6.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cái giá",
+          ""
+        ]
+      ]
+    },
+    {
+      "beat": 12,
+      "planned": "61–67s",
+      "text": "Bộ đếm này không giữ được luật không bán quá kho. Muốn giữ phải phối hợp, ví dụ chia trước mỗi bản một phần được bán.",
+      "tts_text": "Bộ đếm này không giữ được luật không bán quá kho. Muốn giữ phải phối hợp, ví dụ chia trước mỗi bản một phần được bán.",
+      "start": 60.58,
+      "duration": 6.0,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 13,
+      "planned": "67–72s",
+      "text": "Khác với làng ở chỗ: mỗi cột là một máy giữ bản sao, không phải một xóm hay người bán.",
+      "tts_text": "Khác với làng ở chỗ: mỗi cột là một máy giữ bản sao, không phải một xóm hay người bán.",
+      "start": 66.88,
+      "duration": 4.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khác",
+          "các"
+        ]
+      ]
+    },
+    {
+      "beat": 14,
+      "planned": "72–75s",
+      "text": "Ai ghi phần nấy thì gộp lại không ai cãi ai.",
+      "tts_text": "Ai ghi phần nấy thì gộp lại không ai cãi ai.",
+      "start": 71.58,
+      "duration": 2.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nấy",
+          "đấy"
+        ]
+      ]
+    },
+    {
+      "beat": 15,
+      "planned": "75–79s",
+      "text": "Nhưng rồi… chị Lái hỏi: \"Sao nợ tôi ra số này?\" Sổ chỉ ghi số cuối.",
+      "tts_text": "Nhưng rồi… chị Lái hỏi: \"Sao nợ tôi ra số này?\" Sổ chỉ ghi số cuối.",
+      "start": 76.78,
+      "duration": 4.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lái",
+          "lại"
+        ],
+        [
+          "chỉ",
+          "chị"
+        ]
+      ]
+    },
+    {
+      "beat": 16,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 81.38,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ],
+  "gap_before": {
+    "15": 3.2
+  }
+}
