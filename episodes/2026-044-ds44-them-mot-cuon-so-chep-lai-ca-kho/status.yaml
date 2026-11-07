@@ -3,13 +3,13 @@ title: "Thêm một cuốn sổ, chép lại cả kho"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: publish-ready     # bản sửa hình căn giữa đã QA độc lập; giữ VO đã nghe duyệt; EN tạm dừng
 gates:
-  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (sửa theo quyết định chủ series) — cần thu lại VO + fact-check lại
-  qa: pending
+  fact_check: passed # v1.4 kiểm độc lập 2026-11-08; VO hiện hành đã tạo
+  qa: passed # MD5 3135bae115153bc424955faedb6fef70; QA sửa căn giữa 2026-11-08, xem qa-centering.md; lời duyệt người dùng thuộc hash cũ
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-08
 published:
   tiktok: ""
   youtube_shorts: ""

@@ -1,0 +1,127 @@
+1
+00:00:00,000 --> 00:00:01,720
+Thêm một cuốn sổ, gần hết
+
+2
+00:00:01,720 --> 00:00:03,440
+các hộ phải chép sang sổ khác.
+
+3
+00:00:03,500 --> 00:00:06,140
+Các hộ mới xin vào sổ chung.
+
+4
+00:00:06,200 --> 00:00:09,200
+Ông Lành chia như cũ: tên chủ hộ tính ra một số,
+
+5
+00:00:09,200 --> 00:00:10,760
+chia cho năm, lấy phần dư.
+
+6
+00:00:10,820 --> 00:00:13,940
+Năm cuốn đầy, ông thêm cuốn thứ sáu, chia cho sáu.
+
+7
+00:00:14,000 --> 00:00:16,880
+Gần hết các hộ đổi sổ, kể cả giữa các sổ cũ.
+
+8
+00:00:16,940 --> 00:00:20,040
+Ông Lành vẽ một vòng tròn. Tên hộ, tên sổ đều tính
+
+9
+00:00:20,040 --> 00:00:22,980
+ra một chỗ trên vòng. Hộ đi theo chiều kim đồng hồ,
+
+10
+00:00:22,980 --> 00:00:24,860
+gặp sổ nào trước thì vào sổ ấy.
+
+11
+00:00:24,920 --> 00:00:27,200
+Cuốn thứ sáu chỉ nhận các hộ ngay trước nó,
+
+12
+00:00:27,200 --> 00:00:29,480
+chừng một phần sáu. Sổ khác để yên.
+
+13
+00:00:29,540 --> 00:00:32,640
+Mỗi cuốn một chỗ thì cuốn ôm phần to, cuốn phần bé.
+
+14
+00:00:32,640 --> 00:00:35,580
+Ông rải mỗi cuốn ra nhiều chỗ trên vòng cho đều.
+
+15
+00:00:35,580 --> 00:00:37,620
+Giá: hộ bị dời vẫn phải chép.
+
+16
+00:00:37,680 --> 00:00:40,080
+Trong hệ thống, chia lấy dư theo số máy,
+
+17
+00:00:40,080 --> 00:00:42,240
+thêm một máy là phần lớn khoá đổi chỗ.
+
+18
+00:00:42,300 --> 00:00:45,160
+Consistent hashing đặt máy và khoá lên một vòng;
+
+19
+00:00:45,160 --> 00:00:47,500
+khoá thuộc máy đầu tiên theo chiều kim đồng hồ.
+
+20
+00:00:47,560 --> 00:00:48,880
+Thêm một máy, trung bình chỉ chừng
+
+21
+00:00:48,880 --> 00:00:51,560
+một phần N cộng một số khoá phải dời.
+
+22
+00:00:51,620 --> 00:00:53,320
+Mỗi máy một điểm ngẫu nhiên thì phần việc lệch
+
+23
+00:00:53,320 --> 00:00:56,580
+nhiều; nên mỗi máy đặt nhiều điểm: virtual nodes.
+
+24
+00:00:56,640 --> 00:00:58,820
+Cái giá: phải giữ danh sách mọi điểm,
+
+25
+00:00:58,820 --> 00:01:01,840
+và phần bị dời vẫn phải chuyển dữ liệu: rebalancing.
+
+26
+00:01:01,900 --> 00:01:04,820
+Khác với làng ở chỗ: một phần sáu chỉ là trung bình.
+
+27
+00:01:04,820 --> 00:01:06,860
+Mỗi máy một điểm thì có lần dời rất ít,
+
+28
+00:01:06,860 --> 00:01:08,060
+có lần rất nhiều.
+
+29
+00:01:08,120 --> 00:01:11,160
+Thêm một cuốn sổ không nên bắt cả làng dọn nhà.
+
+30
+00:01:11,220 --> 00:01:12,760
+Nhưng rồi… chị Lái nhờ người lấy
+
+31
+00:01:12,760 --> 00:01:14,740
+hàng, đưa luôn thẻ bài của mình.
+
+32
+00:01:15,100 --> 00:01:17,660
+Follow kênh và ấn thích để không bỏ lỡ video mới!

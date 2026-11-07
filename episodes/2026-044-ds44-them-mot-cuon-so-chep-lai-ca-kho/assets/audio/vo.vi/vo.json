@@ -1,0 +1,148 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 77.42,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Thêm một cuốn sổ, gần hết các hộ phải chép sang sổ khác.",
+      "tts_text": "Thêm một cuốn sổ, gần hết các hộ phải chép sang sổ khác.",
+      "start": 0,
+      "duration": 3.2
+    },
+    {
+      "beat": 2,
+      "planned": "3–8s",
+      "text": "Các hộ mới xin vào sổ chung.",
+      "tts_text": "Các hộ mới xin vào sổ chung.",
+      "start": 3.5,
+      "duration": 2.4
+    },
+    {
+      "beat": 3,
+      "planned": "8–13s",
+      "text": "Ông Lành chia như cũ: tên chủ hộ tính ra một số, chia cho năm, lấy phần dư.",
+      "tts_text": "Ông Lành chia như cũ: tên chủ hộ tính ra một số, chia cho năm, lấy phần dư.",
+      "start": 6.2,
+      "duration": 4.32
+    },
+    {
+      "beat": 4,
+      "planned": "13–16s",
+      "text": "Năm cuốn đầy, ông thêm cuốn thứ sáu, chia cho sáu.",
+      "tts_text": "Năm cuốn đầy, ông thêm cuốn thứ sáu, chia cho sáu.",
+      "start": 10.82,
+      "duration": 2.88,
+      "seed": 2
+    },
+    {
+      "beat": 5,
+      "planned": "16–20s",
+      "text": "Gần hết các hộ đổi sổ, kể cả giữa các sổ cũ.",
+      "tts_text": "Gần hết các hộ đổi sổ, kể cả giữa các sổ cũ.",
+      "start": 14.0,
+      "duration": 2.64
+    },
+    {
+      "beat": 6,
+      "planned": "20–29s",
+      "text": "Ông Lành vẽ một vòng tròn. Tên hộ, tên sổ đều tính ra một chỗ trên vòng. Hộ đi theo chiều kim đồng hồ, gặp sổ nào trước thì vào sổ ấy.",
+      "tts_text": "Ông Lành vẽ một vòng tròn. Tên hộ, tên sổ đều tính ra một chỗ trên vòng. Hộ đi theo chiều kim đồng hồ, gặp sổ nào trước thì vào sổ ấy.",
+      "start": 16.94,
+      "duration": 7.68
+    },
+    {
+      "beat": 7,
+      "planned": "29–34s",
+      "text": "Cuốn thứ sáu chỉ nhận các hộ ngay trước nó, chừng một phần sáu. Sổ khác để yên.",
+      "tts_text": "Cuốn thứ sáu chỉ nhận các hộ ngay trước nó, chừng một phần sáu. Sổ khác để yên.",
+      "start": 24.92,
+      "duration": 4.32,
+      "seed": 1
+    },
+    {
+      "beat": 8,
+      "planned": "34–43s",
+      "text": "Mỗi cuốn một chỗ thì cuốn ôm phần to, cuốn phần bé. Ông rải mỗi cuốn ra nhiều chỗ trên vòng cho đều. Giá: hộ bị dời vẫn phải chép.",
+      "tts_text": "Mỗi cuốn một chỗ thì cuốn ôm phần to, cuốn phần bé. Ông rải mỗi cuốn ra nhiều chỗ trên vòng cho đều. Giá: hộ bị dời vẫn phải chép.",
+      "start": 29.54,
+      "duration": 7.84
+    },
+    {
+      "beat": 9,
+      "planned": "43–49s",
+      "text": "Trong hệ thống, chia lấy dư theo số máy, thêm một máy là phần lớn khoá đổi chỗ.",
+      "tts_text": "Trong hệ thống, chia lấy dư theo số máy, thêm một máy là phần lớn khoá đổi chỗ.",
+      "start": 37.68,
+      "duration": 4.32
+    },
+    {
+      "beat": 10,
+      "planned": "49–55s",
+      "text": "Consistent hashing đặt máy và khoá lên một vòng; khoá thuộc máy đầu tiên theo chiều kim đồng hồ.",
+      "tts_text": "Consistent hashing đặt máy và khoá lên một vòng; khoá thuộc máy đầu tiên theo chiều kim đồng hồ.",
+      "start": 42.3,
+      "duration": 4.96
+    },
+    {
+      "beat": 11,
+      "planned": "55–60s",
+      "text": "Thêm một máy, trung bình chỉ chừng một phần N cộng một số khoá phải dời.",
+      "tts_text": "Thêm một máy, trung bình chỉ chừng một phần N cộng một số khoá phải dời.",
+      "start": 47.56,
+      "duration": 3.76,
+      "seed": 2
+    },
+    {
+      "beat": 12,
+      "planned": "60–65s",
+      "text": "Mỗi máy một điểm ngẫu nhiên thì phần việc lệch nhiều; nên mỗi máy đặt nhiều điểm: virtual nodes.",
+      "tts_text": "Mỗi máy một điểm ngẫu nhiên thì phần việc lệch nhiều; nên mỗi máy đặt nhiều điểm: virtual nodes.",
+      "start": 51.62,
+      "duration": 4.72,
+      "seed": 1
+    },
+    {
+      "beat": 13,
+      "planned": "65–70s",
+      "text": "Cái giá: phải giữ danh sách mọi điểm, và phần bị dời vẫn phải chuyển dữ liệu: rebalancing.",
+      "tts_text": "Cái giá: phải giữ danh sách mọi điểm, và phần bị dời vẫn phải chuyển dữ liệu: rebalancing.",
+      "start": 56.64,
+      "duration": 4.96
+    },
+    {
+      "beat": 14,
+      "planned": "70–77s",
+      "text": "Khác với làng ở chỗ: một phần sáu chỉ là trung bình. Mỗi máy một điểm thì có lần dời rất ít, có lần rất nhiều.",
+      "tts_text": "Khác với làng ở chỗ: một phần sáu chỉ là trung bình. Mỗi máy một điểm thì có lần dời rất ít, có lần rất nhiều.",
+      "start": 61.9,
+      "duration": 5.92
+    },
+    {
+      "beat": 15,
+      "planned": "77–81s",
+      "text": "Thêm một cuốn sổ không nên bắt cả làng dọn nhà.",
+      "tts_text": "Thêm một cuốn sổ không nên bắt cả làng dọn nhà.",
+      "start": 68.12,
+      "duration": 2.8
+    },
+    {
+      "beat": 16,
+      "planned": "81–85s",
+      "text": "Nhưng rồi… chị Lái nhờ người lấy hàng, đưa luôn thẻ bài của mình.",
+      "tts_text": "Nhưng rồi… chị Lái nhờ người lấy hàng, đưa luôn thẻ bài của mình.",
+      "start": 71.22,
+      "duration": 3.28
+    },
+    {
+      "beat": 17,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 75.1,
+      "duration": 2.32
+    }
+  ]
+}

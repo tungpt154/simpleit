@@ -1,3 +1,84 @@
+# Fact-check hiện hành — tập 45
+
+- **Script:** `script.vi.md` v1.3; kiểm cả VO, on-screen và visual gợi ý.
+- **Người kiểm:** `fact_check_ds45`, độc lập với người viết/dựng.
+- **Ngày:** 2026-11-08.
+- **Kết quả: passed — 0 blocker, 0 major; 2 minor tiếp tục theo dõi ở production.**
+- Đã tự mở nguồn chính thống qua công cụ web, đọc các đoạn liên quan; không dùng kết luận của báo cáo cũ thay bằng chứng. Báo cáo v1 phía dưới chỉ là lịch sử; kết luận này áp dụng v1.3.
+
+## Đối chiếu từng khẳng định hiện hành
+
+| # | Khẳng định / vị trí | Loại | Nguồn tự đối chiếu | Verdict / mức độ |
+|---|---|---|---|---|
+| 1 | Hook: nhờ một gánh hàng mà đưa cả thẻ; nhịp 2: năm xóm | ASSUMPTION | season-2 §1, §3; outline-s2 hàng 45 | verified trong thế giới hư cấu; hook được nhịp 3–4 chứng minh |
+| 2 | Nhịp 3: cầm thẻ làm mọi việc, không giới hạn thời gian | ASSUMPTION | S1 §1 | Ánh xạ đúng bất lợi của chia sẻ mật khẩu |
+| 3 | Nhịp 4: đổi thẻ làm cả ba người mất quyền | ASSUMPTION | S1 §1 | Ánh xạ đúng việc khó thu hồi riêng khi chia sẻ một mật khẩu |
+| 4 | Nhịp 5: chị tự xác thực, đồng ý tại kho; kho trao giấy thẳng cho người được nhờ | ASSUMPTION | S1 §1, §1.1 | verified; nơi cấp có thể cùng nơi giữ tài nguyên |
+| 5 | Giấy chỉ cho lấy đơn này, có hạn ba ngày | ASSUMPTION | S1 §1.4; outline hàng 45 | verified; **ba ngày chỉ là truyện**, không là thời hạn token tiêu chuẩn |
+| 6 | Nhịp 6: rút giấy nhưng giữ thẻ; thêm bước cấp và kiểm giấy | ASSUMPTION | S1 §1.4; S3 §1–3; S8 Abstract | verified ánh xạ; không hứa thu hồi lập tức ở mọi nơi |
+| 7 | Giấy ai cầm cũng dùng được | ASSUMPTION | S2 Abstract, §1.2 | verified cho phép ẩn dụ bearer, không ngụ ý mọi token đều bearer |
+| 8 | Nhịp 7: OAuth 2.0 là uỷ quyền có giới hạn; client nhận access token thay mật khẩu | FACT | S1 Abstract, §1 | verified |
+| 9 | Nhịp 8: scope = phạm vi; expiry = thời hạn | FACT | S1 §1, §1.4 | verified ở mức beginner; xem minor A bên dưới |
+| 10 | Nơi cấp xác thực người dùng, có đồng ý rồi cấp token | FACT | S1 §1.1 | verified; không được dựng thành OAuth không xác thực ai |
+| 11 | On-screen: nên xin quyền hẹp nhất cần dùng | FACT | S1 §10.3; S5 §2.3 | verified; diễn đạt khuyến nghị đúng mức |
+| 12 | Nhịp 9: từng ứng dụng có thể rút quyền riêng, không đổi mật khẩu | FACT | S3 §1, §2, §2.1; S13 | verified; chữ “có thể” giữ đúng giới hạn triển khai |
+| 13 | Thu hồi chưa chắc có hiệu lực ngay ở mọi nơi | FACT | S3 §2.1, §3 | verified; đặc tả nêu độ trễ lan truyền |
+| 14 | Nhịp 10: bearer ai cầm cũng dùng được, phải giữ kín | FACT | S2 Abstract, §1.2, §5.3 | verified |
+| 15 | Khuyến nghị hạn một giờ hoặc ít hơn | FACT | S2 §5.3 | verified; đây là khuyến nghị, đặc biệt trong môi trường dễ lộ, không phải hạn bắt buộc |
+| 16 | Cái giá: xin token mới thường hơn | FACT | S7 §5.1.5.3 | verified |
+| 17 | On-screen: có thể gắn token với khoá ứng dụng bằng DPoP/mTLS | FACT | S4 §1–2; S5 §2.2.1; S10 Abstract | verified; gắn với khoá chứ không danh tính người; không nói thay HTTPS |
+| 18 | Nhịp 11: bản thân OAuth không cho client biết người dùng là ai | FACT | S1 §10.16; S6 §1 | verified về giao thức; không phủ nhận việc nơi cấp xác thực người dùng ở nhịp 8 |
+| 19 | Lớp định danh trên OAuth; on-screen OpenID Connect | FACT | S6 Abstract, §1 | verified |
+| 20 | Nhịp 12: đưa giấy cho việc đó, đừng đưa cả thẻ | OPINION | Phù hợp S1 §1; S5 §2.3–2.4 | Đúng câu kết trong outline, không giả làm số liệu hay trải nghiệm |
+| 21 | Nhịp 13: năm xóm năm thẻ | ASSUMPTION | outline-s2 hàng 45–46 | Continuity đúng, không khẳng định OAuth gây ra năm thẻ |
+| 22 | Outro cố định | Lời kêu gọi | `outro.vi.txt` | Khớp nguyên văn; phải tính vào VO/captions và thời lượng thật |
+
+## Nguồn đã tự mở ngày 2026-11-08
+
+- [S1 RFC 6749](https://www.rfc-editor.org/rfc/rfc6749.html): §1, §1.1, §1.4, §10.3, §10.16.
+- [S2 RFC 6750](https://www.rfc-editor.org/rfc/rfc6750.html): Abstract, §1.2, §5.2–5.3.
+- [S3 RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html): §2, §2.1, §3; thu hồi ở nơi cấp và độ trễ đến nơi khác là hai điều riêng.
+- [S4 RFC 9449](https://www.rfc-editor.org/rfc/rfc9449.html), [S10 RFC 8705](https://www.rfc-editor.org/rfc/rfc8705.html): token ràng buộc khoá/chứng chỉ.
+- [S5 RFC 9700](https://www.rfc-editor.org/rfc/rfc9700.html): §2.2.1, §2.3, §2.4; khuyến nghị giới hạn quyền, ràng buộc bên gửi và bỏ password grant.
+- [S6 OpenID Connect Core](https://openid.net/specs/openid-connect-core-1_0.html): Abstract, §1.
+- [S7 RFC 6819](https://www.rfc-editor.org/rfc/rfc6819.html): §5.1.5.3; [S8 RFC 7662](https://www.rfc-editor.org/rfc/rfc7662.html): Abstract và trạng thái token.
+- [S13 Google Account Help](https://support.google.com/accounts/answer/13533235): vẫn có quản lý và gỡ quyền một ứng dụng; phần đăng nhập tách riêng. Chỉ dùng làm nguồn, không đưa hãng lên hình.
+- S9, S11, S12 không dùng trong các khẳng định của video hiện hành; không kiểm lại metadata OAuth 2.1 vì không lên video.
+
+## Minor và giới hạn cho storyboard / production
+
+| ID | Mức độ | Vấn đề | Cách giữ đúng khi dựng |
+|---|---|---|---|
+| A | minor, chấp nhận | “Token ghi phạm vi … và thời hạn” đơn giản hoá; token có thể chỉ là mã tra cứu, không chứa các trường có thể đọc. | Dùng thẻ sơ đồ minh hoạ, không dựng JWT hoặc hứa ứng dụng đọc được nội dung token. Không ghi 3 ngày ở phần Engineering. |
+| B | minor, theo dõi | VO còn bốn thuật ngữ mới (OAuth, access token, scope, bearer), vượt khuyến nghị chung 1–2 nhưng trong phạm vi bible cho series; OIDC đã chuyển xuống on-screen. Thuật ngữ chưa có trong từ điển khi kiểm. | Giải thích bằng hình giấy/phạm vi/thời hạn; thêm phát âm và nghe toàn bộ VO. Dòng DPoP/mTLS được phép bỏ nếu chật theo chính script. |
+
+M1 cũ đã sửa (302 đúng header v1.3); M3 đã bổ sung S3 §2.1; M4 đã thêm “tự OAuth”; N2 đã rút câu lặp ở nhịp 2. Ghi chú v1 còn nhắc OIDC trong VO không phải nội dung hiện hành; producer phải lấy bảng v1.3.
+
+## Các phép kiểm khác
+
+- Đã chạy nguyên lệnh bible §6: **302 ≤ 330**, chưa gồm outro. Thời lượng phải đo lại sau TTS.
+- Không code trên hình / không `research/code/` cần chạy.
+- Đã kiểm tên chuẩn của OAuth 2.0, access token, scope, expiry, revocation, bearer token, DPoP, mTLS, OpenID Connect.
+- Đã đọc bible, outline mùa 1, season-2 và hàng 45–46/ghi chú mùa 2; không dùng dân số hoặc gọi các xóm là làng.
+- Không PII, mật khẩu hay token thật; không EXPERIENCE cần ẩn danh; không CVE/exploit. Nội dung phòng thủ rõ: không chia sẻ mật khẩu, quyền hẹp, hạn ngắn, giữ kín, thu hồi, ràng buộc khoá.
+- Người xóm Lụa là người được nhờ, không là kẻ gian. Cảnh giấy rơi chỉ giải thích hậu quả lộ bearer, không hướng dẫn lấy cắp.
+- **Gate fact_check: passed.** QA vẫn pending; đây chưa phải duyệt âm thanh hay bản render.
+
+## Kiểm bổ sung chữ và sơ đồ production — 2026-11-08
+
+Đã đọc `video/main.js` (overlays), `video/scene.js` (hình, `artLabels`) và `storyboard.md`, đối chiếu bảng script v1.3. **Không phát hiện khẳng định kỹ thuật mới thiếu nguồn; 0 blocker, 0 major. Gate vẫn passed.**
+
+- “app 1”, “app 2”, “app 3” chỉ đánh số ba ứng dụng riêng trong nhịp 9; không là số liệu thực nghiệm hoặc thay đổi phạm vi của quyền thu hồi. Token đầu bị gạch trong khi hai token còn lại và mật khẩu giữ nguyên, đúng nhịp 9.
+- “OAuth: quyền làm việc” rút từ on-screen nhịp 11; khối OpenID Connect / lớp định danh phía trên biểu thị lớp mở rộng, không đánh đồng OAuth với xác thực người dùng cho ứng dụng.
+- Nhịp 7: mũi tên bạn → nơi cấp, nơi cấp → ứng dụng (qua token đỏ), ứng dụng → nơi giữ dữ liệu có chiều đúng. Nhịp 8: nơi cấp → ứng dụng đi sau nhãn xác thực / đồng ý, đúng ý nguồn S1. Đây là sơ đồ vai trò, không là hướng dẫn grant type chi tiết.
+- Nhãn `scope`, `expiry`, `revocation`, `bearer token`, OAuth 2.0, access token, OpenID Connect giữ đúng tên. Sơ đồ token là hình chữ nhật tượng trưng; không dựng JWT hoặc hứa đọc được trường bên trong.
+- “3 ngày” chỉ xuất hiện nhịp 5 phần truyện. Nhịp 10 giữ nguyên “khuyến nghị ≤ 1 giờ [S2]”, không biến khuyến nghị thành bắt buộc. Dòng DPoP/mTLS được bỏ theo quyền lựa chọn đã có trong script; không làm sai phát biểu chính.
+- Nhãn ngắn và ngắt câu ở title không đổi sự thật; storyboard đã ghi quy ước rút gọn. Phần chữ không hiển thị đồng thời vẫn có VO / phụ đề tương ứng. Thời gian đọc, va chạm và việc nghe VO do QA kiểm riêng trên bản render.
+
+---
+
+# Lịch sử — báo cáo v1 (2026-11-01)
+
 # Fact-check — 2026-045-ds45-dua-the-bai-cho-nguoi-khac
 
 - **Script đã kiểm:** script.vi.md (v1)

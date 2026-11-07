@@ -54,3 +54,12 @@ Các con số trên là biên an toàn nội bộ, không phải thông số ch�
 - Mỗi text overlay hiển thị đủ lâu để đọc: ~0.3s/từ, tối thiểu 1.2s.
 - Tương phản cao; không đặt chữ trên nền chuyển động mạnh.
 - Có phụ đề cháy (burned-in) vì phần lớn người xem tắt tiếng — **phụ đề phải khớp lời đọc** và được QA kiểm.
+
+## Căn giữa bố cục — bắt buộc (phản hồi tập 44, 2026-11-08)
+
+- Dùng tâm **khung hình** `cx = width / 2` (1080px → **540px**) làm trục bố cục chung. Khung tiêu đề, khung phụ đề, cụm hình/sơ đồ chính và outro phải cùng trục này; các thành phần bên trong có thể bất đối xứng theo nội dung (vd. con dấu bên trái).
+- Khung rộng `w` phải đặt tại `x = cx - w/2`; với `w=800`, hai mép là **140 và 940**, khoảng trống trái/phải đều **140px**. Không giữ các tọa độ tâm cũ 480/500 khi khung hình rộng 1080.
+- Safe zone là ràng buộc tránh UI, **không phải trục căn giữa**. Nếu cần tránh nút bên phải, thu hẹp cụm đối xứng quanh x=540 hoặc tách nhịp; không dịch cả bố cục sang trái. Các biên UI tham khảo ở trên vẫn cần kiểm bằng preview trên app thật.
+- Khi sửa hệ tọa độ, đồng bộ hình, nhãn, tiêu đề, phụ đề, outro và tâm zoom; giấy, viền, hoa văn toàn khung giữ tâm riêng đúng khung hình. Không thu nhỏ chữ để đổi lấy căn giữa.
+- QA phải đo `(left + right)/2` của các khung bằng `width/2` (sai số tối đa **1px**), kiểm các trạng thái animation/chuyển cảnh và xem frame render ở 1080×1920: hook, mỗi beat, outro. Kiểm không va chạm chưa đủ để kết luận bố cục cân giữa.
+- Bố cục lệch có chủ ý chỉ dùng khi storyboard ghi rõ lý do và đã được duyệt.

@@ -28,7 +28,8 @@ Chi tiết: `docs/02-content-pillars.md`.
 7. **Không tiết lộ** bí mật, thông tin độc quyền, thông tin định danh cá nhân (PII), credentials, tên khách hàng/công ty khi chưa được phép.
 8. **Ẩn danh hoá** mọi câu chuyện kinh nghiệm thực tế (xem `docs/07-fact-check-protocol.md#ẩn-danh-hoá`).
 9. Nội dung bảo mật: chỉ ở mức **giáo dục & phòng thủ**. Không cung cấp exploit chạy được, payload nhắm mục tiêu thật, hay hướng dẫn tấn công từng bước.
-10. Không agent nào tự ý **đăng/publish** lên nền tảng. Publish luôn do con người thực hiện.
+10. **Bố cục video phải căn giữa theo khung hình**: ở 1080×1920, trục ngang là **x=540**. Căn cùng trục cho cụm hình chính, khung tiêu đề, phụ đề và outro; không dùng tâm vùng safe zone bất đối xứng làm tâm bố cục. Trường hợp lệch có chủ ý phải ghi trong storyboard. Bắt buộc kiểm tâm và xem frame render trước khi hoàn tất (chi tiết `docs/04-platform-specs.md`).
+11. Không agent nào tự ý **đăng/publish** lên nền tảng. Publish luôn do con người thực hiện.
 
 Chi tiết và ví dụ đúng/sai: `docs/01-editorial-principles.md`.
 

@@ -1,0 +1,194 @@
+[
+  {
+    "beat": 1,
+    "t0": 0,
+    "t1": 1.72,
+    "text": "Thêm một cuốn sổ, gần hết"
+  },
+  {
+    "beat": 1,
+    "t0": 1.72,
+    "t1": 3.44,
+    "text": "các hộ phải chép sang sổ khác."
+  },
+  {
+    "beat": 2,
+    "t0": 3.5,
+    "t1": 6.14,
+    "text": "Các hộ mới xin vào sổ chung."
+  },
+  {
+    "beat": 3,
+    "t0": 6.2,
+    "t1": 9.2,
+    "text": "Ông Lành chia như cũ: tên chủ hộ tính ra một số,"
+  },
+  {
+    "beat": 3,
+    "t0": 9.2,
+    "t1": 10.76,
+    "text": "chia cho năm, lấy phần dư."
+  },
+  {
+    "beat": 4,
+    "t0": 10.82,
+    "t1": 13.94,
+    "text": "Năm cuốn đầy, ông thêm cuốn thứ sáu, chia cho sáu."
+  },
+  {
+    "beat": 5,
+    "t0": 14.0,
+    "t1": 16.88,
+    "text": "Gần hết các hộ đổi sổ, kể cả giữa các sổ cũ."
+  },
+  {
+    "beat": 6,
+    "t0": 16.94,
+    "t1": 20.04,
+    "text": "Ông Lành vẽ một vòng tròn. Tên hộ, tên sổ đều tính"
+  },
+  {
+    "beat": 6,
+    "t0": 20.04,
+    "t1": 22.98,
+    "text": "ra một chỗ trên vòng. Hộ đi theo chiều kim đồng hồ,"
+  },
+  {
+    "beat": 6,
+    "t0": 22.98,
+    "t1": 24.86,
+    "text": "gặp sổ nào trước thì vào sổ ấy."
+  },
+  {
+    "beat": 7,
+    "t0": 24.92,
+    "t1": 27.2,
+    "text": "Cuốn thứ sáu chỉ nhận các hộ ngay trước nó,"
+  },
+  {
+    "beat": 7,
+    "t0": 27.2,
+    "t1": 29.48,
+    "text": "chừng một phần sáu. Sổ khác để yên."
+  },
+  {
+    "beat": 8,
+    "t0": 29.54,
+    "t1": 32.64,
+    "text": "Mỗi cuốn một chỗ thì cuốn ôm phần to, cuốn phần bé."
+  },
+  {
+    "beat": 8,
+    "t0": 32.64,
+    "t1": 35.58,
+    "text": "Ông rải mỗi cuốn ra nhiều chỗ trên vòng cho đều."
+  },
+  {
+    "beat": 8,
+    "t0": 35.58,
+    "t1": 37.62,
+    "text": "Giá: hộ bị dời vẫn phải chép."
+  },
+  {
+    "beat": 9,
+    "t0": 37.68,
+    "t1": 40.08,
+    "text": "Trong hệ thống, chia lấy dư theo số máy,"
+  },
+  {
+    "beat": 9,
+    "t0": 40.08,
+    "t1": 42.24,
+    "text": "thêm một máy là phần lớn khoá đổi chỗ."
+  },
+  {
+    "beat": 10,
+    "t0": 42.3,
+    "t1": 45.16,
+    "text": "Consistent hashing đặt máy và khoá lên một vòng;"
+  },
+  {
+    "beat": 10,
+    "t0": 45.16,
+    "t1": 47.5,
+    "text": "khoá thuộc máy đầu tiên theo chiều kim đồng hồ."
+  },
+  {
+    "beat": 11,
+    "t0": 47.56,
+    "t1": 48.88,
+    "text": "Thêm một máy, trung bình chỉ chừng"
+  },
+  {
+    "beat": 11,
+    "t0": 48.88,
+    "t1": 51.56,
+    "text": "một phần N cộng một số khoá phải dời."
+  },
+  {
+    "beat": 12,
+    "t0": 51.62,
+    "t1": 53.32,
+    "text": "Mỗi máy một điểm ngẫu nhiên thì phần việc lệch"
+  },
+  {
+    "beat": 12,
+    "t0": 53.32,
+    "t1": 56.58,
+    "text": "nhiều; nên mỗi máy đặt nhiều điểm: virtual nodes."
+  },
+  {
+    "beat": 13,
+    "t0": 56.64,
+    "t1": 58.82,
+    "text": "Cái giá: phải giữ danh sách mọi điểm,"
+  },
+  {
+    "beat": 13,
+    "t0": 58.82,
+    "t1": 61.84,
+    "text": "và phần bị dời vẫn phải chuyển dữ liệu: rebalancing."
+  },
+  {
+    "beat": 14,
+    "t0": 61.9,
+    "t1": 64.82,
+    "text": "Khác với làng ở chỗ: một phần sáu chỉ là trung bình."
+  },
+  {
+    "beat": 14,
+    "t0": 64.82,
+    "t1": 66.86,
+    "text": "Mỗi máy một điểm thì có lần dời rất ít,"
+  },
+  {
+    "beat": 14,
+    "t0": 66.86,
+    "t1": 68.06,
+    "text": "có lần rất nhiều."
+  },
+  {
+    "beat": 15,
+    "t0": 68.12,
+    "t1": 71.16,
+    "text": "Thêm một cuốn sổ không nên bắt cả làng dọn nhà."
+  },
+  {
+    "beat": 16,
+    "t0": 71.22,
+    "t1": 72.76,
+    "text": "Nhưng rồi… chị Lái nhờ người lấy"
+  },
+  {
+    "beat": 16,
+    "t0": 72.76,
+    "t1": 74.74,
+    "text": "hàng, đưa luôn thẻ bài của mình."
+  },
+  {
+    "beat": 17,
+    "t0": 75.1,
+    "t1": 77.66,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

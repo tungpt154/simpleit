@@ -67,6 +67,8 @@ The camera moves *over* prints and between them; it never rotates in 3D space in
 | Pan across a triptych (three sheets side by side) | One scene too wide for one sheet | a procession; a festival; a crowd |
 | Hard cut to a blank sheet | A held breath | aftermath; a pause before a decision |
 
+Project centring rule: use the canvas axis `width/2` (x=540 at 1080px) for title/subtitle plaques, the principal art group and outro. Keep symmetric outer margins; never use the centre of an asymmetric UI safe zone. Verify plaque centres within 1px and inspect rendered frames, including transitions. See `docs/04-platform-specs.md`.
+
 Framing: flat, centred, symmetrical or deliberately stacked; large foreground figures; depth by overlap, never by perspective. Allowed transitions: slides, printing reveals, a wash back to paper, a cut to blank. No cross-dissolves, no 3D flips.
 
 ## 7. Sound palette

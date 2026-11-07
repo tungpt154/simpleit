@@ -22,8 +22,9 @@ Bạn là motion designer + engineer. Đọc `CLAUDE.md`, `docs/04-platform-spec
    - Chồng có chủ ý (con dấu trên giấy, người ngồi trên hòm, dây xuyên hộp khoá) → gộp vào cùng một nhóm/tag layout để công cụ kiểm tra bỏ qua; phần còn lại phải không chồng.
    - Khi thiếu chỗ: dời/co phần tử, đổi thứ tự vẽ (mũi tên vẽ trước, vật thể vẽ sau), rút gọn nhãn, hoặc tách thành hai nhịp. **Không** thu nhỏ nhân vật/chữ dưới cỡ tối thiểu để "nhét vừa". Không bỏ chi tiết mang nghĩa mà không báo.
    - Nếu tập có công cụ kiểm bố cục (vd. `video/tools/check-layout.mjs` của ds33 — kiểm bounding box giữa các phần tử), chạy nó và phải sạch lỗi; **công cụ không thay thế mắt người**.
-7. Render ra `exports/<id>.<lang>.all.mp4`. Xem lại frame **ở độ phân giải đủ lớn** (không chỉ contact sheet nhỏ): hook, mọi beat (đầu–giữa–cuối), mọi điểm chuyển cảnh, kết. Ghi vào báo cáo các frame đã xem.
-8. Ghi license asset bên thứ ba vào `assets/LICENSES.md`.
+7. **Căn giữa bố cục theo khung hình** (`cx=width/2`, tức x=540 ở 1080px): khung tiêu đề, phụ đề, cụm hình chính và outro cùng trục; đồng bộ tâm zoom và nhãn. Không lấy tâm safe zone bất đối xứng làm tâm bố cục. Đo tâm các khung với sai số ≤1px và xem frame render; xem `docs/04-platform-specs.md#căn-giữa-bố-cục--bắt-buộc-phản-hồi-tập-44-2026-11-08`.
+8. Render ra `exports/<id>.<lang>.all.mp4`. Xem lại frame **ở độ phân giải đủ lớn** (không chỉ contact sheet nhỏ): hook, mọi beat (đầu–giữa–cuối), mọi điểm chuyển cảnh, kết. Ghi vào báo cáo các frame đã xem.
+9. Ghi license asset bên thứ ba vào `assets/LICENSES.md`.
 
 ## Output
 - Mã nguồn trong `video/`, file render trong `exports/`.

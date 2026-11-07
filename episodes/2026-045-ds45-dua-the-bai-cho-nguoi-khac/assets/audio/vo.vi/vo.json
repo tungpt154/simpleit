@@ -1,0 +1,132 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 76.42,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Chị Lái nhờ lấy một gánh hàng… mà đưa luôn cả thẻ bài.",
+      "tts_text": "Chị Lái nhờ lấy một gánh hàng… mà đưa luôn cả thẻ bài.",
+      "start": 0,
+      "duration": 3.12,
+      "seed": 1
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Làng giờ có năm xóm. Chị Lái nhờ người xóm Lụa lấy hàng ở kho.",
+      "tts_text": "Làng giờ có năm xóm. Chị Lái nhờ người xóm Lụa lấy hàng ở kho.",
+      "start": 3.42,
+      "duration": 3.36
+    },
+    {
+      "beat": 3,
+      "planned": "9–13s",
+      "text": "Cầm thẻ, người ấy làm được mọi việc của chị, bao lâu cũng được.",
+      "tts_text": "Cầm thẻ, người ấy làm được mọi việc của chị, bao lâu cũng được.",
+      "start": 7.08,
+      "duration": 3.04,
+      "seed": 5
+    },
+    {
+      "beat": 4,
+      "planned": "13–18s",
+      "text": "Chị nhờ thêm hai người. Muốn thôi nhờ một người, chị phải đổi thẻ, cả ba cùng mất quyền.",
+      "tts_text": "Chị nhờ thêm hai người. Muốn thôi nhờ một người, chị phải đổi thẻ, cả ba cùng mất quyền.",
+      "start": 10.42,
+      "duration": 4.56
+    },
+    {
+      "beat": 5,
+      "planned": "18–27s",
+      "text": "Lần sau, chị tự đến kho nói đồng ý. Chú Tào trao thẳng cho người xóm Lụa một giấy uỷ quyền: chỉ lấy hàng, chỉ đơn này, hết hạn sau ba ngày.",
+      "tts_text": "Lần sau, chị tự đến kho nói đồng ý. Chú Tào trao thẳng cho người xóm Lụa một giấy uỷ quyền: chỉ lấy hàng, chỉ đơn này, hết hạn sau ba ngày.",
+      "start": 15.28,
+      "duration": 6.96,
+      "seed": 3
+    },
+    {
+      "beat": 6,
+      "planned": "27–35s",
+      "text": "Đổi ý, chị rút lại giấy. Thẻ bài chị vẫn giữ. Giá: thêm bước xin giấy, kho phải kiểm từng tờ. Mà giấy ai cầm cũng dùng được.",
+      "tts_text": "Đổi ý, chị rút lại giấy. Thẻ bài chị vẫn giữ. Giá: thêm bước xin giấy, kho phải kiểm từng tờ. Mà giấy ai cầm cũng dùng được.",
+      "start": 22.54,
+      "duration": 6.56,
+      "seed": 2
+    },
+    {
+      "beat": 7,
+      "planned": "35–42s",
+      "text": "Trong hệ thống, đây là OAuth 2.0, uỷ quyền có giới hạn. Ứng dụng được nhờ nhận một access token thay cho mật khẩu của bạn.",
+      "tts_text": "Trong hệ thống, đây là Âu oát hai chấm không, uỷ quyền có giới hạn. Ứng dụng được nhờ nhận một ác xét token thay cho mật khẩu của bạn.",
+      "start": 29.4,
+      "duration": 6.96,
+      "seed": 0
+    },
+    {
+      "beat": 8,
+      "planned": "42–48s",
+      "text": "Token ghi phạm vi được làm, gọi là scope, và thời hạn. Nơi cấp xác thực bạn, bạn đồng ý, rồi mới phát token.",
+      "tts_text": "Token ghi phạm vi được làm, gọi là xcốp, và thời hạn. Nơi cấp xác thực bạn, bạn đồng ý, rồi mới phát token.",
+      "start": 36.66,
+      "duration": 6.24
+    },
+    {
+      "beat": 9,
+      "planned": "48–53s",
+      "text": "Quyền của từng ứng dụng có thể rút riêng, khỏi đổi mật khẩu. Nhưng rút chưa chắc mọi nơi biết ngay.",
+      "tts_text": "Quyền của từng ứng dụng có thể rút riêng, khỏi đổi mật khẩu. Nhưng rút chưa chắc mọi nơi biết ngay.",
+      "start": 43.2,
+      "duration": 4.96,
+      "seed": 1
+    },
+    {
+      "beat": 10,
+      "planned": "53–61s",
+      "text": "Token kiểu bearer ai cầm cũng dùng được, nên phải giữ kín, và hạn nên ngắn, khuyến nghị một giờ hoặc ít hơn. Giá: xin token mới thường hơn.",
+      "tts_text": "Token kiểu be rờ ai cầm cũng dùng được, nên phải giữ kín, và hạn nên ngắn, khuyến nghị một giờ hoặc ít hơn. Giá: xin token mới thường hơn.",
+      "start": 48.46,
+      "duration": 7.6,
+      "seed": 4
+    },
+    {
+      "beat": 11,
+      "planned": "61–69s",
+      "text": "Khác với làng ở chỗ: người xóm Lụa biết ai nhờ mình, còn tự OAuth không cho ứng dụng biết bạn là ai. Phần đó cần thêm một lớp định danh đặt trên OAuth.",
+      "tts_text": "Khác với làng ở chỗ: người xóm Lụa biết ai nhờ mình, còn tự OAuth không cho ứng dụng biết bạn là ai. Phần đó cần thêm một lớp định danh đặt trên OAuth.",
+      "start": 56.36,
+      "duration": 7.44
+    },
+    {
+      "beat": 12,
+      "planned": "69–74s",
+      "text": "Nhờ người làm một việc thì đưa giấy cho việc đó, đừng đưa cả cái thẻ.",
+      "tts_text": "Nhờ người làm một việc thì đưa giấy cho việc đó, đừng đưa cả cái thẻ.",
+      "start": 64.1,
+      "duration": 3.44,
+      "seed": 1
+    },
+    {
+      "beat": 13,
+      "planned": "74–78s",
+      "text": "Nhưng rồi… mỗi xóm một kiểu thẻ, chị Lái đi năm xóm mang năm cái thẻ.",
+      "tts_text": "Nhưng rồi… mỗi xóm một kiểu thẻ, chị Lái đi năm xóm mang năm cái thẻ.",
+      "start": 69.74,
+      "duration": 3.76,
+      "seed": 5
+    },
+    {
+      "beat": 14,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 74.1,
+      "duration": 2.32
+    }
+  ],
+  "holds": {
+    "before_13": 2.2
+  }
+}

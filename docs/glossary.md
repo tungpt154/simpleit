@@ -60,6 +60,14 @@ Quy tắc: cột **Dùng trên video** là cách viết chuẩn. Giải thích d
 | scale out | scale out | Thêm người/máy làm song song thay vì làm một máy mạnh hơn |
 | synchronous communication | giao tiếp đồng bộ (synchronous communication) | Gửi đi rồi đợi trả lời xong mới làm tiếp (không đồng nghĩa với "bị chặn") |
 
+| access token | access token | Thông tin cấp cho ứng dụng để truy cập tài nguyên theo phạm vi và thời hạn được cấp |
+| bearer token | bearer token | Token mà bên cầm có thể dùng, không cần chứng minh giữ khoá mật mã đi kèm |
+| expiry | expiry (thời hạn) | Thời điểm hoặc khoảng thời gian mà quyền truy cập của token hết hiệu lực |
+| OAuth 2.0 | OAuth 2.0 (uỷ quyền có giới hạn) | Khuôn khổ cho ứng dụng nhận quyền truy cập hạn chế; tự nó không xác thực danh tính người dùng cho ứng dụng |
+| OpenID Connect | OpenID Connect | Lớp định danh trên OAuth 2.0 để ứng dụng xác minh danh tính người dùng |
+| revocation | revocation (rút quyền) | Vô hiệu hoá token hoặc quyền được cấp; việc truyền thông tin thu hồi có thể bị trễ |
+| scope | scope (phạm vi) | Phạm vi truy cập được cấp cho ứng dụng |
+
 ### Series "Chuyện làng Đình Sinh" — tên và cách gọi EN (thêm từ ds01)
 
 | Tiếng Việt | EN dùng trên video | Ghi chú |

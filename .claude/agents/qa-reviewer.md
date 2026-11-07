@@ -25,6 +25,7 @@ Bạn là QA reviewer độc lập. Đọc `CLAUDE.md`, `docs/04-platform-specs.
 **Khả năng xem**
 - [ ] Chữ nằm trong safe zone, đủ lớn, đủ thời gian đọc.
 - [ ] **Không có hình/chữ chồng nhau ngoài ý đồ** (chữ, nhãn, khung, nhân vật, đồ vật, mũi tên đè hoặc chạm mép nhau; nhãn dính hộp; tràn vùng art). Trích frame mỗi ~0.5–1s, xem **ở độ phân giải đủ lớn** (crop vùng nghi ngờ) — **contact sheet nhỏ không đủ**. Kiểm cả frame chuyển cảnh/animation giữa chừng. Chồng hình rõ = **major**. Có công cụ kiểm bố cục thì chạy, nhưng vẫn phải tự xem.
+- [ ] **Bố cục chung căn giữa theo khung hình**: tiêu đề, phụ đề, cụm hình chính và outro dùng trục x=540 ở 1080px; đo tâm khung sai số ≤1px, xem các beat/chuyển cảnh và outro ở độ phân giải đầy đủ. Không chấp nhận lệch trái vì dùng tâm safe zone; xem docs/04.
 - [ ] Hook rõ trong 3 giây đầu, kể cả khi tắt tiếng.
 - [ ] Không nhấp nháy mạnh có thể gây khó chịu.
 

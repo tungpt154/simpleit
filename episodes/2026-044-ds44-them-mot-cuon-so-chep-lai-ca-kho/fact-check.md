@@ -1,9 +1,30 @@
 # Fact-check — 2026-044-ds44-them-mot-cuon-so-chep-lai-ca-kho
 
-- **Script đã kiểm:** script.vi.md (v1)
-- **Người/agent kiểm:** fact-checker (độc lập)
-- **Ngày:** 2026-11-01
-- **Kết quả:** **passed** (0 blocker · 0 major · 4 minor)
+- **Script đã kiểm hiện hành:** script.vi.md **v1.4**
+- **Người/agent kiểm lại:** Codex `fact_check_ds44` (độc lập với người viết/dựng)
+- **Ngày kiểm lại:** 2026-11-08
+- **Kết quả hiện hành:** **passed** (0 blocker · 0 major · 0 minor nội dung chưa xử lý; F3 là ràng buộc dựng hình)
+
+## Kiểm lại v1.4 — 2026-11-08
+
+Phạm vi: đối chiếu thay đổi v1 → v1.4 với báo cáo gốc và đọc lại toàn bộ cột VO/on-screen/visual. Nội dung kỹ thuật không đổi; thay đổi chính là bỏ số dân và đổi nhịp 2 thành "Các hộ mới xin vào sổ chung.", đồng bộ với mùa 2: năm xóm đã có sẵn. Không có khẳng định kỹ thuật mới, không thêm dữ liệu thực tế hay PII.
+
+- F1 đã xử lý: dòng nhỏ `mod N` chỉ cần biết N đã bỏ khỏi on-screen nhịp 13.
+- F2 đã xử lý: căn cứ chuyển giữa hai sổ cũ có trong ghi chú script và sources.md.
+- F3 đã xử lý ở chỉ dẫn visual: không hiện phần dư cạnh số sổ, hoặc phải ánh xạ dư 0 → sổ 1. Storyboard/QA vẫn phải tuân thủ.
+- F4 đã xử lý: chạy lại nguyên lệnh bible §6 ra **294**, khớp header v1.4, dưới trần 330. Các con số 306 trong báo cáo phía dưới chỉ thuộc bản v1.
+- Liên tục: v1.4 bỏ số dân, không gọi các xóm là làng/thị trấn; nhịp 2 nối đúng teaser ds43; teaser nhịp 16 vẫn nối ds45. Con ấn đỏ nhịp 15 là hoạ tiết, không gọi hash là dấu.
+- Đã tự mở lại S1 (Azure), S3 (Chord), S4 (Dynamo) ngày 2026-11-08 bằng web và kiểm các đoạn mod N, successor theo chiều kim đồng hồ, virtual nodes, chi phí danh sách điểm và chuyển dữ liệu. URL Princeton của S2 trả 403 ở công cụ web; mở bản bài gốc do tác giả lưu tại https://people.csail.mit.edu/karger/Papers/web.pdf để đối chiếu §4 và Thm 4.4 (trang 7). Đây là nguồn A cùng bài, không thay đổi nội dung nguồn dùng trong script.
+- Chạy lại `python3 -I research/code/rehash_demo.py 100000 5 20`: mod N dời 0,8346; chuyển giữa hai nút cũ 0,6670; vòng 1 điểm trung bình 0,1657 (0,0013–0,5802); vòng 100 điểm trung bình 0,1649; 0 khoá chuyển giữa hai nút cũ trên vòng. Các hàng số trùng output.txt; mô phỏng chỉ dùng kiểm chứng, không đưa phần trăm lên video.
+- Giữ cách hiểu của báo cáo gốc: danh sách mọi điểm là chi phí ở mức hệ thống, không khẳng định mọi nút Chord giữ toàn bộ danh sách; 1/6 là trung bình; phần bị dời vẫn phải chuyển dữ liệu. Câu kết là OPINION đã gắn nhãn.
+
+**Cho phép qua bước storyboard/production với script v1.4.** Gate QA vẫn pending; lời đọc phải tạo lại từ v1.4 và dùng thời gian thực từ vo.json.
+
+---
+
+## Báo cáo lịch sử — v1, 2026-11-01
+
+Kết quả lúc kiểm v1: passed (0 blocker · 0 major · 4 minor F1–F4). Phần dưới được giữ làm bằng chứng lịch sử; kết luận hiện hành ở trên.
 
 Phương pháp: mình tự mở lại toàn bộ nguồn, không dựa vào tóm tắt của researcher.
 - S1 (Azure Sharding pattern): tải HTML bằng `curl` (HTTP 200), `ms.date` 2026-04-02. Ba câu trích ("hash(key) mod N … reassigns most keys…", "Rebalancing moves data…", "The hash strategy doesn't require maintenance of a separate mapping state.") đều còn nguyên văn. **Ngữ cảnh:** câu "doesn't require … mapping state" nằm ngay **sau** câu giới thiệu consistent hashing, trong cùng đoạn "hash strategy". Vì vậy nó nói về chiến lược hash nói chung, không đối lập mod N với consistent hashing (xem F1).
