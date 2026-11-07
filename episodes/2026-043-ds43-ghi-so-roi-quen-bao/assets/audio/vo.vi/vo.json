@@ -1,0 +1,233 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 82.53,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Chú Tào ghi sổ xong… mà bốn xóm xa không ai hay.",
+      "tts_text": "Chú Tào ghi sổ xong… mà bốn xóm xa không ai hay.",
+      "start": 0,
+      "duration": 3.12,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "tào",
+          "tao"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Làng giờ có năm xóm. Kho xuất gạo, chú Tào ghi sổ, rồi đưa tin cho đầu mối.",
+      "tts_text": "Làng giờ có năm xóm. Kho xuất gạo, chú Tào ghi sổ, rồi đưa tin cho đầu mối.",
+      "start": 3.42,
+      "duration": 4.32,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "làng",
+          "trang"
+        ],
+        [
+          "chú tào",
+          "trú tàu"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "9–15s",
+      "text": "Việc thưa: không sao. Việc đông: chú ghi xong thì bị gọi đi. Sổ đã đổi, bốn xóm xa không hay.",
+      "tts_text": "Việc thưa: không sao. Việc đông: chú ghi xong thì bị gọi đi. Sổ đã đổi, bốn xóm xa không hay.",
+      "start": 8.04,
+      "duration": 4.88,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "việc thưa",
+          "được thừa"
+        ],
+        [
+          "việc đông chú ghi xong thì bị gọi đi sổ đã đổi bốn xóm xa không hay",
+          ""
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "15–21s",
+      "text": "Báo trước, ghi sau? Tin đi rồi, sổ ghi hỏng phải bỏ. Các xóm làm theo tin sổ không có.",
+      "tts_text": "Báo trước, ghi sau? Tin đi rồi, sổ ghi hỏng phải bỏ. Các xóm làm theo tin sổ không có.",
+      "start": 13.22,
+      "duration": 5.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "báo",
+          "bảo"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "21–28s",
+      "text": "Cụ Bá đặt lệ: dòng \"cần báo\" ghi vào sổ kho, chung một lần chốt với dòng chính. Chưa chốt thì như chưa có dòng nào.",
+      "tts_text": "Cụ Bá đặt lệ: dòng \"cần báo\" ghi vào sổ kho, chung một lần chốt với dòng chính. Chưa chốt thì như chưa có dòng nào.",
+      "start": 18.72,
+      "duration": 6.0,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "cần báo",
+          "cân máu"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "28–32s",
+      "text": "Một người khác đọc dòng \"cần báo\", đưa cho đầu mối, xong thì gạch.",
+      "tts_text": "Một người khác đọc dòng \"cần báo\", đưa cho đầu mối, xong thì gạch.",
+      "start": 25.02,
+      "duration": 3.6,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "cần",
+          "cân"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "32–39s",
+      "text": "Giá: tin chậm một nhịp. Có hôm đưa xong, chưa kịp gạch thì bị gọi; lần sau đưa lại. Các xóm phải nhận ra tin trùng.",
+      "tts_text": "Giá: tin chậm một nhịp. Có hôm đưa xong, chưa kịp gạch thì bị gọi; lần sau đưa lại. Các xóm phải nhận ra tin trùng.",
+      "start": 28.92,
+      "duration": 6.48,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "kịp",
+          "kìm"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "39–46s",
+      "text": "Trong hệ thống, ghi dữ liệu và gửi tin là hai việc ở hai nơi. Hỏng giữa chừng là lệch, theo cả hai chiều. Gọi là dual-write.",
+      "tts_text": "Trong hệ thống, ghi dữ liệu và gửi tin là hai việc ở hai nơi. Hỏng giữa chừng là lệch, theo cả hai chiều. Gọi là dual write.",
+      "start": 35.7,
+      "duration": 7.39,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "chừng",
+          "trừng"
+        ],
+        [
+          "dual write",
+          "zo8"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "46–53s",
+      "text": "Lệ ấy gọi là transactional outbox. Tin cần gửi ghi vào bảng outbox, trong cùng một transaction với dữ liệu: có cả hai, hoặc không gì.",
+      "tts_text": "Lệ ấy gọi là transactional outbox. Tin cần gửi ghi vào bảng outbox, trong cùng một transaction với dữ liệu: có cả hai, hoặc không gì.",
+      "start": 43.39,
+      "duration": 7.44,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 10,
+      "planned": "53–58s",
+      "text": "Một tiến trình khác, message relay, đọc bảng, gửi tin, rồi đánh dấu hoặc xoá dòng đã gửi.",
+      "tts_text": "Một tiến trình khác, message relay, đọc bảng, gửi tin, rồi đánh dấu hoặc xoá dòng đã gửi.",
+      "start": 51.13,
+      "duration": 4.88,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "tiến trình",
+          "tiễn thuyền"
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "planned": "58–67s",
+      "text": "Cái giá: tin chậm hơn. Relay hỏng sau khi gửi, trước khi đánh dấu, thì gửi lại: at-least-once, có thể trùng. Bên nhận phải idempotent: nhận trùng cũng không hại.",
+      "tts_text": "Cái giá: tin chậm hơn. Relay hỏng sau khi gửi, trước khi đánh dấu, thì gửi lại: at-least-once, có thể trùng. Bên nhận phải idempotent: nhận trùng cũng không hại.",
+      "start": 56.31,
+      "duration": 8.96,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 12,
+      "planned": "67–75s",
+      "text": "Khác với làng ở chỗ: dòng viết dở vẫn nằm trên trang, cả làng phải nhớ bỏ qua. Database thì tự lo: lưu cả hai, hoặc không dòng nào.",
+      "tts_text": "Khác với làng ở chỗ: dòng viết dở vẫn nằm trên trang, cả làng phải nhớ bỏ qua. Database thì tự lo: lưu cả hai, hoặc không dòng nào.",
+      "start": 65.58,
+      "duration": 6.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "làng",
+          "lạng"
+        ],
+        [
+          "dở",
+          "giờ"
+        ],
+        [
+          "làng",
+          "lạng"
+        ]
+      ]
+    },
+    {
+      "beat": 13,
+      "planned": "75–79s",
+      "text": "Hai việc phải đi cùng nhau thì đừng để chúng ở hai cuốn sổ.",
+      "tts_text": "Hai việc phải đi cùng nhau thì đừng để chúng ở hai cuốn sổ.",
+      "start": 72.67,
+      "duration": 2.88,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 14,
+      "planned": "79–83s",
+      "text": "Nhưng rồi… hộ mới xin vào sổ chung, thêm một cuốn là chép lại gần hết.",
+      "tts_text": "Nhưng rồi… hộ mới xin vào sổ chung, thêm một cuốn là chép lại gần hết.",
+      "start": 75.85,
+      "duration": 3.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "sổ",
+          "số"
+        ]
+      ]
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 80.21,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

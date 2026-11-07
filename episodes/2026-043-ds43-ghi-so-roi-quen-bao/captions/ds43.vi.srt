@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:03,360
+Chú Tào ghi sổ xong… mà bốn xóm xa không ai hay.
+
+2
+00:00:03,420 --> 00:00:05,560
+Làng giờ có năm xóm. Kho xuất gạo,
+
+3
+00:00:05,560 --> 00:00:07,980
+chú Tào ghi sổ, rồi đưa tin cho đầu mối.
+
+4
+00:00:08,040 --> 00:00:10,300
+Việc thưa: không sao. Việc đông: chú ghi xong
+
+5
+00:00:10,300 --> 00:00:13,160
+thì bị gọi đi. Sổ đã đổi, bốn xóm xa không hay.
+
+6
+00:00:13,220 --> 00:00:15,880
+Báo trước, ghi sau? Tin đi rồi, sổ ghi hỏng
+
+7
+00:00:15,880 --> 00:00:18,660
+phải bỏ. Các xóm làm theo tin sổ không có.
+
+8
+00:00:18,720 --> 00:00:21,520
+Cụ Bá đặt lệ: dòng "cần báo" ghi vào sổ kho,
+
+9
+00:00:21,520 --> 00:00:23,260
+chung một lần chốt với dòng chính.
+
+10
+00:00:23,260 --> 00:00:24,960
+Chưa chốt thì như chưa có dòng nào.
+
+11
+00:00:25,020 --> 00:00:26,940
+Một người khác đọc dòng "cần báo",
+
+12
+00:00:26,940 --> 00:00:28,860
+đưa cho đầu mối, xong thì gạch.
+
+13
+00:00:28,920 --> 00:00:30,620
+Giá: tin chậm một nhịp.
+
+14
+00:00:30,620 --> 00:00:33,000
+Có hôm đưa xong, chưa kịp gạch thì bị gọi;
+
+15
+00:00:33,000 --> 00:00:35,640
+lần sau đưa lại. Các xóm phải nhận ra tin trùng.
+
+16
+00:00:35,700 --> 00:00:37,880
+Trong hệ thống, ghi dữ liệu và gửi tin là hai
+
+17
+00:00:37,880 --> 00:00:40,060
+việc ở hai nơi. Hỏng giữa chừng là lệch,
+
+18
+00:00:40,060 --> 00:00:43,330
+theo cả hai chiều. Gọi là dual-write.
+
+19
+00:00:43,390 --> 00:00:46,030
+Lệ ấy gọi là transactional outbox.
+
+20
+00:00:46,030 --> 00:00:47,490
+Tin cần gửi ghi vào bảng outbox,
+
+21
+00:00:47,490 --> 00:00:49,510
+trong cùng một transaction với dữ liệu:
+
+22
+00:00:49,510 --> 00:00:51,070
+có cả hai, hoặc không gì.
+
+23
+00:00:51,130 --> 00:00:53,810
+Một tiến trình khác, message relay, đọc bảng,
+
+24
+00:00:53,810 --> 00:00:56,250
+gửi tin, rồi đánh dấu hoặc xoá dòng đã gửi.
+
+25
+00:00:56,310 --> 00:00:58,410
+Cái giá: tin chậm hơn.
+
+26
+00:00:58,410 --> 00:01:00,210
+Relay hỏng sau khi gửi, trước khi đánh dấu,
+
+27
+00:01:00,210 --> 00:01:02,890
+thì gửi lại: at-least-once, có thể trùng.
+
+28
+00:01:02,890 --> 00:01:05,510
+Bên nhận phải idempotent: nhận trùng cũng không hại.
+
+29
+00:01:05,580 --> 00:01:07,280
+Khác với làng ở chỗ: dòng viết dở vẫn
+
+30
+00:01:07,280 --> 00:01:09,600
+nằm trên trang, cả làng phải nhớ bỏ qua.
+
+31
+00:01:09,600 --> 00:01:12,620
+Database thì tự lo: lưu cả hai, hoặc không dòng nào.
+
+32
+00:01:12,670 --> 00:01:14,170
+Hai việc phải đi cùng nhau thì
+
+33
+00:01:14,170 --> 00:01:15,790
+đừng để chúng ở hai cuốn sổ.
+
+34
+00:01:15,850 --> 00:01:18,110
+Nhưng rồi… hộ mới xin vào sổ chung,
+
+35
+00:01:18,110 --> 00:01:19,850
+thêm một cuốn là chép lại gần hết.
+
+36
+00:01:20,210 --> 00:01:22,770
+Follow kênh và ấn thích để không bỏ lỡ video mới!

@@ -1,0 +1,5 @@
+out/
+*.mp4
+*.wav
+node_modules/
+.DS_Store

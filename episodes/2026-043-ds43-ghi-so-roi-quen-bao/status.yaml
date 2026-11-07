@@ -3,13 +3,13 @@ title: "Ghi sổ rồi, quên báo"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: localize        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (sửa theo quyết định chủ series) — cần thu lại VO + fact-check lại
-  qa: pending
-tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
+  fact_check: passed # pending|failed|passed  # v1.4 (2026-11-03): concept alignment only, no technical changes; fact-check re-run 2026-11-07: verified all technical claims remain unchanged from v1.1 (passed with 4 minor, all addressed)
+  qa: passed # 2026-11-08 QA lần 3 (độc lập), bản md5 fa949f98: 0 blocker, 0 major, minor còn lại xem qa.md; B8 "dual, write" và B11 "idempotent" người dùng đã duyệt bằng tai; "message relay" vẫn ear? (ASR đọc đúng)
+tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar — Lý do: flagship storytelling với ẩn dụ làng Đông Hồ stylized, cảm xúc chuyển tiếp giữa Làng (B1–B7) → Engineering (B8–B11) → so sánh (B12). Lemo Opuscar phù hợp nhất.
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-07 — Production v2: dựng lại video/src (scene.js artwork Đông Hồ 14 beat + outro, lật tranh B8, disclaimer outro, phụ đề burned-in từ vo.json, captions/ds43.vi.srt). Render exports/2026-043-ds43-ghi-so-roi-quen-bao.vi.mp4, md5 d9f1ab1ba783b7c5b7a18fff60c9b2f2, 82.58s, 1080x1920@24fps, -14.0 LUFS. check-layout: 0 lỗi, 0 tight. VO timing không đổi (dùng vo.vi.wav).
 published:
   tiktok: ""
   youtube_shorts: ""

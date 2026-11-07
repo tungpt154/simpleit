@@ -204,3 +204,6 @@ publish/subscribe		ok	Tập 42: nhận dạng thuật ngữ trong câu mẫu; v�
 topic		ok	Tập 42: nhận dạng thuật ngữ trong câu mẫu; vẫn cần nghe VO
 subscription		ok	Tập 42: nhận dạng thuật ngữ trong câu mẫu; vẫn cần nghe VO
 fan-out		ear?	Tập 42: ASR câu mẫu nhầm find out; cần nghe trực tiếp
+dual-write	dual write	ear-ok	Tập 43 (2026-11-08): người dùng nghe và duyệt bản 'dual, write' ngắt 125ms giữa hai từ (alt/beat_08.v4b-half-pause.wav: v4 'Gọi là: dual, write.' seed 0, rút ngắt 250ms còn 125ms). Đã thay beat_08.wav bằng bản này. Duyệt theo bản thu cụ thể; cột tts chỉ là văn bản gốc, không tự tái hiện được ngắt này nếu tổng hợp lại. ASR nghe ra 'Dual Write'.
+message relay		ear?	Tập 43: đọc riêng từng từ 'message' rồi 'relay'. Giữ nguyên chữ: ASR carrier 3/3 'Message Relay'; B10 seed 2 trong câu nghe ra 'message relay'. Thử 'message, relay' kém hơn (1/3). Chưa người nghe duyệt
+transactional outbox		ok	Tập 43: ASR 3/3 nghe ra "Transactional Outbox" khi giữ nguyên; vẫn cần nghe VO
