@@ -200,3 +200,7 @@ containment		untested	thêm 2026-11-01 cho ds58: từ dài, dễ đọc sai
 blameless postmortem		untested	thêm 2026-11-01 cho ds59: cụm tiếng Anh; 'blameless' và 'postmortem' dễ đọc sai
 chaos engineering		untested	thêm 2026-11-01 cho ds60: 'chaos' đọc /kay-os/, dễ đọc sai
 steady state		untested	thêm 2026-11-01 cho ds60: cụm tiếng Anh
+publish/subscribe		ok	Tập 42: nhận dạng thuật ngữ trong câu mẫu; vẫn cần nghe VO
+topic		ok	Tập 42: nhận dạng thuật ngữ trong câu mẫu; vẫn cần nghe VO
+subscription		ok	Tập 42: nhận dạng thuật ngữ trong câu mẫu; vẫn cần nghe VO
+fan-out		ear?	Tập 42: ASR câu mẫu nhầm find out; cần nghe trực tiếp

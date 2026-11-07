@@ -90,3 +90,23 @@ Phương pháp: tự tải lại nguồn vào thư mục tạm riêng, không d�
 ## Tổng kết
 - Blocker: 0 · Major: 0 · Minor: 7 (F1–F7; F6 sửa ở ds41, F7 sửa ở ds43)
 - **Verdict: passed.** Nên sửa F1, F3, F4, F5 trước storyboard (đều là header hoặc visual, không đổi số âm tiết VO). F2 để QA bấm giờ.
+
+---
+
+## Kiểm chứng độc lập bản v1.4 — 2026-11-07
+
+**Kết quả: passed** — 0 blocker, 0 major. Người kiểm bản này không viết kịch bản. Kiểm lại bản hiện tại và chênh lệch v1.2 → v1.4 trong Git; tự mở S1 (Microsoft Publisher-Subscriber pattern), S2 (Service Bus overview), S3 (Google Pub/Sub basics) và S4 (Google Subscription overview), không dựa riêng vào bản kiểm trước. Các tính chất cấu hình mặc định trong S4 được hiểu là ví dụ triển khai, không phải quy luật mọi hệ thống.
+
+| Nhịp | Kiểm tra bản v1.4 | Kết luận |
+|---|---|---|
+| 1–3 | Hook một tin/bốn thư; người gửi phải nhớ bên nhận và gửi riêng. Chuyển năm làng thành năm xóm là bối cảnh hư cấu. | ASSUMPTION, minh họa khớp S1; hook được nội dung chứng minh. |
+| 4–5 | Chủ đề, bốn xóm đăng ký và bốn hòm; một lần gửi, thư chờ khi xóm vắng, thêm một chặng. | ASSUMPTION khớp S1–S3; đủ bốn đăng ký; không nói thư được giữ mãi. |
+| 6–7 | Publisher, topic, subscription, broker và fan-out; so sánh hàng đợi một người xử lý. | FACT verified S1–S3. Mỗi đăng ký nhận một bản trong mô hình minh họa không có bộ lọc; một subscription có thể có nhiều consumer. Queue cũng tách rời, không được mô tả là điểm khác. |
+| 8 | Người gửi không cần biết ai nhận/xử lý; thêm đăng ký không sửa publisher. | FACT verified S1, S3 trong mô hình một chiều; biên nhận hướng về broker. |
+| 9 | Độ trễ/phức tạp/truy vết; giao lại và trùng; số hiệu nhận ra trùng; thứ tự và trạng thái lệch. | FACT verified S1, S4; hình không dùng số hiệu sắp lại. At-least-once và thứ tự không bảo đảm được giới hạn bằng “nhiều hệ thống/mặc định”; không áp dụng cho mọi cấu hình. |
+| 10 | Đăng ký muộn thường không nhận tin cũ, trừ khi có cơ chế giữ tin cũ. | FACT verified S4 đối với ví dụ dịch vụ; “thường” và ngoại lệ phải giữ. Chỉ giữ tin có thể cần thêm thao tác replay, không ngụ ý tự giao lại. |
+| 11–12 | Câu kết và teaser bốn xóm xa; các trưởng xóm và địa lý. | OPINION/ASSUMPTION; khớp season-2 và outline-s2 hàng 42; xóm Chợ có chú Tào nên không tính trong bốn xóm xa. |
+
+- Mọi chữ kỹ thuật trên màn hình nằm trong các nhịp 6–10 đã kiểm; không có code, số liệu benchmark, sản phẩm, CVE, PII hoặc trải nghiệm cá nhân. Tên nhân vật là hư cấu. Các nguồn được mở là nguồn hạng A.
+- Lệnh đếm của bible cho 312, khớp header; thời lượng thật phải lấy từ VO. Các ghi chú F2, F6, F7 ở bản kiểm trước vẫn cần lưu ý khi dựng/QA và xử lý liên tập; F3–F5 đã được sửa trong v1.4.
+- Ràng buộc dựng: giữ “thường/mặc định”, thể hiện bốn đăng ký trước bốn hòm, và tránh vẽ retention như tự động replay. Chỉ đánh giá nội dung script tại gate này, chưa đánh giá video.

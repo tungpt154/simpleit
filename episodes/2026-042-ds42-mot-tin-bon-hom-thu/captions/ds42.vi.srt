@@ -1,0 +1,131 @@
+1
+00:00:00,000 --> 00:00:02,720
+Một tin giá gạo, bốn lá thư, bốn người chạy.
+
+2
+00:00:02,780 --> 00:00:05,820
+Làng giờ có năm xóm. Giá gạo đổi, chú Tào ghi sổ,
+
+3
+00:00:05,820 --> 00:00:08,300
+rồi tự nhớ xóm nào cần, gửi từng xóm.
+
+4
+00:00:08,360 --> 00:00:11,920
+Một xóm: dễ. Bốn xóm: chú Tào bắt đầu gửi sót.
+
+5
+00:00:11,920 --> 00:00:13,820
+Thêm xóm cần tin là sửa danh sách.
+
+6
+00:00:13,820 --> 00:00:15,960
+Xóm vắng, chú bỏ việc kho đi gửi lại.
+
+7
+00:00:16,020 --> 00:00:18,720
+Cam, trưởng trạm thư, lập đầu mối theo chủ đề.
+
+8
+00:00:18,720 --> 00:00:20,560
+Xóm nào cần thì tự đăng ký.
+
+9
+00:00:20,560 --> 00:00:22,500
+Chú Tào chỉ đưa tin cho Cam một lần.
+
+10
+00:00:22,560 --> 00:00:25,340
+Cam chép cho mỗi xóm đã đăng ký một bản, bỏ vào hòm
+
+11
+00:00:25,340 --> 00:00:28,280
+thư của xóm ấy. Xóm vắng, thư nằm chờ trong hòm.
+
+12
+00:00:28,280 --> 00:00:30,000
+Đổi lại, tin đi thêm một chặng.
+
+13
+00:00:30,060 --> 00:00:33,460
+Trong hệ thống, cách này gọi là publish/subscribe.
+
+14
+00:00:33,460 --> 00:00:35,980
+Người gửi đưa tin vào một chủ đề, topic.
+
+15
+00:00:35,980 --> 00:00:38,460
+Mỗi đăng ký, subscription, nhận một bản.
+
+16
+00:00:38,520 --> 00:00:41,500
+Một tin chép ra nhiều bản: fan-out. Còn ở hàng đợi,
+
+17
+00:00:41,500 --> 00:00:43,480
+mỗi lá thường chỉ một người nhận xử lý.
+
+18
+00:00:43,540 --> 00:00:45,320
+Người gửi không cần biết ai nhận, cũng
+
+19
+00:00:45,320 --> 00:00:46,960
+không biết ai đã xử lý xong.
+
+20
+00:00:46,960 --> 00:00:49,060
+Thêm bên nhận, bên gửi không phải sửa.
+
+21
+00:00:49,120 --> 00:00:51,860
+Cái giá: thêm độ trễ, thêm phức tạp,
+
+22
+00:00:51,860 --> 00:00:54,260
+khó lần theo một tin. Nhiều hệ thống mặc định
+
+23
+00:00:54,260 --> 00:00:56,880
+giao ít nhất một lần, nên tin có thể tới trùng.
+
+24
+00:00:56,880 --> 00:00:58,500
+Bên nhận dùng số hiệu để nhận ra.
+
+25
+00:00:58,500 --> 00:01:01,360
+Tin còn có thể sai thứ tự, các bên có thể lệch nhau.
+
+26
+00:01:01,420 --> 00:01:03,280
+Khác với làng ở chỗ: đăng ký muộn
+
+27
+00:01:03,280 --> 00:01:04,890
+thường chỉ nhận tin từ lúc ấy trở đi,
+
+28
+00:01:04,890 --> 00:01:07,180
+trừ khi hệ thống được cài để giữ tin cũ.
+
+29
+00:01:07,240 --> 00:01:08,920
+Người gửi không cần biết ai nghe.
+
+30
+00:01:08,920 --> 00:01:10,440
+Ai cần nghe thì tự đăng ký.
+
+31
+00:01:10,500 --> 00:01:13,080
+Nhưng rồi… chú Tào ghi sổ xong, chưa kịp báo Cam
+
+32
+00:01:13,080 --> 00:01:16,260
+thì bị gọi đi. Sổ đã đổi, bốn xóm xa không hay.
+
+33
+00:01:16,620 --> 00:01:19,180
+Follow kênh và ấn thích để không bỏ lỡ video mới!

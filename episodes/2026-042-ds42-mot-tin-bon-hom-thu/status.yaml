@@ -3,13 +3,13 @@ title: "Một tin, bốn hòm thư"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check   # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: qa   # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (sửa theo quyết định chủ series) — cần thu lại VO + fact-check lại
-  qa: pending
+  fact_check: passed # v1.4 kiểm độc lập 2026-11-07
+  qa: pending # Q1/Q2 đã sửa; chờ nghe/xem toàn bộ bản ee3ead, xem qa.md
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-07
 published:
   tiktok: ""
   youtube_shorts: ""

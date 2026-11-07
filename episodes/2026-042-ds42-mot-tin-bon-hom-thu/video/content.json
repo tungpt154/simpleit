@@ -1,0 +1,236 @@
+{
+  "total": 79.44,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Một tin giá gạo, bốn lá thư, bốn người chạy.",
+      "tts_text": "Một tin giá gạo, bốn lá thư, bốn người chạy.",
+      "start": 0.0,
+      "duration": 2.48,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "giá",
+          "xóa"
+        ]
+      ],
+      "end": 2.78,
+      "overlay": "1 tin → 4 lá thư → 4 người chạy"
+    },
+    {
+      "beat": 2,
+      "planned": "3–11s",
+      "text": "Làng giờ có năm xóm. Giá gạo đổi, chú Tào ghi sổ, rồi tự nhớ xóm nào cần, gửi từng xóm.",
+      "tts_text": "Làng giờ có năm xóm. Giá gạo đổi, chú Tào ghi sổ, rồi tự nhớ xóm nào cần, gửi từng xóm.",
+      "start": 2.78,
+      "duration": 5.28,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "chú tào",
+          "trú tạo"
+        ]
+      ],
+      "end": 8.36,
+      "overlay": "Cartouche: Làng Đình Sinh · năm xóm · Gốm · Chè · Chài · Lụa"
+    },
+    {
+      "beat": 3,
+      "planned": "11–20s",
+      "text": "Một xóm: dễ. Bốn xóm: chú Tào bắt đầu gửi sót. Thêm xóm cần tin là sửa danh sách. Xóm vắng, chú bỏ việc kho đi gửi lại.",
+      "tts_text": "Một xóm: dễ. Bốn xóm: chú Tào bắt đầu gửi sót. Thêm xóm cần tin là sửa danh sách. Xóm vắng, chú bỏ việc kho đi gửi lại.",
+      "start": 8.36,
+      "duration": 7.36,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "một xóm dễ",
+          "dê"
+        ],
+        [
+          "tào",
+          "tao"
+        ]
+      ],
+      "end": 16.02,
+      "overlay": "1 xóm: dễ · 4 xóm: gửi sót · Thêm xóm = sửa danh sách"
+    },
+    {
+      "beat": 4,
+      "planned": "20–28s",
+      "text": "Cam, trưởng trạm thư, lập đầu mối theo chủ đề. Xóm nào cần thì tự đăng ký. Chú Tào chỉ đưa tin cho Cam một lần.",
+      "tts_text": "Cam, trưởng trạm thư, lập đầu mối theo chủ đề. Xóm nào cần thì tự đăng ký. Chú Tào chỉ đưa tin cho Cam một lần.",
+      "start": 16.02,
+      "duration": 6.24,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "tào",
+          "tao"
+        ]
+      ],
+      "end": 22.56,
+      "overlay": "Đầu mối theo chủ đề: giá gạo · hàng gốm · Xóm tự đăng ký · Người gửi: đưa một lần"
+    },
+    {
+      "beat": 5,
+      "planned": "28–37s",
+      "text": "Cam chép cho mỗi xóm đã đăng ký một bản, bỏ vào hòm thư của xóm ấy. Xóm vắng, thư nằm chờ trong hòm. Đổi lại, tin đi thêm một chặng.",
+      "tts_text": "Cam chép cho mỗi xóm đã đăng ký một bản, bỏ vào hòm thư của xóm ấy. Xóm vắng, thư nằm chờ trong hòm. Đổi lại, tin đi thêm một chặng.",
+      "start": 22.56,
+      "duration": 7.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cam",
+          "chăm"
+        ],
+        [
+          "tin",
+          "tiên"
+        ]
+      ],
+      "end": 30.06,
+      "overlay": "Mỗi xóm đăng ký: một bản, một hòm thư · Xóm vắng: thư chờ trong hòm · Giá: thêm một chặng"
+    },
+    {
+      "beat": 6,
+      "planned": "37–45s",
+      "text": "Trong hệ thống, cách này gọi là publish/subscribe. Người gửi đưa tin vào một chủ đề, topic. Mỗi đăng ký, subscription, nhận một bản.",
+      "tts_text": "Trong hệ thống, cách này gọi là publish/subscribe. Người gửi đưa tin vào một chủ đề, topic. Mỗi đăng ký, subscription, nhận một bản.",
+      "start": 30.06,
+      "duration": 8.16,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "publishsubscribe",
+          "publish trên subscribe"
+        ],
+        [
+          "topic mỗi",
+          "topik mối"
+        ]
+      ],
+      "end": 38.52,
+      "overlay": "PUBLISH / SUBSCRIBE · publisher · topic = chủ đề · subscription = đăng ký · broker"
+    },
+    {
+      "beat": 7,
+      "planned": "45–51s",
+      "text": "Một tin chép ra nhiều bản: fan-out. Còn ở hàng đợi, mỗi lá thường chỉ một người nhận xử lý.",
+      "tts_text": "Một tin chép ra nhiều bản: fan-out. Còn ở hàng đợi, mỗi lá thường chỉ một người nhận xử lý.",
+      "start": 38.52,
+      "duration": 4.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bản",
+          "bạn"
+        ],
+        [
+          "còn",
+          "con"
+        ],
+        [
+          "đợi",
+          "đời"
+        ]
+      ],
+      "end": 43.54,
+      "overlay": "fan-out · một tin → mọi đăng ký · (so sánh) hàng đợi: một lá → một người nhận"
+    },
+    {
+      "beat": 8,
+      "planned": "51–58s",
+      "text": "Người gửi không cần biết ai nhận, cũng không biết ai đã xử lý xong. Thêm bên nhận, bên gửi không phải sửa.",
+      "tts_text": "Người gửi không cần biết ai nhận, cũng không biết ai đã xử lý xong. Thêm bên nhận, bên gửi không phải sửa.",
+      "start": 43.54,
+      "duration": 5.28,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 49.12,
+      "overlay": "Người gửi không cần biết ai nhận · không biết ai đã xử lý xong · thêm subscription → không sửa publisher"
+    },
+    {
+      "beat": 9,
+      "planned": "58–71s",
+      "text": "Cái giá: thêm độ trễ, thêm phức tạp, khó lần theo một tin. Nhiều hệ thống mặc định giao ít nhất một lần, nên tin có thể tới trùng. Bên nhận dùng số hiệu để nhận ra. Tin còn có thể sai thứ tự, các bên có thể lệch nhau.",
+      "tts_text": "Cái giá: thêm độ trễ, thêm phức tạp, khó lần theo một tin. Nhiều hệ thống mặc định giao ít nhất một lần, nên tin có thể tới trùng. Bên nhận dùng số hiệu để nhận ra. Tin còn có thể sai thứ tự, các bên có thể lệch nhau.",
+      "start": 49.12,
+      "duration": 12.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "trễ",
+          "chẽ"
+        ]
+      ],
+      "end": 61.42,
+      "overlay": "Giá: + độ trễ · + phức tạp · khó lần theo một tin · at-least-once (thường là mặc định) → có thể trùng · số hiệu = idempotency key → nhận ra tin trùng, không sắp lại thứ tự · thứ tự không bảo đảm (mặc định) · các bên nhận có thể lệch nhau"
+    },
+    {
+      "beat": 10,
+      "planned": "71–78s",
+      "text": "Khác với làng ở chỗ: đăng ký muộn thường chỉ nhận tin từ lúc ấy trở đi, trừ khi hệ thống được cài để giữ tin cũ.",
+      "tts_text": "Khác với làng ở chỗ: đăng ký muộn thường chỉ nhận tin từ lúc ấy trở đi, trừ khi hệ thống được cài để giữ tin cũ.",
+      "start": 61.42,
+      "duration": 5.52,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "khác",
+          "khắc"
+        ],
+        [
+          "trừ",
+          "chứ"
+        ]
+      ],
+      "end": 67.24,
+      "overlay": "Khác với làng: đăng ký muộn → thường chỉ nhận tin từ lúc ấy · tin cũ chỉ có nếu cài giữ lại (retention)"
+    },
+    {
+      "beat": 11,
+      "planned": "78–83s",
+      "text": "Người gửi không cần biết ai nghe. Ai cần nghe thì tự đăng ký.",
+      "tts_text": "Người gửi không cần biết ai nghe. Ai cần nghe thì tự đăng ký.",
+      "start": 67.24,
+      "duration": 2.96,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 70.5,
+      "overlay": "Cartouche đỏ son: \"Người gửi không cần biết ai nghe. Ai cần nghe thì tự đăng ký.\""
+    },
+    {
+      "beat": 12,
+      "planned": "83–88s",
+      "text": "Nhưng rồi… chú Tào ghi sổ xong, chưa kịp báo Cam thì bị gọi đi. Sổ đã đổi, bốn xóm xa không hay.",
+      "tts_text": "Nhưng rồi… chú Tào ghi sổ xong, chưa kịp báo Cam thì bị gọi đi. Sổ đã đổi, bốn xóm xa không hay.",
+      "start": 70.5,
+      "duration": 5.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chú tào ghi",
+          "chúng ta qúy"
+        ]
+      ],
+      "end": 76.62,
+      "overlay": "Tập sau: Ghi sổ rồi, quên báo"
+    },
+    {
+      "beat": 13,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 76.62,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 79.44,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}
