@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:02,400
+Mã khoá kho lương, khắc ngay trên cột đình.
+
+2
+00:00:02,460 --> 00:00:05,420
+Ở xóm Chợ, bốn phường ngày ngày lấy hàng ở kho.
+
+3
+00:00:05,480 --> 00:00:07,720
+Chú Tào hay quên, nên khắc mã lên cột,
+
+4
+00:00:07,720 --> 00:00:09,000
+chép vào sổ mọi phường.
+
+5
+00:00:09,250 --> 00:00:11,170
+Ít thợ thì tiện. Thợ đông dần,
+
+6
+00:00:11,170 --> 00:00:12,930
+người nghỉ từ mùa trước vẫn thuộc mã.
+
+7
+00:00:12,990 --> 00:00:16,270
+Một mã mở cả kho. Kho hao gạo, không biết lộ từ đâu.
+
+8
+00:00:16,330 --> 00:00:17,560
+Chú Tào bào chữ trên cột.
+
+9
+00:00:17,560 --> 00:00:20,810
+Cụ Bá: "Sổ các phường còn đó. Phải đổi khoá."
+
+10
+00:00:20,870 --> 00:00:22,930
+Cụ Bá đặt hòm giữ chìa, có người giữ.
+
+11
+00:00:22,930 --> 00:00:25,930
+Phường trình thẻ bài, lấy chìa, người giữ ghi sổ.
+
+12
+00:00:25,930 --> 00:00:27,990
+Mỗi phường một chìa riêng, chỉ mở gian mình cần.
+
+13
+00:00:28,660 --> 00:00:31,200
+Chìa đổi theo mùa, đổi khi có thợ nghỉ,
+
+14
+00:00:31,200 --> 00:00:34,020
+và đổi ngay khi thấy dấu hiệu lộ. Giá: phiền hơn.
+
+15
+00:00:35,110 --> 00:00:37,290
+Trong hệ thống, đây là secrets management.
+
+16
+00:00:37,290 --> 00:00:38,600
+Bí mật là mật khẩu, khoá,
+
+17
+00:00:38,600 --> 00:00:41,910
+API key mà chương trình dùng để vào hệ thống khác.
+
+18
+00:00:41,970 --> 00:00:43,610
+Mã trên cột là bí mật viết chết vào mã nguồn,
+
+19
+00:00:43,610 --> 00:00:46,610
+file cấu hình: ai đọc được là vào được.
+
+20
+00:00:46,670 --> 00:00:47,870
+Hòm chìa là nơi cất bí mật,
+
+21
+00:00:47,870 --> 00:00:51,070
+kiểm bên xin là ai rồi mới trao, ghi mọi lần lấy.
+
+22
+00:00:51,130 --> 00:00:52,330
+Mỗi service một bí mật riêng,
+
+23
+00:00:52,330 --> 00:00:55,690
+chỉ đủ quyền cho việc của nó: least privilege.
+
+24
+00:00:55,750 --> 00:00:58,250
+Bí mật của service nên đổi định kỳ: rotation.
+
+25
+00:00:58,250 --> 00:00:59,650
+Có người rời nhóm thì đổi;
+
+26
+00:00:59,650 --> 00:01:01,990
+có dấu hiệu lộ thì đổi ngay.
+
+27
+00:01:04,610 --> 00:01:07,260
+Cái giá: nơi giữ bí mật thành chỗ phải canh rất kỹ.
+
+28
+00:01:07,260 --> 00:01:10,210
+Và service phải chứng minh mình là ai mới được trao.
+
+29
+00:01:11,730 --> 00:01:14,040
+Khác với làng ở chỗ: trong hệ thống, người giữ hòm
+
+30
+00:01:14,040 --> 00:01:16,610
+là chương trình; tốt nhất không ai nhìn thấy chìa.
+
+31
+00:01:18,320 --> 00:01:20,640
+Chìa khoá ai cũng biết thì không còn là chìa khoá.
+
+32
+00:01:21,770 --> 00:01:23,700
+Nhưng rồi… không lấy được chìa,
+
+33
+00:01:23,700 --> 00:01:26,170
+kẻ gian trộm luôn bản sao sổ nợ ở làng bên.
+
+34
+00:01:26,530 --> 00:01:29,090
+Follow kênh và ấn thích để không bỏ lỡ video mới!

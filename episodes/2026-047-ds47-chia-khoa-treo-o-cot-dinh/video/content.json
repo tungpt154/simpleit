@@ -1,0 +1,332 @@
+{
+  "total": 89.35,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Mã khoá kho lương, khắc ngay trên cột đình.",
+      "tts_text": "Mã khoá kho lương, khắc ngay trên cột đình.",
+      "start": 0.0,
+      "duration": 2.16,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "mã",
+          "máu"
+        ],
+        [
+          "cột đình",
+          "cổ đỉnh"
+        ]
+      ],
+      "end": 2.46,
+      "overlay": "Mã khoá kho — khắc trên cột đình"
+    },
+    {
+      "beat": 2,
+      "planned": "3–8s",
+      "text": "Ở xóm Chợ, bốn phường ngày ngày lấy hàng ở kho.",
+      "tts_text": "Ở xóm Chợ, bốn phường ngày ngày lấy hàng ở kho.",
+      "start": 2.46,
+      "duration": 2.72,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 5.48,
+      "overlay": "Cartouche: Xóm Chợ · Than · Rèn · Nồi · Sửa xe"
+    },
+    {
+      "beat": 3,
+      "planned": "8–12s",
+      "text": "Chú Tào hay quên, nên khắc mã lên cột, chép vào sổ mọi phường.",
+      "tts_text": "Chú Tào hay quên, nên khắc mã lên cột, chép vào sổ mọi phường.",
+      "start": 5.48,
+      "duration": 3.28,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "tào",
+          "tộc"
+        ]
+      ],
+      "end": 9.25,
+      "overlay": "Khắc lên cột · chép vào sổ mọi phường"
+    },
+    {
+      "beat": 4,
+      "planned": "12–16s",
+      "text": "Ít thợ thì tiện. Thợ đông dần, người nghỉ từ mùa trước vẫn thuộc mã.",
+      "tts_text": "Ít thợ thì tiện. Thợ đông dần, người nghỉ từ mùa trước vẫn thuộc mã.",
+      "start": 9.25,
+      "duration": 3.44,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "thợ thì",
+          "thơ thư"
+        ],
+        [
+          "thợ",
+          "thơ"
+        ]
+      ],
+      "end": 12.99,
+      "overlay": "Ít thợ: tiện · Thợ đông: ai cũng biết mã"
+    },
+    {
+      "beat": 5,
+      "planned": "16–20s",
+      "text": "Một mã mở cả kho. Kho hao gạo, không biết lộ từ đâu.",
+      "tts_text": "Một mã mở cả kho. Kho hao gạo, không biết lộ từ đâu.",
+      "start": 12.99,
+      "duration": 3.04,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "mã mở",
+          "má mờ"
+        ]
+      ],
+      "end": 16.33,
+      "overlay": "Một mã mở cả kho · lộ từ đâu?"
+    },
+    {
+      "beat": 6,
+      "planned": "20–25s",
+      "text": "Chú Tào bào chữ trên cột. Cụ Bá: \"Sổ các phường còn đó. Phải đổi khoá.\"",
+      "tts_text": "Chú Tào bào chữ trên cột. Cụ Bá: \"Sổ các phường còn đó. Phải đổi khoá.\"",
+      "start": 16.33,
+      "duration": 4.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "tào",
+          "tao"
+        ],
+        [
+          "cụ",
+          "cô"
+        ],
+        [
+          "phường còn",
+          "phương con"
+        ]
+      ],
+      "end": 20.87,
+      "overlay": "Bào chữ trên cột chưa đủ → phải đổi khoá"
+    },
+    {
+      "beat": 7,
+      "planned": "25–33s",
+      "text": "Cụ Bá đặt hòm giữ chìa, có người giữ. Phường trình thẻ bài, lấy chìa, người giữ ghi sổ. Mỗi phường một chìa riêng, chỉ mở gian mình cần.",
+      "tts_text": "Cụ Bá đặt hòm giữ chìa, có người giữ. Phường trình thẻ bài, lấy chìa, người giữ ghi sổ. Mỗi phường một chìa riêng, chỉ mở gian mình cần.",
+      "start": 20.87,
+      "duration": 6.88,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cụ",
+          "cũ"
+        ],
+        [
+          "phường trình",
+          "vâng trên"
+        ],
+        [
+          "bài",
+          "bai"
+        ],
+        [
+          "ghi",
+          "đi"
+        ]
+      ],
+      "end": 28.66,
+      "overlay": "Hòm giữ chìa · trình thẻ bài → lấy chìa → ghi sổ · mỗi phường một chìa, chỉ mở gian mình cần"
+    },
+    {
+      "beat": 8,
+      "planned": "33–38s",
+      "text": "Chìa đổi theo mùa, đổi khi có thợ nghỉ, và đổi ngay khi thấy dấu hiệu lộ. Giá: phiền hơn.",
+      "tts_text": "Chìa đổi theo mùa, đổi khi có thợ nghỉ, và đổi ngay khi thấy dấu hiệu lộ. Giá: phiền hơn.",
+      "start": 28.66,
+      "duration": 5.12,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "chìa",
+          "chờ"
+        ]
+      ],
+      "end": 35.11,
+      "overlay": "Đổi chìa: theo mùa · có thợ nghỉ · có dấu hiệu lộ → ngay · Giá: phiền hơn"
+    },
+    {
+      "beat": 9,
+      "planned": "38–45s",
+      "text": "Trong hệ thống, đây là secrets management. Bí mật là mật khẩu, khoá, API key mà chương trình dùng để vào hệ thống khác.",
+      "tts_text": "Trong hệ thống, đây là secrets management. Bí mật là mật khẩu, khoá, ây-pi-ai key mà chương trình dùng để vào hệ thống khác.",
+      "start": 35.11,
+      "duration": 6.56,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "ây pi ai",
+          "ipi"
+        ]
+      ],
+      "end": 41.97,
+      "overlay": "SECRETS MANAGEMENT · quản lý bí mật · secret = mật khẩu · khoá · API key"
+    },
+    {
+      "beat": 10,
+      "planned": "45–50s",
+      "text": "Mã trên cột là bí mật viết chết vào mã nguồn, file cấu hình: ai đọc được là vào được.",
+      "tts_text": "Mã trên cột là bí mật viết chết vào mã nguồn, file cấu hình: ai đọc được là vào được.",
+      "start": 41.97,
+      "duration": 4.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mã",
+          "bã"
+        ],
+        [
+          "mã",
+          "bã"
+        ]
+      ],
+      "end": 46.67,
+      "overlay": "hard-coded credentials · CWE-798 · password in config file · CWE-260"
+    },
+    {
+      "beat": 11,
+      "planned": "50–56s",
+      "text": "Hòm chìa là nơi cất bí mật, kiểm bên xin là ai rồi mới trao, ghi mọi lần lấy.",
+      "tts_text": "Hòm chìa là nơi cất bí mật, kiểm bên xin là ai rồi mới trao, ghi mọi lần lấy.",
+      "start": 46.67,
+      "duration": 4.16,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "hòm chìa",
+          "trong chia"
+        ],
+        [
+          "bên xin",
+          "bensin"
+        ]
+      ],
+      "end": 51.13,
+      "overlay": "secrets manager · kiểm danh tính + quyền → trao · audit log"
+    },
+    {
+      "beat": 12,
+      "planned": "56–60s",
+      "text": "Mỗi service một bí mật riêng, chỉ đủ quyền cho việc của nó: least privilege.",
+      "tts_text": "Mỗi service một bí mật riêng, chỉ đủ quyền cho việc của nó: least privilege.",
+      "start": 51.13,
+      "duration": 4.32,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "mỗi",
+          "hội"
+        ]
+      ],
+      "end": 55.75,
+      "overlay": "one secret per service · least privilege"
+    },
+    {
+      "beat": 13,
+      "planned": "60–66s",
+      "text": "Bí mật của service nên đổi định kỳ: rotation. Có người rời nhóm thì đổi; có dấu hiệu lộ thì đổi ngay.",
+      "tts_text": "Bí mật của service nên đổi định kỳ: rotation. Có người rời nhóm thì đổi; có dấu hiệu lộ thì đổi ngay.",
+      "start": 55.75,
+      "duration": 6.0,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 64.61,
+      "overlay": "rotation · định kỳ (chu kỳ do tổ chức tự định) · có người rời nhóm dùng chung → đổi · có dấu hiệu lộ → đổi ngay · (dòng nhỏ) mật khẩu của người dùng: không bắt đổi định kỳ, chỉ bắt đổi khi có dấu hiệu lộ · xoá bí mật khỏi code chưa đủ, phải đổi"
+    },
+    {
+      "beat": 14,
+      "planned": "66–72s",
+      "text": "Cái giá: nơi giữ bí mật thành chỗ phải canh rất kỹ. Và service phải chứng minh mình là ai mới được trao.",
+      "tts_text": "Cái giá: nơi giữ bí mật thành chỗ phải canh rất kỹ. Và service phải chứng minh mình là ai mới được trao.",
+      "start": 64.61,
+      "duration": 5.36,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "cái",
+          "thế"
+        ]
+      ],
+      "end": 71.73,
+      "overlay": "Giá: secrets manager = chỗ phải canh rất kỹ · bài toán chiếc chìa đầu tiên (secret zero) · (dòng nhỏ) thường: nơi đang chạy service đứng ra chứng nhận, cấp danh tính ngắn hạn"
+    },
+    {
+      "beat": 15,
+      "planned": "72–78s",
+      "text": "Khác với làng ở chỗ: trong hệ thống, người giữ hòm là chương trình; tốt nhất không ai nhìn thấy chìa.",
+      "tts_text": "Khác với làng ở chỗ: trong hệ thống, người giữ hòm là chương trình; tốt nhất không ai nhìn thấy chìa.",
+      "start": 71.73,
+      "duration": 4.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khác với làng ở chỗ",
+          ""
+        ]
+      ],
+      "end": 78.32,
+      "overlay": "Khác với làng: người giữ hòm là chương trình · tốt nhất không người nào nhìn thấy chìa"
+    },
+    {
+      "beat": 16,
+      "planned": "78–82s",
+      "text": "Chìa khoá ai cũng biết thì không còn là chìa khoá.",
+      "tts_text": "Chìa khoá ai cũng biết thì không còn là chìa khoá.",
+      "start": 78.32,
+      "duration": 2.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chìa",
+          "chiều"
+        ],
+        [
+          "chìa",
+          "chiều"
+        ]
+      ],
+      "end": 81.77,
+      "overlay": "Cartouche đỏ son: \"Chìa khoá ai cũng biết thì không còn là chìa khoá.\""
+    },
+    {
+      "beat": 17,
+      "planned": "82–87s",
+      "text": "Nhưng rồi… không lấy được chìa, kẻ gian trộm luôn bản sao sổ nợ ở làng bên.",
+      "tts_text": "Nhưng rồi… không lấy được chìa, kẻ gian trộm luôn bản sao sổ nợ ở làng bên.",
+      "start": 81.77,
+      "duration": 4.16,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 86.53,
+      "overlay": "Tập sau: Mất sổ là lộ cả làng"
+    },
+    {
+      "beat": 18,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 86.53,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 89.35,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

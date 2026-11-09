@@ -1,0 +1,206 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 2.4,
+    "text": "Mã khoá kho lương, khắc ngay trên cột đình."
+  },
+  {
+    "beat": 2,
+    "t0": 2.46,
+    "t1": 5.42,
+    "text": "Ở xóm Chợ, bốn phường ngày ngày lấy hàng ở kho."
+  },
+  {
+    "beat": 3,
+    "t0": 5.48,
+    "t1": 7.72,
+    "text": "Chú Tào hay quên, nên khắc mã lên cột,"
+  },
+  {
+    "beat": 3,
+    "t0": 7.72,
+    "t1": 9.0,
+    "text": "chép vào sổ mọi phường."
+  },
+  {
+    "beat": 4,
+    "t0": 9.25,
+    "t1": 11.17,
+    "text": "Ít thợ thì tiện. Thợ đông dần,"
+  },
+  {
+    "beat": 4,
+    "t0": 11.17,
+    "t1": 12.93,
+    "text": "người nghỉ từ mùa trước vẫn thuộc mã."
+  },
+  {
+    "beat": 5,
+    "t0": 12.99,
+    "t1": 16.27,
+    "text": "Một mã mở cả kho. Kho hao gạo, không biết lộ từ đâu."
+  },
+  {
+    "beat": 6,
+    "t0": 16.33,
+    "t1": 17.56,
+    "text": "Chú Tào bào chữ trên cột."
+  },
+  {
+    "beat": 6,
+    "t0": 17.56,
+    "t1": 20.81,
+    "text": "Cụ Bá: \"Sổ các phường còn đó. Phải đổi khoá.\""
+  },
+  {
+    "beat": 7,
+    "t0": 20.87,
+    "t1": 22.93,
+    "text": "Cụ Bá đặt hòm giữ chìa, có người giữ."
+  },
+  {
+    "beat": 7,
+    "t0": 22.93,
+    "t1": 25.93,
+    "text": "Phường trình thẻ bài, lấy chìa, người giữ ghi sổ."
+  },
+  {
+    "beat": 7,
+    "t0": 25.93,
+    "t1": 27.99,
+    "text": "Mỗi phường một chìa riêng, chỉ mở gian mình cần."
+  },
+  {
+    "beat": 8,
+    "t0": 28.66,
+    "t1": 31.2,
+    "text": "Chìa đổi theo mùa, đổi khi có thợ nghỉ,"
+  },
+  {
+    "beat": 8,
+    "t0": 31.2,
+    "t1": 34.02,
+    "text": "và đổi ngay khi thấy dấu hiệu lộ. Giá: phiền hơn."
+  },
+  {
+    "beat": 9,
+    "t0": 35.11,
+    "t1": 37.29,
+    "text": "Trong hệ thống, đây là secrets management."
+  },
+  {
+    "beat": 9,
+    "t0": 37.29,
+    "t1": 38.6,
+    "text": "Bí mật là mật khẩu, khoá,"
+  },
+  {
+    "beat": 9,
+    "t0": 38.6,
+    "t1": 41.91,
+    "text": "API key mà chương trình dùng để vào hệ thống khác."
+  },
+  {
+    "beat": 10,
+    "t0": 41.97,
+    "t1": 43.61,
+    "text": "Mã trên cột là bí mật viết chết vào mã nguồn,"
+  },
+  {
+    "beat": 10,
+    "t0": 43.61,
+    "t1": 46.61,
+    "text": "file cấu hình: ai đọc được là vào được."
+  },
+  {
+    "beat": 11,
+    "t0": 46.67,
+    "t1": 47.87,
+    "text": "Hòm chìa là nơi cất bí mật,"
+  },
+  {
+    "beat": 11,
+    "t0": 47.87,
+    "t1": 51.07,
+    "text": "kiểm bên xin là ai rồi mới trao, ghi mọi lần lấy."
+  },
+  {
+    "beat": 12,
+    "t0": 51.13,
+    "t1": 52.33,
+    "text": "Mỗi service một bí mật riêng,"
+  },
+  {
+    "beat": 12,
+    "t0": 52.33,
+    "t1": 55.69,
+    "text": "chỉ đủ quyền cho việc của nó: least privilege."
+  },
+  {
+    "beat": 13,
+    "t0": 55.75,
+    "t1": 58.25,
+    "text": "Bí mật của service nên đổi định kỳ: rotation."
+  },
+  {
+    "beat": 13,
+    "t0": 58.25,
+    "t1": 59.65,
+    "text": "Có người rời nhóm thì đổi;"
+  },
+  {
+    "beat": 13,
+    "t0": 59.65,
+    "t1": 61.99,
+    "text": "có dấu hiệu lộ thì đổi ngay."
+  },
+  {
+    "beat": 14,
+    "t0": 64.61,
+    "t1": 67.26,
+    "text": "Cái giá: nơi giữ bí mật thành chỗ phải canh rất kỹ."
+  },
+  {
+    "beat": 14,
+    "t0": 67.26,
+    "t1": 70.21,
+    "text": "Và service phải chứng minh mình là ai mới được trao."
+  },
+  {
+    "beat": 15,
+    "t0": 71.73,
+    "t1": 74.04,
+    "text": "Khác với làng ở chỗ: trong hệ thống, người giữ hòm"
+  },
+  {
+    "beat": 15,
+    "t0": 74.04,
+    "t1": 76.61,
+    "text": "là chương trình; tốt nhất không ai nhìn thấy chìa."
+  },
+  {
+    "beat": 16,
+    "t0": 78.32,
+    "t1": 80.64,
+    "text": "Chìa khoá ai cũng biết thì không còn là chìa khoá."
+  },
+  {
+    "beat": 17,
+    "t0": 81.77,
+    "t1": 83.7,
+    "text": "Nhưng rồi… không lấy được chìa,"
+  },
+  {
+    "beat": 17,
+    "t0": 83.7,
+    "t1": 86.17,
+    "text": "kẻ gian trộm luôn bản sao sổ nợ ở làng bên."
+  },
+  {
+    "beat": 18,
+    "t0": 86.53,
+    "t1": 89.09,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

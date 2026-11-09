@@ -1,0 +1,7 @@
+term	tts	status	note
+API key	ây-pi-ai key	ear?	Nhịp 9: tts_text dùng "ây-pi-ai key"; chữ trên hình vẫn API key. ASR nghe ra "IPI key"; cần nghe trực tiếp.
+secrets management		ear?	Nhịp 9. ASR nghe đúng; cần nghe xác nhận.
+secrets manager		ear?	Nhịp 11. ASR nghe "Không chia"/"bensin" quanh cụm "Hòm chìa… kiểm bên xin"; cần nghe trực tiếp.
+least privilege		ear?	Nhịp 12; cần nghe.
+rotation		ear?	Nhịp 13; cần nghe.
+mã / chú Tào / cột đình / chìa / hòm chìa		ear?	ASR nhận lệch ở nhịp 1, 3, 4, 5, 6, 7, 8, 10, 11, 14, 15, 16. Chưa phải kết luận TTS sai, cần nghe.
