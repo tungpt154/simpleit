@@ -1,5 +1,15 @@
 # Fact-check — 2026-046-ds46-nam-xom-nam-cai-the
 
+## Kiểm lại độc lập v1.3 — 2026-11-09
+
+**Kết quả hiện hành: passed** sau khi sửa major bên dưới. Bản v1 được kiểm bên dưới không bao phủ thay đổi v1.3. Bản đầu kiểm có SHA-256 `1474b93dbe5387e3dc4db6f2822cc67daa220f0b4000e08aa0ae11bb4995f66c`; bản sau sửa được kiểm lại có SHA-256 `8cc4c6b29a5f96aa1482309f95a068f616000f19f46d4cd6533de252cdc2f095`. Lệnh đếm VO theo bible cho 317 từ.
+
+| Vị trí | Khẳng định | Kết quả | Mức độ / đề xuất |
+|---|---|---|---|
+| Nhịp 13, dòng nhỏ | “trừ khi IdP báo cho ứng dụng” | partially: tín hiệu có thể giúp phối hợp nhưng tự nó không đảm bảo phiên được cắt ngay. [NIST SP 800-63C-4 §4.7–4.8](https://pages.nist.gov/800-63-4/sp800-63c.html) mô tả phiên độc lập, tín hiệu và hành động ở RP theo thỏa thuận. | **major đã sửa:** dòng trên màn hình nay là “có thể cắt nếu IdP báo và ứng dụng xử lý phù hợp”; verified. Ghi chú fact-check trong script vẫn dẫn câu cũ, cần cập nhật khi thuận tiện. |
+
+Kiểm lại nguồn gốc NIST §3.13, §4.7–4.9, §6.1 và [OpenID Connect Core §3.1.3.7](https://openid.net/specs/openid-connect-core-1_0.html): ký và kiểm assertion, giới hạn audience, thời hạn, phiên độc lập và rủi ro IdP phù hợp ví dụ; OIDC có ngoại lệ kiểm TLS trong luồng cụ thể nên không diễn giải câu chuyện là quy tắc bắt buộc cho mọi triển khai. Nhịp 1–7 và 15 là truyện giả định; hook được nhịp 3 chứng minh; nhịp 14 được gắn OPINION; không có mã chạy trên màn hình, PII hay hướng dẫn tấn công. Nhịp 8–12 và phần VO nhịp 13 không phát hiện blocker/major khác. Visual nhịp 6 cần giữ khác biệt hạn tờ với hạn phiên được nêu rõ ở nhịp 13. Kiểm QA lại thời lượng giọng đọc, tính liên tục và hình ở storyboard.
+
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01

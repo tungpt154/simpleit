@@ -1,0 +1,212 @@
+[
+  {
+    "beat": 1,
+    "t0": 0,
+    "t1": 3.12,
+    "text": "Chị Lái đánh rơi túi thẻ… phải đi báo đủ năm xóm."
+  },
+  {
+    "beat": 2,
+    "t0": 3.18,
+    "t1": 6.3,
+    "text": "Làng giờ có năm xóm. Xóm nào cũng tự cấp thẻ bài,"
+  },
+  {
+    "beat": 2,
+    "t0": 6.3,
+    "t1": 7.5,
+    "text": "tự giữ danh sách."
+  },
+  {
+    "beat": 3,
+    "t0": 7.56,
+    "t1": 9.78,
+    "text": "Chị Lái đi buôn, đeo năm cái thẻ."
+  },
+  {
+    "beat": 3,
+    "t0": 9.78,
+    "t1": 11.64,
+    "text": "Mất túi, chị lội đi báo từng xóm."
+  },
+  {
+    "beat": 3,
+    "t0": 11.64,
+    "t1": 13.96,
+    "text": "Xóm chưa được báo, ai cầm thẻ vẫn vào được."
+  },
+  {
+    "beat": 4,
+    "t0": 14.02,
+    "t1": 16.2,
+    "text": "Cụ Bá chốt cho các xóm cùng tin một nơi cấp"
+  },
+  {
+    "beat": 4,
+    "t0": 16.2,
+    "t1": 19.14,
+    "text": "thẻ ở đình, mỗi xóm giữ sẵn mẫu dấu của đình."
+  },
+  {
+    "beat": 5,
+    "t0": 20.07,
+    "t1": 22.53,
+    "text": "Chị Lái chỉ trình thẻ ở đình. Vào xóm nào, đình"
+  },
+  {
+    "beat": 5,
+    "t0": 22.53,
+    "t1": 25.75,
+    "text": "viết một tờ mới có dấu, ghi tên xóm ấy, hạn ngắn."
+  },
+  {
+    "beat": 6,
+    "t0": 25.81,
+    "t1": 29.19,
+    "text": "Xóm kiểm dấu, tên xóm, hạn, tờ chưa dùng lần nào."
+  },
+  {
+    "beat": 6,
+    "t0": 29.19,
+    "t1": 30.93,
+    "text": "Chị vào được gian nào, xóm tự quyết."
+  },
+  {
+    "beat": 7,
+    "t0": 30.99,
+    "t1": 33.41,
+    "text": "Mất thẻ, chị chỉ báo đình, từ lần sau không ai xin"
+  },
+  {
+    "beat": 7,
+    "t0": 33.41,
+    "t1": 36.51,
+    "text": "được tờ mang tên chị. Giá: cả năm xóm dựa vào đình."
+  },
+  {
+    "beat": 8,
+    "t0": 36.74,
+    "t1": 40.12,
+    "text": "Trong hệ thống, đây là SSO, đăng nhập một lần,"
+  },
+  {
+    "beat": 8,
+    "t0": 40.12,
+    "t1": 41.44,
+    "text": "thường nhờ liên kết danh tính."
+  },
+  {
+    "beat": 8,
+    "t0": 41.44,
+    "t1": 43.94,
+    "text": "Nơi cấp thẻ là identity provider."
+  },
+  {
+    "beat": 9,
+    "t0": 44.0,
+    "t1": 45.5,
+    "text": "Nó xác thực bạn, rồi gửi cho"
+  },
+  {
+    "beat": 9,
+    "t0": 45.5,
+    "t1": 48.0,
+    "text": "từng ứng dụng một token riêng, có chữ ký."
+  },
+  {
+    "beat": 10,
+    "t0": 49.75,
+    "t1": 51.95,
+    "text": "Ứng dụng kiểm chữ ký bằng khoá nhận trước,"
+  },
+  {
+    "beat": 10,
+    "t0": 51.95,
+    "t1": 54.55,
+    "text": "kiểm ai cấp, cấp cho ai, còn hạn không."
+  },
+  {
+    "beat": 10,
+    "t0": 54.55,
+    "t1": 56.15,
+    "text": "Chỉ kiểm chữ ký thì chưa đủ."
+  },
+  {
+    "beat": 11,
+    "t0": 56.21,
+    "t1": 59.19,
+    "text": "Bạn là ai, identity provider xác thực."
+  },
+  {
+    "beat": 11,
+    "t0": 59.19,
+    "t1": 61.09,
+    "text": "Bạn được làm gì, ứng dụng tự quyết."
+  },
+  {
+    "beat": 12,
+    "t0": 61.15,
+    "t1": 64.01,
+    "text": "Giá: identity provider bị kẻ gian chiếm thì"
+  },
+  {
+    "beat": 12,
+    "t0": 64.01,
+    "t1": 65.95,
+    "text": "hại có thể lan sang các ứng dụng tin nó."
+  },
+  {
+    "beat": 13,
+    "t0": 66.01,
+    "t1": 67.67,
+    "text": "Khác với làng ở chỗ: vào rồi,"
+  },
+  {
+    "beat": 13,
+    "t0": 67.67,
+    "t1": 70.67,
+    "text": "ứng dụng giữ phiên riêng, thường lâu hơn hạn token."
+  },
+  {
+    "beat": 13,
+    "t0": 70.67,
+    "t1": 72.81,
+    "text": "Khoá ở identity provider chưa chắc"
+  },
+  {
+    "beat": 13,
+    "t0": 72.81,
+    "t1": 74.01,
+    "text": "cắt ngay người đang dùng."
+  },
+  {
+    "beat": 14,
+    "t0": 74.48,
+    "t1": 75.92,
+    "text": "Một nơi biết bạn là ai."
+  },
+  {
+    "beat": 14,
+    "t0": 75.92,
+    "t1": 77.68,
+    "text": "Mỗi xóm vẫn tự quyết bạn được vào đâu."
+  },
+  {
+    "beat": 15,
+    "t0": 79.03,
+    "t1": 81.69,
+    "text": "Nhưng rồi… người thì có nơi cấp thẻ, còn các phường"
+  },
+  {
+    "beat": 15,
+    "t0": 81.69,
+    "t1": 83.75,
+    "text": "mở kho vẫn dùng mã khắc trên cột đình."
+  },
+  {
+    "beat": 16,
+    "t0": 84.11,
+    "t1": 86.67,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

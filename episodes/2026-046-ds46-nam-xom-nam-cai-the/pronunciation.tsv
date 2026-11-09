@@ -1,0 +1,4 @@
+term	tts	status	note
+SSO		ear?	ASR nghe ra SSO ở nhịp 8; cần nghe trực tiếp bản thu.
+identity provider		ear?	ASR nghe ra Identity Provider ở nhịp 8, 11–13; cần nghe trực tiếp bản thu.
+token		ear?	2026-11-09: người dùng báo B13 cũ sai, lấy B9 làm chuẩn. Đã thu lại nguyên B13 seed3 giữ token nguyên chữ; ASR nghe token; chờ người dùng nghe bản mới.

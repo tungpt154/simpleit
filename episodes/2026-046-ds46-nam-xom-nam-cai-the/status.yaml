@@ -3,13 +3,13 @@ title: "Năm xóm, năm cái thẻ"
 pillar: "SEC"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: qa
 gates:
-  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại
-  qa: pending
+  fact_check: passed # kiểm lại v1.3 2026-11-09 sau khi sửa dòng nhỏ nhịp 13
+  qa: pending # B13 thu lại token; bản 47245db cần nghe xác nhận
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-09
 published:
   tiktok: ""
   youtube_shorts: ""

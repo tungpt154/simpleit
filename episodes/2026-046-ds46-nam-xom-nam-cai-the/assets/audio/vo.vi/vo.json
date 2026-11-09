@@ -1,0 +1,138 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 86.43,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Chị Lái đánh rơi túi thẻ… phải đi báo đủ năm xóm.",
+      "tts_text": "Chị Lái đánh rơi túi thẻ… phải đi báo đủ năm xóm.",
+      "start": 0,
+      "duration": 2.88
+    },
+    {
+      "beat": 2,
+      "planned": "3–8s",
+      "text": "Làng giờ có năm xóm. Xóm nào cũng tự cấp thẻ bài, tự giữ danh sách.",
+      "tts_text": "Làng giờ có năm xóm. Xóm nào cũng tự cấp thẻ bài, tự giữ danh sách.",
+      "start": 3.18,
+      "duration": 4.08
+    },
+    {
+      "beat": 3,
+      "planned": "8–15s",
+      "text": "Chị Lái đi buôn, đeo năm cái thẻ. Mất túi, chị lội đi báo từng xóm. Xóm chưa được báo, ai cầm thẻ vẫn vào được.",
+      "tts_text": "Chị Lái đi buôn, đeo năm cái thẻ. Mất túi, chị lội đi báo từng xóm. Xóm chưa được báo, ai cầm thẻ vẫn vào được.",
+      "start": 7.56,
+      "duration": 6.16
+    },
+    {
+      "beat": 4,
+      "planned": "15–21s",
+      "text": "Cụ Bá chốt cho các xóm cùng tin một nơi cấp thẻ ở đình, mỗi xóm giữ sẵn mẫu dấu của đình.",
+      "tts_text": "Cụ Bá chốt cho các xóm cùng tin một nơi cấp thẻ ở đình, mỗi xóm giữ sẵn mẫu dấu của đình.",
+      "start": 14.02,
+      "duration": 4.88
+    },
+    {
+      "beat": 5,
+      "planned": "21–27s",
+      "text": "Chị Lái chỉ trình thẻ ở đình. Vào xóm nào, đình viết một tờ mới có dấu, ghi tên xóm ấy, hạn ngắn.",
+      "tts_text": "Chị Lái chỉ trình thẻ ở đình. Vào xóm nào, đình viết một tờ mới có dấu, ghi tên xóm ấy, hạn ngắn.",
+      "start": 20.07,
+      "duration": 5.44
+    },
+    {
+      "beat": 6,
+      "planned": "27–32s",
+      "text": "Xóm kiểm dấu, tên xóm, hạn, tờ chưa dùng lần nào. Chị vào được gian nào, xóm tự quyết.",
+      "tts_text": "Xóm kiểm dấu, tên xóm, hạn, tờ chưa dùng lần nào. Chị vào được gian nào, xóm tự quyết.",
+      "start": 25.81,
+      "duration": 4.88
+    },
+    {
+      "beat": 7,
+      "planned": "32–38s",
+      "text": "Mất thẻ, chị chỉ báo đình, từ lần sau không ai xin được tờ mang tên chị. Giá: cả năm xóm dựa vào đình.",
+      "tts_text": "Mất thẻ, chị chỉ báo đình, từ lần sau không ai xin được tờ mang tên chị. Giá: cả năm xóm dựa vào đình.",
+      "start": 30.99,
+      "duration": 5.28
+    },
+    {
+      "beat": 8,
+      "planned": "38–44s",
+      "text": "Trong hệ thống, đây là SSO, đăng nhập một lần, thường nhờ liên kết danh tính. Nơi cấp thẻ là identity provider.",
+      "tts_text": "Trong hệ thống, đây là SSO, đăng nhập một lần, thường nhờ liên kết danh tính. Nơi cấp thẻ là identity provider.",
+      "start": 36.74,
+      "duration": 6.96
+    },
+    {
+      "beat": 9,
+      "planned": "44–48s",
+      "text": "Nó xác thực bạn, rồi gửi cho từng ứng dụng một token riêng, có chữ ký.",
+      "tts_text": "Nó xác thực bạn, rồi gửi cho từng ứng dụng một token riêng, có chữ ký.",
+      "start": 44.0,
+      "duration": 3.76
+    },
+    {
+      "beat": 10,
+      "planned": "48–55s",
+      "text": "Ứng dụng kiểm chữ ký bằng khoá nhận trước, kiểm ai cấp, cấp cho ai, còn hạn không. Chỉ kiểm chữ ký thì chưa đủ.",
+      "tts_text": "Ứng dụng kiểm chữ ký bằng khoá nhận trước, kiểm ai cấp, cấp cho ai, còn hạn không. Chỉ kiểm chữ ký thì chưa đủ.",
+      "start": 49.75,
+      "duration": 6.16
+    },
+    {
+      "beat": 11,
+      "planned": "55–59s",
+      "text": "Bạn là ai, identity provider xác thực. Bạn được làm gì, ứng dụng tự quyết.",
+      "tts_text": "Bạn là ai, identity provider xác thực. Bạn được làm gì, ứng dụng tự quyết.",
+      "start": 56.21,
+      "duration": 4.64
+    },
+    {
+      "beat": 12,
+      "planned": "59–64s",
+      "text": "Giá: identity provider bị kẻ gian chiếm thì hại có thể lan sang các ứng dụng tin nó.",
+      "tts_text": "Giá: identity provider bị kẻ gian chiếm thì hại có thể lan sang các ứng dụng tin nó.",
+      "start": 61.15,
+      "duration": 4.56
+    },
+    {
+      "beat": 13,
+      "planned": "64–72s",
+      "text": "Khác với làng ở chỗ: vào rồi, ứng dụng giữ phiên riêng, thường lâu hơn hạn token. Khoá ở identity provider chưa chắc cắt ngay người đang dùng.",
+      "tts_text": "Khác với làng ở chỗ: vào rồi, ứng dụng giữ phiên riêng, thường lâu hơn hạn token. Khoá ở identity provider chưa chắc cắt ngay người đang dùng.",
+      "start": 66.01,
+      "duration": 7.76,
+      "seed": 3,
+      "take_note": "2026-11-09 user flagged token; full beat retake with unchanged text, seed3; ASR hears token; ear review pending"
+    },
+    {
+      "beat": 14,
+      "planned": "72–77s",
+      "text": "Một nơi biết bạn là ai. Mỗi xóm vẫn tự quyết bạn được vào đâu.",
+      "tts_text": "Một nơi biết bạn là ai. Mỗi xóm vẫn tự quyết bạn được vào đâu.",
+      "start": 74.48,
+      "duration": 2.96
+    },
+    {
+      "beat": 15,
+      "planned": "77–82s",
+      "text": "Nhưng rồi… người thì có nơi cấp thẻ, còn các phường mở kho vẫn dùng mã khắc trên cột đình.",
+      "tts_text": "Nhưng rồi… người thì có nơi cấp thẻ, còn các phường mở kho vẫn dùng mã khắc trên cột đình.",
+      "start": 79.03,
+      "duration": 4.48
+    },
+    {
+      "beat": 16,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 84.11,
+      "duration": 2.32
+    }
+  ]
+}
