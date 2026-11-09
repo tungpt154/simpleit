@@ -1,6 +1,73 @@
 # Fact-check — 2026-048-ds48-mat-so-la-lo-ca-lang
 
-> **Ghi chú 2026-11-03 (concept xóm):** các trích dẫn VO/tên cũ bên dưới (thị trấn, mốc dân số, "làng Lụa"...) là lịch sử của lần kiểm trước; script đã đổi (xem "Lịch sử sửa" trong `script.vi.md`). Kết luận kỹ thuật không đổi nhưng cần fact-check lại các câu VO đã đổi.
+## Kiểm lại độc lập v1.3 — 2026-11-09
+
+- **Script đã kiểm:** `script.vi.md` (v1.3, concept xóm 2026-11-03)
+- **Người/agent kiểm:** fact-checker (độc lập)
+- **Ngày:** 2026-11-09
+- **Kết quả hiện hành: passed** (0 blocker · 0 major · 2 minor mới; 4 minor cũ F1–F4 đã xử lý)
+
+Phạm vi lần này: các câu VO/on-screen đã đổi sau fact-check 2026-11-01; tính liên tục với ds47 v1.3 và ds49 v1.3; lệnh đếm VO bible §6; tự mở lại nguồn A cho phần Engineering (không dựa tóm tắt researcher). **Không sửa `script.vi.md`.**
+
+### Phương pháp
+- Chạy nguyên lệnh bible §6 trong thư mục tập, locale mặc định: `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` → **297** (≤ 330). Khớp header v1.3.
+- Tải lại PDF NIST từ nvlpubs.nist.gov (HTTP 200) vào thư mục tạm, `pdftotext -layout`, grep nguyên văn: S1 (SP 800-111), S2 (SP 800-57 Pt1 Rev.5), S4 (SP 800-53 Rev.5), S5 (SP 800-209). Trang CSRC xác nhận bản hiện hành không đổi so với 2026-11-01: S1 vẫn Final 11/2007; S2 vẫn Rev.5 Final 05/2020 (Rev.6 vẫn IPD, Planning Note 03/02/2026 chỉ đăng góp ý); S4 vẫn Rev.5 upd1; S5 vẫn Final 10/2020 (Rev.1 vẫn IPD 2026-07-22). S8 (HHS / GovInfo E9-20169) mở lại: còn nguyên "decryption tools should be stored on a device or at a location separate from the data" và "keep encryption keys on a separate device from the data".
+- Chạy lại `research/code/at_rest_demo.py` (2026-11-09): Python 3.9.6, cryptography 50.0.1; exit 0; `diff` với `output.txt` giống hệt. Khớp lời nói nhịp 8–12.
+- Đọc ds47 `script.vi.md` v1.3 (teaser nhịp 17), ds49 `script.vi.md` v1.3 (hook + nhịp 2–3), ds30 (lệ sổ kho / làng bên), outline-s2 hàng 48 + ⚠, `season-2.md` §1–§5, bible §5–§7.
+
+### Câu VO / on-screen đã đổi (v1.2 → v1.3)
+
+| Vị trí | Trước (v1.1/v1.2) | Nay (v1.3) | Verdict |
+|---|---|---|---|
+| Nhịp 2 VO | "Thị trấn Đình Sinh năm ấy có mười bảy nghìn người. Bản sao mọi sổ…" | "Bản sao mọi sổ, kể cả sổ nợ, đều cất ở làng bên." | **Đạt.** Bỏ mốc dân số và "thị trấn" — đúng `season-2.md` §1. Nhịp 2 còn mô tả lệ hiện tại, không cần số dân. |
+| Nhịp 2 cartouche | có mốc ~17.000 | "Lệ cất bản sao ở làng bên: lúc đầu **sổ kho** (ds30), nay **mọi sổ**, kể cả sổ nợ" | **Đạt.** Không còn số dân. Vẫn tách rõ ds30 = sổ kho, nay mới áp mọi sổ. |
+| Hook #2 (không chọn) | "cả thị trấn" | "cả làng" | **Đạt.** Không lên video (chọn hook #1). |
+| Visual nhịp 5 | "bản đồ vùng" | "bản đồ" | **Đạt.** |
+
+Grep toàn bộ bảng kịch bản + hook đã chọn: không còn "thị trấn", "vùng Đình Sinh", "cả vùng", không còn số dân. "làng bên" giữ lại — **không** vi phạm `season-2.md` §1: lệnh cấm "làng khác/làng bên" chỉ khi gọi các **xóm**; đây là kho offsite của ds30 (bible §4: bản sao cất ở làng bên = backup offsite). ds47 teaser cũng dùng cùng chỗ ấy.
+
+Khẳng định kỹ thuật / nhãn FACT / nguồn: không đổi so với lần kiểm 2026-11-01. Tự đối chiếu lại nguyên văn — vẫn **verified** (bảng khẳng định bên dưới vẫn đúng cho v1.3, trừ các trích dẫn lịch sử ở #2).
+
+### Liên tục ds47 / ds49
+
+| Chiều | Kết quả |
+|---|---|
+| ds47 nhịp 17 → ds48 hook | **Khớp.** ds47 v1.3: cửa kho vẫn đóng, ổ khoá nguyên, chỗ trống trên kệ, người lạ ôm sổ đi trên bờ ruộng. ds48 nhịp 1/4 cùng hình "khoá chắc / ổ khoá nguyên". F2 cũ **đã xử lý phía ds47**. |
+| Hòm giữ chìa | **Khớp.** ds47 nhịp 7/16: hòm gỗ ở đình, có người giữ. ds48 nhịp 5/9/13 nhắc đúng chỗ đó. "Chìa giải sổ" tách khỏi chìa cửa kho của ds47. |
+| ds48 nhịp 14 → ds49 | **Khớp ý.** Teaser "lô sắt… bị tráo sắt kém, dao gãy hàng loạt" + visual nhiều tay trung gian khớp hook/nhịp 3 ds49 ("bị tráo bằng sắt kém"). Chữ "tráo" đúng hơn cột mầm outline ("trộn"). Còn thiếu "bằng" → F5 (minor). |
+
+### ⚠ 48 (outline-s2 hàng 48 + ghi chú) — kiểm lại trên v1.3
+
+| ⚠ | Kết quả |
+|---|---|
+| Không che người có quyền đọc | **Đạt** — nhịp 11; S1 §3.2, S5 EN-SS-R6. |
+| Không che kẻ chiếm chương trình đang được phép đọc | **Đạt** — nhịp 12; "có thể đọc"; không vẽ cách chiếm. |
+| Khoá thường được lưu cùng dữ liệu ở dạng đã khoá; thứ tách là cái mở được | **Đạt** — nhịp 5 không nói "không bao giờ"; nhịp 9 nói "thường" / "khoá mở được nó → cất riêng". S2 B.3.4, S1 §4.2.1, S5, S8. |
+| Không "admin luôn đọc được" | **Đạt.** |
+| SP 800-111 không áp backup doanh nghiệp | **Đạt.** Nhãn nhịp 8 đã tách: câu 1 `[S5][S1]`; câu backup `[S5][S4]`. F3 cũ xong. |
+| Mất **mọi** bản chìa | **Đạt** — nhịp 6, 10. |
+| Không lẫn TLS / tráp thư | **Đạt** — nhịp 7. |
+| Liên tục ds30 sổ kho → mọi sổ | **Đạt.** |
+
+### Tiêu chuẩn mùa 2
+- Nguồn A bản final cho từng giải pháp và nhịp "Khác với làng": vẫn S4/S5/S2/S1 như lần trước. **Đạt.**
+- Độ dài: **297 ≤ 330**. **Đạt.**
+- Không tên sản phẩm / thuật toán / sự cố / con số kỹ thuật. **Đạt.**
+
+### Lỗi còn lại (chỉ đề xuất — không sửa script)
+
+| # | Mức độ | Nhịp | Vấn đề | Đề xuất |
+|---|---|---|---|---|
+| F5 | minor (liên tục / diễn đạt) | 14 VO | "bị tráo sắt kém" thiếu giới từ; ds49 nói "bị tráo **bằng** sắt kém". Ý đủ, nghe hơi cụt. | "bị tráo bằng sắt kém" (thêm 1 token; 297→298, vẫn dưới trần). |
+| F6 | minor (TTS) | 7–10 | `pronunciation.tsv` chưa có thuật ngữ mới của tập. VO đọc **encryption at rest**. On-screen còn `key management`, `TLS`, `media loss / theft` (`backup`, `database` đã có). | Thêm `encryption at rest` (bắt buộc). Cân nhắc `key management`, `TLS` nếu TTS đọc chữ trên màn. Nghe thử trước khi dựng VO. |
+
+F1–F4 (2026-11-01) **đã xong** trên v1.3: F1 bỏ dân số; F2 sửa teaser ds47; F3 tách nhãn S1; F4 header ghi số lệnh.
+
+Không có blocker/major → **passed.** Nên xử lý F5 (một chữ) và F6 (pronunciation) trước storyboard / thu VO. QA bấm giờ Thanh Bình; thu lại VO nhịp 2 (và nhịp 14 nếu sửa F5).
+
+---
+
+> **Lịch sử 2026-11-01 (v1):** bảng khẳng định và F1–F4 bên dưới là lần kiểm trước khi đổi concept xóm. Trích dẫn "thị trấn", mốc dân số, "gần hai mươi nghìn" không còn trong script v1.3.
 
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)

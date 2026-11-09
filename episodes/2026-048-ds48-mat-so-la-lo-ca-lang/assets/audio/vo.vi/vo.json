@@ -1,0 +1,242 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 79.0,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–4s",
+      "text": "Cửa kho khoá chắc, chìa giữ kỹ… mà nợ từng nhà vẫn lọt vào tay người lạ.",
+      "tts_text": "Cửa kho khoá chắc, chìa giữ kỹ… mà nợ từng nhà vẫn lọt vào tay người lạ.",
+      "start": 0.0,
+      "duration": 4.0,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "cửa kho khóa",
+          "được hữu quá"
+        ],
+        [
+          "chìa",
+          "chỉ"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "4–11s",
+      "text": "Bản sao mọi sổ, kể cả sổ nợ, đều cất ở làng bên.",
+      "tts_text": "Bản sao mọi sổ, kể cả sổ nợ, đều cất ở làng bên.",
+      "start": 4.3,
+      "duration": 3.28,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "bản",
+          "bàn"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "11–16s",
+      "text": "Một đêm, bản sao sổ nợ biến khỏi kho làng bên. Ai cầm được cũng đọc được nợ từng nhà.",
+      "tts_text": "Một đêm, bản sao sổ nợ biến khỏi kho làng bên. Ai cầm được cũng đọc được nợ từng nhà.",
+      "start": 8.78,
+      "duration": 4.64,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "bản",
+          "bàn"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "16–20s",
+      "text": "Khoá cửa kho lúc này chẳng giúp gì: sổ đã ra khỏi kho.",
+      "tts_text": "Khoá cửa kho lúc này chẳng giúp gì: sổ đã ra khỏi kho.",
+      "start": 13.72,
+      "duration": 3.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khóa",
+          "có"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "20–30s",
+      "text": "Cụ Bá lập lệ: mọi sổ, kể cả bản sao, viết bằng mật mã. Chìa giải sổ cất ở hòm giữ chìa, không đi cùng sổ. Chìa cũng có bản sao, cất nơi thứ ba.",
+      "tts_text": "Cụ Bá lập lệ: mọi sổ, kể cả bản sao, viết bằng mật mã. Chìa giải sổ cất ở hòm giữ chìa, không đi cùng sổ. Chìa cũng có bản sao, cất nơi thứ ba.",
+      "start": 17.06,
+      "duration": 8.16,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "cụ bá",
+          "ú báo"
+        ],
+        [
+          "chìa giải",
+          "chia dạy"
+        ],
+        [
+          "hòm giữ chìa",
+          "hòng dữ chia"
+        ],
+        [
+          "chìa",
+          "chia"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "30–34s",
+      "text": "Cái giá: thêm thứ phải canh. Mất mọi bản chìa thì sổ thành giấy lộn.",
+      "tts_text": "Cái giá: thêm thứ phải canh. Mất mọi bản chìa thì sổ thành giấy lộn.",
+      "start": 26.72,
+      "duration": 3.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bản chìa",
+          "bàn chưa"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "34–40s",
+      "text": "Trong hệ thống, đây là encryption at rest: mã hoá dữ liệu lúc nằm yên, không phải lúc đang truyền.",
+      "tts_text": "Trong hệ thống, đây là encryption at rest: mã hoá dữ liệu lúc nằm yên, không phải lúc đang truyền.",
+      "start": 30.86,
+      "duration": 5.28,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "at rest",
+          "address"
+        ],
+        [
+          "đang",
+          "đăng"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "40–48s",
+      "text": "Mã hoá đúng cách, mất ổ đĩa hay bản sao, kẻ không có khoá cũng không đọc được. Bản sao lưu phải mã hoá không kém bản chính.",
+      "tts_text": "Mã hoá đúng cách, mất ổ đĩa hay bản sao, kẻ không có khoá cũng không đọc được. Bản sao lưu phải mã hoá không kém bản chính.",
+      "start": 37.24,
+      "duration": 6.4,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "đĩa",
+          "đia"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "48–56s",
+      "text": "Lộ khoá thì mã hoá chắc mấy cũng vô ích. Khoá dữ liệu thường được mã hoá lần nữa, cất cạnh dữ liệu. Thứ phải cất riêng là khoá mở được nó.",
+      "tts_text": "Lộ khoá thì mã hoá chắc mấy cũng vô ích. Khoá dữ liệu thường được mã hoá lần nữa, cất cạnh dữ liệu. Thứ phải cất riêng là khoá mở được nó.",
+      "start": 43.94,
+      "duration": 7.28,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "lộ",
+          "lậu"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "56–63s",
+      "text": "Cái giá: mất mọi bản khoá là không mở lại được dữ liệu, nên khoá phải có bản sao, giữ lâu bằng bản sao lưu.",
+      "tts_text": "Cái giá: mất mọi bản khoá là không mở lại được dữ liệu, nên khoá phải có bản sao, giữ lâu bằng bản sao lưu.",
+      "start": 52.42,
+      "duration": 5.28,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "cái giá",
+          ""
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "planned": "63–67s",
+      "text": "Nó chỉ che lúc dữ liệu nằm yên, không che người có quyền đọc.",
+      "tts_text": "Nó chỉ che lúc dữ liệu nằm yên, không che người có quyền đọc.",
+      "start": 58.8,
+      "duration": 2.96,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 12,
+      "planned": "67–74s",
+      "text": "Khác với làng ở chỗ: máy tự giải mã mỗi khi chương trình được phép đọc. Ai chiếm được chương trình ấy cũng có thể đọc.",
+      "tts_text": "Khác với làng ở chỗ: máy tự giải mã mỗi khi chương trình được phép đọc. Ai chiếm được chương trình ấy cũng có thể đọc.",
+      "start": 62.06,
+      "duration": 5.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khác",
+          ""
+        ]
+      ]
+    },
+    {
+      "beat": 13,
+      "planned": "74–78s",
+      "text": "Khoá cửa kho chưa đủ. Cuốn sổ cũng phải tự giữ được bí mật.",
+      "tts_text": "Khoá cửa kho chưa đủ. Cuốn sổ cũng phải tự giữ được bí mật.",
+      "start": 68.12,
+      "duration": 3.04,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 14,
+      "planned": "78–82s",
+      "text": "Nhưng rồi… lô sắt phường rèn mua bị tráo sắt kém, dao gãy hàng loạt.",
+      "tts_text": "Nhưng rồi… lô sắt phường rèn mua bị tráo sắt kém, dao gãy hàng loạt.",
+      "start": 72.56,
+      "duration": 3.52,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "tráo",
+          "trao"
+        ],
+        [
+          "dao",
+          "rào"
+        ]
+      ]
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 76.68,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

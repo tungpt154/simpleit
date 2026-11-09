@@ -1,0 +1,212 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 2.4,
+    "text": "Mã khoá kho lương, khắc ngay trên cột đình."
+  },
+  {
+    "beat": 2,
+    "t0": 2.46,
+    "t1": 5.42,
+    "text": "Ở xóm Chợ, bốn phường ngày ngày lấy hàng ở kho."
+  },
+  {
+    "beat": 3,
+    "t0": 5.48,
+    "t1": 7.72,
+    "text": "Chú Tào hay quên, nên khắc mã lên cột,"
+  },
+  {
+    "beat": 3,
+    "t0": 7.72,
+    "t1": 9.0,
+    "text": "chép vào sổ mọi phường."
+  },
+  {
+    "beat": 4,
+    "t0": 9.06,
+    "t1": 10.98,
+    "text": "Ít thợ thì tiện. Thợ đông dần,"
+  },
+  {
+    "beat": 4,
+    "t0": 10.98,
+    "t1": 12.74,
+    "text": "người nghỉ từ mùa trước vẫn thuộc mã."
+  },
+  {
+    "beat": 5,
+    "t0": 12.8,
+    "t1": 16.08,
+    "text": "Một mã mở cả kho. Kho hao gạo, không biết lộ từ đâu."
+  },
+  {
+    "beat": 6,
+    "t0": 16.14,
+    "t1": 18.44,
+    "text": "Chú Tào bào chữ trên cột. Cụ Bá:"
+  },
+  {
+    "beat": 6,
+    "t0": 18.44,
+    "t1": 20.62,
+    "text": "\"Sổ các phường còn đó. Phải đổi khoá.\""
+  },
+  {
+    "beat": 7,
+    "t0": 20.68,
+    "t1": 22.74,
+    "text": "Cụ Bá đặt hòm giữ chìa, có người giữ."
+  },
+  {
+    "beat": 7,
+    "t0": 22.74,
+    "t1": 25.74,
+    "text": "Phường trình thẻ bài, lấy chìa, người giữ ghi sổ."
+  },
+  {
+    "beat": 7,
+    "t0": 25.74,
+    "t1": 27.8,
+    "text": "Mỗi phường một chìa riêng, chỉ mở gian mình cần."
+  },
+  {
+    "beat": 8,
+    "t0": 28.41,
+    "t1": 30.95,
+    "text": "Chìa đổi theo mùa, đổi khi có thợ nghỉ,"
+  },
+  {
+    "beat": 8,
+    "t0": 30.95,
+    "t1": 33.77,
+    "text": "và đổi ngay khi thấy dấu hiệu lộ. Giá: phiền hơn."
+  },
+  {
+    "beat": 9,
+    "t0": 34.18,
+    "t1": 37.2,
+    "text": "Trong hệ thống, đây là secrets management."
+  },
+  {
+    "beat": 9,
+    "t0": 37.2,
+    "t1": 38.51,
+    "text": "Bí mật là mật khẩu, khoá,"
+  },
+  {
+    "beat": 9,
+    "t0": 38.51,
+    "t1": 40.98,
+    "text": "API key mà chương trình dùng để vào hệ thống khác."
+  },
+  {
+    "beat": 10,
+    "t0": 41.89,
+    "t1": 44.37,
+    "text": "Mã trên cột là bí mật viết chết vào mã nguồn,"
+  },
+  {
+    "beat": 10,
+    "t0": 44.37,
+    "t1": 46.53,
+    "text": "file cấu hình: ai đọc được là vào được."
+  },
+  {
+    "beat": 11,
+    "t0": 46.59,
+    "t1": 48.07,
+    "text": "Hòm chìa là nơi cất bí mật,"
+  },
+  {
+    "beat": 11,
+    "t0": 48.07,
+    "t1": 50.99,
+    "text": "kiểm bên xin là ai rồi mới trao, ghi mọi lần lấy."
+  },
+  {
+    "beat": 12,
+    "t0": 51.05,
+    "t1": 52.91,
+    "text": "Mỗi service một bí mật riêng,"
+  },
+  {
+    "beat": 12,
+    "t0": 52.91,
+    "t1": 55.61,
+    "text": "chỉ đủ quyền cho việc của nó: least privilege."
+  },
+  {
+    "beat": 13,
+    "t0": 55.67,
+    "t1": 57.95,
+    "text": "Bí mật của service nên đổi định kỳ:"
+  },
+  {
+    "beat": 13,
+    "t0": 57.95,
+    "t1": 60.41,
+    "text": "rotation. Có người rời nhóm thì đổi;"
+  },
+  {
+    "beat": 13,
+    "t0": 60.41,
+    "t1": 61.91,
+    "text": "có dấu hiệu lộ thì đổi ngay."
+  },
+  {
+    "beat": 14,
+    "t0": 62.72,
+    "t1": 65.6,
+    "text": "Cái giá: nơi giữ bí mật thành chỗ phải canh rất kỹ."
+  },
+  {
+    "beat": 14,
+    "t0": 65.6,
+    "t1": 68.32,
+    "text": "Và service phải chứng minh mình là ai mới được trao."
+  },
+  {
+    "beat": 15,
+    "t0": 69.03,
+    "t1": 71.09,
+    "text": "Khác với làng ở chỗ: trong hệ thống,"
+  },
+  {
+    "beat": 15,
+    "t0": 71.09,
+    "t1": 72.37,
+    "text": "người giữ hòm là chương trình;"
+  },
+  {
+    "beat": 15,
+    "t0": 72.37,
+    "t1": 73.91,
+    "text": "tốt nhất không ai nhìn thấy chìa."
+  },
+  {
+    "beat": 16,
+    "t0": 74.42,
+    "t1": 76.74,
+    "text": "Chìa khoá ai cũng biết thì không còn là chìa khoá."
+  },
+  {
+    "beat": 17,
+    "t0": 77.65,
+    "t1": 79.81,
+    "text": "Nhưng rồi… không lấy được chìa,"
+  },
+  {
+    "beat": 17,
+    "t0": 79.81,
+    "t1": 82.05,
+    "text": "kẻ gian trộm luôn bản sao sổ nợ ở làng bên."
+  },
+  {
+    "beat": 18,
+    "t0": 82.41,
+    "t1": 84.97,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

@@ -1,0 +1,232 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 79.46,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Kho thiếu một bao gạo. Sổ ra vào thì trang nào cũng sạch.",
+      "tts_text": "Kho thiếu một bao gạo. Sổ ra vào thì trang nào cũng sạch.",
+      "start": 0.0,
+      "duration": 3.04,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "kho",
+          "câu"
+        ],
+        [
+          "trang",
+          "chăng"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Sổ ra vào kho cũng là sổ trực: ai vào, lấy gì, lúc nào.",
+      "tts_text": "Sổ ra vào kho cũng là sổ trực: ai vào, lấy gì, lúc nào.",
+      "start": 3.34,
+      "duration": 3.44,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "sổ ra",
+          "bộ giao"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "10–19s",
+      "text": "Sổ để ngay trong kho, ai vào cũng tự ghi, tự sửa trang mình. Một người lạ lấy hai bao, sửa thành một. Chẳng ai biết trang nào bị sửa.",
+      "tts_text": "Sổ để ngay trong kho, ai vào cũng tự ghi, tự sửa trang mình. Một người lạ lấy hai bao, sửa thành một. Chẳng ai biết trang nào bị sửa.",
+      "start": 7.08,
+      "duration": 7.2,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "sổ",
+          "giồn"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "19–25s",
+      "text": "Cụ Bá đổi lệ: sổ chỉ ghi thêm, đặt ở điếm canh, anh Tuần ghi thay. Người vào kho không chạm tới sổ.",
+      "tts_text": "Cụ Bá đổi lệ: sổ chỉ ghi thêm, đặt ở điếm canh, anh Tuần ghi thay. Người vào kho không chạm tới sổ.",
+      "start": 14.58,
+      "duration": 5.68,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "tuần",
+          "tuấn"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "25–33s",
+      "text": "Mỗi trang mới ghi mã tóm tắt của trang trước. Sửa trang cũ là mã lệch. Nhưng ai cầm cả cuốn vẫn tính lại được mã mọi trang sau.",
+      "tts_text": "Mỗi trang mới ghi mã tóm tắt của trang trước. Sửa trang cũ là mã lệch. Nhưng ai cầm cả cuốn vẫn tính lại được mã mọi trang sau.",
+      "start": 21.16,
+      "duration": 6.48,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mã",
+          "ma"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "33–40s",
+      "text": "Nên mỗi tối, mã trang mới nhất gửi sang xóm Lụa giữ. Giá: thêm người, thêm việc, và phải có người thật sự so.",
+      "tts_text": "Nên mỗi tối, mã trang mới nhất gửi sang xóm Lụa giữ. Giá: thêm người, thêm việc, và phải có người thật sự so.",
+      "start": 28.34,
+      "duration": 6.56,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "mỗi",
+          "mối"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "40–45s",
+      "text": "Trong hệ thống, đây là audit log: ghi ai làm gì, lúc nào, kết quả ra sao.",
+      "tts_text": "Trong hệ thống, đây là audit log: ghi ai làm gì, lúc nào, kết quả ra sao.",
+      "start": 35.2,
+      "duration": 4.32,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "planned": "45–51s",
+      "text": "Log chỉ ghi thêm, có bản ở hệ thống khác, người bị ghi không quản log của mình: tách nhiệm vụ.",
+      "tts_text": "Log chỉ ghi thêm, có bản ở hệ thống khác, người bị ghi không quản log của mình: tách nhiệm vụ.",
+      "start": 39.82,
+      "duration": 4.48,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "log",
+          "lóc"
+        ],
+        [
+          "log",
+          "lóc"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "51–59s",
+      "text": "Mỗi mục mang mã tóm tắt, gọi là hash, tính từ mã mục trước và nội dung mục này. Đó là hash chain: sửa mục cũ là lệch mã.",
+      "tts_text": "Mỗi mục mang mã tóm tắt, gọi là hash, tính từ mã mục trước và nội dung mục này. Đó là hash chain: sửa mục cũ là lệch mã.",
+      "start": 45.1,
+      "duration": 6.4,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "mỗi",
+          "gối"
+        ],
+        [
+          "mã",
+          "mà"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "59–66s",
+      "text": "Hash không có khoá, nên cần một mốc ngoài tay người giữ log, như mã mới nhất. Mốc chỉ che các mục ghi trước lần gửi.",
+      "tts_text": "Hash không có khoá, nên cần một mốc ngoài tay người giữ log, như mã mới nhất. Mốc chỉ che các mục ghi trước lần gửi.",
+      "start": 52.3,
+      "duration": 6.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "hash",
+          "hatch"
+        ],
+        [
+          "log",
+          "lóc"
+        ],
+        [
+          "mục",
+          "màu"
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "planned": "66–69s",
+      "text": "Cách này phát hiện việc sửa, không ngăn được việc sửa.",
+      "tts_text": "Cách này phát hiện việc sửa, không ngăn được việc sửa.",
+      "start": 59.0,
+      "duration": 2.64,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 12,
+      "planned": "69–76s",
+      "text": "Khác với làng ở chỗ: tính lại mã cả cuốn, làng mất cả đêm. Máy làm xong rất nhanh, không ai thấy, mà tự kiểm vẫn đúng.",
+      "tts_text": "Khác với làng ở chỗ: tính lại mã cả cuốn, làng mất cả đêm. Máy làm xong rất nhanh, không ai thấy, mà tự kiểm vẫn đúng.",
+      "start": 62.34,
+      "duration": 6.56,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 13,
+      "planned": "76–80s",
+      "text": "Sổ ghi việc của ai thì người đó không được giữ.",
+      "tts_text": "Sổ ghi việc của ai thì người đó không được giữ.",
+      "start": 69.2,
+      "duration": 2.08,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 14,
+      "planned": "80–84s",
+      "text": "Nhưng rồi… người lạ đã ở trong luỹ tre, kho chỉ hỏi tên: trong luỹ là người nhà.",
+      "tts_text": "Nhưng rồi… người lạ đã ở trong luỹ tre, kho chỉ hỏi tên: trong luỹ là người nhà.",
+      "start": 72.38,
+      "duration": 4.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lũy tre",
+          "lưới che"
+        ],
+        [
+          "lũy",
+          "lưới"
+        ]
+      ]
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 77.14,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

@@ -1,8 +1,80 @@
 # Fact-check — 2026-049-ds49-lo-sat-bi-danh-trao
 
-> **Ghi chú 2026-11-03 (concept xóm):** các trích dẫn VO/tên cũ bên dưới (thị trấn, mốc dân số, "làng Lụa"...) là lịch sử của lần kiểm trước; script đã đổi (xem "Lịch sử sửa" trong `script.vi.md`). Kết luận kỹ thuật không đổi nhưng cần fact-check lại các câu VO đã đổi.
+## Kiểm lại v1.3 — 2026-11-09
 
-- **Script đã kiểm:** script.vi.md (v1)
+- **Script đã kiểm hiện hành:** script.vi.md **v1.3** (concept xóm 2026-11-03)
+- **Người/agent kiểm lại:** fact-checker (độc lập với người viết)
+- **Ngày kiểm lại:** 2026-11-09
+- **Kết quả hiện hành:** **passed** (0 blocker · 0 major · 2 minor mới, không chặn storyboard)
+
+Phạm vi: đối chiếu các câu VO / chữ trên màn hình / visual đã đổi từ v1.2 → v1.3; chạy lại lệnh bible §6; đối chiếu liên tục ds48 và ds50; tự mở lại nguồn hạng A dùng trên video. Không sửa `script.vi.md`.
+
+### Thay đổi v1.3 đã kiểm
+
+| Vị trí | Trước (v1.2, lịch sử) | Nay (v1.3) | Kết quả |
+|---|---|---|---|
+| Nhịp 2 VO | "Thị trấn Đình Sinh năm ấy mười bảy nghìn người. Phường rèn mua sắt lò xa…" | "Phường rèn mua sắt lò xa. Lô về ngày một nhiều, qua nhiều tay buôn." | **Đạt.** Bỏ mốc dân số và từ cấm "thị trấn" (`season-2.md` §1). Nhịp 2 vẫn mô tả tình hình hiện tại (bible §6). |
+| Nhịp 2 cartouche | có mốc dân số + `chợ làng bên` | `Lò sắt → tay buôn → đò → chợ xóm khác → phường rèn` | **Đạt.** Không còn số dân. "chợ xóm khác" không phải cụm cấm "làng khác/làng bên (cho các xóm)". Lò "không gắn với xóm nào" — không xóm nào thành "xóm xấu" (`season-2.md` §4). |
+| Nhịp 2 visual | "không gắn với làng nào trong vùng" | "không gắn với xóm nào" | **Đạt.** Bỏ "vùng". |
+| Toàn tập | F1 dân số | không còn số dân / "thị trấn" / "vùng" trên VO hay on-screen | **Đạt.** Grep chỉ còn chữ cũ trong "Lịch sử sửa" và ghi chú. F1 lịch sử **đã xử lý**. |
+| Khẳng định kỹ thuật nhịp 7–14 | không đổi | không đổi | **verified lại** (xem nguồn bên dưới). |
+
+Các minor lịch sử 2026-11-01 đã xử lý trên script: F2 (dòng nhỏ ghim), F3 (teaser trang sổ sạch), F4 (header ghi số lệnh), F5 (rút thuật ngữ on-screen), F6 (chỉ hiện hai dòng mã). F7: `outline-s2.md` hàng 49 đã dùng câu kết mới.
+
+### Độ dài
+
+Chạy nguyên lệnh bible §6 trong thư mục tập, locale mặc định, 2026-11-09:
+
+```
+awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w
+```
+
+→ **318** (khớp header v1.3; trần mùa 2 ≤ 330). Chưa gồm outro. QA vẫn phải bấm giờ bằng Thanh Bình.
+
+### Nguồn gốc (tự mở lại 2026-11-09)
+
+Không dựa vào tóm tắt researcher. PDF tải về thư mục tạm, `pdftotext -layout`, grep nguyên văn. HTML mở trực tiếp.
+
+- **S1 SSDF v1.1** (nvlpubs NIST.SP.800-218.pdf): "does not introduce new practices or define new terminology"; PS.2.1 Ex.1 "Post cryptographic hashes for release files on a well-secured website"; PS.3.1 Ex.2 "in a separate location from the release files or by signing the data"; PS.3.2 Ex.4 "Update the provenance data every time any of the software's components are updated"; PW.4.1 "software libraries, modules…". Khớp.
+- **S3/S4 SLSA v1.2** (slsa.dev/spec/v1.2/about, /terminology): "Risk for code modification exists at each link… from source to build through packaging and distribution"; "Code quality…"; "Producer trust…"; "One artifact's supply chain is a combination of its dependencies' supply chains…"; Dependency = "input to a build process but that is not a source". Khớp.
+- **S5 NTIA 2021** (PDF): "formal record containing the details and supply chain relationships…"; "quickly and accurately assess the risk associated with a newly uncovered vulnerability"; Depth "all their transitive dependencies listed. At a minimum, all top-level…"; Known Unknowns; "Not all vulnerabilities in components create risks…"; Frequency "a new SBOM must be created". Khớp.
+- **S7 FIPS 186-5** (PDF): Abstract "detect unauthorized modifications… authenticate the identity of the signatory"; "A hash function is often used…"; §3 "a verifier requires assurance that the signatory is the actual owner… President of the United States". Khớp.
+- **S8 FIPS 180-4** (PDF): "with a very high probability, result in a different message digest". Khớp.
+- **S9 pip docs** (trang hiện hành ghi v26.3; câu dùng không đổi so với bản v26.2.2 trong sources): "By default, pip does not perform any checks…"; "Requirements must be pinned (… using == )"; "Since this hash originates remotely, it is not a useful guard against tampering". Khớp.
+- **S10 Go Modules Reference** (go.dev/ref/mod, mục Authenticating modules): "reports a security error and deletes the downloaded file"; checksum database / `GOSUMDB=off`. Khớp.
+- **S11 ASF verification**: "File hashes are used to check that a file has been downloaded correctly. They do not provide any guarantees as to the authenticity"; "Any attacker can create a public key…". Khớp.
+- **S12 NIST CSWP 2018** (PDF): "who was in control of the code at the time it was signed"; "malicious or unauthorized code to be inadvertently signed… insider attack or a successful intrusion". Khớp.
+
+S15 (CSRB Log4j) không mở lại lần này: script không nêu sự cố; vế điều kiện SBOM đã có S5 Frequency/Depth/Known Unknowns đỡ. CISA 2025 (S6) vẫn không lên video.
+
+### Code
+
+Chạy lại `python3 supply_chain_demo.py` trong `research/code/` ngày 2026-11-09: `diff` với `output.txt` **rỗng**, exit 0. Đối chiếu độc lập phần A bằng `hashlib.sha256`: `e595562a…373c` / `9410c906…3866` khớp. Demo vẫn thêm ký tự `!` (F6 lịch sử); on-screen nhịp 8 chỉ hiện hai dòng mã, không hiện chuỗi gốc — chấp nhận.
+
+### Liên tục series
+
+- **ds48 → ds49:** teaser ds48 v1.3 VO "lô sắt phường rèn mua bị **tráo** sắt kém, dao gãy hàng loạt" + on-screen "Tập sau: Lô sắt bị đánh tráo" khớp hook/nhịp 2–3 ds49. (Ghi chú cũ về chữ "trộn" ở ds48 **đã hết** trên script ds48 hiện hành.)
+- **ds49 → ds50:** teaser VO "lần theo sổ, mới thấy sổ ra vào kho tuần trước đã bị chính người vào kho sửa"; visual trang sổ **sạch**, bàn tay cầm bút rút khỏi khung. Khớp hook ds50 ("trang nào cũng sạch") và nhịp 3 ds50 (người lạ sửa trang mình). ⚠ tập 50 để ds50 kiểm.
+- **ds21/ds28:** bốn phường, mẫu dấu ở đình, "dấu" = chữ ký — không đổi, vẫn đúng.
+
+### ⚠ 49 (season-2 §2.5)
+
+Giữ nguyên kết luận 2026-11-01: chữ ký ≠ hàng an toàn; checksum ≠ chữ ký / hash cùng kênh không chống tráo; cần khoá đúng; SBOM tra nhanh hơn nếu đủ và cập nhật; ghim không làm bản đã chọn tốt lên (đã nói ở dòng nhỏ nhịp 10); tráo giữa đường. **Đạt.**
+
+### Minor còn lại (không chặn gate)
+
+| # | Mức độ | Vị trí | Vấn đề | Đề xuất (scriptwriter / lead quyết) |
+|---|---|---|---|---|
+| N1 | minor (chỉ ghi chú script) | Ghi chú cho fact-checker, ⚠ khoá công khai | Còn câu "on-screen ghi `public key`", nhưng on-screen nhịp 9 từ v1.1 đã viết "khoá để kiểm" (F5). Không lên video. | Sửa ghi chú cho khớp on-screen hiện hành. Không đổi VO. |
+| N2 | minor (TTS / từ điển) | VO nhịp 7, 11 | `pronunciation.tsv` chưa có `software supply chain`, `SBOM`, `dependency`. `hash` và `digital signature` đã `ok`. | Thêm 3 dòng vào `series/dinh-sinh/pronunciation.tsv` rồi nghe thử trước khi dựng VO. Gợi ý: SBOM đọc từng chữ (ét-bi-ô-em) hoặc "ét-bom"; software supply chain giữ nguyên hoặc ngắt nhịp. |
+
+Không có blocker/major. Cho phép qua storyboard với script v1.3. Vẫn cần thu lại VO các nhịp đã đổi (ít nhất nhịp 2) và QA bấm giờ.
+
+---
+
+> **Ghi chú 2026-11-03 (concept xóm):** các trích dẫn VO/tên cũ bên dưới (thị trấn, mốc dân số, "làng Lụa"...) là lịch sử của lần kiểm trước; script đã đổi (xem "Lịch sử sửa" trong `script.vi.md`). Kết luận kỹ thuật không đổi. Đã kiểm lại 2026-11-09 (mục đầu file).
+
+- **Script đã kiểm (báo cáo gốc):** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
 - **Kết quả:** **passed** (0 blocker · 0 major · 7 minor)

@@ -217,3 +217,12 @@ OAuth		ear?	ds45 dùng cách đọc mặc định; cần nghe
 access token	ác xét token	ear?	ds45: sửa theo người dùng, giữ nguyên token như khi đứng độc lập; cần nghe bản mới
 scope	xcốp	ear?	ds45; cần nghe
 bearer	be rờ	ear?	ds45; cần nghe
+secrets management		ear?	ds47 (2026-11-09): giữ nguyên; cần nghe
+API key		ear?	ds47: giữ nguyên; cần nghe
+rotation		ear?	ds47: giữ nguyên; cần nghe
+encryption at rest		ear?	ds48: giữ nguyên; cần nghe
+software supply chain		ear?	ds49: giữ nguyên; cần nghe
+SBOM		ear?	ds49: giữ nguyên; cần nghe
+dependency		ear?	ds49: giữ nguyên; cần nghe
+audit log		ear?	ds50: giữ nguyên; cần nghe
+hash chain		ear?	ds50: giữ nguyên; cần nghe

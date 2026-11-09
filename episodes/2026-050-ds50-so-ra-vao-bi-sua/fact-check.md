@@ -1,6 +1,74 @@
 # Fact-check — 2026-050-ds50-so-ra-vao-bi-sua
 
-> **Ghi chú 2026-11-03 (concept xóm):** các trích dẫn VO/tên cũ bên dưới (thị trấn, mốc dân số, "làng Lụa"...) là lịch sử của lần kiểm trước; script đã đổi (xem "Lịch sử sửa" trong `script.vi.md`). Kết luận kỹ thuật không đổi nhưng cần fact-check lại các câu VO đã đổi.
+## Kiểm lại độc lập v2.2 — 2026-11-09
+
+- **Script đã kiểm:** `script.vi.md` (v2.2, concept xóm 2026-11-03)
+- **Người/agent kiểm:** fact-checker (độc lập)
+- **Ngày:** 2026-11-09
+- **Kết quả hiện hành: passed** (0 blocker · 0 major · 2 minor, không chặn storyboard)
+
+Phạm vi vòng này: script đổi ngày 2026-11-03 (bỏ mốc dân số / "thị trấn", "làng Lụa" → "xóm Lụa", teaser "cổng thị trấn" → "cổng Đình Sinh"). Tự mở lại nguồn gốc dùng trên video; chạy lại demo; đối chiếu liên tục với ds49 v1.3 và ds51 v2.3. Không sửa `script.vi.md`.
+
+### VO / chữ trên màn hình đã đổi (so với v2.1 đã pass)
+
+| Vị trí | Trước (v2.1, lịch sử) | Nay (v2.2) | Verdict |
+|---|---|---|---|
+| Nhịp 2 VO | "Thị trấn Đình Sinh, năm ấy có mười bảy nghìn người. Sổ ra vào kho cũng là sổ trực…" | "Sổ ra vào kho cũng là sổ trực: ai vào, lấy gì, lúc nào." | **Đạt.** Bỏ từ cấm mùa 2 ("thị trấn") và mọi số dân (`season-2.md` §1). Nhịp 2 vẫn nói tình hình hiện tại (bible §6 + season-2 §1). |
+| Nhịp 2 on-screen | Cartouche có mốc dân số | `Sổ ra vào = một loại sổ trực: ai · lấy gì · lúc nào` | **Đạt.** Không còn số dân. Ánh xạ AU-3 / ds29 giữ nguyên. |
+| Nhịp 6 VO + on-screen + visual | "làng Lụa" | "xóm Lụa"; visual "qua cánh đồng sang xóm Lụa" | **Đạt.** Đúng tên và địa lý season-2 §3 (xóm Lụa bên kia cánh đồng). Không gọi xóm là làng. Người ngoài chỉ giữ mảnh giấy mã, khớp bảng ẩn dụ season-2 §5. |
+| Nhịp 10, 12, 13 visual | "làng Lụa" | "xóm Lụa" | **Đạt.** Chỉ đổi tên; khẳng định kỹ thuật (mốc ngoài, so mã, tự kiểm ĐÚNG) không đổi. |
+| Nhịp 14 visual | "cổng thị trấn" | "trạm ở cổng Đình Sinh (ds36)" | **Đạt.** Khớp hook ds51 v2.3 (ông Cổng soi thẻ ở trạm cổng xóm Chợ / cổng Đình Sinh). |
+
+Grep toàn bộ `script.vi.md` (kể cả cột VO/on-screen hiện hành): 0 lần "thị trấn", "vùng Đình Sinh", "cả vùng", "làng Lụa", "làng bên/làng khác" cho các xóm, "Trong phần mềm". Chữ "làng" còn ở nhịp 12 ("Khác với làng") — câu bắt buộc bible §5/§6 — và ở changelog lịch sử. "con ấn đỏ" không phải "dấu" cho hash.
+
+### Nguồn gốc (tự mở lại 2026-11-09)
+
+Tải về thư mục tạm riêng: FIPS 180-4, Schneier & Kelsey 1999, Crosby & Wallach 2009, SP 800-92 (2006), catalog OSCAL SP 800-53 Rev.5. Khớp vòng 2026-11-01:
+
+- **S4 AU-3:** What / When / Where / Source / Outcome / Identity. Nhịp 7 rút còn `ai · làm gì · lúc nào · kết quả` = lược Where/Source, không thành sai.
+- **S4 AU-9(1)/(2)/(4), AC-5:** write-once media; repository trên hệ thống khác về vật lý; privileged subject có thể sửa bản ghi; AC-5 mới có chữ "separation of duties" (AU-9(4) không dùng chữ đó). Nhịp 8 dẫn cả AU-9(4) và AC-5: đúng.
+- **S5 §1, §3, §5:** "not a system to prevent… detect such manipulations after the fact"; `Yj = hash(…)`; dẫn [HS91] (không phát minh hash chain); "Audit logs are useless unless someone reads them"; write-only hardware.
+- **S6 §1, §2, §2.2:** "Tamper-evidence requires auditing"; "rolling back the log, creating a new fork"; gửi commitment cho auditor / công bố.
+- **S9:** hash không khoá; muốn thành kiểm chứng thì dùng cùng chữ ký hoặc MAC. SHA-256 = 256 bit (không còn trên màn hình v2 — đúng F5).
+- **S1 §5.1.3:** "users should have append-only privileges".
+
+Không có khẳng định kỹ thuật mới trong v2.2. Các FACT nhịp 7–12 vẫn **verified**.
+
+### Code
+
+`python3 -I research/code/hash_chain_demo.py | diff output.txt -` → **giống hệt** (exit 0). Mã trên màn hình khớp kịch bản 0 / 2: `33e264a2 → a2aab424 → a9fbc78c → c351df0e`; sau tính lại `f16b2c71` ≠ `c351df0e`. Ô log vẫn **không** hiện trường `ai` (F7).
+
+### Độ dài
+
+Lệnh bible §6 nguyên văn, locale mặc định, trong thư mục tập: **313** ≤ 330. Khớp header v2.2. N1 (v2 ghi "ước tính 326") **resolved**.
+
+### Liên tục ds49 → ds50 → ds51
+
+- **ds49 v1.3 nhịp 16:** "sổ ra vào kho tuần trước đã bị chính người vào kho sửa"; visual trang sổ **sạch**, không mặt, không cách sửa. Khớp hook ds50 ("trang nào cũng sạch") và nhịp 3 (người lạ vào kho tự sửa trang mình thành một bao). "Người vào kho" ≠ nhân vật cố định; ds49 không nêu tên.
+- **ds51 v2.3 hook / nhịp 3–4:** cổng soi thẻ kỹ; trong luỹ thì kho/phường chỉ tra **tên tự xưng**; người lạ **đã ở** trong luỹ, không vẽ cách vào. Teaser ds50 "kho chỉ hỏi tên" + visual không vẽ thẻ của người lạ: **khớp**, để ds51 tự mở thẻ ghi tên không khớp lời xưng.
+- Ghi chú script ds50 vẫn viết "ds49 chưa có script" — lệch thực tế repo (X1).
+
+### ⚠ tập 50 (season-2 §2.5)
+
+| ⚠ | Kết quả vòng này |
+|---|---|
+| tamper-evident ≠ tamper-proof | **Đạt** — VO nhịp 11 + on-screen; không vẽ ổ khoá. |
+| Cần mốc ngoài **và** người thật sự so | **Đạt** — VO nhịp 6, visual xóm Lụa so mảnh giấy. |
+| Mốc chỉ che mục **trước** lần gửi | **Đạt** — đã vào VO nhịp 10 (F5). |
+| Không nói S&K phát minh; không gắn "witness"/RFC 9162 | **Đạt.** |
+| Hash = "mã tóm tắt", không "dấu" | **Đạt.** |
+| Khác ds41 | **Đạt** — "chỉ ghi thêm" là quyền ghi, không giảng event sourcing. |
+
+### Minor (không chặn storyboard)
+
+| # | Mức độ | Vị trí | Vấn đề | Đề xuất (scriptwriter quyết) |
+|---|---|---|---|---|
+| X1 | minor | Ghi chú cho fact-checker | Vẫn viết "ds49 chưa có script". Nay đã có ds49 v1.3; teaser khớp hook. | Đổi thành: đã đối chiếu ds49 v1.3 nhịp 16 — khớp. |
+| X2 | minor | Header / TTS | Header đã đúng 313. Thuật ngữ Anh **đọc thành tiếng** chưa có trong `series/dinh-sinh/pronunciation.tsv`. | Thêm trước khi thu VO: `audit log`, `hash chain`. On-screen (nếu TTS đọc chữ màn hình): `append-only`, `separation of duties`, `tamper-evident`, `tamper-proof`. `hash` và `log` đã có. |
+
+Không có blocker/major. Khẳng định kỹ thuật không đổi so với re-check v2 (passed). Concept xóm áp đúng trên các câu đã đổi. QA vẫn phải bấm giờ Thanh Bình và thu lại VO các nhịp đã đổi (2, 6) cùng chữ "xóm Lụa" nếu bản thu cũ còn "làng Lụa".
+
+> **Ghi chú 2026-11-03 (concept xóm):** các trích dẫn VO/tên cũ bên dưới (thị trấn, mốc dân số, "làng Lụa"...) là lịch sử của lần kiểm trước; script đã đổi (xem "Lịch sử sửa" trong `script.vi.md`). Đã kiểm lại 2026-11-09 (mục trên).
 
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)

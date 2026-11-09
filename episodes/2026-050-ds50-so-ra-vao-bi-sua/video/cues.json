@@ -1,0 +1,206 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 1.28,
+    "text": "Kho thiếu một bao gạo."
+  },
+  {
+    "beat": 1,
+    "t0": 1.28,
+    "t1": 3.28,
+    "text": "Sổ ra vào thì trang nào cũng sạch."
+  },
+  {
+    "beat": 2,
+    "t0": 3.34,
+    "t1": 5.1,
+    "text": "Sổ ra vào kho cũng là sổ trực:"
+  },
+  {
+    "beat": 2,
+    "t0": 5.1,
+    "t1": 7.02,
+    "text": "ai vào, lấy gì, lúc nào."
+  },
+  {
+    "beat": 3,
+    "t0": 7.08,
+    "t1": 9.92,
+    "text": "Sổ để ngay trong kho, ai vào cũng tự ghi, tự sửa"
+  },
+  {
+    "beat": 3,
+    "t0": 9.92,
+    "t1": 12.2,
+    "text": "trang mình. Một người lạ lấy hai bao,"
+  },
+  {
+    "beat": 3,
+    "t0": 12.2,
+    "t1": 14.52,
+    "text": "sửa thành một. Chẳng ai biết trang nào bị sửa."
+  },
+  {
+    "beat": 4,
+    "t0": 14.58,
+    "t1": 17.58,
+    "text": "Cụ Bá đổi lệ: sổ chỉ ghi thêm, đặt ở điếm canh,"
+  },
+  {
+    "beat": 4,
+    "t0": 17.58,
+    "t1": 20.5,
+    "text": "anh Tuần ghi thay. Người vào kho không chạm tới sổ."
+  },
+  {
+    "beat": 5,
+    "t0": 21.16,
+    "t1": 23.48,
+    "text": "Mỗi trang mới ghi mã tóm tắt của trang trước."
+  },
+  {
+    "beat": 5,
+    "t0": 23.48,
+    "t1": 25.86,
+    "text": "Sửa trang cũ là mã lệch. Nhưng ai cầm cả cuốn"
+  },
+  {
+    "beat": 5,
+    "t0": 25.86,
+    "t1": 27.88,
+    "text": "vẫn tính lại được mã mọi trang sau."
+  },
+  {
+    "beat": 6,
+    "t0": 28.34,
+    "t1": 31.6,
+    "text": "Nên mỗi tối, mã trang mới nhất gửi sang xóm Lụa giữ."
+  },
+  {
+    "beat": 6,
+    "t0": 31.6,
+    "t1": 33.4,
+    "text": "Giá: thêm người, thêm việc,"
+  },
+  {
+    "beat": 6,
+    "t0": 33.4,
+    "t1": 35.14,
+    "text": "và phải có người thật sự so."
+  },
+  {
+    "beat": 7,
+    "t0": 35.2,
+    "t1": 36.793,
+    "text": "Trong hệ thống, đây là audit log:"
+  },
+  {
+    "beat": 7,
+    "t0": 36.793,
+    "t1": 39.76,
+    "text": "ghi ai làm gì, lúc nào, kết quả ra sao."
+  },
+  {
+    "beat": 8,
+    "t0": 39.82,
+    "t1": 42.06,
+    "text": "Log chỉ ghi thêm, có bản ở hệ thống khác,"
+  },
+  {
+    "beat": 8,
+    "t0": 42.06,
+    "t1": 44.54,
+    "text": "người bị ghi không quản log của mình: tách nhiệm vụ."
+  },
+  {
+    "beat": 9,
+    "t0": 45.1,
+    "t1": 47.28,
+    "text": "Mỗi mục mang mã tóm tắt, gọi là hash,"
+  },
+  {
+    "beat": 9,
+    "t0": 47.28,
+    "t1": 49.4,
+    "text": "tính từ mã mục trước và nội dung mục này."
+  },
+  {
+    "beat": 9,
+    "t0": 49.4,
+    "t1": 51.74,
+    "text": "Đó là hash chain: sửa mục cũ là lệch mã."
+  },
+  {
+    "beat": 10,
+    "t0": 52.3,
+    "t1": 54.54,
+    "text": "Hash không có khoá, nên cần một mốc ngoài"
+  },
+  {
+    "beat": 10,
+    "t0": 54.54,
+    "t1": 57.14,
+    "text": "tay người giữ log, như mã mới nhất."
+  },
+  {
+    "beat": 10,
+    "t0": 57.14,
+    "t1": 58.94,
+    "text": "Mốc chỉ che các mục ghi trước lần gửi."
+  },
+  {
+    "beat": 11,
+    "t0": 59.0,
+    "t1": 60.58,
+    "text": "Cách này phát hiện việc sửa,"
+  },
+  {
+    "beat": 11,
+    "t0": 60.58,
+    "t1": 61.88,
+    "text": "không ngăn được việc sửa."
+  },
+  {
+    "beat": 12,
+    "t0": 62.34,
+    "t1": 64.74,
+    "text": "Khác với làng ở chỗ: tính lại mã cả cuốn,"
+  },
+  {
+    "beat": 12,
+    "t0": 64.74,
+    "t1": 67.08,
+    "text": "làng mất cả đêm. Máy làm xong rất nhanh,"
+  },
+  {
+    "beat": 12,
+    "t0": 67.08,
+    "t1": 69.14,
+    "text": "không ai thấy, mà tự kiểm vẫn đúng."
+  },
+  {
+    "beat": 13,
+    "t0": 69.2,
+    "t1": 71.52,
+    "text": "Sổ ghi việc của ai thì người đó không được giữ."
+  },
+  {
+    "beat": 14,
+    "t0": 72.38,
+    "t1": 74.36,
+    "text": "Nhưng rồi… người lạ đã ở trong luỹ tre,"
+  },
+  {
+    "beat": 14,
+    "t0": 74.36,
+    "t1": 76.78,
+    "text": "kho chỉ hỏi tên: trong luỹ là người nhà."
+  },
+  {
+    "beat": 15,
+    "t0": 77.14,
+    "t1": 79.7,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

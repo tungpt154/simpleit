@@ -3,13 +3,13 @@ title: "Lô sắt bị đánh tráo"
 pillar: "SEC"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check         # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: production         # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: pending # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại
+  fact_check: passed # kiểm lại 2026-11-09 trên script v1.3 (concept xóm); 0 blocker/major
   qa: pending
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-09
 published:
   tiktok: ""
   youtube_shorts: ""

@@ -1,0 +1,127 @@
+1
+00:00:00,000 --> 00:00:03,120
+Dao gãy cả loạt… mà không ai biết làm từ lô sắt nào.
+
+2
+00:00:03,180 --> 00:00:04,560
+Phường rèn mua sắt lò xa.
+
+3
+00:00:04,560 --> 00:00:06,860
+Lô về ngày một nhiều, qua nhiều tay buôn.
+
+4
+00:00:06,920 --> 00:00:09,150
+Giữa đường, một lô bị tráo bằng sắt kém.
+
+5
+00:00:09,150 --> 00:00:11,960
+Dao gãy hàng loạt, không rõ mẻ nào, thu hồi hết.
+
+6
+00:00:12,020 --> 00:00:15,720
+Lò sắt ghi mã tóm tắt từng lô vào bản kê, đóng dấu.
+
+7
+00:00:15,720 --> 00:00:18,580
+Phường rèn so dấu với mẫu ở đình, so lô với bản kê.
+
+8
+00:00:19,440 --> 00:00:22,260
+Bản kê không dấu thì tráo lô, tráo luôn bản kê.
+
+9
+00:00:22,260 --> 00:00:24,320
+Phường ghi sổ: mẻ nào dùng lô nào.
+
+10
+00:00:24,380 --> 00:00:27,740
+Giá: tốn công ghi chép. Dấu đúng, sắt vẫn phải thử.
+
+11
+00:00:27,800 --> 00:00:30,260
+Trong hệ thống, đây là software supply chain,
+
+12
+00:00:30,260 --> 00:00:31,980
+chuỗi cung ứng phần mềm. Phần mềm dùng
+
+13
+00:00:31,980 --> 00:00:34,360
+thư viện bên khác; mỗi khâu có thể bị sửa.
+
+14
+00:00:35,320 --> 00:00:37,720
+Bản kê là danh sách mã tóm tắt, hash.
+
+15
+00:00:37,720 --> 00:00:40,200
+Mã phải lấy qua kênh tin cậy, hoặc được ký.
+
+16
+00:00:41,460 --> 00:00:43,300
+Dấu là chữ ký số của nơi làm;
+
+17
+00:00:43,300 --> 00:00:45,220
+khoá để kiểm phải lấy từ nơi tin cậy.
+
+18
+00:00:45,280 --> 00:00:46,880
+Ghim phiên bản kèm mã tóm tắt
+
+19
+00:00:46,880 --> 00:00:48,800
+để máy từ chối file không khớp.
+
+20
+00:00:49,660 --> 00:00:53,400
+Sổ mẻ dao là SBOM, danh mục thành phần.
+
+21
+00:00:53,400 --> 00:00:55,780
+Lỗ hổng mới thì tra được nhanh sản phẩm nào có nó,
+
+22
+00:00:55,780 --> 00:00:57,340
+nếu danh mục đủ và cập nhật.
+
+23
+00:00:57,800 --> 00:01:00,280
+Giá: thành phần đổi là phải cập nhật danh mục.
+
+24
+00:01:01,040 --> 00:01:03,920
+Chữ ký hợp lệ chưa có nghĩa phần mềm an toàn.
+
+25
+00:01:04,780 --> 00:01:07,080
+Khác với làng ở chỗ: thư viện có thể dùng thư viện
+
+26
+00:01:07,080 --> 00:01:10,440
+khác, nhiều tầng. Danh mục nên ghi cả lô của lô;
+
+27
+00:01:10,440 --> 00:01:11,900
+chỗ chưa biết, ghi chưa biết.
+
+28
+00:01:11,960 --> 00:01:13,980
+Mình làm cẩn thận chưa đủ. Phải biết cái
+
+29
+00:01:13,980 --> 00:01:16,360
+mình nhận vào từ đâu, và đã dùng vào đâu.
+
+30
+00:01:17,320 --> 00:01:19,980
+Nhưng rồi… lần theo sổ, mới thấy sổ ra vào kho
+
+31
+00:01:19,980 --> 00:01:22,120
+tuần trước đã bị chính người vào kho sửa.
+
+32
+00:01:22,480 --> 00:01:25,040
+Follow kênh và ấn thích để không bỏ lỡ video mới!

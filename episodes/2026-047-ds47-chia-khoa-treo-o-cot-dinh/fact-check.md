@@ -1,6 +1,84 @@
 # Fact-check — 2026-047-ds47-chia-khoa-treo-o-cot-dinh
 
-> **Ghi chú 2026-11-03 (concept xóm):** các trích dẫn VO/tên cũ bên dưới (thị trấn, mốc dân số, "làng Lụa"...) là lịch sử của lần kiểm trước; script đã đổi (xem "Lịch sử sửa" trong `script.vi.md`). Kết luận kỹ thuật không đổi nhưng cần fact-check lại các câu VO đã đổi.
+## Kiểm lại độc lập v1.3 — 2026-11-09
+
+- **Script đã kiểm:** script.vi.md **v1.3** (concept xóm 2026-11-03; F1–F6 của v1 đã vào v1.1)
+- **Người/agent kiểm lại:** fact-checker (độc lập; không sửa script)
+- **Ngày:** 2026-11-09
+- **Kết quả hiện hành:** **passed** (0 blocker · 0 major · 2 minor mới, không chặn storyboard)
+
+Phạm vi lần này: đọc lại toàn bộ cột VO / on-screen / visual của v1.3; đối chiếu chỗ đổi sau fact-check 2026-11-01 (nhịp 2 + cartouche, F1–F6 đã áp, teaser khớp ds48); tự mở lại nguồn gốc dùng trên video; chạy lệnh bible §6; đối chiếu liên tục với ds46 v1.3 và ds48 v1.3 (chỉ đọc, không đụng file tập khác).
+
+### Chỗ đổi sau lần kiểm 2026-11-01
+
+| Vị trí | Trước (v1 / ghi chú 2026-11-03) | v1.3 hiện tại | Kết quả |
+|---|---|---|---|
+| Nhịp 2 VO | "Thị trấn Đình Sinh năm ấy đã chừng mười bảy nghìn người. Bốn phường…" (v1.1/v1.2; v1 còn "hơn mười nghìn") | "Ở xóm Chợ, bốn phường ngày ngày lấy hàng ở kho." | **verified (ASSUMPTION).** Đúng season-2 §1 (cấm thị trấn / số dân) và §3 (kho lương, đình, bốn phường thuộc xóm Chợ). F5 cũ (lệch mốc dân số với ds44/ds48) **không còn áp dụng**. |
+| Nhịp 2 on-screen | cartouche mốc dân số ("hơn 10.000" / "~17.000") | **Xóm Chợ** · `Than · Rèn · Nồi · Sửa xe` | **verified.** Bốn phường khớp ds21 v2.2 / ds36. Không còn số dân trên màn hình. |
+| Nhịp 8 VO + on-screen | "đổi ngay khi có thợ nghỉ hay thấy dấu hiệu lộ" | "đổi khi có thợ nghỉ, và đổi ngay khi thấy dấu hiệu lộ" · "có thợ nghỉ · có dấu hiệu lộ → ngay" | **F1 đã sửa.** Chữ "ngay" chỉ còn ở vế lộ. |
+| Nhịp 13 VO + on-screen | "Người rời nhóm, hay có dấu hiệu lộ, thì đổi ngay." | "Có người rời nhóm thì đổi; có dấu hiệu lộ thì đổi ngay." · "rời nhóm dùng chung → đổi · lộ → **đổi ngay**" | **F1 đã sửa.** Khớp IA-5 i ("when membership … changes"), không dẫn PS-4 cho chữ "ngay". |
+| Nhịp 13 dòng nhỏ | "chỉ đổi khi có dấu hiệu lộ" | "chỉ **bắt** đổi khi có dấu hiệu lộ" | **F2 đã sửa.** Khớp S6 "SHALL NOT require … SHALL force". |
+| Nhịp 14 VO + on-screen, Ý chính, Takeaway | "canh kỹ nhất" | "canh rất kỹ" | **F3 đã sửa.** Không còn so sánh tuyệt đối ngoài nguồn. |
+| Header bible §6 | "chưa chạy / dự kiến ~325–334" | ghi **315**, đo lại 2026-11-03 trên v1.3 | **F4 đã sửa.** Mình chạy lại lệnh 2026-11-09: **315** (≤ 330). |
+| Nhịp 14 nhãn | thiếu [S7]; S8/S9 ghi A | dòng nhỏ FACT [S7], bổ trợ [S8][S9]; `sources.md` đã hạ S8/S9 xuống B | **F6 đã sửa.** |
+
+Không phát hiện "thị trấn", "vùng Đình Sinh", "cả vùng", hay mốc dân số nào còn trong VO / on-screen hiện hành. "làng bên" ở nhịp 17 là kho bản sao offsite của ds30/ds48, **không** gọi các xóm mùa 2 là làng — đúng ngoại lệ của season-2 §1.
+
+### Nguồn gốc mở lại (2026-11-09)
+
+Không tin tóm tắt researcher / lần kiểm 2026-11-01. Tự mở:
+
+- **S1 CWE-798 (5.0, 2026-10-28):** Description, Outbound, Consequences, Mitigation outbound, Ex. 4 ("anyone who can read the file access to the resource"), Ex. 6 ("secrets manager … significant improvement") còn nguyên văn. Mapping ALLOWED-WITH-REVIEW.
+- **S2 CWE-260 (5.0):** Description và Mitigation khớp. Mapping ALLOWED.
+- **S6 SP 800-63B-4** (HTML `pages.nist.gov/800-63-4`): §3.1.1.2 mục 6 nguyên văn "SHALL NOT require subscribers to change passwords periodically. However, verifiers SHALL force a change if there is evidence…".
+- **S7 Kubernetes Service Accounts:** "short-lived, automatically rotating token using the TokenRequest API"; RBAC / least privilege. Không nêu tên sản phẩm trên video.
+- **S8** `draft-ietf-wimse-workload-identity-practices-08` (30/10/2026, hết hạn 3/5/2027): vẫn bản mới nhất trên datatracker. §1 static client credentials (passwords, API keys); §4.2 "bootstrapping problem of requiring a credential to obtain a credential"; "best practice to use a separate credential for each target". Boilerplate I-D → **hạng B**, giữ như 2026-11-01.
+- **S9** `draft-ietf-wimse-arch-08` (06/07/2026, hết hạn 07/01/2027): vẫn bản mới nhất. §3.4.1 "Workloads often obtain their credentials without relying on pre-provisioned long-lived secrets. Instead, short-lived credentials…" — chữ "thường" trên màn hình đúng sắc thái "often". Hạng B.
+- **S11 GitHub Docs** (Article Body API): "as a first step you need to revoke and/or rotate that secret"; "If you only rewrite your history and force push it, the commits with sensitive data may still be accessible elsewhere".
+- **S12 OWASP Secrets Management** (bản master): §1 hardcode / config / share secrets; §2.2 nhiều hệ thống; §2.4 hạn chế người nhìn thấy chìa; §2.7.2 user credentials loại khỏi xoay định kỳ. Hạng B, chỉ bổ trợ.
+- **S4 / S5:** lời control IA-5 a/d/f/g/i, IA-5(6)(+Discussion "highest security category"), IA-5(7), AC-6, PS-4 và các câu SP 800-57 §5.2–§5.5, §9.1, §9.3 đã được lần kiểm 2026-11-01 đối nguyên văn OSCAL/PDF; v1.3 không thêm khẳng định mới dựa trên hai nguồn này. Không mở lại toàn văn PDF lần này.
+
+S3, S10 không dùng trên video — không mở lại.
+
+### Tính liên tục
+
+- **ds46 v1.3 teaser** ("các phường mở kho vẫn dùng mã khắc trên cột đình"; cột + phường rèn chép mã + chú Tào hay quên) khớp hook / nhịp 1–3. Thẻ bài nhịp 7 = tờ do nơi cấp thẻ ở đình (ds46), không phải thẻ chung đem đi khắp xóm.
+- **ds48 v1.3 hook** ("Cửa kho khoá chắc, chìa giữ kỹ…"; cửa đóng, ổ nguyên, người lạ ôm sổ trên bờ ruộng) khớp teaser nhịp 17 (đã chỉnh ở v1.2). Không nói "cất chìa vào hòm thì sổ an toàn" (**⚠ 48 đạt**).
+- **ds21 / ds36:** bốn phường Than · Rèn · Nồi · Sửa xe. **ds27:** thẻ bài, sổ quyền, chìa chỉ mở gian cần. **ds30:** làng bên = chỗ cất bản sao, không phải một xóm mùa 2.
+
+### ⚠ 47 (season-2 §2 #5) — kiểm lại trên v1.3
+
+| ⚠ | Kết quả |
+|---|---|
+| secret zero chỉ nguồn B; khái niệm có A | **Đạt.** VO chỉ "service phải chứng minh mình là ai" [S5 §9.1, S4 IA-5 a]. `secret zero` là nhãn nhỏ [S13]. Có chữ "thường". |
+| đổi định kỳ chỉ cho bí mật dịch vụ (SP 800-63B-4) | **Đạt.** VO "Bí mật của service". Dòng nhỏ đã có "chỉ bắt đổi". |
+| đổi khi người nghỉ dẫn IA-5 i, không dẫn SP 800-57 | **Đạt.** "ngay" không còn ở vế rời nhóm. |
+| lộ / dấu hiệu lộ thì đổi ngay | **Đạt** [S5 §5.3, §5.5; S11]. |
+| least privilege = chìa chỉ mở gian cần | **Đạt** (nhịp 7 + 12). |
+| ⚠ 48 (tập kề) | **Đạt** (teaser). |
+
+### Độ dài
+
+Chạy nguyên lệnh bible §6 trong thư mục tập, locale mặc định:
+
+`awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` → **315** (trần mùa 2 ≤ 330). Khớp header v1.3. Chưa gồm outro. QA bấm giờ bằng Thanh Bình.
+
+### Minor mới (không chặn gate; nên xử lý trước khi thu VO / storyboard)
+
+- **R1 [minor, TTS]** Thuật ngữ tiếng Anh trong **lời đọc** chưa có trong `series/dinh-sinh/pronunciation.tsv`: **secrets management**, **API key**, **rotation**. (`least privilege` đã có, status `ok`. `API` đã có `ây-pi-ai`.) `secret zero` / `hard-coded credentials` / `audit log` / `secrets manager` chỉ trên màn hình — không cần dòng TTS trừ khi sau này đưa vào VO. Đề xuất thêm 3 dòng `untested` vào pronunciation.tsv (scriptwriter / voice; fact-checker không sửa file series).
+- **R2 [minor, sản xuất]** Tên tập / teaser ds46 vẫn "Chìa khoá **treo** ở cột đình" trong khi truyện là mã **khắc**. Đã ghi ở lần kiểm 2026-11-01; không sai kỹ thuật, hook vẫn được nhịp 3 chứng minh. Không bắt đổi.
+
+Không có minor nội dung kỹ thuật chưa xử lý. F1–F6 của v1 đã vào script.
+
+### Gate
+
+**passed.** Cho phép sang storyboard với script v1.3. Phải thu lại VO nhịp đã đổi (ít nhất nhịp 2; an toàn hơn là cả tập vì F1/F3 cũng đổi lời so với bản thu nếu có). QA nghe lại thuật ngữ mới sau khi thêm pronunciation.
+
+---
+
+## Báo cáo lịch sử — v1, 2026-11-01
+
+> Các trích dẫn VO/tên cũ bên dưới (thị trấn, mốc dân số, "làng Lụa"…) là lịch sử của lần kiểm v1. Kết luận kỹ thuật gốc giữ nguyên; trạng thái hiện hành ở mục 2026-11-09.
 
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
