@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:01,280
+Kho thiếu một bao gạo.
+
+2
+00:00:01,280 --> 00:00:03,280
+Sổ ra vào thì trang nào cũng sạch.
+
+3
+00:00:03,340 --> 00:00:05,100
+Sổ ra vào kho cũng là sổ trực:
+
+4
+00:00:05,100 --> 00:00:07,020
+ai vào, lấy gì, lúc nào.
+
+5
+00:00:07,090 --> 00:00:09,570
+Sổ để ngay trong kho, ai vào cũng tự ghi, tự
+
+6
+00:00:09,570 --> 00:00:12,210
+sửa trang mình. Một người lạ lấy hai bao,
+
+7
+00:00:12,210 --> 00:00:14,530
+sửa thành một. Chẳng ai biết trang nào bị sửa.
+
+8
+00:00:14,590 --> 00:00:17,590
+Cụ Bá đổi lệ: sổ chỉ ghi thêm, đặt ở điếm canh,
+
+9
+00:00:17,590 --> 00:00:20,510
+anh Tuần ghi thay. Người vào kho không chạm tới sổ.
+
+10
+00:00:20,700 --> 00:00:23,020
+Mỗi trang mới ghi mã tóm tắt của trang trước.
+
+11
+00:00:23,020 --> 00:00:24,960
+Sửa trang cũ là mã lệch. Nhưng ai cầm
+
+12
+00:00:24,960 --> 00:00:27,420
+cả cuốn vẫn tính lại được mã mọi trang sau.
+
+13
+00:00:27,480 --> 00:00:30,740
+Nên mỗi tối, mã trang mới nhất gửi sang xóm Lụa giữ.
+
+14
+00:00:30,740 --> 00:00:32,540
+Giá: thêm người, thêm việc,
+
+15
+00:00:32,540 --> 00:00:34,280
+và phải có người thật sự so.
+
+16
+00:00:34,340 --> 00:00:37,120
+Trong hệ thống, đây là audit log: ghi ai làm gì,
+
+17
+00:00:37,120 --> 00:00:38,900
+lúc nào, kết quả ra sao.
+
+18
+00:00:38,960 --> 00:00:41,200
+Log chỉ ghi thêm, có bản ở hệ thống khác,
+
+19
+00:00:41,200 --> 00:00:43,680
+người bị ghi không quản log của mình: tách nhiệm vụ.
+
+20
+00:00:43,910 --> 00:00:46,190
+Mỗi mục mang mã tóm tắt, gọi là hash, tính
+
+21
+00:00:46,190 --> 00:00:48,210
+từ mã mục trước và nội dung mục này.
+
+22
+00:00:48,210 --> 00:00:50,550
+Đó là hash chain: sửa mục cũ là lệch mã.
+
+23
+00:00:52,140 --> 00:00:54,120
+Hash không có khoá, nên cần một mốc
+
+24
+00:00:54,120 --> 00:00:56,980
+ngoài tay người giữ log, như mã mới nhất.
+
+25
+00:00:56,980 --> 00:00:58,780
+Mốc chỉ che các mục ghi trước lần gửi.
+
+26
+00:00:59,410 --> 00:01:00,990
+Cách này phát hiện việc sửa,
+
+27
+00:01:00,990 --> 00:01:02,290
+không ngăn được việc sửa.
+
+28
+00:01:02,350 --> 00:01:04,750
+Khác với làng ở chỗ: tính lại mã cả cuốn,
+
+29
+00:01:04,750 --> 00:01:07,090
+làng mất cả đêm. Máy làm xong rất nhanh,
+
+30
+00:01:07,090 --> 00:01:09,150
+không ai thấy, mà tự kiểm vẫn đúng.
+
+31
+00:01:09,210 --> 00:01:11,530
+Sổ ghi việc của ai thì người đó không được giữ.
+
+32
+00:01:12,660 --> 00:01:14,640
+Nhưng rồi… người lạ đã ở trong luỹ tre,
+
+33
+00:01:14,640 --> 00:01:17,060
+kho chỉ hỏi tên: trong luỹ là người nhà.
+
+34
+00:01:17,420 --> 00:01:19,980
+Follow kênh và ấn thích để không bỏ lỡ video mới!

@@ -1,0 +1,322 @@
+{
+  "total": 89.47,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Dao gãy cả loạt… mà không ai biết làm từ lô sắt nào.",
+      "tts_text": "Dao gãy cả loạt… mà không ai biết làm từ lô sắt nào.",
+      "start": 0.0,
+      "duration": 2.88,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "dao gãy",
+          "học ấy"
+        ]
+      ],
+      "end": 3.18,
+      "overlay": "Dao gãy cả loạt — lô sắt nào?"
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Phường rèn mua sắt lò xa. Lô về ngày một nhiều, qua nhiều tay buôn.",
+      "tts_text": "Phường rèn mua sắt lò xa. Lô về ngày một nhiều, qua nhiều tay buôn.",
+      "start": 3.18,
+      "duration": 3.44,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "phường",
+          "phương"
+        ],
+        [
+          "lô",
+          "lâu"
+        ],
+        [
+          "qua",
+          "quá"
+        ],
+        [
+          "buôn",
+          "buồn"
+        ]
+      ],
+      "end": 6.92,
+      "overlay": "Cartouche: Lò sắt → tay buôn → đò → chợ xóm khác → phường rèn"
+    },
+    {
+      "beat": 3,
+      "planned": "10–15s",
+      "text": "Giữa đường, một lô bị tráo bằng sắt kém. Dao gãy hàng loạt, không rõ mẻ nào, thu hồi hết.",
+      "tts_text": "Giữa đường, một lô bị tráo bằng sắt kém. Dao gãy hàng loạt, không rõ mẻ nào, thu hồi hết.",
+      "start": 6.92,
+      "duration": 4.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lô bị",
+          "lobby"
+        ],
+        [
+          "dao",
+          "giao"
+        ]
+      ],
+      "end": 12.51,
+      "overlay": "Lô bị tráo giữa đường · không rõ mẻ nào → thu hồi hết"
+    },
+    {
+      "beat": 4,
+      "planned": "15–23s",
+      "text": "Lò sắt ghi mã tóm tắt từng lô vào bản kê, đóng dấu. Phường rèn so dấu với mẫu ở đình, so lô với bản kê.",
+      "tts_text": "Lò sắt ghi mã tóm tắt từng lô vào bản kê, đóng dấu. Phường rèn so dấu với mẫu ở đình, so lô với bản kê.",
+      "start": 12.51,
+      "duration": 6.32,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "lò sắt",
+          "lo sách"
+        ],
+        [
+          "phường rèn",
+          "phương ren"
+        ],
+        [
+          "mẫu",
+          "máu"
+        ]
+      ],
+      "end": 19.58,
+      "overlay": "Bản kê: mã tóm tắt từng lô · có dấu của lò · đối chiếu mẫu dấu ở đình"
+    },
+    {
+      "beat": 5,
+      "planned": "23–29s",
+      "text": "Bản kê không dấu thì tráo lô, tráo luôn bản kê. Phường ghi sổ: mẻ nào dùng lô nào.",
+      "tts_text": "Bản kê không dấu thì tráo lô, tráo luôn bản kê. Phường ghi sổ: mẻ nào dùng lô nào.",
+      "start": 19.58,
+      "duration": 4.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bản",
+          "hoặc"
+        ],
+        [
+          "tráo",
+          "cháu"
+        ],
+        [
+          "tráo",
+          "cháu"
+        ],
+        [
+          "phường",
+          "phương"
+        ]
+      ],
+      "end": 24.52,
+      "overlay": "Bản kê không dấu = không chứng minh gì · Sổ: mẻ dao ↔ lô sắt"
+    },
+    {
+      "beat": 6,
+      "planned": "29–33s",
+      "text": "Giá: tốn công ghi chép. Dấu đúng, sắt vẫn phải thử.",
+      "tts_text": "Giá: tốn công ghi chép. Dấu đúng, sắt vẫn phải thử.",
+      "start": 24.52,
+      "duration": 3.12,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "giá tốn",
+          "dạ tổn"
+        ],
+        [
+          "ghi chép",
+          "nghị chẹp"
+        ],
+        [
+          "thử",
+          "thư"
+        ]
+      ],
+      "end": 27.94,
+      "overlay": "Giá: tốn công ghi chép · Dấu đúng ≠ sắt tốt"
+    },
+    {
+      "beat": 7,
+      "planned": "33–40s",
+      "text": "Trong hệ thống, đây là software supply chain, chuỗi cung ứng phần mềm. Phần mềm dùng thư viện bên khác; mỗi khâu có thể bị sửa.",
+      "tts_text": "Trong hệ thống, đây là software supply chain, chuỗi cung ứng phần mềm. Phần mềm dùng thư viện bên khác; mỗi khâu có thể bị sửa.",
+      "start": 27.94,
+      "duration": 6.32,
+      "seed": 2,
+      "asr_diffs": [],
+      "end": 35.83,
+      "overlay": "SOFTWARE SUPPLY CHAIN · chuỗi cung ứng phần mềm · dependency = thành phần của bên khác · mã nguồn → build → đóng gói → phân phối"
+    },
+    {
+      "beat": 8,
+      "planned": "40–45s",
+      "text": "Bản kê là danh sách mã tóm tắt, hash. Mã phải lấy qua kênh tin cậy, hoặc được ký.",
+      "tts_text": "Bản kê là danh sách mã tóm tắt, hash. Mã phải lấy qua kênh tin cậy, hoặc được ký.",
+      "start": 35.83,
+      "duration": 4.64,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "bản",
+          "tòan"
+        ]
+      ],
+      "end": 41.09,
+      "overlay": "hash = mã tóm tắt · bản gốc / bản đã sửa → mã khác hẳn · (dòng nhỏ) mã tải cùng đường với file: chống file hỏng, không chống bị tráo"
+    },
+    {
+      "beat": 9,
+      "planned": "45–50s",
+      "text": "Dấu là chữ ký số của nơi làm; khoá để kiểm phải lấy từ nơi tin cậy.",
+      "tts_text": "Dấu là chữ ký số của nơi làm; khoá để kiểm phải lấy từ nơi tin cậy.",
+      "start": 41.09,
+      "duration": 3.52,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "dấu là chữ ký",
+          "giống như trước khi"
+        ]
+      ],
+      "end": 45.36,
+      "overlay": "digital signature = chữ ký số · khoá để kiểm → lấy từ nơi tin cậy · bản kê có ký: sửa ở tay nào, kiểm là lộ"
+    },
+    {
+      "beat": 10,
+      "planned": "50–54s",
+      "text": "Ghim phiên bản kèm mã tóm tắt để máy từ chối file không khớp.",
+      "tts_text": "Ghim phiên bản kèm mã tóm tắt để máy từ chối file không khớp.",
+      "start": 45.36,
+      "duration": 3.28,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ghim",
+          "kiếm"
+        ],
+        [
+          "file",
+          "phai"
+        ]
+      ],
+      "end": 49.12,
+      "overlay": "ghim phiên bản + hash · file lệch → từ chối · (dòng nhỏ) có công cụ phải tự bật chế độ kiểm · (dòng nhỏ) ghim giữ đúng bản đã chọn, không làm bản ấy tốt lên"
+    },
+    {
+      "beat": 11,
+      "planned": "54–61s",
+      "text": "Sổ mẻ dao là SBOM, danh mục thành phần. Lỗ hổng mới thì tra được nhanh sản phẩm nào có nó, nếu danh mục đủ và cập nhật.",
+      "tts_text": "Sổ mẻ dao là SBOM, danh mục thành phần. Lỗ hổng mới thì tra được nhanh sản phẩm nào có nó, nếu danh mục đủ và cập nhật.",
+      "start": 49.12,
+      "duration": 7.44,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "dao",
+          "giao"
+        ],
+        [
+          "sbom",
+          "s b o m"
+        ]
+      ],
+      "end": 57.69,
+      "overlay": "SBOM · Software Bill of Materials · danh mục thành phần · lỗ hổng mới → tra nhanh hơn sản phẩm nào có nó · nếu đủ và cập nhật · (dòng nhỏ) có thành phần ≠ chắc chắn bị ảnh hưởng"
+    },
+    {
+      "beat": 12,
+      "planned": "61–63s",
+      "text": "Giá: thành phần đổi là phải cập nhật danh mục.",
+      "tts_text": "Giá: thành phần đổi là phải cập nhật danh mục.",
+      "start": 57.69,
+      "duration": 2.24,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 62.04,
+      "overlay": "Giá: thành phần đổi → cập nhật SBOM · ghim rồi → phải tự nâng bản vá"
+    },
+    {
+      "beat": 13,
+      "planned": "63–66s",
+      "text": "Chữ ký hợp lệ chưa có nghĩa phần mềm an toàn.",
+      "tts_text": "Chữ ký hợp lệ chưa có nghĩa phần mềm an toàn.",
+      "start": 62.04,
+      "duration": 2.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chữ",
+          "chưa"
+        ]
+      ],
+      "end": 67.0,
+      "overlay": "Chữ ký hợp lệ ≠ phần mềm an toàn · chữ ký chỉ nói: ai giữ khoá đã ký, và chưa bị sửa từ lúc ký"
+    },
+    {
+      "beat": 14,
+      "planned": "66–73s",
+      "text": "Khác với làng ở chỗ: thư viện có thể dùng thư viện khác, nhiều tầng. Danh mục nên ghi cả lô của lô; chỗ chưa biết, ghi chưa biết.",
+      "tts_text": "Khác với làng ở chỗ: thư viện có thể dùng thư viện khác, nhiều tầng. Danh mục nên ghi cả lô của lô; chỗ chưa biết, ghi chưa biết.",
+      "start": 67.0,
+      "duration": 6.88,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "khác",
+          "ấp"
+        ]
+      ],
+      "end": 75.27,
+      "overlay": "Khác với làng: lô của lô = thành phần của thành phần · chỗ chưa biết → ghi rõ chưa biết"
+    },
+    {
+      "beat": 15,
+      "planned": "73–77s",
+      "text": "Mình làm cẩn thận chưa đủ. Phải biết cái mình nhận vào từ đâu, và đã dùng vào đâu.",
+      "tts_text": "Mình làm cẩn thận chưa đủ. Phải biết cái mình nhận vào từ đâu, và đã dùng vào đâu.",
+      "start": 75.27,
+      "duration": 4.16,
+      "seed": 2,
+      "asr_diffs": [],
+      "end": 81.12,
+      "overlay": "Cartouche đỏ son: \"Mình làm cẩn thận chưa đủ. Phải biết cái mình nhận vào từ đâu, và đã dùng vào đâu.\""
+    },
+    {
+      "beat": 16,
+      "planned": "77–82s",
+      "text": "Nhưng rồi… lần theo sổ, mới thấy sổ ra vào kho tuần trước đã bị chính người vào kho sửa.",
+      "tts_text": "Nhưng rồi… lần theo sổ, mới thấy sổ ra vào kho tuần trước đã bị chính người vào kho sửa.",
+      "start": 81.12,
+      "duration": 4.56,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 86.65,
+      "overlay": "Tập sau: Sổ ra vào bị sửa"
+    },
+    {
+      "beat": 17,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 86.65,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 89.47,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

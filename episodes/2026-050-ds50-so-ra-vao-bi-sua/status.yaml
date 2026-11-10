@@ -3,13 +3,13 @@ title: "Sổ ra vào bị sửa"
 pillar: "SEC"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: qa                # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: pending # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại
-  qa: pending
+  fact_check: passed # 2026-11-10: script v2.2 (xóm), 0 blocker · 0 major · 5 minor; VO json khớp 14/14, ds49↔ds50↔ds51 khớp (xem fact-check.md)
+  qa: pending # 2026-11-10 QA lần 2 bản MD5 37ef4441 (80,25s): 0 blocker, 0 major (M1 phụ đề lệch + M2 luỹ tre đã sửa); chờ người nghe VO + bản mix (Whisper nhận lệch từ lõi nhịp 3, 4, 9, 10, 14, VO không đổi) — xem qa.md
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-10
 published:
   tiktok: ""
   youtube_shorts: ""

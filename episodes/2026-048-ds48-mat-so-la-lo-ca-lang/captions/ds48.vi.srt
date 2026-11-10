@@ -1,0 +1,131 @@
+1
+00:00:00,000 --> 00:00:02,300
+Cửa kho khoá chắc, chìa giữ kỹ…
+
+2
+00:00:02,300 --> 00:00:04,240
+mà nợ từng nhà vẫn lọt vào tay người lạ.
+
+3
+00:00:04,300 --> 00:00:07,820
+Bản sao mọi sổ, kể cả sổ nợ, đều cất ở làng bên.
+
+4
+00:00:10,150 --> 00:00:13,150
+Một đêm, bản sao sổ nợ biến khỏi kho làng bên.
+
+5
+00:00:13,150 --> 00:00:15,030
+Ai cầm được cũng đọc được nợ từng nhà.
+
+6
+00:00:15,090 --> 00:00:17,030
+Khoá cửa kho lúc này chẳng giúp gì:
+
+7
+00:00:17,030 --> 00:00:18,370
+sổ đã ra khỏi kho.
+
+8
+00:00:18,430 --> 00:00:21,050
+Cụ Bá lập lệ: mọi sổ, kể cả bản sao,
+
+9
+00:00:21,050 --> 00:00:22,250
+viết bằng mật mã.
+
+10
+00:00:22,250 --> 00:00:25,010
+Chìa giải sổ cất ở hòm giữ chìa, không đi cùng sổ.
+
+11
+00:00:25,010 --> 00:00:26,830
+Chìa cũng có bản sao, cất nơi thứ ba.
+
+12
+00:00:29,180 --> 00:00:31,200
+Cái giá: thêm thứ phải canh.
+
+13
+00:00:31,200 --> 00:00:33,260
+Mất mọi bản chìa thì sổ thành giấy lộn.
+
+14
+00:00:34,730 --> 00:00:37,310
+Trong hệ thống, đây là encryption at rest:
+
+15
+00:00:37,310 --> 00:00:40,250
+mã hoá dữ liệu lúc nằm yên, không phải lúc đang truyền.
+
+16
+00:00:40,310 --> 00:00:42,870
+Mã hoá đúng cách, mất ổ đĩa hay bản sao,
+
+17
+00:00:42,870 --> 00:00:44,810
+kẻ không có khoá cũng không đọc được.
+
+18
+00:00:44,810 --> 00:00:46,950
+Bản sao lưu phải mã hoá không kém bản chính.
+
+19
+00:00:47,010 --> 00:00:49,250
+Lộ khoá thì mã hoá chắc mấy cũng vô ích.
+
+20
+00:00:49,250 --> 00:00:52,410
+Khoá dữ liệu thường được mã hoá lần nữa, cất cạnh dữ liệu.
+
+21
+00:00:52,410 --> 00:00:54,530
+Thứ phải cất riêng là khoá mở được nó.
+
+22
+00:00:54,590 --> 00:00:57,570
+Cái giá: mất mọi bản khoá là không mở lại được dữ liệu,
+
+23
+00:00:57,570 --> 00:01:00,110
+nên khoá phải có bản sao, giữ lâu bằng bản sao lưu.
+
+24
+00:01:02,700 --> 00:01:04,460
+Nó chỉ che lúc dữ liệu nằm yên,
+
+25
+00:01:04,460 --> 00:01:05,900
+không che người có quyền đọc.
+
+26
+00:01:06,290 --> 00:01:08,290
+Khác với làng ở chỗ: máy tự giải mã
+
+27
+00:01:08,290 --> 00:01:10,370
+mỗi khi chương trình được phép đọc.
+
+28
+00:01:10,370 --> 00:01:12,290
+Ai chiếm được chương trình ấy cũng có thể đọc.
+
+29
+00:01:13,100 --> 00:01:14,560
+Khoá cửa kho chưa đủ.
+
+30
+00:01:14,560 --> 00:01:16,380
+Cuốn sổ cũng phải tự giữ được bí mật.
+
+31
+00:01:17,450 --> 00:01:19,830
+Nhưng rồi… lô sắt phường rèn mua bị tráo sắt kém,
+
+32
+00:01:19,830 --> 00:01:21,210
+dao gãy hàng loạt.
+
+33
+00:01:21,860 --> 00:01:24,420
+Follow kênh và ấn thích để không bỏ lỡ video mới!

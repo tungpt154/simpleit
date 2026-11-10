@@ -1,5 +1,89 @@
 # Fact-check — 2026-050-ds50-so-ra-vao-bi-sua
 
+## Lần kiểm (2026-11-10)
+
+- **Script đã kiểm:** `script.vi.md` **v2.2** (concept xóm, 2026-11-03), toàn bộ 14 nhịp: VO + on-screen + visual + nhãn + "Ghi chú cho fact-checker" + header + takeaway.
+- **Người/agent kiểm:** fact-checker (độc lập với scriptwriter)
+- **Kết quả:** **passed** (0 blocker · 0 major · 5 minor; m1–m2 là tài liệu, m3–m5 là gợi ý làm rõ, không chặn gate). Không sửa `script.vi.md`.
+
+### 1. Phương pháp (tự mở nguồn, không dựa vào tóm tắt của researcher)
+
+Tải lại 2026-11-10 và đối chiếu nguyên văn:
+- **S4** (SP 800-53 Rev.5, OSCAL catalog chính thức, release 5.2.0): AU-3 (what/when/where/source/outcome/identity), AU-9, AU-9(1) "hardware-enforced, write-once media", AU-9(2) "physically different system or system component", AU-9(3) "signed hash functions using asymmetric cryptography", AU-9(4) (thảo luận: người có đặc quyền mà cũng là đối tượng bị audit "may affect the reliability of the audit information by … modifying audit records"), AC-5 ("security personnel who administer access control functions do not also administer audit functions"). Khớp sources.md. AU-9(4) có tên "Access by Subset of Privileged Users", không dùng chữ "separation of duties"; chữ này nằm ở AC-5. Nhịp 8 dẫn cả hai là đúng.
+- **S5** (Schneier & Kelsey, PDF bản tác giả): có nguyên văn "This is not a system to prevent all possible manipulations of the audit log; this is a system to detect such manipulations after the fact"; "no security measure can protect the audit log entries written after an attacker has gained control"; "no cryptographic method can be used to actually prevent the deletion of log entries: solving that problem requires write-only hardware such as … a WORM disk"; "Each log entry contains an element in a hash chain … [HS91, SK97a] … remotely verify all previous log entries by authenticating a single hash value"; "Yj = hash(Yj−1, EKj(Dj), Wj)"; "Audit logs are useless unless someone reads them". Bài dẫn [HS91] cho hash chain, nên S&K **không** phát minh hash chain; video không nhắc tên S&K.
+- **S6** (Crosby & Wallach 2009, PDF USENIX): "Tamper-evidence requires auditing. If the log is never examined, then tampering cannot be detected."; "At least one auditor is assumed to be incorruptible."; "It is impractical to prevent the destruction or alteration of digital records that are in the custody of a Byzantine logger."; "rolling back the log, creating a new fork"; "must immediately redistribute them to auditors"; "publish its commitment in a public fashion".
+- **S9** (FIPS 180-4, PDF): "computationally infeasible …", "with a very high probability, result in a different message digest", "used with a digital signature algorithm or a keyed-hash message authentication algorithm". SHA-256 là hàm của riêng thông điệp (không có khoá) → "Hash không có khoá" là suy ra từ định nghĩa S9 và E1, chính xác.
+- **S1** (SP 800-92, 2006, PDF): §2.3.2 ("many rootkits are specifically designed to alter logs …"), §5.1.3 ("users should have append-only privileges and no read access if possible"), §4.1 (separation of duties, "might want to consider"), "usually the attacker will not have any access to the infrastructure logs". Rev.1 vẫn chưa final: `csrc.nist.gov/pubs/sp/800/92/r1/final` trả 404 (2026-11-10); script không dẫn Rev.1.
+- **Không mở lại:** S2, S3, S7 (RFC 9162), S8, S10–S14. Không câu nào trên video dùng chúng (đã grep: không có "witness", RFC, CloudTrail, systemd, Cliff Stoll, blockchain, SIEM trên video). Kết quả RFC 9162 "0 lần witness" ở lần kiểm trước vẫn là lịch sử, không ảnh hưởng.
+- **Code (E1):** chạy lại `python3 -I research/code/hash_chain_demo.py`, `diff` với `output.txt`: **giống hệt** (output tất định). Mã trên màn hình: `33e264a2 → a2aab424 → a9fbc78c → c351df0e` (kịch bản 0, trang 1–4), `f16b2c71` (kịch bản 2, trang 4 sau khi tính lại) ≠ `c351df0e` (mã người ngoài giữ) → LỘ. Kịch bản 1b: lệch ở trang 3. Kịch bản 3: trang 5 không được mốc ngoài che. Tất cả khớp lời đọc/on-screen.
+
+### 2. Khẳng định (VO + on-screen + visual)
+
+| # | Khẳng định (rút gọn) | Nhịp | Loại | Nguồn | Verdict | Mức độ |
+|---|---|---|---|---|---|---|
+| 1 | "Kho thiếu một bao gạo. Sổ ra vào thì trang nào cũng sạch." | 1 (hook) | ASSUMPTION | — | Nhịp 3 chứng minh (lấy 2, sửa thành 1 → kho thiếu 1 so với sổ, trang vẫn sạch). Không hứa "không sửa được". Không clickbait. | — |
+| 2 | "Sổ ra vào kho cũng là sổ trực: ai vào, lấy gì, lúc nào." | 2 | ASSUMPTION (ánh xạ) | S4 AU-3; ds29 nhịp 5, 8 | Khớp ds29 ("mỗi trạm ghi sổ trực: chuyện gì, lúc nào"; logs = sự kiện + thời điểm) và AU-3 (identity/what/when). | — |
+| 3 | Sổ trong kho, ai vào cũng sửa trang mình; người lạ lấy 2 sửa thành 1; "Chẳng ai biết trang nào bị sửa." | 3 | ASSUMPTION | S1 §2.3.2; S4 AU-9(4) | Ánh xạ đúng (log nằm trong tay người bị ghi). Chỉ vẽ kết quả "2 → 1 bao", không vẽ cách sửa. Kẻ sửa là `nguoiLa` (bible §3). | — |
+| 4 | Cụ Bá đổi lệ: chỉ ghi thêm, sổ ở điếm canh, anh Tuần ghi thay; người vào kho không chạm tới sổ. | 4 | ASSUMPTION | S1 §5.1.3; S4 AU-9(2), AU-9(4) | Ánh xạ đúng. Anh Tuần không vào kho trong tập này. Xem **m4** (hình "nói việc mình"). | minor (m4) |
+| 5 | Mỗi trang mới ghi mã tóm tắt của trang trước; sửa trang cũ là mã lệch; ai cầm cả cuốn vẫn tính lại được mã mọi trang sau. | 5 | ASSUMPTION (ánh xạ) | S5 §3; S6 §2; S9; E1 kịch bản 1, 1b, 2 | Đúng. "Tính lại" (không "chép lại"). Chỉ hình kết quả (sợi chỉ liền lại), không có bước. | — |
+| 6 | Mỗi tối gửi mã trang mới nhất sang xóm Lụa giữ. Giá: thêm người, thêm việc, phải có người thật sự so. | 6 | ASSUMPTION (ánh xạ) + cái giá | S6 §1 "Tamper-evidence requires auditing", §2.2; S5 §5 | Đúng, có cái giá (bible §7.3). Xóm Lụa chỉ giữ mảnh giấy mã (khớp season-2 §5 "mã mới nhất do người ngoài giữ"); "bên kia cánh đồng" khớp season-2 §3; xóm Lụa không bị vẽ thành xóm xấu. | — |
+| 7 | "Trong hệ thống, đây là audit log: ghi ai làm gì, lúc nào, kết quả ra sao." · `ai · làm gì · lúc nào · kết quả` | 7 | FACT | S4 AU-3 (A) | **verified.** AU-3: type of event, when, outcome, identity; lược Where/Source là rút gọn hợp lệ. Tiếng mõ chỉ ở nhịp này. | — |
+| 8 | "Log chỉ ghi thêm, có bản ở hệ thống khác, người bị ghi không quản log của mình: tách nhiệm vụ." | 8 | FACT | S1 §5.1.3; S4 AU-9(2), AU-9(4), AC-5 (A) | **verified.** Append-only: S1 (quyền ghi thêm). "Có bản ở hệ thống khác" (không "chỉ ở"): AU-9(2). Người bị audit không quản log: AU-9(4) trực tiếp; tên "separation of duties": AC-5. Hình mũi tên một chiều service → log, quản trị service đứng ngoài khối log: đúng. | — |
+| 9 | "Mỗi mục mang mã tóm tắt, gọi là hash, tính từ mã mục trước và nội dung mục này. Đó là hash chain: sửa mục cũ là lệch mã." · bốn mã · "lấy 2 bao" → "lấy 1 bao" ⇒ LỆCH | 9 | FACT + code | S5 §3; S9; E1 | **verified.** Bốn mã khớp output kịch bản 0. "Nội dung mục này" đơn giản hoá hợp lệ (S5 băm cả dữ liệu mã hoá và mặt nạ quyền; E1 băm entry). Ô log không hiện trường `ai` (demo ghi tên nhân vật trái truyện): đúng; khung contact sheet cũng không có tên. | — |
+| 10 | "Hash không có khoá, nên cần một mốc ngoài tay người giữ log, như mã mới nhất. Mốc chỉ che các mục ghi trước lần gửi." · `f16b2c71 ≠ c351df0e ⇒ LỘ` | 10 | FACT + code | S9; S6 §1, §2, §2.2; S5 §1, §3; E1 kịch bản 2, 3 | **verified.** Chữ "như" không loại trừ cách khác (khoá/chữ ký ngoài tay, S5 §3, AU-9(3)). ⚠ "chỉ che trước lần gửi" nằm trong VO, đúng E1 kịch bản 3. | — |
+| 11 | "Cách này phát hiện việc sửa, không ngăn được việc sửa." · `tamper-evident ≠ tamper-proof` · "muốn ngăn sửa: phương tiện ghi một lần" | 11 | FACT | S5 §1; S6 §1, §2; S4 AU-9(1) | **verified.** Khớp nguyên văn S5 §1 và S6 §1 ("tamper-resistance … might be impossible, tamper-detection should be guaranteed"). Không "hẳn". Hình không vẽ ổ khoá/"sổ không sửa được". | — |
+| 12 | "Khác với làng ở chỗ: tính lại mã cả cuốn, làng mất cả đêm. Máy làm xong rất nhanh, không ai thấy, mà tự kiểm vẫn đúng." | 12 | Vế làng ASSUMPTION · vế hệ thống FACT | S9; S6 §2; E1 kịch bản 2 | Vế hệ thống **verified** (chuỗi hash không khoá, tính lại cả chuỗi → tự kiểm "ĐÚNG (không lộ!)"). "Rất nhanh" định tính, không có số tốc độ (K2 ⚠ đạt). On-screen "chỉ mốc ngoài mới bắt được" nối đúng về nhịp 10. Xem **m3** ("tự kiểm" chưa được định nghĩa trong VO). | minor (m3) |
+| 13 | "Sổ ghi việc của ai thì người đó không được giữ." | 13 | OPINION | S4 AU-9(4), AC-5 | Câu kết series. Đúng về kỹ thuật nếu hiểu "giữ" = quản (người bị ghi vẫn được ghi thêm theo S1 §5.1.3; nhịp 4 minh hoạ đúng nghĩa đó). | — |
+| 14 | "Nhưng rồi… người lạ đã ở trong luỹ tre, kho chỉ hỏi tên: trong luỹ là người nhà." | 14 (teaser) | ASSUMPTION | outline hàng 50–51 | Khớp ds51 (xem §4). Không vẽ cách vào, không vẽ thẻ bài của người lạ. | — |
+| 15 | Outro "Follow kênh và ấn thích để không bỏ lỡ video mới!" | đuôi | — | `outro.vi.txt` | Khớp nguyên văn `outro.vi.txt` và JSON nhịp 15. | — |
+
+### 3. Lời đọc (VO) ↔ `assets/audio/vo.vi/vo.original.json`
+
+So sánh tự động từng chữ (bỏ `**`, nhãn *(tiếng mõ)*, chuẩn hoá khoảng trắng) cột VO của script với trường `text` của JSON: **14/14 nhịp khớp từng chữ**; nhịp 15 (outro) khớp `outro.vi.txt`; `text` = `tts_text` ở cả 15 nhịp (không có chỉnh phát âm).
+- **VO audio được tạo từ bản script mới (xóm), không phải bản cũ.** JSON/`vo.vi.mp3` sinh 2026-11-09 16:57 (sau script.vi.md 2026-11-03 17:54). Nhịp 6 là "xóm Lụa", không còn câu "Thị trấn Đình Sinh, năm ấy có mười bảy nghìn người" ở nhịp 2, không có "làng Lụa"/"cổng thị trấn". Vậy "Cần thu lại VO nhịp đã đổi" (ghi trong lịch sử v2.2 và trong comment `status.yaml` cũ) **đã được thực hiện**.
+- Tổng thời lượng JSON: 76,26s (trong 70–90s); bản render `exports/…vi.all.mp4` dài 79,96s.
+- Lưu ý cho QA (không phải lỗi nội dung): `asr_diffs` ghi ASR nghe sai ở nhịp 1 ("kho"→"câu"), 2 ("sổ ra"→"bộ giao"), 3 ("sổ"→"giồn"), 4 ("tuần"→"tuấn"), 9 ("mỗi"→"gối"), 10 ("hash"→"hatch", "mục"→"màu"), 14 ("luỹ tre"→"lưới che"). Phần lớn là nhiễu ASR với tiếng Việt, nhưng QA nên nghe lại nhịp 3, 9, 10, 14 để chắc giọng đọc rõ "sổ", "mỗi mục", "hash", "luỹ tre". Từ "luỹ" chưa có dòng trong `pronunciation.tsv` (chỉ ghi nhận, không phải lỗi).
+- Chỉ xem sơ `exports/qa-frames/contact.jpg` và `t_67_5.jpg` (không phải QA): chữ trên khung khớp bảng script (không còn "thị trấn", mã `f16b2c71 ≠ c351df0e`, nhãn "xóm Lụa", teaser "Tập sau: Trong luỹ tre là người nhà?").
+
+### 4. Tính liên tục
+
+- **ds49 → ds50 (teaser ↔ hook): khớp.** ds49 v1.3 nhịp 16: VO "Nhưng rồi… lần theo sổ, mới thấy sổ ra vào kho tuần trước đã bị chính người vào kho sửa."; visual: kho đêm, cuốn sổ ra vào mở, trang sổ **sạch**, mực ngay ngắn, bàn tay không mặt rút khỏi khung ("khớp hook ds50 'trang nào cũng sạch'"). ds50 hook: "Kho thiếu một bao gạo. Sổ ra vào thì trang nào cũng sạch." và nhịp 3 (người lạ vào kho, sửa trang mình) ứng với "bị chính người vào kho sửa". Không mâu thuẫn: ds49 chỉ nói có chuyện sửa, ds50 trả lời cách sổ bị sửa mà trang vẫn sạch. ds50 không nhắc "tuần trước" (không cần). Ghi chú "ds49 chưa có script" trong script ds50 đã lỗi thời (m1).
+- **ds50 → ds51 (teaser ↔ hook): khớp.** ds51 v2.3 hook: "Cổng soi thẻ bài kỹ. Vậy mà người lạ vẫn đi khắp xóm Chợ."; nhịp 3: "Kho, phường có sổ quyền, nhưng chỉ tra tên tự xưng. Đình không hỏi ai."; nhịp 4: người lạ đã ở bên trong luỹ (không vẽ cách vào); nhịp 5: thẻ bài mang tên khác (khớp teaser ds50, ds51 đã bỏ chi tiết "tấm hắn trình ở trạm"). ds50 nhịp 14: VO "kho chỉ hỏi tên"; visual người lạ đã ở trong luỹ, không vẽ thẻ bài của người lạ, ông Cổng soi thẻ dân làng ở trạm cổng Đình Sinh (ds36), người giữ kho dò sổ quyền theo cái tên, không soi thẻ. Cổng ds50 ("cổng Đình Sinh") = trạm cổng xóm Chợ của ds51. Teaser chỉ nhắc kho (phường, đình để ds51 mở ra). Luỹ tre ở ds50 không nói bao cả vùng, khớp quyết định "luỹ chỉ bao xóm Chợ". ⚠ 51 do ds51 tự kiểm.
+- **Concept xóm / season-2:** VO/on-screen/visual không có "thị trấn", "nghìn", "làng bên", "làng Lụa", "vùng", mốc dân số. "Khác với làng ở chỗ" ở nhịp 12 dùng "làng" = Đình Sinh (đúng bible §6 nhịp 6), không gọi xóm là làng. Xóm Lụa là "bên kia cánh đồng" (season-2 §3). Cụ Bá/anh Tuần/chú Tào đúng bible §3; anh Tuần = điếm canh (bible §2).
+- **ds29, ds41:** sổ trực = logs khớp ds29; không lặp trọng tâm ds41 ("chỉ ghi thêm" ở đây là quyền ghi + chống sửa, không giảng event sourcing); ds30: xóm Lụa chỉ giữ mảnh giấy mã, không lẫn với bản sao offsite.
+
+### 5. Luật bất biến (CLAUDE.md) và quy ước
+
+- **#9 (không dạy tấn công):** đạt. "Tính lại mã" xuất hiện ở nhịp 5 và 12 như điểm yếu cần phòng (theo outline hàng 50 và notes), chỉ hình kết quả (bàn tay không mặt, sợi chỉ liền lại; người thức cả đêm), không có bước làm, công cụ, hệ thống thật, payload hay CVE. Kịch bản 4 của E1 (cắt đuôi sổ) không lên video. Demo chạy được chỉ nằm ở `research/code/`, dữ liệu hư cấu, thư viện chuẩn, không nhắm hệ thống nào; trên màn hình chỉ có mã rút gọn 8 ký tự ghi "rút gọn, minh hoạ".
+- **#2 (không bịa):** đạt. Không con số thống kê/benchmark/CVE/trích dẫn/tên sản phẩm. "Rất nhanh" định tính, "mất cả đêm" là thời gian của làng (ASSUMPTION). Mọi mã trên màn hình có trong `output.txt`.
+- **#3:** câu kết gắn OPINION với căn cứ AU-9(4)/AC-5; vế làng nhịp 12 gắn ASSUMPTION.
+- **#6 (hook):** được nội dung chứng minh (nhịp 3, 5–6, 9–11); tiêu đề "Sổ ra vào bị sửa" đúng nội dung; không hứa "không sửa được".
+- **#7, #8:** không PII/credentials/tên công ty; không EXPERIENCE nên không cần ẩn danh.
+- **Quy ước thuật ngữ:** hash = "mã tóm tắt", `grep` cột bảng: **0** lần "dấu" (trừ "con ấn đỏ"); "thẻ bài" = xác thực (nhịp 14 visual); tiếng mõ chỉ nhịp 7; không "hòm thư"/"bảng"/"thẻ tre" sai nghĩa; không nói "S&K phát minh hash chain"; không gắn "witness" với RFC 9162.
+- **Kiểm từng ⚠ của ds50** (outline-s2 + season-2 §2.5): tamper-evident ≠ tamper-proof — đạt (nhịp 11, S5 §1, S6 §1); cần mốc ngoài **và** có người thật sự so — đạt (VO nhịp 6, 10; S6 §1, §2.2); mốc ngoài chỉ che các mục trước lần gửi — đạt (VO nhịp 10; E1 kịch bản 3); kẻ giữ cả cuốn tính lại được — đạt (nhịp 5, 12; E1 kịch bản 2); separation of duties dẫn SP 800-53 AU-9(4), AC-5 — đạt; "phát hiện, không ngăn" xuyên suốt từ header đến takeaway — đạt.
+- **Mỗi giải pháp ≥1 nguồn A (season-2 §2.1):** chỉ ghi thêm → S1 §5.1.3; bản ở hệ thống khác → S4 AU-9(2); người bị ghi không quản log → S4 AU-9(4), AC-5; hash chain → S5 §3, S9; mốc ngoài + người so → S6 §1, §2.2, S5 §3; phát hiện không ngăn → S5 §1, S6 §1. "Khác với làng" có nguồn A (S9, S6 §2, E1). **Đạt.**
+- **Độ dài:** lệnh bible §6 nguyên văn (`awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w`, locale mặc định) chạy ngày 2026-11-10: **313** ≤ 330, khớp header (cũng 313 dưới UTF-8). Chưa gồm outro.
+
+### 6. Lỗi
+
+**Blocker: 0 · Major: 0 · Minor: 5** (không chặn gate)
+
+| # | Mức độ | Vị trí | Vấn đề | Đề xuất (scriptwriter/lead quyết) |
+|---|---|---|---|---|
+| m1 | minor (tài liệu) | `script.vi.md` "Ghi chú cho fact-checker", dòng "Hạt giống vào (ds49)" | Ghi "ds49 chưa có script trong repo; … cần soát lại khi có script ds49". Lỗi thời: ds49 v1.3 đã có script, và đã soát khớp (mục 4). | Cập nhật: "ds49 v1.3 nhịp 16 khớp hook (đã soát 2026-11-10)". Không đổi VO. |
+| m2 | minor (tài liệu) | `series/dinh-sinh/outline-s2.md` hàng 50, cột "Mầm tập sau" | Ghi "Kẻ gian đã lọt vào trong luỹ tre thì đi đâu cũng được — vì 'trong luỹ là người nhà'", trong khi script/ds51 nay là "kho chỉ hỏi tên" (hàng 51 đã đồng bộ). Script đúng, outline cũ hơn. | Lead đồng bộ hàng 50 với teaser hiện tại. Không ảnh hưởng video. |
+| m3 | minor (rõ nghĩa) | Nhịp 12 VO | "tự kiểm vẫn đúng": "tự kiểm" lần đầu xuất hiện trong lời đọc ở nhịp 12 mà chưa được định nghĩa (nhịp 10 chỉ có chữ "ĐÚNG" trên hình). Người xem không biết "tự kiểm" là chính người giữ sổ soi lại chuỗi mã. Không sai kỹ thuật. | Không cần thu lại VO. Ở storyboard/caption nhịp 10 hoặc 12 thêm nhãn nhỏ "tự kiểm = soi lại chuỗi mã trong sổ". Nếu sau này thu lại nhịp 12 thì đổi thành "mà chuỗi mã vẫn khớp". |
+| m4 | minor (visual) | Nhịp 4 visual | "Người vào kho đứng ngoài ô cửa điếm **nói việc mình**, anh Tuần viết": người xem có thể hiểu log chỉ ghi lời khai tự khai, trong khi truyện vừa có người lạ gian lận. Không sai nguồn nhưng làm yếu bài học "log đáng tin". | Sửa visual (không đổi VO): anh Tuần **nhìn** người ra vào và ghi (kèm đèn lồng), người vào kho đứng ngoài ô cửa, không chạm sổ. |
+| m5 | minor (style) | Nhịp 7–11 on-screen | Thuật ngữ tiếng Anh trên màn hình: `audit log` + `append-only`, `separation of duties`, `hash`, `hash chain`, `tamper-evident`, `tamper-proof` = 1 chính + 6 liên quan, vượt gợi ý bible §6 nhịp 5 ("2–4 khái niệm liên quan") và dễ nặng cho người ngoài ngành (CLAUDE.md #5). Mỗi thuật ngữ đều chính xác và có nguồn. | Nếu muốn nhẹ hơn: coi `tamper-evident ≠ tamper-proof` là một cặp, giữ chữ nhỏ ở các thuật ngữ còn lại. Quyết định của storyboard; không chặn gate. |
+
+### 7. Gate
+
+`gates.fact_check: passed` (0 blocker, 0 major). `stage` chuyển `storyboard`. Lưu ý quy trình: thư mục tập đã có sẵn VO (2026-11-09), video render `exports/…vi.all.mp4` và `qa-frames` từ lần dựng trước (trước khi gate này được pass lại); các artifact ấy khớp script v2.2 ở những khung đã xem, nhưng bước storyboard/QA chính thức vẫn cần chạy theo pipeline (`qa-reviewer` bấm giờ bằng Thanh Bình, nghe lại nhịp 3, 9, 10, 14, kiểm mép nét theo season-2 §2.3). Nếu sửa m4 (visual) thì chỉ cần dựng lại cảnh nhịp 4; nếu sửa lời đọc ở bất kỳ nhịp nào thì phải thu lại nhịp đó và báo fact-check đối chiếu lại JSON.
+
+---
+
+## Lịch sử: lần kiểm 2026-11-01 (v1 failed → v2 passed)
+
 > **Ghi chú 2026-11-03 (concept xóm):** các trích dẫn VO/tên cũ bên dưới (thị trấn, mốc dân số, "làng Lụa"...) là lịch sử của lần kiểm trước; script đã đổi (xem "Lịch sử sửa" trong `script.vi.md`). Kết luận kỹ thuật không đổi nhưng cần fact-check lại các câu VO đã đổi.
 
 - **Script đã kiểm:** script.vi.md (v1)

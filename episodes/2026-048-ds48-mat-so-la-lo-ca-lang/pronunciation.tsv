@@ -1,0 +1,5 @@
+term	tts	status	note
+encryption at rest		ear?	Nhịp 7. ASR nghe "address" cho "at rest"; tts_text giữ nguyên "encryption at rest". Cần nghe trực tiếp.
+cửa kho khoá / chìa giữ kỹ		ear?	Nhịp 1 (hook). ASR nghe "được hữu quá", "chỉ". Chưa phải kết luận TTS sai, cần nghe.
+Cụ Bá / chìa giải sổ / hòm giữ chìa		ear?	Nhịp 5. ASR nghe "ú báo", "chia dạy", "hòng dữ chia". Cần nghe trực tiếp.
+tráo / dao		ear?	Nhịp 14. ASR nghe "trao", "rào". Cần nghe trực tiếp.

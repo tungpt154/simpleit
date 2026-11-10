@@ -1,0 +1,261 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Dao gãy cả loạt —\nlô sắt nào?",
+    "w0": 0
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Lò sắt → tay buôn →\nđò → chợ xóm khác →\nphường rèn",
+    "w0": 0
+   }
+  ]
+ },
+ "3": {
+  "c": [
+   {
+    "t": "Lô bị tráo\ngiữa đường",
+    "w0": 0
+   },
+   {
+    "t": "Không rõ mẻ nào →\nthu hồi hết",
+    "w0": 13
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "t": "Bản kê: mã tóm tắt\ntừng lô",
+    "w0": 0
+   },
+   {
+    "t": "Có dấu của lò",
+    "w0": 11
+   },
+   {
+    "t": "Đối chiếu mẫu dấu\nở đình",
+    "w0": 13
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 21
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "Bản kê không dấu =\nkhông chứng minh gì",
+    "w0": 0
+   },
+   {
+    "t": "Sổ: mẻ dao ↔ lô sắt",
+    "w0": 11
+   }
+  ]
+ },
+ "6": {
+  "c": [
+   {
+    "t": "Giá: tốn công\nghi chép",
+    "w0": 0
+   },
+   {
+    "t": "Dấu đúng ≠ sắt tốt",
+    "w0": 5
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "t": "SOFTWARE SUPPLY CHAIN",
+    "w0": 0
+   },
+   {
+    "t": "chuỗi cung ứng\nphần mềm",
+    "w0": 8
+   },
+   {
+    "t": "dependency =\nthành phần\ncủa bên khác",
+    "w0": 13
+   },
+   {
+    "t": "mã nguồn → build →\nđóng gói → phân phối",
+    "w0": 20
+   }
+  ]
+ },
+ "8": {
+  "c": [
+   {
+    "t": "hash = mã tóm tắt",
+    "w0": 0
+   },
+   {
+    "t": "Bản gốc / bản đã sửa\n→ mã khác hẳn",
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 9
+   }
+  ],
+  "small": [
+   {
+    "t": "mã tải cùng đường với file: chống file hỏng, không chống bị tráo",
+    "from": 1,
+    "to": 3
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "digital signature =\nchữ ký số",
+    "w0": 0
+   },
+   {
+    "t": "Khoá để kiểm → lấy từ\nnơi tin cậy",
+    "w0": 8
+   }
+  ],
+  "small": [
+   {
+    "t": "bản kê có ký: sửa ở tay nào, kiểm là lộ",
+    "from": 0,
+    "to": 2
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "Ghim phiên bản\n+ hash",
+    "w0": 0
+   },
+   {
+    "t": "File lệch → từ chối",
+    "w0": 8
+   }
+  ],
+  "small": [
+   {
+    "t": "ghim giữ đúng bản đã chọn, không làm bản ấy tốt lên",
+    "from": 0,
+    "to": 2
+   },
+   {
+    "t": "có công cụ phải tự bật chế độ kiểm",
+    "from": 0,
+    "to": 2
+   }
+  ]
+ },
+ "11": {
+  "c": [
+   {
+    "t": "SBOM",
+    "w0": 0
+   },
+   {
+    "t": "Software Bill of\nMaterials",
+    "w0": 4
+   },
+   {
+    "t": "danh mục\nthành phần",
+    "w0": 5
+   },
+   {
+    "t": "Lỗ hổng mới → tra\nnhanh hơn sản phẩm\nnào có nó",
+    "w0": 9
+   },
+   {
+    "t": "Nếu đủ và cập nhật",
+    "w0": 21
+   }
+  ],
+  "small": [
+   {
+    "t": "có thành phần ≠ chắc chắn bị ảnh hưởng",
+    "from": 2,
+    "to": 4
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "Giá: thành phần đổi →\ncập nhật SBOM",
+    "w0": 0
+   },
+   {
+    "t": "Ghim rồi → phải\ntự nâng bản vá",
+    "w0": 8
+   }
+  ]
+ },
+ "13": {
+  "c": [
+   {
+    "t": "Chữ ký hợp lệ ≠\nphần mềm an toàn",
+    "w0": 0
+   }
+  ],
+  "small": [
+   {
+    "t": "chữ ký chỉ nói: ai giữ khoá đã ký, và chưa bị sửa từ lúc ký",
+    "from": 0,
+    "to": 1
+   }
+  ]
+ },
+ "14": {
+  "c": [
+   {
+    "t": "Khác với làng:",
+    "w0": 0
+   },
+   {
+    "t": "Lô của lô =\nthành phần\ncủa thành phần",
+    "w0": 15
+   },
+   {
+    "t": "Chỗ chưa biết →\nghi rõ chưa biết",
+    "w0": 23
+   }
+  ]
+ },
+ "15": {
+  "c": [
+   {
+    "t": "Mình làm cẩn thận chưa đủ.",
+    "w0": 0
+   },
+   {
+    "t": "Phải biết cái mình nhận vào từ đâu, và đã dùng vào đâu.",
+    "w0": 6
+   }
+  ]
+ },
+ "16": {
+  "c": [
+   {
+    "t": "Tập sau:\nSổ ra vào bị sửa",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 2.0,
+    "w0": 15
+   }
+  ]
+ }
+}

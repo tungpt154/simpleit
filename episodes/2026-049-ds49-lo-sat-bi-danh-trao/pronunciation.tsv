@@ -1,0 +1,10 @@
+term	tts	status	note
+software supply chain		ear?	Nhịp 7. ASR nghe đúng; cần nghe xác nhận phát âm tiếng Anh.
+SBOM		ear?	Nhịp 11. ASR nghe "s b o m"; cần nghe có đọc rõ từng chữ cái không.
+hash		ear?	Nhịp 8. Cần nghe.
+lô bị tráo	 	ear?	Nhịp 3. ASR nghe "lô bị" thành "lobby", "dao" thành "giao". Mất từ "tráo" là mất nghĩa; nghe trực tiếp, thu lại nếu không rõ.
+tráo / bản kê / dấu	 	ear?	Nhịp 5. ASR nghe "tráo" thành "cháu" (hai lần), "bản" thành "hoặc". Nghe trực tiếp.
+Dấu là chữ ký số	 	ear?	Nhịp 9. ASR nghe thành "giống như trước khi". Cụm này là lõi của nhịp; nghe trực tiếp, thu lại nếu không rõ.
+Ghim phiên bản / file	 	ear?	Nhịp 10. ASR nghe "ghim" thành "kiếm", "file" thành "phai". Nghe trực tiếp.
+Chữ ký hợp lệ	 	ear?	Nhịp 13. ASR nghe "Chữ" thành "chưa" (nhịp 13). Nghe trực tiếp.
+Khác với làng	 	ear?	Nhịp 14. ASR nghe "Khác" thành "ấp". Nghe trực tiếp.

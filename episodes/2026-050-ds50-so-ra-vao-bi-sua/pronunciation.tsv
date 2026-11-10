@@ -1,0 +1,8 @@
+term	tts	status	note
+audit log		ear?	Nhịp 7, 8, 10 (ASR nghe "log" thành "lóc"/"lóc"). Cần nghe trực tiếp.
+hash / hash chain		ear?	Nhịp 9, 10. ASR nghe "hash" thành "hatch" ở nhịp 10. Cần nghe.
+sổ / sổ ra vào		ear?	Nhịp 1–3. ASR nhận lệch ("bộ giao", "giồn"). Cần nghe xem "sổ" có rõ không.
+mục		ear?	Nhịp 9, 10. ASR nghe "mục" thành "gối"/"màu". Cần nghe.
+anh Tuần		ear?	Nhịp 4. ASR nghe "Tuấn"; tts_text không chỉnh. Cần nghe.
+luỹ tre		ear?	Nhịp 14. ASR nghe "lưới che"; chưa có dòng chỉnh phát âm. Cần nghe.
+xóm Lụa / mã		ear?	Nhịp 5, 6. ASR nhận lệch nhẹ ("ma", "mối"). Cần nghe.

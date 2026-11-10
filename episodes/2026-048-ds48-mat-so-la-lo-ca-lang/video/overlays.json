@@ -1,0 +1,184 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Khoá chắc, chìa kỹ,\nvẫn lộ nợ từng nhà",
+    "w0": 0
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Lệ cất bản sao\nở làng bên:",
+    "w0": 0
+   },
+   {
+    "t": "lúc đầu sổ kho (ds30),\nnay mọi sổ,\nkể cả sổ nợ"
+   }
+  ]
+ },
+ "3": {
+  "c": [
+   {
+    "t": "",
+    "w0": 0
+   },
+   {
+    "t": "Ai cầm sổ cũng\nđọc được",
+    "w0": 11
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "t": "Sổ ra khỏi kho rồi,\nkhoá cửa hết\ntác dụng",
+    "w0": 0
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "Lệ mới: mọi sổ\n(cả bản sao)",
+    "w0": 0
+   },
+   {
+    "t": "viết bằng mật mã\nđã được kiểm chứng",
+    "w0": 10
+   },
+   {
+    "t": "Chìa giải sổ cất ở\nhòm giữ chìa,\nkhông đi cùng sổ",
+    "w0": 14
+   },
+   {
+    "t": "Bản sao chìa\nở nơi thứ ba",
+    "w0": 26
+   }
+  ]
+ },
+ "6": {
+  "c": [
+   {
+    "t": "Giá: thêm thứ\nphải canh,\nphải thử mở lại",
+    "w0": 0
+   },
+   {
+    "t": "Mất mọi bản chìa =\nsổ không mở\nđược nữa",
+    "w0": 6
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "t": "ENCRYPTION AT REST",
+    "w0": 0
+   },
+   {
+    "t": "mã hoá lúc nằm yên",
+    "w0": 8
+   }
+  ],
+  "small": [
+   {
+    "t": "≠ lúc đang truyền (đó là việc khác, TLS)",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "8": {
+  "c": [
+   {
+    "t": "media loss / theft\n→ không có khoá,\nkhông đọc được",
+    "w0": 0
+   },
+   {
+    "t": "backup: mã hoá\nkhông kém bản chính",
+    "w0": 18
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "key management",
+    "w0": 0
+   },
+   {
+    "t": "khoá dữ liệu\n(đã mã hoá)\n→ để cạnh dữ liệu",
+    "w0": 10
+   },
+   {
+    "t": "khoá mở được nó\n→ cất riêng",
+    "w0": 23
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "Giá: mất mọi bản khoá\n→ không mở lại được",
+    "w0": 0
+   },
+   {
+    "t": "bản sao khoá\ncất riêng",
+    "w0": 13
+   },
+   {
+    "t": "giữ khoá lâu\nbằng backup",
+    "w0": 19
+   },
+   {
+    "t": "thử khôi phục cả\nkhi mất khoá"
+   }
+  ]
+ },
+ "11": {
+  "c": [
+   {
+    "t": "Che lúc nằm yên",
+    "w0": 0
+   },
+   {
+    "t": "không che người\ncó quyền đọc",
+    "w0": 8
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "Khác với làng: máy\ntự giải mã mỗi lần\nđược phép đọc",
+    "w0": 0
+   },
+   {
+    "t": "chiếm được chương\ntrình đang chạy →\ncó thể đọc",
+    "w0": 16
+   }
+  ]
+ },
+ "13": {
+  "c": [
+   {
+    "t": "Khoá cửa kho chưa đủ.\nCuốn sổ cũng phải tự\ngiữ được bí mật.",
+    "w0": 0
+   }
+  ]
+ },
+ "14": {
+  "c": [
+   {
+    "t": "Tập sau:\nLô sắt bị đánh tráo",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 2.0,
+    "w0": 11
+   }
+  ]
+ }
+}

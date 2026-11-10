@@ -1,0 +1,3 @@
+# Dựng tập 48
+
+Từ root repo chạy `sh episodes/2026-048-ds48-mat-so-la-lo-ca-lang/video/build.sh`. Yêu cầu Lemo Opuscar tại `/Users/tungpt/lemo-opuscar`, Python, Node, Chrome và ffmpeg. Lời đọc và thời điểm lấy từ `assets/audio/vo.vi/vo.json` (tạo từ `vo.original.json` bằng `tools/extend-pauses.py`, chỉ chèn khoảng nghỉ). `tools/align.py` (chạy bằng `scripts/tts/tts.sh`) tạo `words.json`; `tools/prepare.py` tạo mốc, `content.json`, `cues.json` và phụ đề từ script (các câu ngắt cố định trong `MANUAL`); các mốc chưa được căn từng từ bằng nghe. Sau khi thay VO cần render và QA lại. `tools/check-layout.mjs` kiểm vùng, tâm 540, plaque và phụ đề. Đầu ra ở `exports/`, phụ đề ở `captions/`. Không tự đăng.

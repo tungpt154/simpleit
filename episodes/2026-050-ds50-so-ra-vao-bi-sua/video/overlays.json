@@ -1,0 +1,221 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Kho thiếu gạo ·\nsổ vẫn sạch",
+    "w0": 0
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Sổ ra vào =\nmột loại sổ trực",
+    "w0": 0
+   },
+   {
+    "t": "ai · lấy gì ·\nlúc nào",
+    "w0": 8
+   }
+  ]
+ },
+ "3": {
+  "c": [
+   {
+    "t": "Sổ trong kho",
+    "w0": 0
+   },
+   {
+    "t": "ai vào cũng sửa được\ntrang mình",
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 14
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 23
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "t": "Lệ mới: chỉ ghi thêm",
+    "w0": 0
+   },
+   {
+    "t": "sổ ở điếm canh",
+    "w0": 8
+   },
+   {
+    "t": "người vào kho\nkhông cầm sổ",
+    "w0": 16
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "Mỗi trang ghi\nmã tóm tắt của\ntrang trước",
+    "w0": 0
+   },
+   {
+    "t": "sửa trang cũ →\nmã lệch",
+    "w0": 10
+   },
+   {
+    "t": "⚠ cầm cả cuốn thì\ntính lại được hết",
+    "w0": 16
+   }
+  ]
+ },
+ "6": {
+  "c": [
+   {
+    "t": "Mã trang mới nhất →\nxóm Lụa giữ",
+    "w0": 0
+   },
+   {
+    "t": "Giá: thêm người,\nthêm việc",
+    "w0": 12
+   },
+   {
+    "t": "phải có người so",
+    "w0": 17
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "t": "AUDIT LOG",
+    "w0": 0
+   },
+   {
+    "t": "ai · làm gì ·\nlúc nào · kết quả",
+    "w0": 8
+   }
+  ]
+ },
+ "8": {
+  "c": [
+   {
+    "t": "append-only =\nchỉ ghi thêm",
+    "w0": 0
+   },
+   {
+    "t": "một bản ở\nhệ thống khác",
+    "w0": 4
+   },
+   {
+    "t": "separation of duties =\ntách nhiệm vụ",
+    "w0": 10
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "hash = mã tóm tắt",
+    "w0": 0
+   },
+   {
+    "t": "hash chain",
+    "w0": 19
+   },
+   {
+    "t": "mục 2 \"lấy 2 bao\" →\n\"lấy 1 bao\" ⇒ LỆCH",
+    "w0": 23
+   }
+  ],
+  "small": [
+   {
+    "t": "(rút gọn, minh hoạ)",
+    "from": 0,
+    "to": 3
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "f16b2c71 ≠ c351df0e\n⇒ LỘ",
+    "w0": 0
+   },
+   {
+    "t": "mốc chỉ che mục ghi\ntrước lần gửi",
+    "w0": 17
+   }
+  ],
+  "small": [
+   {
+    "t": "c351df0e = mã người ngoài giữ",
+    "from": 0,
+    "to": 1
+   }
+  ]
+ },
+ "11": {
+  "c": [
+   {
+    "t": "tamper-evident ≠\ntamper-proof",
+    "w0": 0
+   }
+  ],
+  "small": [
+   {
+    "t": "muốn ngăn sửa: phương tiện ghi một lần",
+    "from": 0,
+    "to": 1
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "Khác với làng:\nlàng tính lại cả cuốn\nmất cả đêm",
+    "w0": 0
+   },
+   {
+    "t": "máy tính lại rất nhanh →\ntự kiểm vẫn đúng",
+    "w0": 14
+   }
+  ],
+  "small": [
+   {
+    "t": "chỉ mốc ngoài mới bắt được",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "t": "tự kiểm = soi lại chuỗi mã trong sổ",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "13": {
+  "c": [
+   {
+    "t": "Sổ ghi việc của ai thì người đó không được giữ."
+   }
+  ]
+ },
+ "14": {
+  "c": [
+   {
+    "t": "Tập sau:\nTrong luỹ tre là người nhà?",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.5,
+    "w0": 9
+   }
+  ]
+ }
+}
