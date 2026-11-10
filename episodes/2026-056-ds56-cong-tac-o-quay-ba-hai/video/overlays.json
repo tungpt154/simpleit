@@ -1,0 +1,269 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Dựng xong ·\nchưa ai dám mở",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 12
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Làng Đình Sinh",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 8
+   }
+  ],
+  "small": [
+   {
+    "t": "sai một quầy → sửa một quầy",
+    "from": 0,
+    "to": 2
+   }
+  ]
+ },
+ "3": {
+  "c": [
+   {
+    "t": "Mở cả chợ một lượt →\nsai khắp nơi",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 12
+   }
+  ],
+  "small": [
+   {
+    "t": "thu lại = dựng lại từng quầy",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "t": "Cần gạt ở mỗi quầy",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 16
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 21
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 29
+   }
+  ],
+  "small": [
+   {
+    "t": "dựng xong, nắp vẫn đậy",
+    "from": 0,
+    "to": 2
+   },
+   {
+    "t": "bà Hai mở trước",
+    "from": 2,
+    "to": 3
+   },
+   {
+    "t": "có chuyện → gạt đậy lại, không dựng lại quầy",
+    "from": 3,
+    "to": 4
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "Giá: cần gạt không gỡ",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 11
+   }
+  ],
+  "small": [
+   {
+    "t": "quầy đầy cần gạt, không ai nhớ cái nào để làm gì",
+    "from": 1,
+    "to": 2
+   }
+  ],
+  "pause": 0.5
+ },
+ "6": {
+  "c": [
+   {
+    "t": "FEATURE FLAG",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 13
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 21
+   }
+  ],
+  "small": [
+   {
+    "t": "chọn lúc đang chạy",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "t": "Hai việc tách rời",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 10
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 18
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 27
+   }
+  ],
+  "small": [
+   {
+    "t": "mở cho một nhóm nhỏ trước",
+    "from": 3,
+    "to": 4
+   }
+  ]
+ },
+ "8": {
+  "c": [
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 7
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 14
+   },
+   {
+    "t": "KILL SWITCH",
+    "w0": 20
+   }
+  ],
+  "small": [
+   {
+    "t": "quay về cách cũ, không dựng lại bản cũ",
+    "from": 1,
+    "to": 4
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "Giá",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 6
+   }
+  ],
+  "small": [
+   {
+    "t": "thêm đường phải thử",
+    "from": 0,
+    "to": 1
+   },
+   {
+    "t": "đã mở cho mọi người, không gỡ → dễ thành nợ kỹ thuật",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "Khác với làng:",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 11
+   }
+  ],
+  "small": [
+   {
+    "t": "nắp đậy là xong",
+    "from": 0,
+    "to": 2
+   },
+   {
+    "t": "đường đang tắt vẫn nằm trong chương trình, vẫn phải thử và giữ",
+    "from": 1,
+    "to": 2
+   }
+  ],
+  "pause": 0.4
+ },
+ "11": {
+  "c": [
+   {
+    "t": "\"Dựng xong chưa có nghĩa là phải mở. Mở rồi phải đóng lại được.\"",
+    "w0": 0,
+    "rate": 0.2
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "Tập sau:\nLời hứa với xóm bên",
+    "w0": 0
+   }
+  ]
+ }
+}

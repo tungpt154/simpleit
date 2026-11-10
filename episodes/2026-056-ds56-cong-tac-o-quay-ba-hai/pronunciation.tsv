@@ -1,0 +1,12 @@
+term	tts	status	note
+feature flag		ear?	Nhịp 6. Cụm tiếng Anh; series pronunciation.tsv đang untested; cần nghe.
+kill switch		ear?	Nhịp 8. Cụm tiếng Anh; series đang untested; cần nghe.
+release		ear?	Nhịp 7. Đối lập với deploy (đã ok); series đang untested; cần nghe.
+deploy		ear?	Nhịp 7. Series ok; vẫn nghe lại trong câu "gọi là deploy".
+cần gạt		ear?	Nhịp 4, 5, 6. ASR có thể nghe "cần gạc"/"cần rạt"; cần nghe.
+gạt		ear?	Nhịp 4. Cần nghe.
+đậy		ear?	Nhịp 4, 10. ASR có thể nghe "đây"; cần nghe.
+nắp đậy		ear?	Nhịp 4, 10. Cần nghe.
+gỡ		ear?	Nhịp 5, 9. Cần nghe.
+bán chịu		ear?	Nhịp 1. Cần nghe.
+công tắc		ear?	Nhịp 6-9. ASR có thể nghe "công tặc"; cần nghe.

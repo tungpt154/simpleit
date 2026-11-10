@@ -3,8 +3,8 @@
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
-- **Ghi chú 2026-11-03:** script đổi theo concept xóm (nhịp 1, 2, 12 đổi VO) — cần fact-check lại; kết quả dưới là của v1.1.
-- **Kết quả vòng 1:** **passed** (0 blocker · 0 major · 8 minor) · **Vòng 2 (script v1.1):** **passed** (0 blocker · 0 major · 2 minor mới, N1–N2) — xem mục "Vòng 2" cuối file
+- **Ghi chú 2026-11-11:** vòng 3 đã kiểm lại script v1.2 (concept xóm) — passed, xem mục "Vòng 3" cuối file.
+- **Kết quả vòng 1:** **passed** (0 blocker · 0 major · 8 minor) · **Vòng 2 (script v1.1):** **passed** (0 blocker · 0 major · 2 minor mới, N1–N2) — xem mục "Vòng 2" cuối file · **Vòng 3 (v1.2):** **passed** (0 blocker · 0 major)
 
 Phương pháp: mình tự mở lại nguồn, không dựa vào phần tóm tắt của researcher. Bản tải tạm nằm ngoài repo (`/private/var/folders/.../opencode/fc56/`).
 - **S1** (OpenFeature, Glossary): webfetch. Có nguyên văn "alternative codepaths within a deployed piece of software, which is conditionally executed at runtime, based on a rule set"; Targeting; Flag Management System; Static-context ("cached evaluations are no longer valid and must be re-evaluated"). Trang giới thiệu đặc tả không hiển thị số phiên bản đặc tả, chỉ có các mức Experimental/Hardening/Stable.
@@ -144,3 +144,35 @@ Không có blocker hay major. Hai minor nhỏ, ghi chú storyboard:
 ### Tổng kết vòng 2
 - Blocker: 0 · Major: 0 · Minor: 2 mới (N1–N2); F1–F8 đã sửa đúng.
 - **Verdict: passed.** Có thể sang storyboard. Lưu ý: ds55 và ds57 vẫn `fact_check: pending`; đối chiếu lại hình teaser ds55 nhịp 13 khi ds55 qua fact-check.
+
+---
+
+## Vòng 3 (script v1.2, concept xóm 2026-11-03)
+
+- **Script đã kiểm:** script.vi.md (v1.2) · **Người kiểm:** fact-checker độc lập · **Ngày:** 2026-11-11 · **Kết quả: passed** (0 blocker · 0 major · 0 minor mới; còn 2 ghi chú nhẹ cho storyboard/publisher).
+- **Bản so sánh:** v1.1 lấy từ git `ab85508` (bản vòng 2 đã kiểm; `6c04054` là bản v1.2 hiện tại). Diff từng dòng 12 nhịp bảng kịch bản (so khớp nguyên dòng):
+  - **Giống hệt:** nhịp 3, 5, 6, 7, 8, 9, 10 (toàn bộ VO, on-screen, visual, nhãn). Mọi khẳng định kỹ thuật (feature flag, deploy ≠ release, kill switch "từ lúc ấy", nợ kỹ thuật "dễ thành", "phải thử và giữ") không đổi một chữ, nên kết quả F1–F8 và kiểm nguồn S1, S3–S5, S8–S11 của vòng 1–2 vẫn còn hiệu lực. Không có khẳng định kỹ thuật mới hoặc đổi nghĩa nên không cần mở lại nguồn; mình không dựa vào tóm tắt, mà dựa vào việc diff chứng minh văn bản được kiểm không đổi.
+  - **Đổi (chỉ lớp truyện, toàn ASSUMPTION):**
+
+| Nhịp | Đổi gì | Verdict |
+|---|---|---|
+| 1 | VO "cho làng khác" → "cho xóm khác"; visual "chợ thị trấn" → "chợ xóm Chợ", biển "bán chịu xóm khác" | OK. Khớp teaser ds55 nhịp 13 hiện tại ("bán chịu cho xóm khác … chưa ai dám mở", biển "bán chịu xóm khác" phủ vải) và outline-s2 hàng 55 cột "Mầm tập sau". |
+| 2 | Bỏ câu "Thị trấn Đình Sinh năm ấy có gần mười chín nghìn người."; cartouche → "Làng Đình Sinh"; "chợ thị trấn" → "chợ xóm Chợ"; tờ lệ "cho xóm khác" | OK. Hết mốc dân số (season-2 §1, §3); không còn "thị trấn". VO còn một câu, vẫn đúng ý "sai một quầy thì sửa một quầy". |
+| 4 | Chỉ visual: tấm "bán chịu cho xóm khác" | OK. |
+| 11 | Chỉ visual: "khách xóm khác" | OK. |
+| 12 | VO "các làng hỏi" → "các xóm hỏi"; on-screen "Lời hứa với làng bên" → "Lời hứa với xóm bên"; ông Gốm/bà Chè/ông Chài → ông Sành/bà Thơm/ông Kình | OK. Khớp nguyên văn outline-s2 hàng 56 cột "Mầm tập sau" ("Các xóm hỏi: 'Đình Sinh hứa giao hàng trong bao lâu?'") và tên tập hàng 57 ("Lời hứa với xóm bên"). Cast khớp season-2 §4 (ông Sành tạp dề đen viền đỏ; bà Thơm nón lá; ông Kình nón chàm, lưới vắt vai). |
+
+- **Từ cấm mùa 2:** grep toàn script ("thị trấn", "làng khác", "làng bên", "các làng", "nghìn", "19.000", "ông Gốm", "bà Chè", "ông Chài") → chỉ còn trong dòng "Lịch sử sửa" (mô tả bản cũ), không nằm trong VO, on-screen hay visual. "Khác với làng ở chỗ…" và "ở làng" (nhịp 10) là câu cố định của bible, không phải từ cấm. Cartouche "Làng Đình Sinh" đúng (một làng, nhiều xóm).
+- **Độ dài:** chạy nguyên lệnh bible §6 `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` trong thư mục tập, locale mặc định → **287** (v1.1 chạy lại từ `ab85508` = 301). Khớp header (287), ≤ 330. Ước ~82s ở 220 âm tiết/phút (thực tế ngắn hơn, ~78s; nằm trong 70–90s), chưa gồm outro. Do đã bỏ một câu và đổi VO nên cần thu lại VO cả tập; bấm giờ ở QA.
+- **Nhãn FACT / OPINION / EXPERIENCE / ASSUMPTION:** nhịp 1–5, 12 ASSUMPTION; 6–10 FACT có ID nguồn; 11 OPINION (câu kết series, đúng kỹ thuật). Không có EXPERIENCE nên không áp ẩn danh hoá thật; không PII, không tên khách hàng/công ty/sản phẩm/hãng, không số liệu trên màn hình, không code, không nội dung tấn công (luật 9). Đạt.
+- **Hook và tiêu đề:** hook nhịp 1 vẫn được nhịp 3–4 chứng minh; "Công tắc ở quầy bà Hai" không clickbait; không hứa an toàn tuyệt đối. Đạt.
+- **Teaser:** VO nhịp 12 và on-screen khớp hàng 56/57. Khớp ds57 nhịp 1–2 hiện tại (ông Sành, biển "Mọi đơn giao trong ngày", "Làng giờ có năm xóm"). Không mâu thuẫn.
+- **⚠ notes §6:** ⚠1 ("từ lúc ấy", dòng ghi vẫn trong sổ), ⚠2, ⚠3 ("dễ thành"), ⚠4, ⚠5, ⚠6 không đổi, vẫn giữ.
+
+### Ghi chú (không phải lỗi)
+- **Storyboard:** (a) hình nhịp 1 phải nối với ds55 nhịp 13 (biển phủ vải, "bán chịu xóm khác"); ds55 hiện v1.3 và `fact_check` vẫn `pending`, nên đối chiếu lại hình khi ds55 qua gate (tiếp N1 vòng 2, "v1.1/v1.2" trong ghi chú script lỗi thời, nội dung không ảnh hưởng). (b) Giữ thứ tự vải trước, cần gạt hiện sau (N2). (c) Ba trưởng xóm đứng chung khung với bà Hai ở nhịp 12 không trùng màu khăn đội đưa tin. (d) Chỉ chữ có trong script mới lên màn hình; không thêm số dân, "thị trấn".
+- **Publisher:** caption phải giữ ít nhất một link hạng A (season-2 §2 #2): ưu tiên S3/S4/S5 (Microsoft Learn, AWS) cho deploy ≠ release và kill switch; nêu S8 (MSR 2016) cho nợ kỹ thuật; không dùng OpenFeature làm nguồn cho ba ý trọng tâm (S1 chỉ cho định nghĩa flag). Nhãn "Mùa 2" theo ds30 đã có cơ sở.
+- **Phụ thuộc:** ds55 và ds57 `fact_check` vẫn `pending`; không chặn ds56 vì hình/teaser đã khớp chữ hiện tại.
+
+### Tổng kết vòng 3
+- Blocker: 0 · Major: 0 · Minor: 0 mới. **Verdict: passed.** Sang storyboard.

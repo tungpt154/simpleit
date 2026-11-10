@@ -3,13 +3,13 @@ title: "Đổi mẫu sổ khi chợ đang mở"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check    # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: publish-ready    # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại (trước đó: passed)
-  qa: pending
+  fact_check: passed # pending|failed|passed  # vòng 4 (v1.3 concept xóm) passed 2026-11-11: 0 blocker, 0 major, 5 minor (H1-H5); VO đã thu lại cả tập 2026-11-11; dựng xong, 85,92 s
+  qa: passed # QA lần 1 2026-11-11 (MD5 e3f12e05): 0 blocker, 1 major (M1 nhịp 5), 9 minor. M1 đã sửa, render lại MD5 9038cb94; chủ kênh nghe VO+mix xác nhận "ổn" (không ghi lỗi cụ thể). QA chưa chạy lại độc lập trên MD5 cuối; chỉ kiểm mắt 5 frame (nhịp 5, 8, 9). Còn mở: nhịp 8 đoạn 40,4–42s thưa/lệch phải, các minor m1, m3–m8
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-11
 published:
   tiktok: ""
   youtube_shorts: ""

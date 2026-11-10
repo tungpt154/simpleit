@@ -1,0 +1,8 @@
+term	tts	status	note
+zero-downtime schema migration		ear?	Nhịp 7. Cụm tiếng Anh dài, 'schema' dễ đọc sai; nghe trực tiếp (series untested).
+expand		ear?	Nhịp 8. Nghe trực tiếp.
+contract		ear?	Nhịp 8. Danh từ/động từ tiếng Anh; series ok theo ASR, vẫn nghe lại.
+backfill		ear?	Nhịp 8. Từ ghép dễ đọc sai; nghe trực tiếp.
+backward compatibility		ear?	Nhịp 9. Series ok theo ASR; nghe lại.
+xóm		ear?	Nhịp 2, 3, 4, 13. ASR có thể nghe 'sóm'; nghe trực tiếp.
+cụ Bá bảo		ear?	Nhịp 4. ds53 ASR nghe 'bạo'; nghe trực tiếp.

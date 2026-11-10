@@ -1,0 +1,261 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Thêm một ô ·\nkhông đóng chợ được",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 6
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Làng Đình Sinh",
+    "w0": 0
+   },
+   {
+    "t": "Sổ nợ: Tên",
+    "w0": 8
+   }
+  ]
+ },
+ "3": {
+  "c": [
+   {
+    "t": "Tên → Tên + Xóm",
+    "w0": 0
+   },
+   {
+    "t": "không đóng chợ\nđể chép lại",
+    "w0": 8
+   },
+   {
+    "t": "quầy cũ + quầy mới:\ncùng một cuốn sổ",
+    "w0": 17
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 0
+   },
+   {
+    "t": "Trước hết: thêm ô\n\"Xóm\", để trống",
+    "w0": 6
+   },
+   {
+    "t": "Ô \"Tên\": giữ nguyên",
+    "w0": 15
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "Trước hết:\nthêm ô mới",
+    "w0": 0
+   },
+   {
+    "t": "Rồi: chép dần\ndòng cũ",
+    "w0": 6
+   },
+   {
+    "t": "Rồi: chuyển sang\nđọc ô mới",
+    "w0": 15
+   },
+   {
+    "t": "Rồi: ngừng ghi ô cũ",
+    "w0": 23
+   }
+  ],
+  "small": [
+   {
+    "t": "Rồi: quầy mới ghi cả hai ô",
+    "from": 0,
+    "to": 1
+   },
+   {
+    "t": "Cuối cùng: bỏ ô cũ",
+    "from": 3,
+    "to": 4
+   }
+  ]
+ },
+ "6": {
+  "c": [
+   {
+    "t": "Các bước trước:\nquầy cũ + quầy mới\nđều dùng được",
+    "w0": 0,
+    "size": 52
+   },
+   {
+    "t": "Giá: nhiều bước ·\nkéo dài · giữ hai ô",
+    "w0": 8,
+    "size": 52
+   }
+  ],
+  "small": [
+   {
+    "t": "bước cuối, bỏ ô cũ: chỉ khi không còn quầy cũ dùng",
+    "from": 0,
+    "to": 2
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 3
+   },
+   {
+    "t": "ZERO-DOWNTIME\nSCHEMA MIGRATION",
+    "w0": 11
+   }
+  ]
+ },
+ "8": {
+  "c": [
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 6
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 15
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 21
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 26
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "backward compatibility\n= tương thích ngược",
+    "w0": 0,
+    "size": 52
+   },
+   {
+    "t": "bản cũ và bản mới\ncùng chạy",
+    "w0": 8,
+    "size": 52
+   },
+   {
+    "t": "bước bỏ cuối:\nchỉ khi bản cũ đã hết",
+    "w0": 16,
+    "size": 52
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "Giá: nhiều bước ·\nkéo dài ·\ngiữ hai cấu trúc",
+    "w0": 0,
+    "size": 52
+   },
+   {
+    "t": "bỏ dở bước cuối →\ncó thể tệ hơn lúc đầu",
+    "w0": 12,
+    "size": 52
+   },
+   {
+    "t": "bỏ cấu trúc cũ:\nrất khó quay lại",
+    "w0": 22,
+    "size": 52
+   }
+  ]
+ },
+ "11": {
+  "c": [
+   {
+    "t": "Khác với làng:",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 14
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 20
+   }
+  ],
+  "small": [
+   {
+    "t": "có lệnh phải khoá hoặc chép lại cả table",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "t": "thêm cột có DEFAULT không-volatile: không chép lại table, nên nhanh (PostgreSQL 11 trở lên)",
+    "from": 2,
+    "to": 4
+   },
+   {
+    "t": "tuỳ lệnh, tuỳ hệ thống",
+    "from": 3,
+    "to": 4
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "\"Đổi sổ khi chợ đang mở thì phải đổi từng bước, bước nào cũng dùng được.\"",
+    "w0": 0,
+    "rate": 0.2
+   }
+  ]
+ },
+ "13": {
+  "c": [
+   {
+    "t": "Tập sau:\nCông tắc ở quầy bà Hai",
+    "w0": 0,
+    "size": 52
+   },
+   {
+    "hold": true,
+    "w": 1.8,
+    "w0": 8
+   }
+  ]
+ }
+}

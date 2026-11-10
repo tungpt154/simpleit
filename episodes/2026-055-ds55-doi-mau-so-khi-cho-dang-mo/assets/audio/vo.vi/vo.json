@@ -1,0 +1,191 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 85.43,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Thêm một ô vào sổ nợ. Mà không được đóng chợ.",
+      "tts_text": "Thêm một ô vào sổ nợ. Mà không được đóng chợ.",
+      "start": 0.0,
+      "duration": 2.64,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Trong làng có mấy người cùng tên Hai, mà sổ nợ chỉ có một ô tên.",
+      "tts_text": "Trong làng có mấy người cùng tên Hai, mà sổ nợ chỉ có một ô tên.",
+      "start": 3.45,
+      "duration": 3.44,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "9–17s",
+      "text": "Phải tách thành hai ô: tên và xóm. Đóng chợ để chép lại sổ thì không được: quầy cũ, quầy mới vẫn cùng đọc, cùng ghi một cuốn sổ.",
+      "tts_text": "Phải tách thành hai ô: tên và xóm. Đóng chợ để chép lại sổ thì không được: quầy cũ, quầy mới vẫn cùng đọc, cùng ghi một cuốn sổ.",
+      "start": 7.19,
+      "duration": 6.96,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 4,
+      "planned": "17–23s",
+      "text": "Cụ Bá bảo: đổi từng bước. Trước hết thêm ô \"xóm\" bên cạnh, để trống. Ô tên giữ nguyên, quầy cũ chẳng hay biết gì.",
+      "tts_text": "Cụ Bá bảo: đổi từng bước. Trước hết thêm ô \"xóm\" bên cạnh, để trống. Ô tên giữ nguyên, quầy cũ chẳng hay biết gì.",
+      "start": 14.45,
+      "duration": 6.16,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "cụ",
+          "khu"
+        ],
+        [
+          "bảo",
+          "bào"
+        ],
+        [
+          "trống",
+          "chống"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "23–31s",
+      "text": "Quầy mới ghi cả hai ô. Ông Lành chép dần dòng cũ sang ô mới. Rồi mọi quầy chuyển sang đọc ô mới. Cuối cùng mới bỏ ô cũ.",
+      "tts_text": "Quầy mới ghi cả hai ô. Ông Lành chép dần dòng cũ sang ô mới. Rồi mọi quầy chuyển sang đọc ô mới. Cuối cùng mới bỏ ô cũ.",
+      "start": 20.91,
+      "duration": 6.56,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "đọc",
+          "độc"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "31–39s",
+      "text": "Quầy cũ dùng được cho tới bước cuối. Giá: nhiều bước, kéo dài, sổ giữ cả hai ô một thời gian.",
+      "tts_text": "Quầy cũ dùng được cho tới bước cuối. Giá: nhiều bước, kéo dài, sổ giữ cả hai ô một thời gian.",
+      "start": 27.97,
+      "duration": 4.8,
+      "seed": 3,
+      "asr_diffs": [
+        [
+          "ô",
+          "ôm"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "39–46s",
+      "text": "Trong hệ thống, đổi cấu trúc dữ liệu mà vẫn chạy gọi là zero-downtime schema migration, đổi mà không dừng hệ thống.",
+      "tts_text": "Trong hệ thống, đổi cấu trúc dữ liệu mà vẫn chạy gọi là zero-downtime schema migration, đổi mà không dừng hệ thống.",
+      "start": 33.52,
+      "duration": 6.56,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "planned": "46–55s",
+      "text": "Thường làm kiểu expand rồi contract: thêm cấu trúc mới trước, ghi cả hai nơi, backfill, chép dữ liệu cũ sang, chuyển sang đọc cái mới, ngừng ghi cái cũ, bỏ cái cũ sau cùng.",
+      "tts_text": "Thường làm kiểu expand rồi contract: thêm cấu trúc mới trước, ghi cả hai nơi, backfill, chép dữ liệu cũ sang, chuyển sang đọc cái mới, ngừng ghi cái cũ, bỏ cái cũ sau cùng.",
+      "start": 40.38,
+      "duration": 9.04,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "thường",
+          "cường"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "55–60s",
+      "text": "Các bước trước đều phải tương thích ngược: bản cũ và bản mới cùng chạy được. Riêng bước bỏ cuối chỉ làm khi bản cũ đã hết.",
+      "tts_text": "Các bước trước đều phải tương thích ngược: bản cũ và bản mới cùng chạy được. Riêng bước bỏ cuối chỉ làm khi bản cũ đã hết.",
+      "start": 49.72,
+      "duration": 6.0,
+      "seed": 3,
+      "asr_diffs": [
+        [
+          "riêng",
+          "dương"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "60–68s",
+      "text": "Cái giá: nhiều bước, kéo dài, giữ hai cấu trúc cùng lúc. Bỏ dở bước cuối có thể tệ hơn lúc đầu. Và bỏ cấu trúc cũ thì rất khó quay lại.",
+      "tts_text": "Cái giá: nhiều bước, kéo dài, giữ hai cấu trúc cùng lúc. Bỏ dở bước cuối có thể tệ hơn lúc đầu. Và bỏ cấu trúc cũ thì rất khó quay lại.",
+      "start": 56.41,
+      "duration": 8.0,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "dở",
+          "rỡ"
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "planned": "68–75s",
+      "text": "Khác với làng ở chỗ: sổ thật có lệnh đổi cấu trúc phải khoá hoặc chép lại cả cuốn sổ. Tuỳ lệnh, tuỳ hệ thống.",
+      "tts_text": "Khác với làng ở chỗ: sổ thật có lệnh đổi cấu trúc phải khoá hoặc chép lại cả cuốn sổ. Tuỳ lệnh, tuỳ hệ thống.",
+      "start": 65.64,
+      "duration": 6.08,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "khác với làng ở",
+          "a v là người"
+        ]
+      ]
+    },
+    {
+      "beat": 12,
+      "planned": "75–80s",
+      "text": "Đổi sổ khi chợ đang mở thì phải đổi từng bước, bước nào cũng dùng được.",
+      "tts_text": "Đổi sổ khi chợ đang mở thì phải đổi từng bước, bước nào cũng dùng được.",
+      "start": 74.21,
+      "duration": 3.44,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 13,
+      "planned": "80–85s",
+      "text": "Nhưng rồi… cách bán chịu cho xóm khác đã dựng xong ở mọi quầy, mà chưa ai dám mở.",
+      "tts_text": "Nhưng rồi… cách bán chịu cho xóm khác đã dựng xong ở mọi quầy, mà chưa ai dám mở.",
+      "start": 77.95,
+      "duration": 4.56,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 14,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 83.11,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

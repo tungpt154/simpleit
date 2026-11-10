@@ -1,0 +1,213 @@
+{
+  "total": 76.17,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–4s",
+      "text": "Cách bán chịu cho xóm khác đã dựng xong ở mọi quầy. Chưa quầy nào dám mở.",
+      "tts_text": "Cách bán chịu cho xóm khác đã dựng xong ở mọi quầy. Chưa quầy nào dám mở.",
+      "start": 0.0,
+      "duration": 4.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chịu",
+          "triều"
+        ]
+      ],
+      "end": 4.3,
+      "overlay": "Dựng xong · chưa ai dám mở"
+    },
+    {
+      "beat": 2,
+      "planned": "4–10s",
+      "text": "Cách bán mới sai ở một quầy thì sửa một quầy.",
+      "tts_text": "Cách bán mới sai ở một quầy thì sửa một quầy.",
+      "start": 4.3,
+      "duration": 2.8,
+      "seed": 3,
+      "asr_diffs": [],
+      "end": 7.41,
+      "overlay": "Cartouche: Làng Đình Sinh · sai một quầy → sửa một quầy"
+    },
+    {
+      "beat": 3,
+      "planned": "10–16s",
+      "text": "Mở cho cả chợ một lượt mà sai thì sai khắp nơi. Muốn thu lại, phải dựng lại từng quầy.",
+      "tts_text": "Mở cho cả chợ một lượt mà sai thì sai khắp nơi. Muốn thu lại, phải dựng lại từng quầy.",
+      "start": 7.41,
+      "duration": 4.56,
+      "seed": 3,
+      "asr_diffs": [
+        [
+          "mở",
+          "ở"
+        ]
+      ],
+      "end": 12.27,
+      "overlay": "Mở cả chợ một lượt → sai khắp nơi · thu lại = dựng lại từng quầy"
+    },
+    {
+      "beat": 4,
+      "planned": "16–31s",
+      "text": "Bác Thiết gắn cho mỗi quầy một cần gạt, nối với nắp đậy cách bán mới. Dựng xong, nắp vẫn đậy. Bà Hai gạt mở ở quầy mình trước. Có chuyện, bà gạt đậy lại, không phải dựng lại quầy.",
+      "tts_text": "Bác Thiết gắn cho mỗi quầy một cần gạt, nối với nắp đậy cách bán mới. Dựng xong, nắp vẫn đậy. Bà Hai gạt mở ở quầy mình trước. Có chuyện, bà gạt đậy lại, không phải dựng lại quầy.",
+      "start": 12.27,
+      "duration": 10.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bác thiết",
+          "khoa thiếp"
+        ],
+        [
+          "đậy",
+          "đẩy"
+        ],
+        [
+          "vẫn đậy bà",
+          "vấn đẩy ba"
+        ],
+        [
+          "bà gạt đậy",
+          "ba ga đẩy"
+        ]
+      ],
+      "end": 22.65,
+      "overlay": "Cần gạt ở mỗi quầy · dựng xong, nắp vẫn đậy · bà Hai mở trước · có chuyện → gạt đậy lại, không dựng lại quầy"
+    },
+    {
+      "beat": 5,
+      "planned": "31–40s",
+      "text": "Cái giá: cần gạt đã dùng xong mà không gỡ thì quầy đầy cần gạt, không ai nhớ cái nào để làm gì.",
+      "tts_text": "Cái giá: cần gạt đã dùng xong mà không gỡ thì quầy đầy cần gạt, không ai nhớ cái nào để làm gì.",
+      "start": 22.65,
+      "duration": 4.96,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 29.23,
+      "overlay": "Giá: cần gạt không gỡ → quầy đầy cần gạt, không ai nhớ cái nào để làm gì"
+    },
+    {
+      "beat": 6,
+      "planned": "40–48s",
+      "text": "Trong hệ thống, cần gạt ấy là feature flag, công tắc tính năng. Chương trình mang sẵn cả hai đường chạy; công tắc chọn đường nào chạy, lúc đang chạy.",
+      "tts_text": "Trong hệ thống, cần gạt ấy là feature flag, công tắc tính năng. Chương trình mang sẵn cả hai đường chạy; công tắc chọn đường nào chạy, lúc đang chạy.",
+      "start": 29.23,
+      "duration": 8.24,
+      "seed": 2,
+      "asr_diffs": [],
+      "end": 37.77,
+      "overlay": "FEATURE FLAG · công tắc tính năng · đường cũ · đường mới · chọn lúc đang chạy"
+    },
+    {
+      "beat": 7,
+      "planned": "48–57s",
+      "text": "Đưa tính năng lên môi trường thật gọi là deploy. Cho người dùng dùng được gọi là release. Có công tắc thì hai việc ấy tách rời, và mở được cho một nhóm nhỏ trước.",
+      "tts_text": "Đưa tính năng lên môi trường thật gọi là deploy. Cho người dùng dùng được gọi là release. Có công tắc thì hai việc ấy tách rời, và mở được cho một nhóm nhỏ trước.",
+      "start": 37.77,
+      "duration": 8.16,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "đưa",
+          "thử"
+        ],
+        [
+          "tắc",
+          "tác"
+        ]
+      ],
+      "end": 46.23,
+      "overlay": "deploy = đưa lên môi trường thật · release = cho người dùng dùng · hai việc tách rời · mở cho một nhóm nhỏ trước"
+    },
+    {
+      "beat": 8,
+      "planned": "57–64s",
+      "text": "Tính năng lỗi thì tắt công tắc: từ lúc ấy quay về cách cũ, không phải dựng lại bản cũ. Gọi là kill switch.",
+      "tts_text": "Tính năng lỗi thì tắt công tắc: từ lúc ấy quay về cách cũ, không phải dựng lại bản cũ. Gọi là kill switch.",
+      "start": 46.23,
+      "duration": 6.24,
+      "seed": 3,
+      "asr_diffs": [
+        [
+          "kill",
+          "q"
+        ]
+      ],
+      "end": 52.77,
+      "overlay": "KILL SWITCH · tắt công tắc → từ lúc ấy quay về cách cũ · không dựng lại bản cũ"
+    },
+    {
+      "beat": 9,
+      "planned": "64–70s",
+      "text": "Đổi lại, thêm đường phải thử. Và công tắc mở cho mọi người rồi mà không gỡ thì dễ thành nợ kỹ thuật.",
+      "tts_text": "Đổi lại, thêm đường phải thử. Và công tắc mở cho mọi người rồi mà không gỡ thì dễ thành nợ kỹ thuật.",
+      "start": 52.77,
+      "duration": 5.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "đổi",
+          "đối"
+        ]
+      ],
+      "end": 58.47,
+      "overlay": "Giá: thêm đường phải thử · công tắc đã mở cho mọi người, không gỡ → dễ thành nợ kỹ thuật (technical debt)"
+    },
+    {
+      "beat": 10,
+      "planned": "70–76s",
+      "text": "Khác với làng ở chỗ: ở làng, nắp đậy là xong. Trong hệ thống, đường đang tắt vẫn nằm trong chương trình, vẫn phải thử và giữ.",
+      "tts_text": "Khác với làng ở chỗ: ở làng, nắp đậy là xong. Trong hệ thống, đường đang tắt vẫn nằm trong chương trình, vẫn phải thử và giữ.",
+      "start": 58.47,
+      "duration": 6.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khác",
+          "khắp"
+        ]
+      ],
+      "end": 65.97,
+      "overlay": "Khác với làng: ở làng, nắp đậy là xong · trong hệ thống, đường đang tắt vẫn nằm trong chương trình, vẫn phải thử và giữ"
+    },
+    {
+      "beat": 11,
+      "planned": "76–80s",
+      "text": "Dựng xong chưa có nghĩa là phải mở. Mở rồi phải đóng lại được.",
+      "tts_text": "Dựng xong chưa có nghĩa là phải mở. Mở rồi phải đóng lại được.",
+      "start": 65.97,
+      "duration": 3.12,
+      "seed": 3,
+      "asr_diffs": [],
+      "end": 69.39,
+      "overlay": "Cartouche đỏ son: \"Dựng xong chưa có nghĩa là phải mở. Mở rồi phải đóng lại được.\""
+    },
+    {
+      "beat": 12,
+      "planned": "80–84s",
+      "text": "Nhưng rồi… các xóm hỏi: Đình Sinh hứa giao hàng trong bao lâu?",
+      "tts_text": "Nhưng rồi… các xóm hỏi: Đình Sinh hứa giao hàng trong bao lâu?",
+      "start": 69.39,
+      "duration": 3.36,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 73.35,
+      "overlay": "Tập sau: Lời hứa với xóm bên"
+    },
+    {
+      "beat": 13,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 73.35,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 76.17,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

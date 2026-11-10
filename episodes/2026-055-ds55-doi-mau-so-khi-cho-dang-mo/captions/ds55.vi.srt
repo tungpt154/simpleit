@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:02,880
+Thêm một ô vào sổ nợ. Mà không được đóng chợ.
+
+2
+00:00:03,450 --> 00:00:05,270
+Trong làng có mấy người cùng tên Hai,
+
+3
+00:00:05,270 --> 00:00:07,130
+mà sổ nợ chỉ có một ô tên.
+
+4
+00:00:07,190 --> 00:00:09,570
+Phải tách thành hai ô: tên và xóm.
+
+5
+00:00:09,570 --> 00:00:11,850
+Đóng chợ để chép lại sổ thì không được: quầy cũ,
+
+6
+00:00:11,850 --> 00:00:14,390
+quầy mới vẫn cùng đọc, cùng ghi một cuốn sổ.
+
+7
+00:00:14,450 --> 00:00:16,130
+Cụ Bá bảo: đổi từng bước.
+
+8
+00:00:16,130 --> 00:00:18,390
+Trước hết thêm ô "xóm" bên cạnh, để trống.
+
+9
+00:00:18,390 --> 00:00:20,850
+Ô tên giữ nguyên, quầy cũ chẳng hay biết gì.
+
+10
+00:00:20,910 --> 00:00:23,490
+Quầy mới ghi cả hai ô. Ông Lành chép dần dòng cũ
+
+11
+00:00:23,490 --> 00:00:26,350
+sang ô mới. Rồi mọi quầy chuyển sang đọc ô mới.
+
+12
+00:00:26,350 --> 00:00:27,710
+Cuối cùng mới bỏ ô cũ.
+
+13
+00:00:27,970 --> 00:00:30,190
+Quầy cũ dùng được cho tới bước cuối. Giá: nhiều
+
+14
+00:00:30,190 --> 00:00:33,010
+bước, kéo dài, sổ giữ cả hai ô một thời gian.
+
+15
+00:00:33,520 --> 00:00:35,640
+Trong hệ thống, đổi cấu trúc dữ liệu mà vẫn
+
+16
+00:00:35,640 --> 00:00:38,760
+chạy gọi là zero-downtime schema migration,
+
+17
+00:00:38,760 --> 00:00:40,320
+đổi mà không dừng hệ thống.
+
+18
+00:00:40,380 --> 00:00:42,940
+Thường làm kiểu expand rồi contract: thêm cấu trúc
+
+19
+00:00:42,940 --> 00:00:45,240
+mới trước, ghi cả hai nơi, backfill,
+
+20
+00:00:45,240 --> 00:00:47,460
+chép dữ liệu cũ sang, chuyển sang đọc cái mới,
+
+21
+00:00:47,460 --> 00:00:49,660
+ngừng ghi cái cũ, bỏ cái cũ sau cùng.
+
+22
+00:00:49,720 --> 00:00:50,960
+Các bước trước đều phải tương thích
+
+23
+00:00:50,960 --> 00:00:53,400
+ngược: bản cũ và bản mới cùng chạy được.
+
+24
+00:00:53,400 --> 00:00:55,960
+Riêng bước bỏ cuối chỉ làm khi bản cũ đã hết.
+
+25
+00:00:56,410 --> 00:00:59,250
+Cái giá: nhiều bước, kéo dài, giữ hai cấu trúc
+
+26
+00:00:59,250 --> 00:01:01,930
+cùng lúc. Bỏ dở bước cuối có thể tệ hơn lúc đầu.
+
+27
+00:01:01,930 --> 00:01:04,650
+Và bỏ cấu trúc cũ thì rất khó quay lại.
+
+28
+00:01:05,640 --> 00:01:07,760
+Khác với làng ở chỗ: sổ thật có lệnh đổi
+
+29
+00:01:07,760 --> 00:01:10,340
+cấu trúc phải khoá hoặc chép lại cả cuốn sổ.
+
+30
+00:01:10,340 --> 00:01:11,960
+Tuỳ lệnh, tuỳ hệ thống.
+
+31
+00:01:14,210 --> 00:01:16,610
+Đổi sổ khi chợ đang mở thì phải đổi từng bước,
+
+32
+00:01:16,610 --> 00:01:17,890
+bước nào cũng dùng được.
+
+33
+00:01:17,950 --> 00:01:19,930
+Nhưng rồi… cách bán chịu cho xóm khác
+
+34
+00:01:19,930 --> 00:01:22,750
+đã dựng xong ở mọi quầy, mà chưa ai dám mở.
+
+35
+00:01:23,110 --> 00:01:25,670
+Follow kênh và ấn thích để không bỏ lỡ video mới!

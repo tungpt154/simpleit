@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:02,880
+Cách bán chịu cho xóm khác đã dựng xong ở mọi quầy.
+
+2
+00:00:02,880 --> 00:00:04,240
+Chưa quầy nào dám mở.
+
+3
+00:00:04,300 --> 00:00:07,340
+Cách bán mới sai ở một quầy thì sửa một quầy.
+
+4
+00:00:07,410 --> 00:00:10,150
+Mở cho cả chợ một lượt mà sai thì sai khắp nơi.
+
+5
+00:00:10,150 --> 00:00:12,210
+Muốn thu lại, phải dựng lại từng quầy.
+
+6
+00:00:12,270 --> 00:00:14,350
+Bác Thiết gắn cho mỗi quầy một cần gạt,
+
+7
+00:00:14,350 --> 00:00:16,790
+nối với nắp đậy cách bán mới. Dựng xong,
+
+8
+00:00:16,790 --> 00:00:19,650
+nắp vẫn đậy. Bà Hai gạt mở ở quầy mình trước.
+
+9
+00:00:19,650 --> 00:00:22,590
+Có chuyện, bà gạt đậy lại, không phải dựng lại quầy.
+
+10
+00:00:22,650 --> 00:00:25,090
+Cái giá: cần gạt đã dùng xong mà không gỡ thì
+
+11
+00:00:25,090 --> 00:00:27,850
+quầy đầy cần gạt, không ai nhớ cái nào để làm gì.
+
+12
+00:00:29,230 --> 00:00:32,570
+Trong hệ thống, cần gạt ấy là feature flag, công tắc
+
+13
+00:00:32,570 --> 00:00:35,230
+tính năng. Chương trình mang sẵn cả hai đường chạy;
+
+14
+00:00:35,230 --> 00:00:37,710
+công tắc chọn đường nào chạy, lúc đang chạy.
+
+15
+00:00:37,770 --> 00:00:40,190
+Đưa tính năng lên môi trường thật gọi là deploy.
+
+16
+00:00:40,190 --> 00:00:42,290
+Cho người dùng dùng được gọi là release.
+
+17
+00:00:42,290 --> 00:00:44,070
+Có công tắc thì hai việc ấy tách rời,
+
+18
+00:00:44,070 --> 00:00:46,170
+và mở được cho một nhóm nhỏ trước.
+
+19
+00:00:46,230 --> 00:00:48,310
+Tính năng lỗi thì tắt công tắc: từ lúc ấy
+
+20
+00:00:48,310 --> 00:00:51,310
+quay về cách cũ, không phải dựng lại bản cũ.
+
+21
+00:00:51,310 --> 00:00:52,710
+Gọi là kill switch.
+
+22
+00:00:52,770 --> 00:00:55,710
+Đổi lại, thêm đường phải thử. Và công tắc mở cho
+
+23
+00:00:55,710 --> 00:00:58,210
+mọi người rồi mà không gỡ thì dễ thành nợ kỹ thuật.
+
+24
+00:00:58,470 --> 00:01:01,610
+Khác với làng ở chỗ: ở làng, nắp đậy là xong.
+
+25
+00:01:01,610 --> 00:01:03,290
+Trong hệ thống, đường đang tắt vẫn nằm
+
+26
+00:01:03,290 --> 00:01:05,510
+trong chương trình, vẫn phải thử và giữ.
+
+27
+00:01:05,970 --> 00:01:07,830
+Dựng xong chưa có nghĩa là phải mở.
+
+28
+00:01:07,830 --> 00:01:09,330
+Mở rồi phải đóng lại được.
+
+29
+00:01:09,390 --> 00:01:11,390
+Nhưng rồi… các xóm hỏi: Đình
+
+30
+00:01:11,390 --> 00:01:12,990
+Sinh hứa giao hàng trong bao lâu?
+
+31
+00:01:13,350 --> 00:01:15,910
+Follow kênh và ấn thích để không bỏ lỡ video mới!

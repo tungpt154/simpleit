@@ -1,0 +1,212 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 2.88,
+    "text": "Thêm một ô vào sổ nợ. Mà không được đóng chợ."
+  },
+  {
+    "beat": 2,
+    "t0": 3.45,
+    "t1": 5.27,
+    "text": "Trong làng có mấy người cùng tên Hai,"
+  },
+  {
+    "beat": 2,
+    "t0": 5.27,
+    "t1": 7.13,
+    "text": "mà sổ nợ chỉ có một ô tên."
+  },
+  {
+    "beat": 3,
+    "t0": 7.19,
+    "t1": 9.57,
+    "text": "Phải tách thành hai ô: tên và xóm."
+  },
+  {
+    "beat": 3,
+    "t0": 9.57,
+    "t1": 11.85,
+    "text": "Đóng chợ để chép lại sổ thì không được: quầy cũ,"
+  },
+  {
+    "beat": 3,
+    "t0": 11.85,
+    "t1": 14.39,
+    "text": "quầy mới vẫn cùng đọc, cùng ghi một cuốn sổ."
+  },
+  {
+    "beat": 4,
+    "t0": 14.45,
+    "t1": 16.13,
+    "text": "Cụ Bá bảo: đổi từng bước."
+  },
+  {
+    "beat": 4,
+    "t0": 16.13,
+    "t1": 18.39,
+    "text": "Trước hết thêm ô \"xóm\" bên cạnh, để trống."
+  },
+  {
+    "beat": 4,
+    "t0": 18.39,
+    "t1": 20.85,
+    "text": "Ô tên giữ nguyên, quầy cũ chẳng hay biết gì."
+  },
+  {
+    "beat": 5,
+    "t0": 20.91,
+    "t1": 23.49,
+    "text": "Quầy mới ghi cả hai ô. Ông Lành chép dần dòng cũ"
+  },
+  {
+    "beat": 5,
+    "t0": 23.49,
+    "t1": 26.35,
+    "text": "sang ô mới. Rồi mọi quầy chuyển sang đọc ô mới."
+  },
+  {
+    "beat": 5,
+    "t0": 26.35,
+    "t1": 27.71,
+    "text": "Cuối cùng mới bỏ ô cũ."
+  },
+  {
+    "beat": 6,
+    "t0": 27.97,
+    "t1": 30.19,
+    "text": "Quầy cũ dùng được cho tới bước cuối. Giá: nhiều"
+  },
+  {
+    "beat": 6,
+    "t0": 30.19,
+    "t1": 33.01,
+    "text": "bước, kéo dài, sổ giữ cả hai ô một thời gian."
+  },
+  {
+    "beat": 7,
+    "t0": 33.52,
+    "t1": 35.64,
+    "text": "Trong hệ thống, đổi cấu trúc dữ liệu mà vẫn"
+  },
+  {
+    "beat": 7,
+    "t0": 35.64,
+    "t1": 38.76,
+    "text": "chạy gọi là zero-downtime schema migration,"
+  },
+  {
+    "beat": 7,
+    "t0": 38.76,
+    "t1": 40.32,
+    "text": "đổi mà không dừng hệ thống."
+  },
+  {
+    "beat": 8,
+    "t0": 40.38,
+    "t1": 42.94,
+    "text": "Thường làm kiểu expand rồi contract: thêm cấu trúc"
+  },
+  {
+    "beat": 8,
+    "t0": 42.94,
+    "t1": 45.24,
+    "text": "mới trước, ghi cả hai nơi, backfill,"
+  },
+  {
+    "beat": 8,
+    "t0": 45.24,
+    "t1": 47.46,
+    "text": "chép dữ liệu cũ sang, chuyển sang đọc cái mới,"
+  },
+  {
+    "beat": 8,
+    "t0": 47.46,
+    "t1": 49.66,
+    "text": "ngừng ghi cái cũ, bỏ cái cũ sau cùng."
+  },
+  {
+    "beat": 9,
+    "t0": 49.72,
+    "t1": 50.96,
+    "text": "Các bước trước đều phải tương thích"
+  },
+  {
+    "beat": 9,
+    "t0": 50.96,
+    "t1": 53.4,
+    "text": "ngược: bản cũ và bản mới cùng chạy được."
+  },
+  {
+    "beat": 9,
+    "t0": 53.4,
+    "t1": 55.96,
+    "text": "Riêng bước bỏ cuối chỉ làm khi bản cũ đã hết."
+  },
+  {
+    "beat": 10,
+    "t0": 56.41,
+    "t1": 59.25,
+    "text": "Cái giá: nhiều bước, kéo dài, giữ hai cấu trúc"
+  },
+  {
+    "beat": 10,
+    "t0": 59.25,
+    "t1": 61.93,
+    "text": "cùng lúc. Bỏ dở bước cuối có thể tệ hơn lúc đầu."
+  },
+  {
+    "beat": 10,
+    "t0": 61.93,
+    "t1": 64.65,
+    "text": "Và bỏ cấu trúc cũ thì rất khó quay lại."
+  },
+  {
+    "beat": 11,
+    "t0": 65.64,
+    "t1": 67.76,
+    "text": "Khác với làng ở chỗ: sổ thật có lệnh đổi"
+  },
+  {
+    "beat": 11,
+    "t0": 67.76,
+    "t1": 70.34,
+    "text": "cấu trúc phải khoá hoặc chép lại cả cuốn sổ."
+  },
+  {
+    "beat": 11,
+    "t0": 70.34,
+    "t1": 71.96,
+    "text": "Tuỳ lệnh, tuỳ hệ thống."
+  },
+  {
+    "beat": 12,
+    "t0": 74.21,
+    "t1": 76.61,
+    "text": "Đổi sổ khi chợ đang mở thì phải đổi từng bước,"
+  },
+  {
+    "beat": 12,
+    "t0": 76.61,
+    "t1": 77.89,
+    "text": "bước nào cũng dùng được."
+  },
+  {
+    "beat": 13,
+    "t0": 77.95,
+    "t1": 79.93,
+    "text": "Nhưng rồi… cách bán chịu cho xóm khác"
+  },
+  {
+    "beat": 13,
+    "t0": 79.93,
+    "t1": 82.75,
+    "text": "đã dựng xong ở mọi quầy, mà chưa ai dám mở."
+  },
+  {
+    "beat": 14,
+    "t0": 83.11,
+    "t1": 85.67,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]
