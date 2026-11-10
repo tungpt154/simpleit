@@ -1,0 +1,215 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Một sáng · năm chợ ·\nmột quả cân mới",
+    "w0": 0,
+    "rate": 0.24
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 8
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Cụ Bá ban ·\nchợ cả năm xóm ·\nmột sáng",
+    "w0": 0,
+    "rate": 0.2
+   },
+   {
+    "hold": true,
+    "w": 1.5,
+    "w0": 10
+   }
+  ]
+ },
+ "3": {
+  "c": [
+   {
+    "t": "",
+    "w0": 0
+   },
+   {
+    "t": "Quả cân lệch →\ncả năm xóm bán sai\nmột ngày",
+    "w0": 15,
+    "rate": 0.22
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "t": "Thử ở một quầy nhỏ trước",
+    "w0": 0
+   },
+   {
+    "t": "bắt mạch: so riêng,\ncùng buổi",
+    "w0": 11
+   },
+   {
+    "hold": true,
+    "w": 1.5,
+    "w0": 26
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "",
+    "w0": 0
+   },
+   {
+    "t": "",
+    "w0": 11
+   },
+   {
+    "t": "Ổn → mở thêm quầy ·\nLệch → thu về",
+    "w0": 23,
+    "rate": 0.26
+   },
+   {
+    "t": "Giá: phải có cách đo\nđể so",
+    "w0": 32,
+    "rate": 0.22
+   }
+  ]
+ },
+ "6": {
+  "c": [
+   {
+    "t": "CANARY RELEASE",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 10
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 20
+   }
+  ],
+  "small": [
+   {
+    "t": "một phần nhỏ người dùng thật nhận bản mới trước",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "t": "canary so với\ncontrol",
+    "w0": 0
+   },
+   {
+    "t": "ổn → progressive\nrollout",
+    "w0": 15
+   },
+   {
+    "t": "lệch → rollback",
+    "w0": 24
+   }
+  ],
+  "small": [
+   {
+    "t": "so riêng từng nhóm",
+    "from": 0,
+    "to": 1
+   }
+  ]
+ },
+ "8": {
+  "c": [
+   {
+    "t": "lỗi chạm\nphần nhỏ hơn",
+    "w0": 0
+   },
+   {
+    "t": "phạm vi ảnh hưởng\ncủa lỗi",
+    "w0": 7
+   },
+   {
+    "t": "blast radius",
+    "w0": 15
+   },
+   {
+    "hold": true,
+    "w": 1.5,
+    "w0": 19
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "Giá: mỗi lần mất\nthêm thời gian",
+    "w0": 0
+   },
+   {
+    "t": "cần hệ thống đo",
+    "w0": 10
+   },
+   {
+    "t": "phần thử đủ lớn,\nđủ lâu",
+    "w0": 15
+   },
+   {
+    "t": "chưa chắc bắt\nmọi lỗi",
+    "w0": 27
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "Khác với làng:",
+    "w0": 0
+   },
+   {
+    "t": "quầy thử và quầy cũ\ncó thể dùng chung\ndữ liệu",
+    "w0": 5,
+    "rate": 0.22
+   },
+   {
+    "t": "→ không cách ly\ntuyệt đối",
+    "w0": 16
+   },
+   {
+    "t": "có hệ không chạy nổi\nhai bản cùng lúc",
+    "w0": 22,
+    "rate": 0.22
+   }
+  ]
+ },
+ "11": {
+  "c": [
+   {
+    "t": "\"Luật mới thì thử ở một quầy trước, đừng thử ở cả năm xóm.\"",
+    "w0": 0,
+    "rate": 0.2
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "Tập sau:\nKhông quay lại được",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.5,
+    "w0": 13
+   }
+  ]
+ }
+}

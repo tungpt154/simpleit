@@ -1,0 +1,212 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 2.12,
+    "text": "Một sáng, năm chợ cùng đổi quả cân."
+  },
+  {
+    "beat": 1,
+    "t0": 2.12,
+    "t1": 4.4,
+    "text": "Chiều đến, cả năm xóm đã bán sai."
+  },
+  {
+    "beat": 2,
+    "t0": 4.46,
+    "t1": 6.84,
+    "text": "Sáng ấy, sau khi nghe các trưởng xóm,"
+  },
+  {
+    "beat": 2,
+    "t0": 6.84,
+    "t1": 9.5,
+    "text": "cụ Bá ban quả cân mới cho chợ cả năm xóm."
+  },
+  {
+    "beat": 3,
+    "t0": 9.56,
+    "t1": 12.56,
+    "text": "Quả cân mới đúc lệch một chút. Đến chiều, bà Hai"
+  },
+  {
+    "beat": 3,
+    "t0": 12.56,
+    "t1": 15.64,
+    "text": "nhẩm tính mới thấy. Cả năm xóm đã bán sai một ngày."
+  },
+  {
+    "beat": 4,
+    "t0": 16.17,
+    "t1": 19.11,
+    "text": "Lần sau, cụ Bá bảo: thử ở một quầy nhỏ trước."
+  },
+  {
+    "beat": 4,
+    "t0": 19.11,
+    "t1": 20.35,
+    "text": "Thầy Phúc bắt mạch quầy ấy,"
+  },
+  {
+    "beat": 4,
+    "t0": 20.35,
+    "t1": 23.13,
+    "text": "so riêng với quầy dùng cân cũ cùng buổi, cùng chợ."
+  },
+  {
+    "beat": 5,
+    "t0": 23.98,
+    "t1": 26.86,
+    "text": "Lần này cân lại lệch. Quầy thử tụt khỏi quầy cũ,"
+  },
+  {
+    "beat": 5,
+    "t0": 26.86,
+    "t1": 29.42,
+    "text": "cụ Bá ra lệnh thu về, các quầy khác vẫn bán đúng."
+  },
+  {
+    "beat": 5,
+    "t0": 29.42,
+    "t1": 31.76,
+    "text": "Ổn thì mở thêm quầy, lệch thì thu về."
+  },
+  {
+    "beat": 5,
+    "t0": 31.76,
+    "t1": 33.42,
+    "text": "Giá: phải có cách đo để so."
+  },
+  {
+    "beat": 6,
+    "t0": 33.48,
+    "t1": 35.74,
+    "text": "Trong hệ thống, đây là canary release,"
+  },
+  {
+    "beat": 6,
+    "t0": 35.74,
+    "t1": 38.18,
+    "text": "phát hành thử: bản mới đến một phần nhỏ người dùng"
+  },
+  {
+    "beat": 6,
+    "t0": 38.18,
+    "t1": 40.44,
+    "text": "thật trước, phần còn lại vẫn dùng bản cũ."
+  },
+  {
+    "beat": 7,
+    "t0": 41.86,
+    "t1": 44.46,
+    "text": "Số đo của phần thử được so riêng với phần còn lại,"
+  },
+  {
+    "beat": 7,
+    "t0": 44.46,
+    "t1": 46.9,
+    "text": "gọi là control. Ổn thì mở rộng dần,"
+  },
+  {
+    "beat": 7,
+    "t0": 46.9,
+    "t1": 48.64,
+    "text": "gọi là progressive rollout."
+  },
+  {
+    "beat": 7,
+    "t0": 48.64,
+    "t1": 50.66,
+    "text": "Lệch thì thu về, gọi là rollback."
+  },
+  {
+    "beat": 8,
+    "t0": 50.72,
+    "t1": 53.34,
+    "text": "Nhờ vậy, lỗi chạm ít người hơn: phạm vi ảnh hưởng"
+  },
+  {
+    "beat": 8,
+    "t0": 53.34,
+    "t1": 56.28,
+    "text": "của lỗi, gọi là blast radius, nhỏ lại. Nhưng vẫn"
+  },
+  {
+    "beat": 8,
+    "t0": 56.28,
+    "t1": 58.72,
+    "text": "là người dùng thật, nên vài người vẫn chịu lỗi."
+  },
+  {
+    "beat": 9,
+    "t0": 58.78,
+    "t1": 60.86,
+    "text": "Cái giá: mỗi lần phát hành mất thêm thời gian,"
+  },
+  {
+    "beat": 9,
+    "t0": 60.86,
+    "t1": 63.42,
+    "text": "phải có hệ thống đo, và phần thử phải đủ lớn,"
+  },
+  {
+    "beat": 9,
+    "t0": 63.42,
+    "t1": 65.02,
+    "text": "đủ lâu mới có tín hiệu."
+  },
+  {
+    "beat": 9,
+    "t0": 65.02,
+    "t1": 67.1,
+    "text": "Canary cũng chưa chắc bắt được mọi lỗi."
+  },
+  {
+    "beat": 10,
+    "t0": 67.16,
+    "t1": 69.76,
+    "text": "Khác với làng ở chỗ: quầy thử và quầy cũ có thể"
+  },
+  {
+    "beat": 10,
+    "t0": 69.76,
+    "t1": 72.5,
+    "text": "dùng chung dữ liệu, nên không cách ly tuyệt đối."
+  },
+  {
+    "beat": 10,
+    "t0": 72.5,
+    "t1": 74.76,
+    "text": "Có hệ còn không chạy nổi hai bản cùng lúc."
+  },
+  {
+    "beat": 11,
+    "t0": 74.82,
+    "t1": 76.64,
+    "text": "Luật mới thì thử ở một quầy trước,"
+  },
+  {
+    "beat": 11,
+    "t0": 76.64,
+    "t1": 78.1,
+    "text": "đừng thử ở cả năm xóm."
+  },
+  {
+    "beat": 12,
+    "t0": 78.16,
+    "t1": 80.36,
+    "text": "Nhưng rồi… lúc thu lại mới biết quả cân cũ"
+  },
+  {
+    "beat": 12,
+    "t0": 80.36,
+    "t1": 82.8,
+    "text": "đã cất kho, mất nửa ngày mới lấy ra."
+  },
+  {
+    "beat": 13,
+    "t0": 83.16,
+    "t1": 85.72,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

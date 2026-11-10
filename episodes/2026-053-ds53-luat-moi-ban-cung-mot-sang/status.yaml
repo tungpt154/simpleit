@@ -3,13 +3,13 @@ title: "Luật mới ban cùng một sáng"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check    # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: publish-ready    # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại (trước đó: passed)
-  qa: pending
+  fact_check: passed # pending|failed|passed  # 2026-11-10: kiểm lại v1.2 (concept xóm) passed, 0 blocker/0 major/5 minor (G1-G5); VO=323; xem fact-check.md Vòng 3
+  qa: passed # 2026-11-10 QA lần 1: 0 blocker/0 major/9 minor (xem qa.md); 2026-11-11 chủ kênh nghe VO+mix, xác nhận "ổn" (không ghi lỗi cụ thể)
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-11
 published:
   tiktok: ""
   youtube_shorts: ""

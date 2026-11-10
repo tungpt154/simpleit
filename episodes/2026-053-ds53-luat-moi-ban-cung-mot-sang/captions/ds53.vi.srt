@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:02,120
+Một sáng, năm chợ cùng đổi quả cân.
+
+2
+00:00:02,120 --> 00:00:04,400
+Chiều đến, cả năm xóm đã bán sai.
+
+3
+00:00:04,460 --> 00:00:06,840
+Sáng ấy, sau khi nghe các trưởng xóm,
+
+4
+00:00:06,840 --> 00:00:09,500
+cụ Bá ban quả cân mới cho chợ cả năm xóm.
+
+5
+00:00:09,560 --> 00:00:12,560
+Quả cân mới đúc lệch một chút. Đến chiều, bà Hai
+
+6
+00:00:12,560 --> 00:00:15,640
+nhẩm tính mới thấy. Cả năm xóm đã bán sai một ngày.
+
+7
+00:00:16,170 --> 00:00:19,110
+Lần sau, cụ Bá bảo: thử ở một quầy nhỏ trước.
+
+8
+00:00:19,110 --> 00:00:20,350
+Thầy Phúc bắt mạch quầy ấy,
+
+9
+00:00:20,350 --> 00:00:23,130
+so riêng với quầy dùng cân cũ cùng buổi, cùng chợ.
+
+10
+00:00:23,980 --> 00:00:26,860
+Lần này cân lại lệch. Quầy thử tụt khỏi quầy cũ,
+
+11
+00:00:26,860 --> 00:00:29,420
+cụ Bá ra lệnh thu về, các quầy khác vẫn bán đúng.
+
+12
+00:00:29,420 --> 00:00:31,760
+Ổn thì mở thêm quầy, lệch thì thu về.
+
+13
+00:00:31,760 --> 00:00:33,420
+Giá: phải có cách đo để so.
+
+14
+00:00:33,480 --> 00:00:35,740
+Trong hệ thống, đây là canary release,
+
+15
+00:00:35,740 --> 00:00:38,180
+phát hành thử: bản mới đến một phần nhỏ người dùng
+
+16
+00:00:38,180 --> 00:00:40,440
+thật trước, phần còn lại vẫn dùng bản cũ.
+
+17
+00:00:41,860 --> 00:00:44,460
+Số đo của phần thử được so riêng với phần còn lại,
+
+18
+00:00:44,460 --> 00:00:46,900
+gọi là control. Ổn thì mở rộng dần,
+
+19
+00:00:46,900 --> 00:00:48,640
+gọi là progressive rollout.
+
+20
+00:00:48,640 --> 00:00:50,660
+Lệch thì thu về, gọi là rollback.
+
+21
+00:00:50,720 --> 00:00:53,340
+Nhờ vậy, lỗi chạm ít người hơn: phạm vi ảnh hưởng
+
+22
+00:00:53,340 --> 00:00:56,280
+của lỗi, gọi là blast radius, nhỏ lại. Nhưng vẫn
+
+23
+00:00:56,280 --> 00:00:58,720
+là người dùng thật, nên vài người vẫn chịu lỗi.
+
+24
+00:00:58,780 --> 00:01:00,860
+Cái giá: mỗi lần phát hành mất thêm thời gian,
+
+25
+00:01:00,860 --> 00:01:03,420
+phải có hệ thống đo, và phần thử phải đủ lớn,
+
+26
+00:01:03,420 --> 00:01:05,020
+đủ lâu mới có tín hiệu.
+
+27
+00:01:05,020 --> 00:01:07,100
+Canary cũng chưa chắc bắt được mọi lỗi.
+
+28
+00:01:07,160 --> 00:01:09,760
+Khác với làng ở chỗ: quầy thử và quầy cũ có thể
+
+29
+00:01:09,760 --> 00:01:12,500
+dùng chung dữ liệu, nên không cách ly tuyệt đối.
+
+30
+00:01:12,500 --> 00:01:14,760
+Có hệ còn không chạy nổi hai bản cùng lúc.
+
+31
+00:01:14,820 --> 00:01:16,640
+Luật mới thì thử ở một quầy trước,
+
+32
+00:01:16,640 --> 00:01:18,100
+đừng thử ở cả năm xóm.
+
+33
+00:01:18,160 --> 00:01:20,360
+Nhưng rồi… lúc thu lại mới biết quả cân cũ
+
+34
+00:01:20,360 --> 00:01:22,800
+đã cất kho, mất nửa ngày mới lấy ra.
+
+35
+00:01:23,160 --> 00:01:25,720
+Follow kênh và ấn thích để không bỏ lỡ video mới!

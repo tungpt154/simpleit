@@ -1,0 +1,259 @@
+{
+  "total": 85.98,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Một sáng, năm chợ cùng đổi quả cân. Chiều đến, cả năm xóm đã bán sai.",
+      "tts_text": "Một sáng, năm chợ cùng đổi quả cân. Chiều đến, cả năm xóm đã bán sai.",
+      "start": 0.0,
+      "duration": 4.16,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "chiều",
+          "cho"
+        ]
+      ],
+      "end": 4.46,
+      "overlay": "Một sáng · năm chợ · một quả cân mới"
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Sáng ấy, sau khi nghe các trưởng xóm, cụ Bá ban quả cân mới cho chợ cả năm xóm.",
+      "tts_text": "Sáng ấy, sau khi nghe các trưởng xóm, cụ Bá ban quả cân mới cho chợ cả năm xóm.",
+      "start": 4.46,
+      "duration": 4.8,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 9.56,
+      "overlay": "Cartouche: Cụ Bá ban · chợ cả năm xóm · một sáng"
+    },
+    {
+      "beat": 3,
+      "planned": "9–16s",
+      "text": "Quả cân mới đúc lệch một chút. Đến chiều, bà Hai nhẩm tính mới thấy. Cả năm xóm đã bán sai một ngày.",
+      "tts_text": "Quả cân mới đúc lệch một chút. Đến chiều, bà Hai nhẩm tính mới thấy. Cả năm xóm đã bán sai một ngày.",
+      "start": 9.56,
+      "duration": 5.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bà",
+          "và"
+        ],
+        [
+          "nhẩm tính",
+          "nhậm kính"
+        ]
+      ],
+      "end": 16.17,
+      "overlay": "Quả cân lệch → cả năm xóm bán sai một ngày"
+    },
+    {
+      "beat": 4,
+      "planned": "16–25s",
+      "text": "Lần sau, cụ Bá bảo: thử ở một quầy nhỏ trước. Thầy Phúc bắt mạch quầy ấy, so riêng với quầy dùng cân cũ cùng buổi, cùng chợ.",
+      "tts_text": "Lần sau, cụ Bá bảo: thử ở một quầy nhỏ trước. Thầy Phúc bắt mạch quầy ấy, so riêng với quầy dùng cân cũ cùng buổi, cùng chợ.",
+      "start": 16.17,
+      "duration": 6.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bảo thử ở",
+          "bạo thừa"
+        ]
+      ],
+      "end": 23.98,
+      "overlay": "Thử ở một quầy nhỏ trước · bắt mạch (ds29): so riêng, cùng buổi"
+    },
+    {
+      "beat": 5,
+      "planned": "25–35s",
+      "text": "Lần này cân lại lệch. Quầy thử tụt khỏi quầy cũ, cụ Bá ra lệnh thu về, các quầy khác vẫn bán đúng. Ổn thì mở thêm quầy, lệch thì thu về. Giá: phải có cách đo để so.",
+      "tts_text": "Lần này cân lại lệch. Quầy thử tụt khỏi quầy cũ, cụ Bá ra lệnh thu về, các quầy khác vẫn bán đúng. Ổn thì mở thêm quầy, lệch thì thu về. Giá: phải có cách đo để so.",
+      "start": 23.98,
+      "duration": 9.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cân",
+          "cần"
+        ],
+        [
+          "quầy",
+          "quay"
+        ],
+        [
+          "quầy",
+          "quay"
+        ],
+        [
+          "thì",
+          "khi"
+        ]
+      ],
+      "end": 33.48,
+      "overlay": "Ổn → mở thêm quầy · Lệch → thu về · Giá: phải có cách đo để so"
+    },
+    {
+      "beat": 6,
+      "planned": "35–42s",
+      "text": "Trong hệ thống, đây là canary release, phát hành thử: bản mới đến một phần nhỏ người dùng thật trước, phần còn lại vẫn dùng bản cũ.",
+      "tts_text": "Trong hệ thống, đây là canary release, phát hành thử: bản mới đến một phần nhỏ người dùng thật trước, phần còn lại vẫn dùng bản cũ.",
+      "start": 33.48,
+      "duration": 6.72,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "canary",
+          "connery"
+        ]
+      ],
+      "end": 41.86,
+      "overlay": "CANARY RELEASE · phát hành thử · một phần nhỏ người dùng thật nhận bản mới trước"
+    },
+    {
+      "beat": 7,
+      "planned": "42–52s",
+      "text": "Số đo của phần thử được so riêng với phần còn lại, gọi là control. Ổn thì mở rộng dần, gọi là progressive rollout. Lệch thì thu về, gọi là rollback.",
+      "tts_text": "Số đo của phần thử được so riêng với phần còn lại, gọi là control. Ổn thì mở rộng dần, gọi là progressive rollout. Lệch thì thu về, gọi là rollback.",
+      "start": 41.86,
+      "duration": 8.56,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 50.72,
+      "overlay": "canary so với control · so riêng từng nhóm · ổn → progressive rollout · lệch → rollback"
+    },
+    {
+      "beat": 8,
+      "planned": "52–59s",
+      "text": "Nhờ vậy, lỗi chạm ít người hơn: phạm vi ảnh hưởng của lỗi, gọi là blast radius, nhỏ lại. Nhưng vẫn là người dùng thật, nên vài người vẫn chịu lỗi.",
+      "tts_text": "Nhờ vậy, lỗi chạm ít người hơn: phạm vi ảnh hưởng của lỗi, gọi là blast radius, nhỏ lại. Nhưng vẫn là người dùng thật, nên vài người vẫn chịu lỗi.",
+      "start": 50.72,
+      "duration": 7.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nhờ",
+          "vì"
+        ],
+        [
+          "lỗi",
+          "lỗ"
+        ],
+        [
+          "vi",
+          "với"
+        ],
+        [
+          "lỗi",
+          "lối"
+        ]
+      ],
+      "end": 58.78,
+      "overlay": "blast radius · phạm vi ảnh hưởng của lỗi · lỗi chạm phần nhỏ hơn"
+    },
+    {
+      "beat": 9,
+      "planned": "59–67s",
+      "text": "Cái giá: mỗi lần phát hành mất thêm thời gian, phải có hệ thống đo, và phần thử phải đủ lớn, đủ lâu mới có tín hiệu. Canary cũng chưa chắc bắt được mọi lỗi.",
+      "tts_text": "Cái giá: mỗi lần phát hành mất thêm thời gian, phải có hệ thống đo, và phần thử phải đủ lớn, đủ lâu mới có tín hiệu. Canary cũng chưa chắc bắt được mọi lỗi.",
+      "start": 58.78,
+      "duration": 8.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cái",
+          "kể"
+        ],
+        [
+          "lỗi",
+          "lối"
+        ]
+      ],
+      "end": 67.16,
+      "overlay": "Giá: mỗi lần mất thêm thời gian · cần hệ thống đo · phần thử đủ lớn, đủ lâu · chưa chắc bắt mọi lỗi"
+    },
+    {
+      "beat": 10,
+      "planned": "67–76s",
+      "text": "Khác với làng ở chỗ: quầy thử và quầy cũ có thể dùng chung dữ liệu, nên không cách ly tuyệt đối. Có hệ còn không chạy nổi hai bản cùng lúc.",
+      "tts_text": "Khác với làng ở chỗ: quầy thử và quầy cũ có thể dùng chung dữ liệu, nên không cách ly tuyệt đối. Có hệ còn không chạy nổi hai bản cùng lúc.",
+      "start": 67.16,
+      "duration": 7.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khác",
+          "khao"
+        ],
+        [
+          "làng",
+          "lặng"
+        ],
+        [
+          "quầy",
+          "quay"
+        ],
+        [
+          "quầy",
+          "quay"
+        ],
+        [
+          "chung",
+          "trung"
+        ]
+      ],
+      "end": 74.82,
+      "overlay": "Khác với làng: quầy thử và quầy cũ có thể dùng chung dữ liệu → không cách ly tuyệt đối · có hệ không chạy nổi hai bản cùng lúc"
+    },
+    {
+      "beat": 11,
+      "planned": "76–80s",
+      "text": "Luật mới thì thử ở một quầy trước, đừng thử ở cả năm xóm.",
+      "tts_text": "Luật mới thì thử ở một quầy trước, đừng thử ở cả năm xóm.",
+      "start": 74.82,
+      "duration": 3.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "luật",
+          "học"
+        ],
+        [
+          "quầy",
+          "quay"
+        ]
+      ],
+      "end": 78.16,
+      "overlay": "Cartouche đỏ son: \"Luật mới thì thử ở một quầy trước, đừng thử ở cả năm xóm.\""
+    },
+    {
+      "beat": 12,
+      "planned": "80–85s",
+      "text": "Nhưng rồi… lúc thu lại mới biết quả cân cũ đã cất kho, mất nửa ngày mới lấy ra.",
+      "tts_text": "Nhưng rồi… lúc thu lại mới biết quả cân cũ đã cất kho, mất nửa ngày mới lấy ra.",
+      "start": 78.16,
+      "duration": 4.4,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 83.16,
+      "overlay": "Tập sau: Không quay lại được"
+    },
+    {
+      "beat": 13,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 83.16,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 85.98,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

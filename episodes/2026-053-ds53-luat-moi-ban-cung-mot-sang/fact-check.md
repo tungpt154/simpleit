@@ -4,6 +4,7 @@
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
 - **Ghi chú 2026-11-03:** script đổi theo concept xóm (nhịp 1, 2, 3, 11 đổi VO) — cần fact-check lại; kết quả dưới là của v1.
+- **Cập nhật 2026-11-10:** đã kiểm lại script v1.2 ở "Vòng 3" cuối file — **passed** (0 blocker · 0 major · 5 minor). Vòng 1–2 giữ nguyên làm lịch sử.
 - **Kết quả:** **passed** (0 blocker · 0 major · 8 minor)
 
 ## Phương pháp
@@ -174,3 +175,69 @@ Các chỗ mới/đổi đã mở lại: vế "nên không cách ly tuyệt đ�
 ## 5. Tổng kết vòng 2
 - Blocker: 0 · Major: 0 · Minor: 3 mới (F9 researcher, F10 header script, F11 housekeeping outline) · F1–F6, F8a đóng; F7 đóng một phần (F9); F8b hoãn publisher-prep.
 - **Verdict vòng 2: passed.** Mọi chỗ mới/đổi đã mở lại nguồn và khớp; lời đọc không có khẳng định quá tay hoặc mâu thuẫn. VO = 327 ≤ 330 theo lệnh bible §6 (nguyên văn, locale mặc định). Nên sửa F9–F11 (chữ trong research/header) nhưng không chặn storyboard.
+
+---
+
+# Vòng 3 — kiểm lại script v1.2 (concept xóm, nhịp 1, 2, 3, 11 đổi VO)
+
+- **Script đã kiểm:** script.vi.md (v1.2, 2026-11-03) + `research/sources.md`, `research/notes.md`, `brief.md`
+- **Người/agent kiểm:** fact-checker (độc lập, phiên riêng, không sửa script)
+- **Ngày:** 2026-11-10
+- **Kết quả:** **passed** (0 blocker · 0 major · 5 minor: G1–G5; F9, F10a, F11 từ vòng 2 vẫn mở, đã gộp vào G3–G4)
+
+## Phương pháp vòng 3
+Đã đọc: CLAUDE.md, docs/07, bible, season-2 (§1 quyền quyết định, §2 tiêu chuẩn, §3 bảng xóm), outline-s2 hàng 52–54 và mục "sắc thái dễ sai" (53 không có mục riêng; 54 = rollback khó khi dữ liệu/schema đã đổi), brief, sources, notes, script v1.2, fact-check cũ, script ds52 (nhịp 14) và ds54 (nhịp 1–5). Tải lại 12 trang nguồn bằng `curl` vào `/tmp/fc53d/` (ngoài repo), bỏ thẻ HTML, tìm 50 chuỗi nguyên văn không phân biệt hoa thường.
+
+| Nguồn | Kết quả mở lại 2026-11-10 |
+|---|---|
+| S1, S2, S3, S4, S5, S6 | Mọi chuỗi trích có nguyên văn (subset of users / partially release / live & real production traffic / "no agreed upon standard" / baseline and canary in parallel / "showstopper" / bảng S4). |
+| S7 | `usage/deployment-strategies`: công thức `interval * (maxWeight / stepWeight)`, "promoted or aborted", "Layer 7 traffic management" có. `usage/how-it-works`: "stops the analysis and rolls back the canary" có. (Đúng như F9: sources.md vẫn chỉ ghi URL `how-it-works`.) |
+| S8 | **URL hiện tại bị chuyển hướng** sang `wellarchitected/.../devops-guidance/devops-guidance.html`, không còn nội dung canary (0 lần "canary"). Bản lưu Wayback (2026-01-16) của đúng URL cũ có đủ: "called canary release", "very small percentage of servers", "elevated rate of errors", "replaces all the code in one deployment action", "historical reference". Không câu nào của script dựa riêng vào S8 (nhịp 6, 7 có S1–S5, S12). Xem G3. |
+| S9 | Có "limit the scope of impact from any defects", "all of production all at once", "all customers are impacted simultaneously". |
+| S10 | Có "minimize the potential blast radius", "progressive exposure", "successively larger groups", "Deployments must pass health checks before each phase", "hours and days rather than minutes", "can be complex"; `ms.date` 2026-02-11 (meta tag). |
+| S12 | Có đủ: định nghĩa canary/control, "compare it against the other segment", "1% overall error rate", "Because monitoring likely looks at the system as a whole", "sizeable and last long enough to be representative", "just a handful of queries", "Performance defects typically manifest only under heavy load", "off-peak time", "No single testing methodology is a panacea", "may share backends, frontends, networks, data stores", "Imperfect isolation", "negatively impact the control", "An evaluation process", "Before/After Evaluation Is Risky", "If you release daily, you can't let your canary last for a week" (dấu nháy cong trong trang, khớp ý). |
+
+Không khẳng định kỹ thuật nào trong lời đọc mất nguồn so với vòng 2.
+
+## 1. Độ dài (tự đo)
+- Lệnh bible §6 nguyên văn trong thư mục tập: `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` → **323** (locale mặc định) = header ✓ ≤ 330 ✓ (dư 7). `LC_ALL=C` cũng ra 323. Hơn ds52 (311) 12 âm tiết, vẫn dưới trần.
+- Số từ từng nhịp (1 → 12): 16 · 19 · 23 · 28 · 39 · 29 · 31 · 31 · 35 · 32 · 14 · 19.
+- Tốc độ theo cột thời điểm: nhịp 1 = 16 từ/3s (320/phút, rất dày cho hook; ds52 cùng khung 0–3s), nhịp 8 = 31/7s (266/phút), nhịp 9 = 35/8s (262/phút), nhịp 5 = 39/10s (234/phút). Header nói "nhịp 5 vẫn dày nhất" là **không đúng** (dày nhất là nhịp 1, rồi 8, 9). Cả tập 323 từ/85s ≈ 228/phút. Xem G2.
+
+## 2. Kiểm từng nhịp đã đổi
+
+| Nhịp | VO v1.2 | Loại | Kết quả |
+|---|---|---|---|
+| 1 | "Một sáng, năm chợ cùng đổi quả cân. Chiều đến, cả năm xóm đã bán sai." | ASSUMPTION | Không còn "vùng". Nối hình ds52 nhịp 14 (chợ cả năm xóm, quả cân mới giống hệt, người đưa tin mang tờ lệnh). Nhịp 3 chứng minh hook. Không hứa "thử là không bao giờ sai". OK. |
+| 2 | "Sáng ấy, sau khi nghe các trưởng xóm, cụ Bá ban quả cân mới cho chợ cả năm xóm." | ASSUMPTION | Đúng quy tắc season-2 §1 (cụ Bá quyết việc chung sau khi nghe các trưởng xóm; không phủ quyết; visual "không ai cản"). Không còn mốc dân số, "thị trấn". Năm chợ = xóm Chợ + Gốm, Chè, Chài, Lụa khớp §3. Cái giá của việc một người chốt chính là truyện nhịp 3. OK. |
+| 3 | "...Cả năm xóm đã bán sai một ngày." | ASSUMPTION | Không con số độ lệch. Hình hư cấu của "all at once" (S9, S12) — chỉ minh hoạ. OK. |
+| 11 | "Luật mới thì thử ở một quầy trước, đừng thử ở cả năm xóm." | OPINION | Khớp nguyên văn cột "Câu kết" outline hàng 53. Lời khuyên, nhịp 9, 10 đã nêu giới hạn nên không tuyệt đối hoá. OK. |
+| 4, 5, 6–10, 12 | không đổi VO | — | Đối chiếu lại nguồn ở bảng trên và bảng khẳng định vòng 1–2: không phát sinh lỗi. Nhịp 12 vẫn khớp cột "Mầm tập sau" hàng 53. |
+
+## 3. Quy ước, nhất quán, PII
+- Quét VO và on-screen (cột 3 và 4): không có "dấu", "bảng", "vùng", "thị trấn", "làng khác/làng bên", "số hiệu", "mã tóm tắt", "hòm thư", "thẻ", "%", "nghìn", tên công cụ/hãng (Argo, Flagger, Kubernetes, AWS, Azure, Google). Ký hiệu `⚠ ✗ ⇄` không còn. "Dấu" chỉ còn trong dòng lịch sử sửa và cột ghi chú, không phải chữ ký. Nhịp 10 on-screen dùng "Khác với làng" đúng chủ đích (làng đối với hệ thống).
+- Từ "làng Đình Sinh" ở cartouche nhịp 2 và "quầy" nội bộ khớp season-2 (Đình Sinh vẫn là một làng, có năm xóm). Cast: cụ Bá, bà Hai, thầy Phúc, chú Tào, Cam (`camLon`, trưởng trạm thư) khớp `cast.md`; quầy thử không gắn bà Hai (ds56); không trưởng xóm nào có lời thoại.
+- Không EXPERIENCE, không PII, không tên công ty/sự cố thật, không nội dung bảo mật. Không code (`research/code/README.md` xác nhận).
+- Tiếng mõ chỉ ở nhịp 6, câu dẫn "Trong hệ thống" ✓; "Khác với làng ở chỗ" ✓; 8 nhịp bible §6 ✓.
+
+## 4. Liên tục series
+- **ds52 → ds53:** ds52 nhịp 14 VO "cụ Bá ban cách cân mới cho chợ cả năm xóm cùng một sáng" (tên tập "Luật mới ban cùng một sáng") → ds53 nhịp 1–2 "năm chợ cùng đổi quả cân… cụ Bá ban quả cân mới cho chợ cả năm xóm". Hình khớp, ds52 không vẽ quả cân lệch, ds53 tự mở. Chỉ lệch chữ "cách cân" (ds52, outline hàng 52) và "quả cân" (ds53): cùng một sự việc, không mâu thuẫn. OK.
+- **ds53 → ds54:** ds54 nhịp 3 nhắc đúng chú Tào lục kho/quả cân cũ nằm cuối kho (khớp ds53 nhịp 12); ds54 nhịp 4 phân biệt "bán thử cho vài người làng" không phải canary ds53. Tên tập sau "Không quay lại được" ✓.
+- **ds29:** thầy Phúc bắt mạch, ghi hai cột ✓. **ds56:** không dùng quầy bà Hai ✓.
+- **Dân số:** không còn ở script, notes hay brief (chỉ còn trong dòng lịch sử v1.1 → v1.2 và ghi chú fact-check cũ).
+
+## 5. Lỗi mới / còn mở (đều minor)
+
+| # | Mức độ | Vị trí | Vấn đề | Đề xuất sửa (scriptwriter/researcher quyết) |
+|---|---|---|---|---|
+| G1 | minor | Header script dòng 6 | Câu đo ghi "chạy trong thư mục tập **2026-11-01** trên v1.2": v1.2 là bản 2026-11-03, nên ngày sai. Con số 323 đúng (mình chạy lại ra 323). | Đổi thành "2026-11-03" hoặc ghi "fact-checker chạy lại 2026-11-10: 323". |
+| G2 | minor | Header "Ước lượng" + mục Outro | (a) "nhịp 5 vẫn dày nhất" sai (nhịp 1 = 320/phút; nhịp 8, 9 = 266, 262; nhịp 5 = 234). (b) "~89s … + outro ~3s": 323/220 ≈ 88s **chưa gồm** outro, cộng ≈ 91s > trần 90s ở 220/phút (≈ 79s + 3s ở 250/phút); mơ hồ. (c) Mục Outro ghi "~83–86s" nhưng nhịp 12 kết thúc ở 85s (đã nêu F10a, chưa sửa). Không sai sự thật, chỉ là ước lượng; QA bấm giờ thật bằng Thanh Bình. | Sửa câu về nhịp dày nhất (nhịp 1, rồi 8, 9); ghi rõ "VO ≈ 88s ở 220/phút, + outro ~3s"; outro "~85–88s". QA nghe hook nhịp 1 (16 từ/3s) xem có đọc kịp, nếu không thì nới cột thời điểm hoặc cắt vế lặp "phải có cách đo để so" (nhịp 5, 9). |
+| G3 | minor | `research/sources.md` (S7, S8, dòng 32) + `notes.md` dòng 53 | (a) F9 vẫn mở: S7 chỉ ghi URL `usage/how-it-works` nhưng công thức `interval * (maxWeight / stepWeight)`, "Layer 7", "promoted or aborted" ở `usage/deployment-strategies`. (b) **Mới:** URL S8 hiện chuyển hướng sang trang khác (không còn nội dung canary); chỉ còn trong Wayback 2026-01-16. (c) F9b vẫn mở: `sources.md` dòng 32 còn nói vế "dùng chung tài nguyên" có A (S4 "shared/locked resources"); `notes.md` dòng 53 còn "có A (S4 bảng, gián tiếp)" rồi tự mâu thuẫn "S4 không hỗ trợ vế dùng chung". Không ảnh hưởng lời đọc. | Researcher: ghi cả hai URL Flagger; S8: thêm URL Wayback (`web.archive.org/web/20260116021904/…deployment-methods.html`) và ghi "URL gốc đã đổi"; publisher-prep không dùng S8 làm link A; sửa dòng 32 và notes dòng 53 (vế dùng chung chỉ S12 (B)). |
+| G4 | minor | Script "Lưu ý ngoài tập này" + `outline-s2.md` hàng 53 | F11 vẫn mở: hai gạch đầu lỗi thời (outline đã ghi "song song… cùng buổi" và cột nguồn A đã liệt kê); cột "Làng xoay xở" outline còn "chậm hơn" trong khi script dùng "mất thêm thời gian". Không sai sự thật. | Xoá hai gạch lỗi thời; chủ outline đồng bộ cụm "chậm hơn". |
+| G5 | minor | Nhịp 1 vs ds52 (chữ) | ds52 nói "cách cân mới", ds53 nói "quả cân mới". Cùng sự việc, hình khớp; chỉ để lane biết. | Không bắt buộc; nếu muốn chắc nối: nhịp 2 ds53 giữ "quả cân" vì cả tập dùng "quả cân". |
+
+Hoãn như cũ: F8b (link hạng A trong caption: gợi ý S3 hoặc S10 + S12; **không** dùng S8) cho publisher-prep.
+
+## 6. Tổng kết vòng 3
+- Blocker: 0 · Major: 0 · Minor: 5 (G1–G5). F1–F8a vẫn đóng; F9, F10a, F11 gộp vào G3, G2c, G4.
+- **Verdict vòng 3: passed.** Mọi nhịp đã đổi (1, 2, 3, 11) đúng concept xóm, đúng quy tắc quyền quyết định season-2, không mốc dân số, không từ cấm, nối đúng teaser ds52. Nguồn mở lại khớp (S8 cần Wayback). VO = 323 ≤ 330 theo lệnh bible §6 (tự đo). `gates.fact_check: passed`. Cần thu lại VO nhịp 1, 2, 3, 11 (hoặc cả tập) như script đã ghi.

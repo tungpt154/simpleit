@@ -1,0 +1,200 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 2.88,
+    "text": "Quầy mới trục trặc. Quầy cũ thì đã dỡ rồi."
+  },
+  {
+    "beat": 2,
+    "t0": 2.94,
+    "t1": 4.94,
+    "text": "Mỗi lần đổi quầy, làng dỡ dãy cũ"
+  },
+  {
+    "beat": 2,
+    "t0": 4.94,
+    "t1": 6.7,
+    "text": "rồi dựng dãy mới ngay chỗ ấy."
+  },
+  {
+    "beat": 3,
+    "t0": 6.87,
+    "t1": 9.67,
+    "text": "Lần này quầy mới có chỗ lỗi. Muốn bán như cũ,"
+  },
+  {
+    "beat": 3,
+    "t0": 9.67,
+    "t1": 12.47,
+    "text": "phải dựng lại dãy cũ từ đầu. Cả chợ ngồi chờ."
+  },
+  {
+    "beat": 4,
+    "t0": 12.56,
+    "t1": 15.05,
+    "text": "Cụ Bá ra lệ: dựng dãy mới ngay cạnh dãy cũ."
+  },
+  {
+    "beat": 4,
+    "t0": 15.05,
+    "t1": 17.16,
+    "text": "Dãy mới bán thử cho vài người làng."
+  },
+  {
+    "beat": 4,
+    "t0": 17.16,
+    "t1": 19.48,
+    "text": "Ổn rồi, người chỉ lối ở đầu chợ dẫn khách sang."
+  },
+  {
+    "beat": 4,
+    "t0": 19.48,
+    "t1": 22.4,
+    "text": "Dãy cũ cứ để nguyên, có chuyện thì dẫn khách về."
+  },
+  {
+    "beat": 5,
+    "t0": 22.46,
+    "t1": 25.34,
+    "text": "Cái giá: phải nuôi hai dãy quầy một thời gian."
+  },
+  {
+    "beat": 5,
+    "t0": 25.34,
+    "t1": 26.94,
+    "text": "Chắc ổn rồi mới dỡ dãy cũ."
+  },
+  {
+    "beat": 6,
+    "t0": 27.47,
+    "t1": 29.65,
+    "text": "Có điều hai dãy dùng chung một cuốn sổ."
+  },
+  {
+    "beat": 6,
+    "t0": 29.65,
+    "t1": 32.81,
+    "text": "Sổ mà đổi kiểu bỏ ô, dãy cũ đọc không nổi."
+  },
+  {
+    "beat": 6,
+    "t0": 32.81,
+    "t1": 34.11,
+    "text": "Dẫn khách về cũng vô ích."
+  },
+  {
+    "beat": 7,
+    "t0": 34.17,
+    "t1": 36.73,
+    "text": "Trong hệ thống, đây là blue-green deployment: hai"
+  },
+  {
+    "beat": 7,
+    "t0": 36.73,
+    "t1": 39.13,
+    "text": "môi trường giống nhau, một cái đang phục vụ,"
+  },
+  {
+    "beat": 7,
+    "t0": 39.13,
+    "t1": 40.67,
+    "text": "một cái dựng sẵn bản mới."
+  },
+  {
+    "beat": 7,
+    "t0": 40.67,
+    "t1": 42.41,
+    "text": "Thử xong thì chuyển lưu lượng sang."
+  },
+  {
+    "beat": 8,
+    "t0": 42.47,
+    "t1": 44.87,
+    "text": "Có chuyện thì chuyển ngược về. Nhanh hơn cài lại"
+  },
+  {
+    "beat": 8,
+    "t0": 44.87,
+    "t1": 47.75,
+    "text": "bản cũ từ đầu, miễn là bên cũ chưa bị dỡ."
+  },
+  {
+    "beat": 9,
+    "t0": 47.96,
+    "t1": 50.14,
+    "text": "Thường giữ bên cũ một thời gian rồi mới dỡ."
+  },
+  {
+    "beat": 9,
+    "t0": 50.14,
+    "t1": 51.88,
+    "text": "Giá: tốn thêm một môi trường."
+  },
+  {
+    "beat": 10,
+    "t0": 52.61,
+    "t1": 54.61,
+    "text": "Chỗ khó là dữ liệu thường dùng chung."
+  },
+  {
+    "beat": 10,
+    "t0": 54.61,
+    "t1": 57.19,
+    "text": "Đổi cấu trúc kiểu bỏ bớt thì bản cũ không chạy được."
+  },
+  {
+    "beat": 10,
+    "t0": 57.19,
+    "t1": 59.09,
+    "text": "Nên đổi sao cho bản cũ vẫn dùng được."
+  },
+  {
+    "beat": 11,
+    "t0": 59.62,
+    "t1": 62.14,
+    "text": "Khác với làng ở chỗ: người chỉ lối giơ tay là khách"
+  },
+  {
+    "beat": 11,
+    "t0": 62.14,
+    "t1": 64.78,
+    "text": "sang ngay. Chuyển qua DNS thì có thể còn phiên dính"
+  },
+  {
+    "beat": 11,
+    "t0": 64.78,
+    "t1": 67.62,
+    "text": "bên cũ, nên chuyển, cả chuyển ngược, không tức thì."
+  },
+  {
+    "beat": 12,
+    "t0": 67.68,
+    "t1": 69.0,
+    "text": "Muốn quay lại được thì đừng dỡ"
+  },
+  {
+    "beat": 12,
+    "t0": 69.0,
+    "t1": 71.12,
+    "text": "đường cũ khi chưa chắc đường mới."
+  },
+  {
+    "beat": 13,
+    "t0": 71.18,
+    "t1": 73.46,
+    "text": "Nhưng rồi… muốn thêm ô \"xóm\" vào sổ nợ,"
+  },
+  {
+    "beat": 13,
+    "t0": 73.46,
+    "t1": 75.58,
+    "text": "mà hai dãy quầy dùng chung một cuốn sổ."
+  },
+  {
+    "beat": 14,
+    "t0": 75.94,
+    "t1": 78.5,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

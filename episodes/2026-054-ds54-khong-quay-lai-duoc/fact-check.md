@@ -3,7 +3,7 @@
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
-- **Ghi chú 2026-11-03:** script đổi theo concept xóm (nhịp 2, 13 đổi VO) — cần fact-check lại; kết quả dưới là của v1.1.
+- **Ghi chú 2026-11-10:** v1.2 (concept xóm) đã kiểm lại ở "Vòng 3" cuối file: passed.
 - **Kết quả:** **passed** (0 blocker · 0 major · 8 minor)
 
 ## Phương pháp (mình tự mở lại nguồn, không dựa vào tóm tắt của researcher)
@@ -170,3 +170,38 @@ Chạy nguyên văn trong thư mục tập: `awk -F'|' '/^\| [0-9]/{print $4}' s
 ## Tổng kết vòng 2
 - Blocker: 0 · Major: 0 · Minor: 1 (G1, storyboard)
 - **Verdict: passed.** F1–F8 đã sửa đúng; không phát sinh lỗi mới đáng kể; 313 ≤ 330. Publisher-prep: link A trong caption (S3 trước, rồi S1/S7).
+
+---
+
+# Vòng 3 — kiểm lại script v1.2 (concept xóm 2026-11-03)
+
+- **Script đã kiểm:** script.vi.md (**v1.2**) · `research/sources.md` (S1–S8) · `series/dinh-sinh/outline-s2.md` hàng 54, 55 · `season-2.md` §1, §3
+- **Người/agent kiểm:** fact-checker (độc lập)
+- **Ngày:** 2026-11-10
+- **Kết quả:** **passed** (0 blocker · 0 major · 0 minor mới). Kết quả "v1.1" ở các vòng trên được thay bằng vòng này cho v1.2.
+
+## (1) So v1.2 với v1.1
+Lấy v1.1 từ git (commit `ab85508`) và so từng dòng bảng kịch bản. Chỉ **3 dòng** đổi, khớp changelog trong script:
+| Nhịp | Đổi | Ảnh hưởng kỹ thuật |
+|---|---|---|
+| 2 | VO bỏ câu "Thị trấn Đình Sinh năm ấy có mười tám nghìn người."; cartouche "Thị trấn Đình Sinh · 18.000 người" -> "Làng Đình Sinh"; visual "chợ lớn của thị trấn" -> "chợ lớn ở xóm Chợ" | Không. Là truyện; bỏ mốc dân số đúng `season-2.md` §1 ("không dùng thị trấn, mọi số dân"). |
+| 4 | Chỉ visual: "trạm cổng thị trấn ds36" -> "trạm ở cổng Đình Sinh ds36" (VO, on-screen không đổi) | Không. |
+| 13 | VO và visual: ô "làng" -> ô "xóm" | Không. Khớp outline hàng 54 cột "Mầm tập sau". |
+Nhịp 1, 3, 5-12: VO, on-screen, nhãn **không đổi** so với v1.1. Không khẳng định kỹ thuật nào mới hay đổi nghĩa.
+
+## (2) Kiểm lại nguồn
+Vì không có khẳng định kỹ thuật mới/đổi nghĩa, không mở lại toàn bộ nguồn. Spot-check lại độc lập (tải S1 PDF, S3 HTML vào thư mục tạm ngoài repo): S1 có nguyên văn "from scratch. This process takes time", "may still be tied to the previous environment", "share the same data stores", "backward compatible", "no longer operational", và nhãn "historical reference only"; S3 có "alongside the old version before rerouting" và "as long as they have not been terminated". Verdict các khẳng định #3-#23 của vòng 1/2 **giữ nguyên** (S1 chấp nhận hạng A có điều kiện như đã ghi).
+- Khẳng định #2 (nhịp 2): hiện chỉ còn "Mỗi lần đổi quầy, làng dỡ dãy cũ rồi dựng dãy mới ngay chỗ ấy." -> ASSUMPTION, khớp S1 ("redeployment ... on the same set of resources"). Đạt.
+- Khẳng định #24 (nhịp 13): "muốn thêm ô "xóm" vào sổ nợ, mà hai dãy quầy dùng chung một cuốn sổ." + "Tập sau: Đổi mẫu sổ khi chợ đang mở" khớp nguyên văn outline hàng 54 (Mầm tập sau) và tên hàng 55. Khớp ds55 v1.3 (ông Lành, ô mới cạnh ô "tên"). Đạt.
+
+## (3) Kiểm khác
+- **Số âm tiết:** `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` -> **301** (khớp header; v1.1 = 313 chạy cùng lệnh trên bản git). ≤ 330. Đạt. Giờ ~85s do QA bấm.
+- **Ẩn danh / EXPERIENCE:** không có EXPERIENCE; nhân vật hư cấu; không PII, không tên hãng/sản phẩm, không SEC. Đạt.
+- **OPINION:** chỉ câu kết nhịp 12 (đã gắn OPINION, đúng kỹ thuật). Các câu khác gắn FACT/ASSUMPTION đúng. Đạt.
+- **Concept xóm (season-2 §1):** grep `script.vi.md`: không còn "thị trấn", "mười tám", số dân trong VO/on-screen/visual (chỉ nhắc trong ghi chú/lịch sử sửa). Nhịp 2 chỉ nói tình hình hiện tại. Đạt.
+- **Teaser hàng 54/55:** đạt (xem trên). **Quy ước ẩn dụ:** không từ cấm.
+- **Code:** không có (`research/code/README.md`).
+
+## Tổng kết vòng 3
+- Blocker: 0 · Major: 0 · Minor: 0 mới (G1 vòng 2 còn là ghi chú storyboard: đèn xanh nhạt cho "thêm ô" nhịp 10, không chặn).
+- **Verdict: passed** cho v1.2. Việc còn lại ngoài gate: thu lại VO nhịp 2, 13 (nên cả tập, vì đổi nhịp); `assets/LICENSES.md` còn mẫu rỗng, điền trước QA nếu dùng tiếng mõ; publisher-prep đưa link A (S3, S1/S7) vào caption.

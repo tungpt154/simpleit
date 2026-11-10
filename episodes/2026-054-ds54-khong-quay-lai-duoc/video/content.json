@@ -1,0 +1,246 @@
+{
+  "total": 78.76,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Quầy mới trục trặc. Quầy cũ thì đã dỡ rồi.",
+      "tts_text": "Quầy mới trục trặc. Quầy cũ thì đã dỡ rồi.",
+      "start": 0.0,
+      "duration": 2.64,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "quầy",
+          "quay"
+        ],
+        [
+          "trặc quầy",
+          "chặt quay"
+        ]
+      ],
+      "end": 2.94,
+      "overlay": "Quầy mới trục trặc · quầy cũ đã dỡ"
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Mỗi lần đổi quầy, làng dỡ dãy cũ rồi dựng dãy mới ngay chỗ ấy.",
+      "tts_text": "Mỗi lần đổi quầy, làng dỡ dãy cũ rồi dựng dãy mới ngay chỗ ấy.",
+      "start": 2.94,
+      "duration": 3.52,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "quầy làng dỡ dãy",
+          "quay lăng giơ giấy"
+        ],
+        [
+          "dãy",
+          "giấy"
+        ],
+        [
+          "ngay",
+          "ngày"
+        ]
+      ],
+      "end": 6.87,
+      "overlay": "Cartouche: Làng Đình Sinh · dỡ cũ, dựng mới"
+    },
+    {
+      "beat": 3,
+      "planned": "10–16s",
+      "text": "Lần này quầy mới có chỗ lỗi. Muốn bán như cũ, phải dựng lại dãy cũ từ đầu. Cả chợ ngồi chờ.",
+      "tts_text": "Lần này quầy mới có chỗ lỗi. Muốn bán như cũ, phải dựng lại dãy cũ từ đầu. Cả chợ ngồi chờ.",
+      "start": 6.87,
+      "duration": 5.36,
+      "seed": 3,
+      "asr_diffs": [
+        [
+          "dãy",
+          "giáy"
+        ]
+      ],
+      "end": 12.56,
+      "overlay": "Quầy mới có lỗi → dựng lại dãy cũ từ đầu · cả chợ chờ"
+    },
+    {
+      "beat": 4,
+      "planned": "16–27s",
+      "text": "Cụ Bá ra lệ: dựng dãy mới ngay cạnh dãy cũ. Dãy mới bán thử cho vài người làng. Ổn rồi, người chỉ lối ở đầu chợ dẫn khách sang. Dãy cũ cứ để nguyên, có chuyện thì dẫn khách về.",
+      "tts_text": "Cụ Bá ra lệ: dựng dãy mới ngay cạnh dãy cũ. Dãy mới bán thử cho vài người làng. Ổn rồi, người chỉ lối ở đầu chợ dẫn khách sang. Dãy cũ cứ để nguyên, có chuyện thì dẫn khách về.",
+      "start": 12.56,
+      "duration": 9.6,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "dãy",
+          "giấy"
+        ],
+        [
+          "dãy",
+          "giấy"
+        ],
+        [
+          "dãy",
+          "giấy"
+        ],
+        [
+          "dãy",
+          "giấy"
+        ]
+      ],
+      "end": 22.46,
+      "overlay": "Dãy mới dựng cạnh dãy cũ · thử trước · người chỉ lối dẫn khách sang · dãy cũ để nguyên → có chuyện, dẫn về"
+    },
+    {
+      "beat": 5,
+      "planned": "27–32s",
+      "text": "Cái giá: phải nuôi hai dãy quầy một thời gian. Chắc ổn rồi mới dỡ dãy cũ.",
+      "tts_text": "Cái giá: phải nuôi hai dãy quầy một thời gian. Chắc ổn rồi mới dỡ dãy cũ.",
+      "start": 22.46,
+      "duration": 4.24,
+      "seed": 3,
+      "asr_diffs": [],
+      "end": 27.47,
+      "overlay": "Giá: nuôi hai dãy quầy một thời gian · chắc ổn rồi mới dỡ dãy cũ"
+    },
+    {
+      "beat": 6,
+      "planned": "32–39s",
+      "text": "Có điều hai dãy dùng chung một cuốn sổ. Sổ mà đổi kiểu bỏ ô, dãy cũ đọc không nổi. Dẫn khách về cũng vô ích.",
+      "tts_text": "Có điều hai dãy dùng chung một cuốn sổ. Sổ mà đổi kiểu bỏ ô, dãy cũ đọc không nổi. Dẫn khách về cũng vô ích.",
+      "start": 27.47,
+      "duration": 6.4,
+      "seed": 3,
+      "asr_diffs": [
+        [
+          "mà đổi kiểu",
+          "ông ma đồi kiều"
+        ]
+      ],
+      "end": 34.17,
+      "overlay": "Hai dãy chung một cuốn sổ · sổ đổi kiểu, bỏ ô cũ → dãy cũ đọc không nổi"
+    },
+    {
+      "beat": 7,
+      "planned": "39–48s",
+      "text": "Trong hệ thống, đây là blue-green deployment: hai môi trường giống nhau, một cái đang phục vụ, một cái dựng sẵn bản mới. Thử xong thì chuyển lưu lượng sang.",
+      "tts_text": "Trong hệ thống, đây là blue-green deployment: hai môi trường giống nhau, một cái đang phục vụ, một cái dựng sẵn bản mới. Thử xong thì chuyển lưu lượng sang.",
+      "start": 34.17,
+      "duration": 8.0,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 42.47,
+      "overlay": "BLUE-GREEN DEPLOYMENT · blue = đang phục vụ · green = dựng sẵn bản mới (lúc đầu, trước khi chuyển; vai đổi qua mỗi đợt) · chuyển lưu lượng"
+    },
+    {
+      "beat": 8,
+      "planned": "48–54s",
+      "text": "Có chuyện thì chuyển ngược về. Nhanh hơn cài lại bản cũ từ đầu, miễn là bên cũ chưa bị dỡ.",
+      "tts_text": "Có chuyện thì chuyển ngược về. Nhanh hơn cài lại bản cũ từ đầu, miễn là bên cũ chưa bị dỡ.",
+      "start": 42.47,
+      "duration": 5.04,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 47.96,
+      "overlay": "Chuyển ngược về (rollback) · nhanh hơn cài lại bản cũ · ⚠ miễn bên cũ chưa bị dỡ"
+    },
+    {
+      "beat": 9,
+      "planned": "54–58s",
+      "text": "Thường giữ bên cũ một thời gian rồi mới dỡ. Giá: tốn thêm một môi trường.",
+      "tts_text": "Thường giữ bên cũ một thời gian rồi mới dỡ. Giá: tốn thêm một môi trường.",
+      "start": 47.96,
+      "duration": 3.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "dỡ",
+          "rỡ"
+        ]
+      ],
+      "end": 52.61,
+      "overlay": "Thường giữ bên cũ một thời gian → rồi dỡ · Giá: tốn thêm một môi trường"
+    },
+    {
+      "beat": 10,
+      "planned": "58–66s",
+      "text": "Chỗ khó là dữ liệu thường dùng chung. Đổi cấu trúc kiểu bỏ bớt thì bản cũ không chạy được. Nên đổi sao cho bản cũ vẫn dùng được.",
+      "tts_text": "Chỗ khó là dữ liệu thường dùng chung. Đổi cấu trúc kiểu bỏ bớt thì bản cũ không chạy được. Nên đổi sao cho bản cũ vẫn dùng được.",
+      "start": 52.61,
+      "duration": 6.24,
+      "seed": 3,
+      "asr_diffs": [],
+      "end": 59.62,
+      "overlay": "Dữ liệu thường dùng chung (shared data) · đổi kiểu bỏ bớt → bản cũ không chạy (quay lại không trọn) · đổi kiểu thêm → thường bản cũ vẫn chạy"
+    },
+    {
+      "beat": 11,
+      "planned": "66–75s",
+      "text": "Khác với làng ở chỗ: người chỉ lối giơ tay là khách sang ngay. Chuyển qua DNS thì có thể còn phiên dính bên cũ, nên chuyển, cả chuyển ngược, không tức thì.",
+      "tts_text": "Khác với làng ở chỗ: người chỉ lối giơ tay là khách sang ngay. Chuyển qua đi-en-ét thì có thể còn phiên dính bên cũ, nên chuyển, cả chuyển ngược, không tức thì.",
+      "start": 59.62,
+      "duration": 7.76,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "giơ",
+          "dơ"
+        ],
+        [
+          "đi en ét",
+          "dns"
+        ]
+      ],
+      "end": 67.68,
+      "overlay": "Khác với làng: chuyển qua DNS → có thể còn phiên dính bên cũ (TTL) → chuyển, cả chuyển ngược, không tức thì"
+    },
+    {
+      "beat": 12,
+      "planned": "75–79s",
+      "text": "Muốn quay lại được thì đừng dỡ đường cũ khi chưa chắc đường mới.",
+      "tts_text": "Muốn quay lại được thì đừng dỡ đường cũ khi chưa chắc đường mới.",
+      "start": 67.68,
+      "duration": 3.2,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 71.18,
+      "overlay": "Cartouche đỏ son: \"Muốn quay lại được thì đừng dỡ đường cũ khi chưa chắc đường mới.\""
+    },
+    {
+      "beat": 13,
+      "planned": "79–84s",
+      "text": "Nhưng rồi… muốn thêm ô \"xóm\" vào sổ nợ, mà hai dãy quầy dùng chung một cuốn sổ.",
+      "tts_text": "Nhưng rồi… muốn thêm ô \"xóm\" vào sổ nợ, mà hai dãy quầy dùng chung một cuốn sổ.",
+      "start": 71.18,
+      "duration": 4.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nhưng",
+          "đúng"
+        ],
+        [
+          "dãy quầy",
+          "giấy quẩy"
+        ]
+      ],
+      "end": 75.94,
+      "overlay": "Tập sau: Đổi mẫu sổ khi chợ đang mở"
+    },
+    {
+      "beat": 14,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 75.94,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 78.76,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

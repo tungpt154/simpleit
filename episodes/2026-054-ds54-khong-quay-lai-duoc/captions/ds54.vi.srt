@@ -1,0 +1,131 @@
+1
+00:00:00,000 --> 00:00:02,880
+Quầy mới trục trặc. Quầy cũ thì đã dỡ rồi.
+
+2
+00:00:02,940 --> 00:00:04,940
+Mỗi lần đổi quầy, làng dỡ dãy cũ
+
+3
+00:00:04,940 --> 00:00:06,700
+rồi dựng dãy mới ngay chỗ ấy.
+
+4
+00:00:06,870 --> 00:00:09,670
+Lần này quầy mới có chỗ lỗi. Muốn bán như cũ,
+
+5
+00:00:09,670 --> 00:00:12,470
+phải dựng lại dãy cũ từ đầu. Cả chợ ngồi chờ.
+
+6
+00:00:12,560 --> 00:00:15,050
+Cụ Bá ra lệ: dựng dãy mới ngay cạnh dãy cũ.
+
+7
+00:00:15,050 --> 00:00:17,160
+Dãy mới bán thử cho vài người làng.
+
+8
+00:00:17,160 --> 00:00:19,480
+Ổn rồi, người chỉ lối ở đầu chợ dẫn khách sang.
+
+9
+00:00:19,480 --> 00:00:22,400
+Dãy cũ cứ để nguyên, có chuyện thì dẫn khách về.
+
+10
+00:00:22,460 --> 00:00:25,340
+Cái giá: phải nuôi hai dãy quầy một thời gian.
+
+11
+00:00:25,340 --> 00:00:26,940
+Chắc ổn rồi mới dỡ dãy cũ.
+
+12
+00:00:27,470 --> 00:00:29,650
+Có điều hai dãy dùng chung một cuốn sổ.
+
+13
+00:00:29,650 --> 00:00:32,810
+Sổ mà đổi kiểu bỏ ô, dãy cũ đọc không nổi.
+
+14
+00:00:32,810 --> 00:00:34,110
+Dẫn khách về cũng vô ích.
+
+15
+00:00:34,170 --> 00:00:36,730
+Trong hệ thống, đây là blue-green deployment: hai
+
+16
+00:00:36,730 --> 00:00:39,130
+môi trường giống nhau, một cái đang phục vụ,
+
+17
+00:00:39,130 --> 00:00:40,670
+một cái dựng sẵn bản mới.
+
+18
+00:00:40,670 --> 00:00:42,410
+Thử xong thì chuyển lưu lượng sang.
+
+19
+00:00:42,470 --> 00:00:44,870
+Có chuyện thì chuyển ngược về. Nhanh hơn cài lại
+
+20
+00:00:44,870 --> 00:00:47,750
+bản cũ từ đầu, miễn là bên cũ chưa bị dỡ.
+
+21
+00:00:47,960 --> 00:00:50,140
+Thường giữ bên cũ một thời gian rồi mới dỡ.
+
+22
+00:00:50,140 --> 00:00:51,880
+Giá: tốn thêm một môi trường.
+
+23
+00:00:52,610 --> 00:00:54,610
+Chỗ khó là dữ liệu thường dùng chung.
+
+24
+00:00:54,610 --> 00:00:57,190
+Đổi cấu trúc kiểu bỏ bớt thì bản cũ không chạy được.
+
+25
+00:00:57,190 --> 00:00:59,090
+Nên đổi sao cho bản cũ vẫn dùng được.
+
+26
+00:00:59,620 --> 00:01:02,140
+Khác với làng ở chỗ: người chỉ lối giơ tay là khách
+
+27
+00:01:02,140 --> 00:01:04,780
+sang ngay. Chuyển qua DNS thì có thể còn phiên dính
+
+28
+00:01:04,780 --> 00:01:07,620
+bên cũ, nên chuyển, cả chuyển ngược, không tức thì.
+
+29
+00:01:07,680 --> 00:01:09,000
+Muốn quay lại được thì đừng dỡ
+
+30
+00:01:09,000 --> 00:01:11,120
+đường cũ khi chưa chắc đường mới.
+
+31
+00:01:11,180 --> 00:01:13,460
+Nhưng rồi… muốn thêm ô "xóm" vào sổ nợ,
+
+32
+00:01:13,460 --> 00:01:15,580
+mà hai dãy quầy dùng chung một cuốn sổ.
+
+33
+00:01:15,940 --> 00:01:18,500
+Follow kênh và ấn thích để không bỏ lỡ video mới!

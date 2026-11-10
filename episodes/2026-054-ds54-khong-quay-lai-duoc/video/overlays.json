@@ -1,0 +1,238 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Quầy mới trục trặc ·\nquầy cũ đã dỡ",
+    "w0": 0
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Làng Đình Sinh ·\ndỡ cũ, dựng mới",
+    "w0": 0,
+    "rate": 0.1
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 9
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 13
+   }
+  ]
+ },
+ "3": {
+  "c": [
+   {
+    "t": "Quầy mới có lỗi →\ndựng lại dãy cũ từ đầu",
+    "w0": 0,
+    "rate": 0.06
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 7
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 18
+   }
+  ],
+  "small": [
+   {
+    "t": "cả chợ chờ",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "t": "Dãy mới dựng cạnh dãy cũ",
+    "w0": 0
+   },
+   {
+    "t": "thử trước",
+    "w0": 11
+   },
+   {
+    "t": "người chỉ lối\ndẫn khách sang",
+    "w0": 19
+   },
+   {
+    "t": "dãy cũ để nguyên →\ncó chuyện, dẫn về",
+    "w0": 30
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "Giá: nuôi hai\ndãy quầy\nmột thời gian",
+    "w0": 0
+   },
+   {
+    "t": "chắc ổn rồi\nmới dỡ dãy cũ",
+    "w0": 10
+   }
+  ]
+ },
+ "6": {
+  "c": [
+   {
+    "t": "Hai dãy chung\nmột cuốn sổ",
+    "w0": 0
+   },
+   {
+    "t": "sổ đổi kiểu, bỏ ô cũ →\ndãy cũ đọc không nổi",
+    "w0": 9,
+    "rate": 0.1
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 20
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "t": "BLUE-GREEN DEPLOYMENT",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 7
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 23
+   }
+  ],
+  "small": [
+   {
+    "t": "(lúc đầu, trước khi chuyển; vai đổi qua mỗi đợt)",
+    "from": 1,
+    "to": 3
+   }
+  ]
+ },
+ "8": {
+  "c": [
+   {
+    "t": "Chuyển ngược về\n(rollback)",
+    "w0": 0
+   },
+   {
+    "t": "nhanh hơn cài lại\nbản cũ",
+    "w0": 6
+   },
+   {
+    "t": "⚠ miễn bên cũ\nchưa bị dỡ",
+    "w0": 14
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "Thường giữ bên cũ\nmột thời gian → rồi dỡ",
+    "w0": 0
+   },
+   {
+    "t": "Giá: tốn thêm\nmột môi trường",
+    "w0": 10
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "Dữ liệu thường\ndùng chung",
+    "w0": 0
+   },
+   {
+    "t": "đổi kiểu bỏ bớt →\nbản cũ không chạy",
+    "w0": 8
+   },
+   {
+    "t": "đổi kiểu thêm →\nthường bản cũ vẫn chạy",
+    "w0": 20
+   }
+  ],
+  "small": [
+   {
+    "t": "(shared data)",
+    "from": 0,
+    "to": 1
+   },
+   {
+    "t": "(quay lại không trọn)",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "11": {
+  "c": [
+   {
+    "t": "Khác với làng:",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 12
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 23
+   }
+  ],
+  "small": [
+   {
+    "t": "chuyển qua DNS → có thể còn phiên dính bên cũ (TTL)",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "t": "chuyển, cả chuyển ngược, không tức thì",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "\"Muốn quay lại được thì đừng dỡ đường cũ khi chưa chắc đường mới.\"",
+    "w0": 0,
+    "rate": 0.2
+   }
+  ]
+ },
+ "13": {
+  "c": [
+   {
+    "t": "Tập sau:\nĐổi mẫu sổ khi chợ đang mở",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.8,
+    "w0": 4
+   }
+  ]
+ }
+}
