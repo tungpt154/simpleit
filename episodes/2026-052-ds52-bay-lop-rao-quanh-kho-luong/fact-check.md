@@ -1,10 +1,33 @@
 # Fact-check — 2026-052-ds52-bay-lop-rao-quanh-kho-luong
 
-- **Script đã kiểm:** script.vi.md (v1)
+- **Script đã kiểm:** script.vi.md **v1.2** (concept xóm, 2026-11-03). Kiểm lại toàn bộ lần 2.
 - **Người/agent kiểm:** fact-checker (độc lập)
-- **Ngày:** 2026-11-01
-- **Ghi chú 2026-11-03:** script đổi theo concept xóm (nhịp 2, 14 đổi VO) — cần fact-check lại; kết quả dưới đây là của v1 (2026-11-01).
-- **Kết quả:** **passed** (0 blocker · 0 major · 6 minor)
+- **Ngày:** 2026-11-10 (lần 1: v1, 2026-11-01, passed 0/0/6 minor)
+- **Kết quả (v1.2):** **passed** (0 blocker · 0 major · 3 minor mới: G1–G3; F1–F6 của v1 đã được sửa ở v1.1, xác nhận lại bên dưới)
+
+## Phạm vi kiểm lại v1.2 (2026-11-10)
+**Kiểm lại:** (a) nhịp 2 (bỏ câu mốc dân số, cartouche mới); (b) nhịp 14 + on-screen (teaser) so outline-s2 hàng 52 cột "Mầm tập sau" và tên tập hàng 53; (c) nhất quán xóm/làng với ds45–ds51 (mở lại script hiện tại; ds51 là v2.3, vẫn `pending`); (d) grep "thị trấn", "nghìn", "dân số", "17.000", "mười bảy" trong script; (e) đo lại số âm tiết; (f) luật 9, luật 2, quy ước ẩn dụ; (g) xác nhận F1–F6 của v1 đã được xử lý trong v1.1.
+**Giữ kết luận v1 (nội dung không đổi, đã tự mở nguồn S1–S11 ngày 2026-11-01):** mọi dòng FACT nhịp 7–12 (VO và on-screen không đổi ở v1.2); không mở lại nguồn lần này. Diff v1.1 → v1.2 theo "Lịch sử sửa" chỉ chạm nhịp 2, 14 và chữ trong visual; mình đối chiếu lại các nhịp FACT bằng mắt, không thấy đổi lời đọc hay chữ on-screen.
+
+### Kết quả kiểm v1.2
+- **Nhịp 2:** VO "Mỗi lần có chuyện, làng lại mong một lệ chặn hết." không còn mốc dân số; khớp brief ("Mỗi lần có chuyện, làng lại mong một cách duy nhất chặn hết") và season-2 §3 (không số dân). Cartouche "Làng Đình Sinh · mỗi chuyện một lệ" đúng quy ước (làng = Đình Sinh). Bảy hình nhắc lại vẫn khớp ds45–ds51; "xóm Lụa" khớp ds50 nhịp 6; "cả các xóm dựa vào đình" khớp concept xóm.
+- **Nhịp 14:** VO "Nhưng rồi… cụ Bá ban cách cân mới cho chợ cả năm xóm cùng một sáng." khớp từng chữ cột "Mầm tập sau" hàng 52 (có thêm "Nhưng rồi…" theo bible §6). On-screen "Tập sau: Luật mới ban cùng một sáng" đúng tên tập hàng 53. Hình năm xóm Chợ, Gốm, Chè, Chài, Lụa đúng season-2 §3; không vẽ quả cân lệch (ds53 tự mở); khớp ds53 ("cụ Bá chốt… cả năm xóm cùng một sáng").
+- **Xóm/làng:** grep không còn "thị trấn", mốc dân số hay "nghìn" (trừ dòng lịch sử sửa và ghi chú nói rõ đã bỏ). "Xóm Chợ", "cổng Đình Sinh", "xóm Lụa" khớp ds50/ds51. ds51 hiện tại (v2.3): nhịp 1 "người lạ vẫn đi khắp xóm Chợ", nhịp 2 luỹ tre bao xóm Chợ, trạm ở cổng xóm Chợ (cổng Đình Sinh), nhịp 13 teaser "Đêm, dãy cửa trong luỹ xóm Chợ… cửa nhỏ sau kho lương không có người, đèn lồng chao nhẹ (khớp hook ds52)". ds52 nhịp 1 và nhịp 3 khớp. "Làng bên" ở nhịp 5, 9 là nơi cất bản sao theo ds30/ds47/ds48 (canon mùa 1, không phải một xóm), không vi phạm season-2 §3.
+- **Luật 9:** không đổi; không có cách vào, cách mở khoá, payload. **Luật 2:** không có số liệu mới; nhịp 14 là truyện. **Ẩn dụ:** "dấu" chỉ chữ ký (tờ có dấu, dấu đỏ trên bản kê); "luỹ tre" chỉ biên bao xóm Chợ đúng ds36/ds51; không có "thẻ tre", "mã tóm tắt" trong lời đọc; tiếng mõ chỉ ở nhịp 7.
+
+### Phát hiện mới (v1.2), đều minor
+| # | Mức độ | Vị trí | Vấn đề | Đề xuất |
+|---|---|---|---|---|
+| G1 | minor (tài liệu) | Header | Dòng số âm tiết ghi "chạy trong thư mục tập 2026-11-01" nhưng con số 311 là của v1.2 (sửa 2026-11-03). Số 311 đúng (mình đo 2026-11-10: 311, cả locale mặc định lẫn LC_ALL=C), chỉ sai ngày. | Đổi thành "chạy lại 2026-11-10: 311" hoặc bỏ ngày. |
+| G2 | minor (thời lượng) | Cột "Thời điểm" | Cột thời điểm kết thúc ở 81s, còn header ước ~85s (311 âm tiết ở ~220/phút) + outro ~3s = ~88s. Trong 70–90s nhưng sát trần; nhịp 2 (3–9s) và 14 (77–81s) có thể căng khi thu giọng. | Không phải lỗi sự thật. Bấm giờ Thanh Bình ở QA; nếu quá 90s thì cắt vế phụ, không cắt ⚠. |
+| G3 | minor (liên tục) | Nhịp 3, 5 | ds51 hiện v2.3 vẫn `pending`; ds52 phụ thuộc hình teaser/cổng của ds51. Hiện khớp, nhưng nếu ds51 đổi tiếp nhịp 13 hoặc cảnh trạm ở cổng thì phải đối chiếu lại. | Khi ds51 passed, soát lại nhịp 1, 3, 5 của ds52 với ds51 một lần. |
+
+### Số âm tiết
+Chạy đúng lệnh bible §6 trong thư mục tập: `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` → **311** (locale mặc định và LC_ALL=C đều 311). Khớp header, dưới trần ≤ 330 (còn dư 19). Chưa gồm outro.
+
+---
+# Phần dưới: kết quả kiểm v1 (2026-11-01), đã đối chiếu lại với v1.2 ở trên
+- **Ghi chú 2026-11-03:** script đổi theo concept xóm; các dòng #2 và #15 bên dưới đã cập nhật; số âm tiết 323 là của v1.1, nay là 311.
 
 Phương pháp: mình tự mở lại nguồn, không dựa vào phần tóm tắt của researcher.
 - S1 (NIST CSRC glossary "defense in depth"): tải HTML bằng `curl` vào `/tmp/fc52dl/` (ngoài repo). Định nghĩa "integrates people, technology, and operations capabilities to establish variable barriers across multiple layers and missions of the organization" có ghi nguồn **NIST SP 800-53 Rev. 5**. Định nghĩa "layering heterogeneous security technologies … attacks missed by one technology are caught by another" có ghi nguồn **NISTIR 8183**. Cả hai đều nguyên văn.

@@ -3,13 +3,13 @@ title: "Bảy lớp rào quanh kho lương"
 pillar: "SEC"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: qa               # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại (trước đó: passed)
-  qa: pending
+  fact_check: passed # 2026-11-10: kiểm lại script v1.2 (xóm): 0 blocker, 0 major, 3 minor (G1-G3); 311 âm tiết (<=330)
+  qa: pending # 2026-11-10 QA lần 1 bản MD5 48ad5a64: 0 blocker, 0 major, 7 minor; chờ người nghe VO + mix (ASR lệch nhịp 10, 14, 11, 7, 5) — xem qa.md
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-10
 published:
   tiktok: ""
   youtube_shorts: ""

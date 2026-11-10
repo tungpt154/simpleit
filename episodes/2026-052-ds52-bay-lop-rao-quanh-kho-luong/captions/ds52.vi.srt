@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:01,200
+Cửa nào cũng soi tờ.
+
+2
+00:00:01,200 --> 00:00:03,120
+Riêng cửa nhỏ sau kho thì không.
+
+3
+00:00:03,180 --> 00:00:06,060
+Mỗi lần có chuyện, làng lại mong một lệ chặn hết.
+
+4
+00:00:08,620 --> 00:00:10,880
+Quanh kho lương có bảy lớp: trạm ở cổng,
+
+5
+00:00:10,880 --> 00:00:12,980
+tờ có dấu, sổ quyền, hòm giữ chìa,
+
+6
+00:00:12,980 --> 00:00:15,100
+sổ mật mã, sổ ra vào, tuần đêm.
+
+7
+00:00:15,300 --> 00:00:17,820
+Một đêm, người lạ lọt qua cửa nhỏ.
+
+8
+00:00:17,820 --> 00:00:19,860
+Gian kho khoá, hắn không có chìa.
+
+9
+00:00:19,860 --> 00:00:22,180
+Sổ hắn mang đi viết mật mã, không đọc được.
+
+10
+00:00:22,240 --> 00:00:24,173
+Anh Tuần thấy bóng lạ, đánh trống.
+
+11
+00:00:24,173 --> 00:00:27,280
+Làng đóng cửa nhỏ, chép lại sổ từ bản sao ở làng bên.
+
+12
+00:00:27,850 --> 00:00:30,110
+Cụ Bá bảo: lớp nào cũng có lỗ,
+
+13
+00:00:30,110 --> 00:00:32,690
+nhưng mỗi lớp một loại, lỗ ở chỗ khác nhau.
+
+14
+00:00:32,690 --> 00:00:34,390
+Giá: tốn người, tốn công.
+
+15
+00:00:34,390 --> 00:00:36,810
+Phiền quá, thợ chèn cửa để ngỏ cho khỏi trình tờ.
+
+16
+00:00:36,870 --> 00:00:38,850
+Trong hệ thống, đây là defense in depth,
+
+17
+00:00:38,850 --> 00:00:40,570
+phòng thủ nhiều lớp, gồm người,
+
+18
+00:00:40,570 --> 00:00:41,910
+công nghệ và cách vận hành.
+
+19
+00:00:41,980 --> 00:00:43,260
+Xếp các lớp khác loại,
+
+20
+00:00:43,260 --> 00:00:45,100
+để lớp này sót thì lớp khác bắt.
+
+21
+00:00:47,850 --> 00:00:49,870
+Có lớp để ngăn, lớp để phát hiện,
+
+22
+00:00:49,870 --> 00:00:52,730
+cách để ứng phó, khôi phục. Chỉ ngăn thì chưa đủ.
+
+23
+00:00:54,090 --> 00:00:56,230
+James Reason, ngành an toàn,
+
+24
+00:00:56,230 --> 00:00:58,210
+ví mỗi lớp như lát pho mát nhiều lỗ.
+
+25
+00:00:58,210 --> 00:01:00,810
+Sự cố thường chỉ xảy ra khi lỗ nhiều lớp tạm thẳng hàng.
+
+26
+00:01:01,740 --> 00:01:04,880
+Cái giá: tốn hơn, phức tạp hơn, có thể chậm hơn.
+
+27
+00:01:04,880 --> 00:01:06,780
+Lớp quá phiền thì người dùng lách,
+
+28
+00:01:06,780 --> 00:01:08,300
+như luật mật khẩu quá rắc rối.
+
+29
+00:01:10,720 --> 00:01:13,940
+Khác với làng ở chỗ: lỗ trong hệ thống không đứng yên.
+
+30
+00:01:13,940 --> 00:01:16,400
+Mỗi lần thay đổi, lỗ có thể mở ra, dời chỗ,
+
+31
+00:01:16,400 --> 00:01:18,080
+nên phải kiểm lại thường xuyên.
+
+32
+00:01:18,140 --> 00:01:19,580
+Không có hàng rào nào kín.
+
+33
+00:01:19,580 --> 00:01:21,740
+Nhiều hàng rào hở khác chỗ nhau thì kín hơn.
+
+34
+00:01:21,800 --> 00:01:23,640
+Nhưng rồi… cụ Bá ban cách cân mới
+
+35
+00:01:23,640 --> 00:01:25,560
+cho chợ cả năm xóm cùng một sáng.
+
+36
+00:01:26,150 --> 00:01:28,710
+Follow kênh và ấn thích để không bỏ lỡ video mới!

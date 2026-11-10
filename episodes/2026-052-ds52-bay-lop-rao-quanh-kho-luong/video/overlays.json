@@ -1,0 +1,294 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Cửa nào cũng soi tờ ·\nmột cửa nhỏ bỏ trống",
+    "w0": 0
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Làng Đình Sinh ·\nmỗi chuyện một lệ",
+    "w0": 0
+   }
+  ],
+  "pause": 2.5
+ },
+ "3": {
+  "c": [
+   {
+    "t": "Bảy lớp quanh kho lương",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.55,
+    "w0": 6
+   },
+   {
+    "hold": true,
+    "w": 0.55,
+    "w0": 9
+   },
+   {
+    "hold": true,
+    "w": 0.55,
+    "w0": 12
+   },
+   {
+    "hold": true,
+    "w": 0.55,
+    "w0": 14
+   },
+   {
+    "hold": true,
+    "w": 0.55,
+    "w0": 17
+   },
+   {
+    "hold": true,
+    "w": 0.55,
+    "w0": 20
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 23
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "t": "Lọt qua cửa nhỏ",
+    "w0": 0
+   },
+   {
+    "t": "gian kho: khoá",
+    "w0": 8
+   },
+   {
+    "t": "sổ: mật mã,\nkhông đọc được",
+    "w0": 15
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "Thấy → đánh trống",
+    "w0": 0
+   },
+   {
+    "t": "đóng cửa nhỏ",
+    "w0": 8
+   },
+   {
+    "t": "chép lại từ bản sao\nở làng bên",
+    "w0": 11,
+    "rate": 0.26
+   }
+  ]
+ },
+ "6": {
+  "c": [
+   {
+    "t": "Lớp nào cũng có lỗ",
+    "w0": 0
+   },
+   {
+    "t": "mỗi lớp một loại →\nlỗ ở chỗ khác nhau",
+    "w0": 8
+   },
+   {
+    "t": "Giá: tốn người,\ntốn công",
+    "w0": 18
+   },
+   {
+    "t": "quá phiền → dân lách",
+    "w0": 23
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "t": "DEFENSE IN DEPTH",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.5,
+    "w0": 8
+   },
+   {
+    "hold": true,
+    "w": 1.6,
+    "w0": 12
+   }
+  ]
+ },
+ "8": {
+  "c": [
+   {
+    "t": "các lớp khác loại\n(heterogeneous)",
+    "w0": 0
+   },
+   {
+    "t": "lớp này sót →\nlớp khác bắt",
+    "w0": 5
+   },
+   {
+    "t": "⚠ lớp giống nhau:"
+   }
+  ],
+  "small": [
+   {
+    "t": "khác loại ≠ không liên quan: các lớp vẫn phải phối hợp",
+    "from": 1,
+    "to": 3
+   },
+   {
+    "t": "lớp thêm có thể chỉ là ảo",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "ngăn (protect)",
+    "w0": 0
+   },
+   {
+    "t": "phát hiện (detect)",
+    "w0": 6,
+    "min": 0.9
+   },
+   {
+    "t": "ứng phó (respond)",
+    "w0": 10,
+    "min": 0.9
+   },
+   {
+    "t": "khôi phục (recover)",
+    "w0": 12,
+    "min": 0.9
+   },
+   {
+    "hold": true,
+    "w": 1.9,
+    "w0": 14
+   }
+  ],
+  "small": [
+   {
+    "t": "nghĩa từng chữ theo NIST CSF 2.0 (4 trong 6 nhóm)",
+    "from": 1,
+    "to": 5
+   },
+   {
+    "t": "làm song song, không theo thứ tự",
+    "from": 4,
+    "to": 5
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "James Reason\nbài trên BMJ, 2000",
+    "w0": 0
+   },
+   {
+    "t": "mô hình từ\nngành an toàn",
+    "w0": 2
+   },
+   {
+    "t": "Swiss cheese model",
+    "w0": 8
+   },
+   {
+    "t": "sự cố: khi lỗ nhiều\nlớp tạm thẳng hàng",
+    "w0": 14
+   }
+  ]
+ },
+ "11": {
+  "c": [
+   {
+    "t": "Giá: tốn hơn",
+    "w0": 0
+   },
+   {
+    "t": "phức tạp hơn →\ndễ cấu hình sai",
+    "w0": 4
+   },
+   {
+    "t": "có thể chậm hơn",
+    "w0": 7
+   },
+   {
+    "t": "quá phiền →\nngười dùng lách",
+    "w0": 11
+   },
+   {
+    "hold": true,
+    "w": 2.0,
+    "w0": 18
+   }
+  ],
+  "small": [
+   {
+    "t": "phối hợp kém → khoá cứng hệ thống, chuông báo dây chuyền",
+    "from": 0,
+    "to": 3
+   },
+   {
+    "t": "(vd. luật mật khẩu quá dài, quá rắc rối)",
+    "from": 4,
+    "to": 5
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "Khác với làng:\nlỗ không đứng yên",
+    "w0": 0
+   },
+   {
+    "t": "mỗi lần thay đổi:\nlỗ mở ra, dời chỗ",
+    "w0": 12
+   },
+   {
+    "t": "→ kiểm lại\nthường xuyên",
+    "w0": 23
+   }
+  ]
+ },
+ "13": {
+  "c": [
+   {
+    "t": "Không có hàng rào nào kín. Nhiều hàng rào hở khác chỗ nhau thì kín hơn.",
+    "rate": 0.2
+   }
+  ]
+ },
+ "14": {
+  "c": [
+   {
+    "t": "Tập sau:\nLuật mới ban cùng một sáng",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.8,
+    "w0": 7
+   }
+  ]
+ }
+}

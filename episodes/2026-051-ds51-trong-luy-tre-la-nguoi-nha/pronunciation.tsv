@@ -1,0 +1,20 @@
+term	tts	status	note
+luỹ tre / luỹ		ear?	Nhịp 2–5, 12. ASR (Whisper, QA lần 2) nghe «luỹ» sai ở nhịp 2, 3, 4, 5 (×2), 12 («lưới/lý che/lĩ/lưỡi/núi»). ASR ≠ nghe xác nhận. Chưa có dòng chỉnh phát âm; cần người nghe xem «luỹ tre» có rõ không, thu lại nhịp 2, 3, 4, 5, 12 nếu không rõ.
+xóm Chợ		ear?	Nhịp 1. ASR (QA lần 1 và 2) nghe đúng «xóm chợ»; ASR ≠ nghe xác nhận, cần nghe.
+Cổng soi thẻ bài		ear?	Nhịp 1. ASR (QA lần 2) vẫn nghe «Cộng so thẻ bài». Cần nghe.
+Kho, phường có sổ quyền / tên tự xưng		ear?	Nhịp 3. ASR lần 1 nghe «khoa phương»; QA lần 2 không còn ghi lệch ở cụm này (nhận «xưng» đúng, nhưng «luỹ tre» → «lý che»). ASR ≠ nghe xác nhận; lõi của nhịp, nghe trực tiếp.
+Xưng tên		ear?	Nhịp 4 (và «tên tự xưng» nhịp 3). ASR QA lần 2: nhịp 3 đúng, nhịp 4 «sưng» (lần 1 «sưng» ở cả hai). Cụm lõi; ASR ≠ nghe xác nhận, nghe trực tiếp.
+lọt vào / vào được kho		ear?	Nhịp 4. ASR (QA lần 2) nghe «vào đường kho» (được→đường). ASR ≠ nghe xác nhận; cần nghe.
+cửa nào cũng		ear?	Nhịp 5. ASR nghe «gửa» (QA lần 1, 2 và align). Phụ đề đã neo mốc theo khoảng lặng đo được (cue 11 hiện đúng 21,96 s, +0,00 s) nên cue không lệch; cần nghe xem VO nói «cửa» đúng không.
+tờ có dấu của đình		ear?	Nhịp 5 (cũng «Tờ chỉ dùng»). ASR (QA lần 2) nghe «dung» cho «dùng». «Dấu» = chữ ký số. Lõi của nhịp; ASR ≠ nghe xác nhận, nghe trực tiếp, thu lại nếu không rõ.
+perimeter		ear?	Nhịp 6. ASR (QA lần 2) nghe đúng «perimeter». ASR ≠ nghe xác nhận; cần nghe phát âm tiếng Anh.
+lateral movement		ear?	Nhịp 6. ASR (QA lần 2) nghe «Lateral Movement». Cần nghe.
+zero trust		ear?	Nhịp 7. ASR nghe «DeloTrust» ở bản thu (seed 0), QA lần 1 và lần 2; các lần thử riêng (try_variants) đều đúng «Zero Trust». Lõi của tập; ASR ≠ nghe xác nhận, nghe trực tiếp, thu lại nếu không rõ.
+authentication / authorization		ear?	Chỉ hiện trên hình (VO nói "xác thực", "xét quyền").
+least privilege / per-session / identity management / policy engine / perimeter firewall / implicit trust zone		ear?	Chỉ hiện trên hình, không đọc.
+thông tin đăng nhập		ear?	Nhịp 8. ASR nghe «nâng» ở lần xác minh, đúng ở QA lần 1; QA lần 2 không ghi lệch ở cụm này (chỉ «Nó→Có» đầu nhịp). ASR ≠ nghe xác nhận; cần nghe.
+Khác với làng		ear?	Nhịp 11. ASR nghe «Các quán» ở lần thu và QA lần 2, đúng ở QA lần 1 (không ổn định). Nghe trực tiếp.
+Service gọi service		ear?	Nhịp 11. QA lần 2 không ghi lệch ở cụm này. ASR ≠ nghe xác nhận; cần nghe tiếng Anh «service».
+mua về / món mua về		ear?	Nhịp 9. ASR QA lần 1 nghe «mua vậy» (về→vậy), QA lần 2 nhận đúng «mua về». ASR ≠ nghe xác nhận; ý «không phải món mua về là xong» (zero trust ≠ sản phẩm) nằm ở cụm này; nghe trực tiếp, thu lại nhịp 9 nếu không ra «về».
+Follow kênh và ấn thích		ear?	Outro. ASR nghe đúng; ASR ≠ nghe xác nhận.
+Nhịp 12 đuôi		ear?	M1 (QA lần 1): 0,2 s tạp âm TTS cuối beat_12.wav đã được tắt trong extend-pauses (TAIL_CUT); lời không đổi. Đã sửa kỹ thuật, đo trên MP4; chưa ai nghe xác nhận (cần nghe 74–77 s).

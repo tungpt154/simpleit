@@ -1,0 +1,254 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 88.47,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Cửa nào cũng soi tờ. Riêng cửa nhỏ sau kho thì không.",
+      "tts_text": "Cửa nào cũng soi tờ. Riêng cửa nhỏ sau kho thì không.",
+      "start": 0.0,
+      "duration": 2.88,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "riêng",
+          "giương"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Mỗi lần có chuyện, làng lại mong một lệ chặn hết.",
+      "tts_text": "Mỗi lần có chuyện, làng lại mong một lệ chặn hết.",
+      "start": 3.18,
+      "duration": 2.64,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "mỗi",
+          "của"
+        ],
+        [
+          "lệ chặn",
+          "lễ chẳng"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "9–16s",
+      "text": "Quanh kho lương có bảy lớp: trạm ở cổng, tờ có dấu, sổ quyền, hòm giữ chìa, sổ mật mã, sổ ra vào, tuần đêm.",
+      "tts_text": "Quanh kho lương có bảy lớp: trạm ở cổng, tờ có dấu, sổ quyền, hòm giữ chìa, sổ mật mã, sổ ra vào, tuần đêm.",
+      "start": 8.62,
+      "duration": 6.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chìa",
+          "chia"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "16–23s",
+      "text": "Một đêm, người lạ lọt qua cửa nhỏ. Gian kho khoá, hắn không có chìa. Sổ hắn mang đi viết mật mã, không đọc được.",
+      "tts_text": "Một đêm, người lạ lọt qua cửa nhỏ. Gian kho khoá, hắn không có chìa. Sổ hắn mang đi viết mật mã, không đọc được.",
+      "start": 15.3,
+      "duration": 6.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "kho",
+          "khỏi"
+        ],
+        [
+          "chìa",
+          "chia"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "23–29s",
+      "text": "Anh Tuần thấy bóng lạ, đánh trống. Làng đóng cửa nhỏ, chép lại sổ từ bản sao ở làng bên.",
+      "tts_text": "Anh Tuần thấy bóng lạ, đánh trống. Làng đóng cửa nhỏ, chép lại sổ từ bản sao ở làng bên.",
+      "start": 22.24,
+      "duration": 4.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "anh",
+          "trang"
+        ],
+        [
+          "trống làng",
+          "chống làm"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "29–38s",
+      "text": "Cụ Bá bảo: lớp nào cũng có lỗ, nhưng mỗi lớp một loại, lỗ ở chỗ khác nhau. Giá: tốn người, tốn công. Phiền quá, thợ chèn cửa để ngỏ cho khỏi trình tờ.",
+      "tts_text": "Cụ Bá bảo: lớp nào cũng có lỗ, nhưng mỗi lớp một loại, lỗ ở chỗ khác nhau. Giá: tốn người, tốn công. Phiền quá, thợ chèn cửa để ngỏ cho khỏi trình tờ.",
+      "start": 27.85,
+      "duration": 8.72,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "bá",
+          "bác"
+        ],
+        [
+          "thợ",
+          "thờ"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "38–43s",
+      "text": "Trong hệ thống, đây là defense in depth, phòng thủ nhiều lớp, gồm người, công nghệ và cách vận hành.",
+      "tts_text": "Trong hệ thống, đây là defense in depth, phòng thủ nhiều lớp, gồm người, công nghệ và cách vận hành.",
+      "start": 36.87,
+      "duration": 4.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "in depth phòng",
+          "indep phong"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "43–47s",
+      "text": "Xếp các lớp khác loại, để lớp này sót thì lớp khác bắt.",
+      "tts_text": "Xếp các lớp khác loại, để lớp này sót thì lớp khác bắt.",
+      "start": 41.98,
+      "duration": 2.88,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xếp các",
+          "kếp con"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "47–52s",
+      "text": "Có lớp để ngăn, lớp để phát hiện, cách để ứng phó, khôi phục. Chỉ ngăn thì chưa đủ.",
+      "tts_text": "Có lớp để ngăn, lớp để phát hiện, cách để ứng phó, khôi phục. Chỉ ngăn thì chưa đủ.",
+      "start": 47.85,
+      "duration": 4.64,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 10,
+      "planned": "52–59s",
+      "text": "James Reason, ngành an toàn, ví mỗi lớp như lát pho mát nhiều lỗ. Sự cố thường chỉ xảy ra khi lỗ nhiều lớp tạm thẳng hàng.",
+      "tts_text": "James Reason, ngành an toàn, ví mỗi lớp như lát pho mát nhiều lỗ. Sự cố thường chỉ xảy ra khi lỗ nhiều lớp tạm thẳng hàng.",
+      "start": 54.09,
+      "duration": 6.48,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "james reason ngành",
+          "games reson nành"
+        ],
+        [
+          "ví",
+          "vì"
+        ],
+        [
+          "pho mát",
+          "phao mắt"
+        ],
+        [
+          "thường",
+          "thương"
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "planned": "59–65s",
+      "text": "Cái giá: tốn hơn, phức tạp hơn, có thể chậm hơn. Lớp quá phiền thì người dùng lách, như luật mật khẩu quá rắc rối.",
+      "tts_text": "Cái giá: tốn hơn, phức tạp hơn, có thể chậm hơn. Lớp quá phiền thì người dùng lách, như luật mật khẩu quá rắc rối.",
+      "start": 61.74,
+      "duration": 6.32,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cái",
+          "đại"
+        ],
+        [
+          "phiền",
+          "phiên"
+        ]
+      ]
+    },
+    {
+      "beat": 12,
+      "planned": "65–73s",
+      "text": "Khác với làng ở chỗ: lỗ trong hệ thống không đứng yên. Mỗi lần thay đổi, lỗ có thể mở ra, dời chỗ, nên phải kiểm lại thường xuyên.",
+      "tts_text": "Khác với làng ở chỗ: lỗ trong hệ thống không đứng yên. Mỗi lần thay đổi, lỗ có thể mở ra, dời chỗ, nên phải kiểm lại thường xuyên.",
+      "start": 70.72,
+      "duration": 7.12,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "làng ở",
+          "là người"
+        ],
+        [
+          "dời",
+          "rời"
+        ]
+      ]
+    },
+    {
+      "beat": 13,
+      "planned": "73–77s",
+      "text": "Không có hàng rào nào kín. Nhiều hàng rào hở khác chỗ nhau thì kín hơn.",
+      "tts_text": "Không có hàng rào nào kín. Nhiều hàng rào hở khác chỗ nhau thì kín hơn.",
+      "start": 78.14,
+      "duration": 3.36,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 14,
+      "planned": "77–81s",
+      "text": "Nhưng rồi… cụ Bá ban cách cân mới cho chợ cả năm xóm cùng một sáng.",
+      "tts_text": "Nhưng rồi… cụ Bá ban cách cân mới cho chợ cả năm xóm cùng một sáng.",
+      "start": 81.8,
+      "duration": 3.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nhưng rồi cụ bá ban",
+          "cô báo bàn"
+        ]
+      ]
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 86.15,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

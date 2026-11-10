@@ -1,0 +1,218 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 1.2,
+    "text": "Cửa nào cũng soi tờ."
+  },
+  {
+    "beat": 1,
+    "t0": 1.2,
+    "t1": 3.12,
+    "text": "Riêng cửa nhỏ sau kho thì không."
+  },
+  {
+    "beat": 2,
+    "t0": 3.18,
+    "t1": 6.06,
+    "text": "Mỗi lần có chuyện, làng lại mong một lệ chặn hết."
+  },
+  {
+    "beat": 3,
+    "t0": 8.62,
+    "t1": 10.88,
+    "text": "Quanh kho lương có bảy lớp: trạm ở cổng,"
+  },
+  {
+    "beat": 3,
+    "t0": 10.88,
+    "t1": 12.98,
+    "text": "tờ có dấu, sổ quyền, hòm giữ chìa,"
+  },
+  {
+    "beat": 3,
+    "t0": 12.98,
+    "t1": 15.1,
+    "text": "sổ mật mã, sổ ra vào, tuần đêm."
+  },
+  {
+    "beat": 4,
+    "t0": 15.3,
+    "t1": 17.82,
+    "text": "Một đêm, người lạ lọt qua cửa nhỏ."
+  },
+  {
+    "beat": 4,
+    "t0": 17.82,
+    "t1": 19.86,
+    "text": "Gian kho khoá, hắn không có chìa."
+  },
+  {
+    "beat": 4,
+    "t0": 19.86,
+    "t1": 22.18,
+    "text": "Sổ hắn mang đi viết mật mã, không đọc được."
+  },
+  {
+    "beat": 5,
+    "t0": 22.24,
+    "t1": 24.173,
+    "text": "Anh Tuần thấy bóng lạ, đánh trống."
+  },
+  {
+    "beat": 5,
+    "t0": 24.173,
+    "t1": 27.28,
+    "text": "Làng đóng cửa nhỏ, chép lại sổ từ bản sao ở làng bên."
+  },
+  {
+    "beat": 6,
+    "t0": 27.85,
+    "t1": 30.11,
+    "text": "Cụ Bá bảo: lớp nào cũng có lỗ,"
+  },
+  {
+    "beat": 6,
+    "t0": 30.11,
+    "t1": 32.69,
+    "text": "nhưng mỗi lớp một loại, lỗ ở chỗ khác nhau."
+  },
+  {
+    "beat": 6,
+    "t0": 32.69,
+    "t1": 34.39,
+    "text": "Giá: tốn người, tốn công."
+  },
+  {
+    "beat": 6,
+    "t0": 34.39,
+    "t1": 36.81,
+    "text": "Phiền quá, thợ chèn cửa để ngỏ cho khỏi trình tờ."
+  },
+  {
+    "beat": 7,
+    "t0": 36.87,
+    "t1": 38.85,
+    "text": "Trong hệ thống, đây là defense in depth,"
+  },
+  {
+    "beat": 7,
+    "t0": 38.85,
+    "t1": 40.57,
+    "text": "phòng thủ nhiều lớp, gồm người,"
+  },
+  {
+    "beat": 7,
+    "t0": 40.57,
+    "t1": 41.91,
+    "text": "công nghệ và cách vận hành."
+  },
+  {
+    "beat": 8,
+    "t0": 41.98,
+    "t1": 43.26,
+    "text": "Xếp các lớp khác loại,"
+  },
+  {
+    "beat": 8,
+    "t0": 43.26,
+    "t1": 45.1,
+    "text": "để lớp này sót thì lớp khác bắt."
+  },
+  {
+    "beat": 9,
+    "t0": 47.85,
+    "t1": 49.87,
+    "text": "Có lớp để ngăn, lớp để phát hiện,"
+  },
+  {
+    "beat": 9,
+    "t0": 49.87,
+    "t1": 52.73,
+    "text": "cách để ứng phó, khôi phục. Chỉ ngăn thì chưa đủ."
+  },
+  {
+    "beat": 10,
+    "t0": 54.09,
+    "t1": 56.23,
+    "text": "James Reason, ngành an toàn,"
+  },
+  {
+    "beat": 10,
+    "t0": 56.23,
+    "t1": 58.21,
+    "text": "ví mỗi lớp như lát pho mát nhiều lỗ."
+  },
+  {
+    "beat": 10,
+    "t0": 58.21,
+    "t1": 60.81,
+    "text": "Sự cố thường chỉ xảy ra khi lỗ nhiều lớp tạm thẳng hàng."
+  },
+  {
+    "beat": 11,
+    "t0": 61.74,
+    "t1": 64.88,
+    "text": "Cái giá: tốn hơn, phức tạp hơn, có thể chậm hơn."
+  },
+  {
+    "beat": 11,
+    "t0": 64.88,
+    "t1": 66.78,
+    "text": "Lớp quá phiền thì người dùng lách,"
+  },
+  {
+    "beat": 11,
+    "t0": 66.78,
+    "t1": 68.3,
+    "text": "như luật mật khẩu quá rắc rối."
+  },
+  {
+    "beat": 12,
+    "t0": 70.72,
+    "t1": 73.94,
+    "text": "Khác với làng ở chỗ: lỗ trong hệ thống không đứng yên."
+  },
+  {
+    "beat": 12,
+    "t0": 73.94,
+    "t1": 76.4,
+    "text": "Mỗi lần thay đổi, lỗ có thể mở ra, dời chỗ,"
+  },
+  {
+    "beat": 12,
+    "t0": 76.4,
+    "t1": 78.08,
+    "text": "nên phải kiểm lại thường xuyên."
+  },
+  {
+    "beat": 13,
+    "t0": 78.14,
+    "t1": 79.58,
+    "text": "Không có hàng rào nào kín."
+  },
+  {
+    "beat": 13,
+    "t0": 79.58,
+    "t1": 81.74,
+    "text": "Nhiều hàng rào hở khác chỗ nhau thì kín hơn."
+  },
+  {
+    "beat": 14,
+    "t0": 81.8,
+    "t1": 83.64,
+    "text": "Nhưng rồi… cụ Bá ban cách cân mới"
+  },
+  {
+    "beat": 14,
+    "t0": 83.64,
+    "t1": 85.56,
+    "text": "cho chợ cả năm xóm cùng một sáng."
+  },
+  {
+    "beat": 15,
+    "t0": 86.15,
+    "t1": 88.71,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

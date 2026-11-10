@@ -3,13 +3,13 @@ title: "Trong luỹ tre là người nhà?"
 pillar: "SEC"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check     # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: qa     # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (sửa theo quyết định chủ series) — cần thu lại VO + fact-check lại
-  qa: pending
+  fact_check: passed # pending|failed|passed  # re-check v2.3 2026-11-10: 0 blocker, 0 major, 6 minor (319 âm tiết); VO đã thu lại cả tập (v2.3)
+  qa: pending  # QA lần 2 2026-11-10 (md5 0701c0b9…, 83,25s, -14,0 LUFS, TP -1,7): 0 blocker · 0 major · 11 minor (M1/M2/M3 lần 1 đã sửa thật; còn m3, m13 tâm nhịp 2 +2px, m14 đầu nhịp 13 'Nhưng', mõ, khoảng im…). VO/mix chưa ai nghe → chỉ con người chuyển passed. Xem qa.md
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-10
 published:
   tiktok: ""
   youtube_shorts: ""

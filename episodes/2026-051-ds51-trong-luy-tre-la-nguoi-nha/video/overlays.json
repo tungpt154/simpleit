@@ -1,0 +1,225 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Cổng kiểm kỹ,\nngười lạ vẫn\nđi khắp nơi",
+    "w0": 0
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Trong luỹ tre ·\nkho lương · đình ·\nbốn phường",
+    "w0": 0
+   }
+  ]
+ },
+ "3": {
+  "c": [
+   {
+    "t": "Trong luỹ =\n\"người nhà\"",
+    "w0": 0
+   },
+   {
+    "t": "kho, phường:\nchỉ tra tên tự xưng",
+    "w0": 10
+   },
+   {
+    "t": "đình: không hỏi",
+    "w0": 21
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "t": "",
+    "w0": 0
+   },
+   {
+    "t": "Một cái tên →\nvào kho, vào phường",
+    "w0": 8
+   },
+   {
+    "t": "đình: không ai hỏi",
+    "w0": 20
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "Trạm, luỹ vẫn giữ",
+    "w0": 0
+   },
+   {
+    "t": "Cửa nào cũng:\nsoi tờ có dấu +\ntra sổ quyền",
+    "w0": 9,
+    "w": 2.0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 18
+   },
+   {
+    "hold": true,
+    "w": 0.95,
+    "w0": 21
+   },
+   {
+    "t": "tờ: dùng đến hết buổi",
+    "w0": 26
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 32
+   },
+   {
+    "t": "Giá: đi đâu cũng\ntrình tờ",
+    "w0": 41
+   }
+  ]
+ },
+ "6": {
+  "c": [
+   {
+    "t": "PERIMETER ·\nbảo vệ theo biên",
+    "w0": 0
+   },
+   {
+    "t": "trong mạng = vùng\nthường được\ntin ngầm",
+    "w0": 11
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 18
+   },
+   {
+    "t": "lateral movement =\nđi ngang sang\ntài nguyên khác",
+    "w0": 26
+   }
+  ],
+  "small": [
+   {
+    "t": "implicit trust zone",
+    "from": 1,
+    "to": 3
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "t": "ZERO TRUST",
+    "w0": 0
+   },
+   {
+    "t": "không tin chỉ vì\nvị trí mạng",
+    "w0": 2,
+    "w": 1.3
+   },
+   {
+    "t": "mỗi tài nguyên:\nauthentication +\nauthorization",
+    "w0": 9
+   },
+   {
+    "t": "theo phiên\n(per-session)",
+    "w0": 22
+   },
+   {
+    "t": "least privilege",
+    "w0": 25
+   }
+  ],
+  "small": [
+   {
+    "t": "authentication ở đây: soi thông tin đã cấp, không đăng nhập lại",
+    "from": 2,
+    "to": 5
+   }
+  ]
+ },
+ "8": {
+  "c": [
+   {
+    "t": "Hạn chế,\nkhông chặn hết",
+    "w0": 0
+   },
+   {
+    "t": "credential hợp lệ →\nvẫn vào được phần\nđược phép",
+    "w0": 11
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "Tập nguyên tắc\nkiến trúc",
+    "w0": 0
+   },
+   {
+    "t": "không phải một món\nmua về là xong",
+    "w0": 7
+   },
+   {
+    "t": "thường chạy lai:\nzero trust + biên",
+    "w0": 14
+   }
+  ],
+  "small": [
+   {
+    "t": "perimeter firewall",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "Giá: thêm bước\nkiểm → có thể chậm,\nphiền hơn",
+    "w0": 0
+   },
+   {
+    "t": "phụ thuộc\nidentity management\n& policy engine",
+    "w0": 12
+   }
+  ]
+ },
+ "11": {
+  "c": [
+   {
+    "t": "Khác với làng:\nqua cửa không chỉ\ncó người",
+    "w0": 0
+   },
+   {
+    "t": "service → service\ncũng phải xác thực\n+ xét quyền",
+    "w0": 13
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "Đã vào trong luỹ tre chưa có nghĩa là được tin ở mọi cửa."
+   }
+  ]
+ },
+ "13": {
+  "c": [
+   {
+    "t": "Tập sau:\nBảy lớp rào quanh kho lương",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.5,
+    "w0": 9
+   }
+  ]
+ }
+}

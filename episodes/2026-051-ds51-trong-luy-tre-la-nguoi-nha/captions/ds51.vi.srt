@@ -1,0 +1,151 @@
+1
+00:00:00,000 --> 00:00:01,600
+Cổng soi thẻ bài kỹ.
+
+2
+00:00:01,600 --> 00:00:03,680
+Vậy mà người lạ vẫn đi khắp xóm Chợ.
+
+3
+00:00:03,740 --> 00:00:06,540
+Trong luỹ tre là kho lương, đình và bốn phường.
+
+4
+00:00:06,600 --> 00:00:09,020
+Nhưng vào trong luỹ tre rồi thì là người nhà.
+
+5
+00:00:09,020 --> 00:00:10,220
+Kho, phường có sổ quyền,
+
+6
+00:00:10,220 --> 00:00:13,080
+nhưng chỉ tra tên tự xưng. Đình không hỏi ai.
+
+7
+00:00:13,190 --> 00:00:15,190
+Một hôm, người lạ lọt vào trong luỹ.
+
+8
+00:00:15,190 --> 00:00:17,050
+Xưng tên người có trong sổ, vào được kho,
+
+9
+00:00:17,050 --> 00:00:19,510
+sang cả phường. Ở đình, chẳng ai hỏi.
+
+10
+00:00:19,570 --> 00:00:21,960
+Cụ Bá giữ cổng, giữ luỹ, thêm lệ mới:
+
+11
+00:00:21,960 --> 00:00:23,730
+cửa nào cũng soi tờ có dấu của đình,
+
+12
+00:00:23,730 --> 00:00:25,910
+tra sổ quyền, kể cả người trong luỹ.
+
+13
+00:00:25,910 --> 00:00:27,370
+Tờ chỉ dùng đến hết buổi.
+
+14
+00:00:27,370 --> 00:00:29,430
+Vào được kho chưa chắc vào được phường rèn.
+
+15
+00:00:29,430 --> 00:00:30,850
+Giá: đi đâu cũng trình tờ.
+
+16
+00:00:31,260 --> 00:00:33,540
+Trong hệ thống, cách cũ là bảo vệ theo biên,
+
+17
+00:00:33,540 --> 00:00:36,460
+perimeter: ở trong mạng thường được tin ngầm.
+
+18
+00:00:36,460 --> 00:00:38,340
+Kẻ lọt vào dễ đi sang chỗ khác,
+
+19
+00:00:38,340 --> 00:00:40,300
+gọi là lateral movement.
+
+20
+00:00:40,770 --> 00:00:43,310
+Zero trust: không tin chỉ vì ở trong mạng.
+
+21
+00:00:43,310 --> 00:00:44,970
+Mỗi lần vào một tài nguyên đều phải xác thực
+
+22
+00:00:44,970 --> 00:00:46,590
+và xét quyền, theo phiên ngắn,
+
+23
+00:00:46,590 --> 00:00:47,890
+chỉ đủ quyền cần dùng.
+
+24
+00:00:48,360 --> 00:00:50,100
+Nó hạn chế kẻ lọt vào đi lại,
+
+25
+00:00:50,100 --> 00:00:52,600
+không chặn hết: ai có thông tin đăng nhập thật
+
+26
+00:00:52,600 --> 00:00:54,440
+vẫn vào được chỗ tài khoản ấy được phép.
+
+27
+00:00:54,500 --> 00:00:56,180
+Đây là tập nguyên tắc kiến trúc,
+
+28
+00:00:56,180 --> 00:00:57,660
+không phải món mua về là xong.
+
+29
+00:00:57,660 --> 00:00:59,140
+Tường lửa ở biên thường vẫn giữ.
+
+30
+00:01:00,410 --> 00:01:03,110
+Cái giá: có thể chậm và phiền hơn, và cả hệ thống
+
+31
+00:01:03,110 --> 00:01:05,690
+dựa vào nơi quản lý danh tính, nơi quyết quyền.
+
+32
+00:01:05,750 --> 00:01:07,090
+Khác với làng ở chỗ:
+
+33
+00:01:07,090 --> 00:01:09,090
+đi qua các cửa không chỉ có người.
+
+34
+00:01:09,090 --> 00:01:11,990
+Service gọi service cũng phải xác thực và xét quyền.
+
+35
+00:01:12,050 --> 00:01:15,890
+Đã vào trong luỹ tre chưa có nghĩa là được tin ở mọi cửa.
+
+36
+00:01:16,400 --> 00:01:18,020
+Nhưng rồi… kiểm nhiều cửa rồi,
+
+37
+00:01:18,020 --> 00:01:19,360
+một cửa sơ hở thì sao?
+
+38
+00:01:20,450 --> 00:01:23,010
+Follow kênh và ấn thích để không bỏ lỡ video mới!

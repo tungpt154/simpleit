@@ -1,0 +1,230 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 1.6,
+    "text": "Cổng soi thẻ bài kỹ."
+  },
+  {
+    "beat": 1,
+    "t0": 1.6,
+    "t1": 3.68,
+    "text": "Vậy mà người lạ vẫn đi khắp xóm Chợ."
+  },
+  {
+    "beat": 2,
+    "t0": 3.74,
+    "t1": 6.54,
+    "text": "Trong luỹ tre là kho lương, đình và bốn phường."
+  },
+  {
+    "beat": 3,
+    "t0": 6.6,
+    "t1": 9.02,
+    "text": "Nhưng vào trong luỹ tre rồi thì là người nhà."
+  },
+  {
+    "beat": 3,
+    "t0": 9.02,
+    "t1": 10.22,
+    "text": "Kho, phường có sổ quyền,"
+  },
+  {
+    "beat": 3,
+    "t0": 10.22,
+    "t1": 13.08,
+    "text": "nhưng chỉ tra tên tự xưng. Đình không hỏi ai."
+  },
+  {
+    "beat": 4,
+    "t0": 13.19,
+    "t1": 15.19,
+    "text": "Một hôm, người lạ lọt vào trong luỹ."
+  },
+  {
+    "beat": 4,
+    "t0": 15.19,
+    "t1": 17.05,
+    "text": "Xưng tên người có trong sổ, vào được kho,"
+  },
+  {
+    "beat": 4,
+    "t0": 17.05,
+    "t1": 19.51,
+    "text": "sang cả phường. Ở đình, chẳng ai hỏi."
+  },
+  {
+    "beat": 5,
+    "t0": 19.57,
+    "t1": 21.96,
+    "text": "Cụ Bá giữ cổng, giữ luỹ, thêm lệ mới:"
+  },
+  {
+    "beat": 5,
+    "t0": 21.96,
+    "t1": 23.73,
+    "text": "cửa nào cũng soi tờ có dấu của đình,"
+  },
+  {
+    "beat": 5,
+    "t0": 23.73,
+    "t1": 25.91,
+    "text": "tra sổ quyền, kể cả người trong luỹ."
+  },
+  {
+    "beat": 5,
+    "t0": 25.91,
+    "t1": 27.37,
+    "text": "Tờ chỉ dùng đến hết buổi."
+  },
+  {
+    "beat": 5,
+    "t0": 27.37,
+    "t1": 29.43,
+    "text": "Vào được kho chưa chắc vào được phường rèn."
+  },
+  {
+    "beat": 5,
+    "t0": 29.43,
+    "t1": 30.85,
+    "text": "Giá: đi đâu cũng trình tờ."
+  },
+  {
+    "beat": 6,
+    "t0": 31.26,
+    "t1": 33.54,
+    "text": "Trong hệ thống, cách cũ là bảo vệ theo biên,"
+  },
+  {
+    "beat": 6,
+    "t0": 33.54,
+    "t1": 36.46,
+    "text": "perimeter: ở trong mạng thường được tin ngầm."
+  },
+  {
+    "beat": 6,
+    "t0": 36.46,
+    "t1": 38.34,
+    "text": "Kẻ lọt vào dễ đi sang chỗ khác,"
+  },
+  {
+    "beat": 6,
+    "t0": 38.34,
+    "t1": 40.3,
+    "text": "gọi là lateral movement."
+  },
+  {
+    "beat": 7,
+    "t0": 40.77,
+    "t1": 43.31,
+    "text": "Zero trust: không tin chỉ vì ở trong mạng."
+  },
+  {
+    "beat": 7,
+    "t0": 43.31,
+    "t1": 44.97,
+    "text": "Mỗi lần vào một tài nguyên đều phải xác thực"
+  },
+  {
+    "beat": 7,
+    "t0": 44.97,
+    "t1": 46.59,
+    "text": "và xét quyền, theo phiên ngắn,"
+  },
+  {
+    "beat": 7,
+    "t0": 46.59,
+    "t1": 47.89,
+    "text": "chỉ đủ quyền cần dùng."
+  },
+  {
+    "beat": 8,
+    "t0": 48.36,
+    "t1": 50.1,
+    "text": "Nó hạn chế kẻ lọt vào đi lại,"
+  },
+  {
+    "beat": 8,
+    "t0": 50.1,
+    "t1": 52.6,
+    "text": "không chặn hết: ai có thông tin đăng nhập thật"
+  },
+  {
+    "beat": 8,
+    "t0": 52.6,
+    "t1": 54.44,
+    "text": "vẫn vào được chỗ tài khoản ấy được phép."
+  },
+  {
+    "beat": 9,
+    "t0": 54.5,
+    "t1": 56.18,
+    "text": "Đây là tập nguyên tắc kiến trúc,"
+  },
+  {
+    "beat": 9,
+    "t0": 56.18,
+    "t1": 57.66,
+    "text": "không phải món mua về là xong."
+  },
+  {
+    "beat": 9,
+    "t0": 57.66,
+    "t1": 59.14,
+    "text": "Tường lửa ở biên thường vẫn giữ."
+  },
+  {
+    "beat": 10,
+    "t0": 60.41,
+    "t1": 63.11,
+    "text": "Cái giá: có thể chậm và phiền hơn, và cả hệ thống"
+  },
+  {
+    "beat": 10,
+    "t0": 63.11,
+    "t1": 65.69,
+    "text": "dựa vào nơi quản lý danh tính, nơi quyết quyền."
+  },
+  {
+    "beat": 11,
+    "t0": 65.75,
+    "t1": 67.09,
+    "text": "Khác với làng ở chỗ:"
+  },
+  {
+    "beat": 11,
+    "t0": 67.09,
+    "t1": 69.09,
+    "text": "đi qua các cửa không chỉ có người."
+  },
+  {
+    "beat": 11,
+    "t0": 69.09,
+    "t1": 71.99,
+    "text": "Service gọi service cũng phải xác thực và xét quyền."
+  },
+  {
+    "beat": 12,
+    "t0": 72.05,
+    "t1": 75.89,
+    "text": "Đã vào trong luỹ tre chưa có nghĩa là được tin ở mọi cửa."
+  },
+  {
+    "beat": 13,
+    "t0": 76.4,
+    "t1": 78.02,
+    "text": "Nhưng rồi… kiểm nhiều cửa rồi,"
+  },
+  {
+    "beat": 13,
+    "t0": 78.02,
+    "t1": 79.36,
+    "text": "một cửa sơ hở thì sao?"
+  },
+  {
+    "beat": 14,
+    "t0": 80.45,
+    "t1": 83.01,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

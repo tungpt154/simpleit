@@ -1,0 +1,220 @@
+{
+  "total": 83.27,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Cổng soi thẻ bài kỹ. Vậy mà người lạ vẫn đi khắp xóm Chợ.",
+      "tts_text": "Cổng soi thẻ bài kỹ. Vậy mà người lạ vẫn đi khắp xóm Chợ.",
+      "start": 0.0,
+      "duration": 3.44,
+      "seed": 5,
+      "asr_diffs": [],
+      "end": 3.74,
+      "overlay": "Cổng kiểm kỹ, người lạ vẫn đi khắp nơi"
+    },
+    {
+      "beat": 2,
+      "planned": "3–6s",
+      "text": "Trong luỹ tre là kho lương, đình và bốn phường.",
+      "tts_text": "Trong luỹ tre là kho lương, đình và bốn phường.",
+      "start": 3.74,
+      "duration": 2.56,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "lũy",
+          "lưới"
+        ]
+      ],
+      "end": 6.6,
+      "overlay": "Cartouche: Trong luỹ tre · kho lương · đình · bốn phường"
+    },
+    {
+      "beat": 3,
+      "planned": "6–13s",
+      "text": "Nhưng vào trong luỹ tre rồi thì là người nhà. Kho, phường có sổ quyền, nhưng chỉ tra tên tự xưng. Đình không hỏi ai.",
+      "tts_text": "Nhưng vào trong luỹ tre rồi thì là người nhà. Kho, phường có sổ quyền, nhưng chỉ tra tên tự xưng. Đình không hỏi ai.",
+      "start": 6.6,
+      "duration": 6.24,
+      "seed": 4,
+      "asr_diffs": [
+        [
+          "lũy tre",
+          "lý che"
+        ],
+        [
+          "xưng",
+          "sưng"
+        ]
+      ],
+      "end": 13.19,
+      "overlay": "Trong luỹ = \"người nhà\" · kho, phường: chỉ tra tên tự xưng · đình: không hỏi"
+    },
+    {
+      "beat": 4,
+      "planned": "13–20s",
+      "text": "Một hôm, người lạ lọt vào trong luỹ. Xưng tên người có trong sổ, vào được kho, sang cả phường. Ở đình, chẳng ai hỏi.",
+      "tts_text": "Một hôm, người lạ lọt vào trong luỹ. Xưng tên người có trong sổ, vào được kho, sang cả phường. Ở đình, chẳng ai hỏi.",
+      "start": 13.19,
+      "duration": 6.08,
+      "seed": 4,
+      "asr_diffs": [],
+      "end": 19.57,
+      "overlay": "Một cái tên → vào kho, vào phường · đình: không ai hỏi"
+    },
+    {
+      "beat": 5,
+      "planned": "20–33s",
+      "text": "Cụ Bá giữ cổng, giữ luỹ, thêm lệ mới: cửa nào cũng soi tờ có dấu của đình, tra sổ quyền, kể cả người trong luỹ. Tờ chỉ dùng đến hết buổi. Vào được kho chưa chắc vào được phường rèn. Giá: đi đâu cũng trình tờ.",
+      "tts_text": "Cụ Bá giữ cổng, giữ luỹ, thêm lệ mới: cửa nào cũng soi tờ có dấu của đình, tra sổ quyền, kể cả người trong luỹ. Tờ chỉ dùng đến hết buổi. Vào được kho chưa chắc vào được phường rèn. Giá: đi đâu cũng trình tờ.",
+      "start": 19.57,
+      "duration": 11.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lũy",
+          "lưỡi"
+        ],
+        [
+          "cửa",
+          "gửa"
+        ],
+        [
+          "lũy tờ",
+          "lưỡi tơ"
+        ],
+        [
+          "dùng",
+          "dung"
+        ]
+      ],
+      "end": 31.26,
+      "overlay": "Trạm, luỹ vẫn giữ · Cửa nào cũng: soi tờ có dấu + tra sổ quyền · tờ: dùng đến hết buổi · Giá: đi đâu cũng trình tờ"
+    },
+    {
+      "beat": 6,
+      "planned": "33–41s",
+      "text": "Trong hệ thống, cách cũ là bảo vệ theo biên, perimeter: ở trong mạng thường được tin ngầm. Kẻ lọt vào dễ đi sang chỗ khác, gọi là lateral movement.",
+      "tts_text": "Trong hệ thống, cách cũ là bảo vệ theo biên, perimeter: ở trong mạng thường được tin ngầm. Kẻ lọt vào dễ đi sang chỗ khác, gọi là lateral movement.",
+      "start": 31.26,
+      "duration": 8.8,
+      "seed": 2,
+      "asr_diffs": [],
+      "end": 40.77,
+      "overlay": "PERIMETER · bảo vệ theo biên · trong mạng = vùng thường được tin ngầm (implicit trust zone) · lateral movement = đi ngang sang tài nguyên khác"
+    },
+    {
+      "beat": 7,
+      "planned": "41–49s",
+      "text": "Zero trust: không tin chỉ vì ở trong mạng. Mỗi lần vào một tài nguyên đều phải xác thực và xét quyền, theo phiên ngắn, chỉ đủ quyền cần dùng.",
+      "tts_text": "Zero trust: không tin chỉ vì ở trong mạng. Mỗi lần vào một tài nguyên đều phải xác thực và xét quyền, theo phiên ngắn, chỉ đủ quyền cần dùng.",
+      "start": 40.77,
+      "duration": 6.88,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "zero trust",
+          "delotrust"
+        ]
+      ],
+      "end": 48.36,
+      "overlay": "ZERO TRUST · không tin chỉ vì vị trí mạng · mỗi tài nguyên: authentication + authorization · (dòng nhỏ) authentication ở đây: soi thông tin đã cấp, không đăng nhập lại · theo phiên (per-session) · least privilege"
+    },
+    {
+      "beat": 8,
+      "planned": "49–56s",
+      "text": "Nó hạn chế kẻ lọt vào đi lại, không chặn hết: ai có thông tin đăng nhập thật vẫn vào được chỗ tài khoản ấy được phép.",
+      "tts_text": "Nó hạn chế kẻ lọt vào đi lại, không chặn hết: ai có thông tin đăng nhập thật vẫn vào được chỗ tài khoản ấy được phép.",
+      "start": 48.36,
+      "duration": 5.84,
+      "seed": 5,
+      "asr_diffs": [],
+      "end": 54.5,
+      "overlay": "Hạn chế, không chặn hết · credential hợp lệ → vẫn vào được phần được phép"
+    },
+    {
+      "beat": 9,
+      "planned": "56–61s",
+      "text": "Đây là tập nguyên tắc kiến trúc, không phải món mua về là xong. Tường lửa ở biên thường vẫn giữ.",
+      "tts_text": "Đây là tập nguyên tắc kiến trúc, không phải món mua về là xong. Tường lửa ở biên thường vẫn giữ.",
+      "start": 54.5,
+      "duration": 4.4,
+      "seed": 2,
+      "asr_diffs": [],
+      "end": 60.41,
+      "overlay": "Tập nguyên tắc kiến trúc · không phải một món mua về là xong · thường chạy lai: zero trust + biên"
+    },
+    {
+      "beat": 10,
+      "planned": "61–67s",
+      "text": "Cái giá: có thể chậm và phiền hơn, và cả hệ thống dựa vào nơi quản lý danh tính, nơi quyết quyền.",
+      "tts_text": "Cái giá: có thể chậm và phiền hơn, và cả hệ thống dựa vào nơi quản lý danh tính, nơi quyết quyền.",
+      "start": 60.41,
+      "duration": 5.04,
+      "seed": 1,
+      "asr_diffs": [],
+      "end": 65.75,
+      "overlay": "Giá: thêm bước kiểm → có thể chậm, phiền hơn · phụ thuộc identity management & policy engine"
+    },
+    {
+      "beat": 11,
+      "planned": "67–73s",
+      "text": "Khác với làng ở chỗ: đi qua các cửa không chỉ có người. Service gọi service cũng phải xác thực và xét quyền.",
+      "tts_text": "Khác với làng ở chỗ: đi qua các cửa không chỉ có người. Service gọi service cũng phải xác thực và xét quyền.",
+      "start": 65.75,
+      "duration": 6.0,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "khác với",
+          "các quán"
+        ]
+      ],
+      "end": 72.05,
+      "overlay": "Khác với làng: qua cửa không chỉ có người · service → service cũng phải xác thực + xét quyền"
+    },
+    {
+      "beat": 12,
+      "planned": "73–77s",
+      "text": "Đã vào trong luỹ tre chưa có nghĩa là được tin ở mọi cửa.",
+      "tts_text": "Đã vào trong luỹ tre chưa có nghĩa là được tin ở mọi cửa.",
+      "start": 72.05,
+      "duration": 3.6,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "lũy",
+          "núi"
+        ]
+      ],
+      "end": 76.4,
+      "overlay": "Cartouche đỏ son: \"Đã vào trong luỹ tre chưa có nghĩa là được tin ở mọi cửa.\""
+    },
+    {
+      "beat": 13,
+      "planned": "77–80s",
+      "text": "Nhưng rồi… kiểm nhiều cửa rồi, một cửa sơ hở thì sao?",
+      "tts_text": "Nhưng rồi… kiểm nhiều cửa rồi, một cửa sơ hở thì sao?",
+      "start": 76.4,
+      "duration": 2.72,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 80.45,
+      "overlay": "Tập sau: Bảy lớp rào quanh kho lương"
+    },
+    {
+      "beat": 14,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 80.45,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 83.27,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

@@ -133,3 +133,69 @@ Phương pháp: mình tự mở lại nguồn, không dựa vào phần tóm t�
 ### Tổng kết re-check
 - Blocker: 0 · Major: 0 · Minor: 3 (N1–N3)
 - **Verdict: passed.** Nên sửa N1 trước khi dựng VO. N2 và N3 chuyển cho storyboarder. QA bấm giờ bằng Thanh Bình (321).
+
+## Re-check (v2.3) — 2026-11-10
+
+- **Script đã kiểm:** script.vi.md (v2.3, sửa 2026-11-03: luỹ tre chỉ bao xóm Chợ; VO nhịp 1 "đi khắp xóm Chợ", nhịp 5 "kể cả người trong luỹ", nhịp 2 "Trong luỹ tre là kho lương, đình và bốn phường.").
+- **Người/agent kiểm:** fact-checker (độc lập).
+- **Độ dài:** chạy nguyên lệnh bible §6 trong thư mục tập, locale mặc định (`awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w`) ra **319** ≤ 330, khớp header. Chạy thêm `LC_ALL=C` và `LC_ALL=en_US.UTF-8`: cùng 319. Theo nhịp: 14·10·25·25·47·32·30·27·21·22·23·14·12 (đếm bằng `NF` của awk cho 302, thấp hơn lệnh 17, đúng chiều "đếm tay thấp hơn" của season-2 §2.4; số tính là số của lệnh).
+- **Nguồn:** không mở thêm nguồn mới vì không câu kỹ thuật nào đổi. Mình tải lại S1 (SP 800-207), SHA-256 `0290d6ec…5e03d` **khớp** `research/code/README.md`, rồi grep lại các câu dùng làm căn cứ cho ⚠ 51: "trust is never granted implicitly but must be continually evaluated", "Network location alone does not imply trust", "granted on a per-session basis" + "sometime recently", "should not rely on implied trustworthiness…", "further lateral movement is unhindered", "may still be able to access resources for which the account has been granted access", "ZT is not a single architecture but a set of guiding principles", "hybrid zero trust/perimeter-based mode", "can lead to usability issues", "key components of the entire enterprise". Đều có nguyên văn. Các câu S2/S3/S4 đã kiểm ở vòng 1 và không đổi (người giao việc báo đã tự mở lại, mình không nghi ngờ gì thêm).
+- **Link:** `script.vi.md`, `brief.md` không có URL; chỉ có link trong `research/sources.md`.
+- **Đối chiếu:** ds27 (script), ds36 (script + fact-check), ds46 (script), ds50 (script + fact-check), ds52 (script, hook/nhịp 3/5), outline-s2 hàng 36/46/50/51/52, season-2 §1–§5, bible §2–§7 và cast.md, brief.md, research/notes.md, research/sources.md.
+
+### Các nhịp/chỗ đã đổi ở v2.3
+
+| Chỗ | Nguyên văn (v2.3) | Kiểm | Kết quả |
+|---|---|---|---|
+| Hook / nhịp 1 | VO "Cổng soi thẻ bài kỹ. Vậy mà người lạ vẫn đi khắp xóm Chợ." · on-screen "Cổng kiểm kỹ, người lạ vẫn đi khắp nơi" | Khớp địa lý: xóm Chợ là lõi có chợ, đình, kho, các phường, trạm ở cổng (season-2 §3). Khớp ds50 teaser (người lạ đã ở trong luỹ, kho chỉ hỏi tên). Hook được nhịp 3–4 chứng minh và nhịp 5, 7–8 trả lời; không hứa "chặn hết". Mã `nguoiLa`, không gắn vùng miền. | **Đạt** |
+| Nhịp 2 | VO "Trong luỹ tre là kho lương, đình và bốn phường." · "Trong luỹ tre · kho lương · đình · bốn phường" | Bốn phường Than · Rèn · Nồi · Sửa xe đúng ds21/ds36. Một luỹ bao xóm Chợ, bốn xóm xa ngoài luỹ; không dùng "thị trấn", số dân, "làng bên" (season-2 §1, §3). Cửa ngoài là trạm ở cổng xóm Chợ (= "cổng Đình Sinh" của ds36, ds50, ds52). Cổng làng cũ, nếu vẽ, chỉ là nền, khớp ds36 nhịp 2 ("cổng làng cũ nằm lọt giữa Đình Sinh"). Xem m6. | **Đạt** (kèm m6) |
+| Nhịp 5 | VO "Cụ Bá giữ cổng, giữ luỹ, thêm lệ mới: cửa nào cũng soi tờ có dấu của đình, tra sổ quyền, kể cả người trong luỹ. Tờ chỉ dùng đến hết buổi. Vào được kho chưa chắc vào được phường rèn. Giá: đi đâu cũng trình tờ." | "kể cả người trong luỹ" thay "người trong làng": đúng quy ước (không còn "làng" cho xóm). "Cụ Bá giữ cổng" nghĩa là cổng xóm Chợ, và xóm Chợ do cụ Bá trông (season-2 §1), đúng quy tắc "cụ Bá chốt" và có nói giá. Nhãn ASSUMPTION; "hết buổi" là thời gian của làng, không phải thời lượng phiên thật. Giữ biên (không dỡ cổng, không phá luỹ). Chú Tào vào kho (ds27), phường rèn lắc đầu (least privilege). | **Đạt** |
+| Nhịp 12 | "Đã vào trong luỹ tre chưa có nghĩa là được tin ở mọi cửa." · visual "trong luỹ xóm Chợ, mỗi cửa một người soi tờ có dấu" | Nguyên văn câu kết outline hàng 51; OPINION, đúng về kỹ thuật (S1 §2 "never granted implicitly but must be continually evaluated"); không nói "không tin ai". Luỹ và trạm vẫn nguyên. | **Đạt** |
+| Nhịp 13 | VO "Nhưng rồi… kiểm nhiều cửa rồi, một cửa sơ hở thì sao?" · "Tập sau: Bảy lớp rào quanh kho lương" · visual "dãy cửa trong luỹ xóm Chợ… cửa nhỏ sau kho lương không có người, đèn lồng chao nhẹ" | Khớp outline hàng 51 (cột teaser), tên tập hàng 52 và hook ds52 ("Cửa nào cũng soi tờ. Riêng cửa nhỏ sau kho thì không."; visual ds52 ghi rõ "cùng hình teaser ds51"). Không có lời đọc nào hứa điều ds52 không giữ. | **Đạt** |
+| Mọi chỗ "thị trấn/làng/xóm Chợ/luỹ" | grep toàn script, brief, notes | Không còn "thị trấn", "mười bảy nghìn", "vùng Đình Sinh", "làng bên/làng khác", "trưởng làng" ngoài lịch sử sửa và trích lỗi cũ. "làng" chỉ còn ở công thức "Khác với làng ở chỗ" (nhịp 11), tên series, và "cổng làng cũ" (cảnh nền). | **Đạt** |
+
+### Tình trạng N1–N3 cũ
+
+| # | Trạng thái | Ghi chú |
+|---|---|---|
+| N1 (header chưa ghi số đo) | **resolved** | Header ghi lệnh bible §6, locale mặc định, = **319**; mình chạy lại ra 319. (Còn hai lỗi nhỏ về câu chữ ở header: m1, m2.) |
+| N2 (tờ dùng nhiều cửa, khác "một tờ một lần" ở ds46) | **resolved** | Nhịp 5 visual: tờ ghi phạm vi "Đình Sinh", người giữ cửa so dấu, tên, hạn và **không** có ô "chưa dùng". Khớp ds46 (tờ xóm Gốm dùng một lần, có ô "chưa dùng"; token ds46 là assertion một RP, ds51 là credential ngắn hạn kiểm ở mỗi chặng theo S2 REC-4). |
+| N3 (người lạ đưa thẻ bài trong khi cửa soi tờ) | **resolved** | Nhịp 5 visual: hắn đưa thẻ bài mang tên khác, người giữ cửa tìm dấu không thấy, tên không khớp, lắc đầu vì "cửa chỉ nhận tờ của đình"; không vẽ cách hắn vào, không vẽ thẻ ở trạm (khớp ds50 teaser). |
+
+### Kiểm từng ⚠ (season-2 §2.5) trên v2.3
+
+| ⚠ | Ở đâu | Kết quả |
+|---|---|---|
+| Zero trust là **nguyên tắc kiến trúc**, không phải sản phẩm | Nhịp 9 VO + on-screen ("Tập nguyên tắc kiến trúc · không phải một món mua về là xong"), Takeaway | **Đạt.** Diễn giải S1 §1 ("not a single architecture but a set of guiding principles"; "wholesale replacement of technology"), §7, S3 §3. Không đặt "not a product" trong ngoặc như trích NIST; không tên hãng; không dùng khảo sát 2020. Hình hộp quà gạch chéo không nêu sản phẩm nào. |
+| Cấp quyền **theo phiên**, không phải đăng nhập lại ở mỗi cửa | Nhịp 5 ("Tờ chỉ dùng đến hết buổi"; dân làng trình thẻ bài **một lần** ở đình, các cửa **soi** tờ), nhịp 7 ("theo phiên ngắn", dòng nhỏ "`authentication` ở đây: soi thông tin đã cấp, **không** đăng nhập lại", `per-session`) | **Đạt.** Khớp S1 tenet 3 ("per-session", "sometime recently"), S2 REC-2/4. Chữ "xác thực" giữ nguyên (F7 vòng 1). Giá "đi đâu cũng trình tờ" nói thẳng, không bịa số. |
+| **Không "chặn hết"** | Nhịp 8 VO + on-screen + visual (chấm cầm tờ thật qua đúng chốt được phép) | **Đạt.** S1 §5.3, S4 "won't completely remove the threat". Không dùng câu mạnh S3 §7.1. |
+| **Không dỡ cổng, không phá luỹ** | Nhịp 5 ("Trạm, luỹ vẫn giữ"), 7 ("vòng nét đứt vẫn còn"), 9 (`perimeter firewall`, "chạy lai"), 12 | **Đạt.** S1 §1, §2 tr. 4, §7. Không có cảnh dỡ nào. Việc luỹ chỉ bao xóm Chợ không làm yếu ý này. |
+| Brief: "thường/mặc định" cho tin ngầm | Nhịp 6 VO + on-screen | **Đạt** (S3 "often"; S1 "broad collection of resources"). |
+| Không số liệu | Toàn tập | **Đạt.** Mốc dân số đã bỏ; "hết buổi" không phải "15–30 phút" của S2. |
+| ⚠ 36: service gọi service không bắt buộc qua gateway; gateway không thay authZ ở service | Nhịp 3 (kho, phường tự xem sổ quyền), nhịp 11 (mũi tên Rèn → Than đi thẳng, chỉ thêm chốt trước ô Than) | **Đạt.** Khớp ds36 nhịp 6 ("Phường vẫn tự xem sổ quyền"), nhịp 11, F6 và ghi chú ds36 ("không chặn ý zero trust ở hàng 51"). |
+| ⚠ 46: tờ/token do nơi cấp ở đình phát; mỗi nơi nhận tự quyết quyền; cái giá phụ thuộc IdP | Nhịp 5 (ông Lành, tờ có dấu, đồng hồ cát không số, treo mẫu dấu), nhịp 10 | **Đạt.** Khớp ds46 nhịp 4–6, 10, 14: thẻ bài trình ở đình một lần, tờ có dấu hạn ngắn, nơi nhận so mẫu dấu, "mỗi xóm tự quyết". Người lạ không tới bàn ông Lành nên không ngụ ý nơi cấp bị xâm nhập (ds46 nhịp 12 chỉ nói "có thể lan"). |
+| "Dấu" chỉ mang nghĩa **chữ ký** | Mọi chỗ có chữ "dấu" (tờ có dấu, mẫu dấu, so dấu, tìm dấu không thấy, dấu đỏ trên tờ) | **Đạt.** Tất cả đều là chữ ký số và khoá kiểm (season-2 §5; bible §4), đúng cách ds46/ds52 dùng. Không dùng "dấu" cho hash ("mã tóm tắt" không xuất hiện) hay cho xác thực người. "Con ấn đỏ góc tranh" là yếu tố style. Không có "thẻ tre", "hòm thư", "giấy uỷ quyền" (bible §4; ds45). |
+
+### Tên và địa lý nhất quán
+
+- **Xóm Chợ**: lõi cũ do cụ Bá trông, có chợ, đình, kho lương, bốn phường, trạm ở cổng (season-2 §1, §3); luỹ chỉ bao xóm này. Khớp ds46 nhịp 2 ("xóm Chợ ở giữa và bốn xóm") và ds52 ("dãy cửa trong xóm Chợ").
+- **Bốn phường Than · Rèn · Nồi · Sửa xe**: nhịp 2, 4, 5 đúng ds21/ds36. Nhịp 5 chỉ dùng "kho" và "phường rèn", nhịp 4 thêm "phường nồi".
+- **Ông Cổng** (ghế tre, điếu cày) ở trạm, **ông Lành** (kính, bút lông) ngồi nơi cấp ở đình, **cụ Bá** (vuốt râu), **chú Tào** (thủ kho, vào kho được): đúng bible §3, cast.md, ds27, ds36, ds46. "Trưởng" chỉ dùng cho cụ Bá (trưởng làng); không có "trưởng làng" nào cho xóm.
+- **Cổng**: "cổng xóm Chợ (cổng Đình Sinh)" là cổng có trạm của ds36; "cổng làng cũ" của ds27 chỉ là nền. Không có hai cổng có người gác.
+
+### Danh sách lỗi (v2.3)
+
+| # | Mức độ | Chỗ | Vấn đề | Đề xuất (scriptwriter/storyboarder quyết) |
+|---|---|---|---|---|
+| — | blocker | — | Không có. | — |
+| — | major | — | Không có. | — |
+| m1 | minor | script header, dòng "Ước lượng" | "~80s ở ~220 âm tiết/phút (~72s ở 250/phút)" không khớp 319: 319/220×60 ≈ **87s**; 319/250×60 ≈ **77s**. Số cũ là của bản trước. Cột thời gian trong bảng (kết thúc 80s) là kế hoạch ban đầu. Không ảnh hưởng nội dung; vẫn ≤ 330 và ≤ 90s. | Sửa thành ~87s (220/phút) và ~77s (250/phút), hoặc ghi "bấm giờ ở QA". |
+| m2 | minor | script header, dòng "Số âm tiết" | Câu "chạy trong thư mục tập 2026-11-01 trên v2.3 (đo lại 2026-11-03 …)" đọc nhầm thành thư mục có tên "2026-11-01". Chỉ là chữ. | Viết lại: "chạy trong thư mục tập; đo 2026-11-03 trên v2.3 = 319; kiểm lại 2026-11-10 = 319". |
+| m3 | minor (tài liệu) | `brief.md` mục "Ví dụ thực tế mở đầu" | Vẫn ghi "kho, đình, phường không ai hỏi nữa", cũ hơn "Ghi chú sau research" ngay bên dưới (kho và phường tra tên tự xưng, chỉ đình không hỏi; F1 vòng 1). Brief tự mâu thuẫn. Script đúng. | Người giữ brief sửa dòng này thành "kho, phường chỉ tra tên tự xưng; đình không hỏi". |
+| m4 | minor (tài liệu) | `research/sources.md` dòng "Mọi cửa đều kiểm thẻ… kể cả người trong làng" | v2.3 đổi VO thành "người trong luỹ" nhưng dòng trích này còn "trong làng". Không ảnh hưởng nguồn. Ngoài ra `brief.md` ("Chỉ thẻ bài; không … dấu") và `notes.md` §3 ("không gọi là dấu") còn quy ước cũ, mà script đã ghi là viết trước ds46. | Đồng bộ chữ; thêm một dòng vào brief/notes: "hình credential theo ds46: tờ có dấu". |
+| m5 | minor (tài liệu) | `outline-s2.md` hàng 50 (cột mầm) và hàng 51 | Hàng 50 mầm tập sau còn "đi đâu cũng được — vì trong luỹ là người nhà", trong khi ds50 teaser là "kho chỉ hỏi tên" (đã báo ở ds50 fact-check m2). Hàng 51 viết "soi **thẻ bài** đã cấp sẵn… thẻ ngắn hạn", script dùng **tờ có dấu** theo ds46 (đã ghi trong script F6). | Người giữ outline đồng bộ hai hàng. Không ảnh hưởng video. |
+| m6 | minor (storyboard) | Nhịp 2, 5, 12 (visual) | ds36 nhịp 2 vẽ "nhà cửa, phường nghề toả ra ngoài luỹ tre cũ", còn ds51 để **bốn phường nằm trong luỹ** (luỹ bao xóm Chợ). Không mâu thuẫn nếu luỹ của ds51 là luỹ bao cả xóm Chợ (lớn hơn, hoặc dựng thêm) chứ không phải luỹ làng cũ; ds36 chỉ vẽ luỹ ở sơ đồ hệ thống (nhịp 12). Nhưng câu "luỹ tre… vẫn nguyên" ở nhịp 5 có thể khiến storyboarder vẽ lại luỹ làng cũ với phường ở ngoài. | Storyboard: vẽ **một** vòng luỹ bao cả kho, đình, bốn phường và trạm ở cổng (đúng script); cổng làng cũ để làm cảnh nền bên trong. Không cần đổi VO. |
+
+### Tổng kết re-check (v2.3)
+- Blocker: 0 · Major: 0 · Minor: 6 (m1–m6; m3–m5 là lệch tài liệu, không phải script).
+- **Verdict: passed.** Mọi khẳng định kỹ thuật (nhịp 6–11) vẫn đúng với nguồn A; các câu đổi ở v2.3 (nhịp 1, 2, 5, 12, 13) khớp ds27/36/46/50/52, season-2 §1–§3, và cả bốn ⚠ của hàng 51 cùng ⚠ 36/46. Nên sửa m1–m2 (header) trước khi dựng VO; m3–m5 giao người giữ tài liệu; m6 giao storyboarder. Phải thu lại VO nhịp 1 và 5 (đã ghi ở changelog). QA bấm giờ bằng Thanh Bình (319).
