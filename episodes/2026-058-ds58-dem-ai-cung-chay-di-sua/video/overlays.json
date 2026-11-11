@@ -1,0 +1,321 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Ai cũng chạy đi sửa ·\nchẳng ai nghe ai",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 7
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Đình Sinh · năm xóm",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 12
+   }
+  ],
+  "small": [
+   {
+    "t": "đêm giao trễ",
+    "from": 1,
+    "to": 3
+   }
+  ]
+ },
+ "3": {
+  "c": [
+   {
+    "t": "Mười người ·\nmười lệnh\nngược nhau",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 4
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 11
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 17
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 27
+   }
+  ],
+  "small": [
+   {
+    "t": "các xóm bên: không ai báo",
+    "from": 4,
+    "to": 5
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "t": "Cụ Bá đã cử từ trước",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.6,
+    "w0": 6
+   },
+   {
+    "hold": true,
+    "w": 0.6,
+    "w0": 18
+   },
+   {
+    "hold": true,
+    "w": 0.6,
+    "w0": 28,
+    "lead": 0.45
+   },
+   {
+    "hold": true,
+    "w": 0.6,
+    "w0": 34
+   },
+   {
+    "hold": true,
+    "w": 0.6,
+    "w0": 40
+   },
+   {
+    "hold": true,
+    "w": 0.6,
+    "w0": 46
+   },
+   {
+    "hold": true,
+    "w": 0.6,
+    "w0": 53
+   }
+  ],
+  "small": [
+   {
+    "t": "một chỉ huy · một người báo tin",
+    "from": 1,
+    "to": 3
+   },
+   {
+    "t": "ai cũng chỉ nghe một người",
+    "from": 3,
+    "to": 4
+   },
+   {
+    "t": "ghi sổ diễn biến · thợ làm việc được giao",
+    "from": 4,
+    "to": 6
+   },
+   {
+    "t": "chặn lan trước, tìm vì sao sau",
+    "from": 6,
+    "to": 8
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "Giá:\nđịnh vai từ trước ·\ntập đều",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 10
+   }
+  ]
+ },
+ "6": {
+  "c": [
+   {
+    "t": "INCIDENT RESPONSE",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 11
+   }
+  ],
+  "small": [
+   {
+    "t": "ví dụ chia vai, tên theo cách kể của tập",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "t": "vai này có gốc từ NIMS/ICS (FEMA, Mỹ) · không phải từ NIST",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "t": "UNITY OF COMMAND",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 19
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 24
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 26
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 28
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 30
+   }
+  ],
+  "small": [
+   {
+    "t": "mỗi người chỉ báo cáo cho một người",
+    "from": 0,
+    "to": 2
+   },
+   {
+    "t": "ví dụ chia vai, không phải danh sách chuẩn",
+    "from": 2,
+    "to": 7
+   }
+  ]
+ },
+ "8": {
+  "c": [
+   {
+    "t": "CONTAINMENT",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 10
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 16
+   }
+  ],
+  "small": [
+   {
+    "t": "vẫn nên giữ bằng chứng",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "Giá",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 11
+   }
+  ],
+  "small": [
+   {
+    "t": "định vai, quyền từ trước · tập đều",
+    "from": 0,
+    "to": 2
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "Khác với làng:",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 14
+   }
+  ],
+  "small": [
+   {
+    "t": "sự cố nhỏ → một người giữ nhiều vai",
+    "from": 1,
+    "to": 3
+   },
+   {
+    "t": "sự cố lớn → chỉ huy điều phối, không tự tay sửa",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "11": {
+  "c": [
+   {
+    "t": "\"Lúc cháy nhà\nkhông cần mười người\nchỉ huy. Cần một.\"",
+    "w0": 0,
+    "rate": 0.2
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "Tập sau:\nHọp làng không tìm người để phạt",
+    "w0": 0
+   }
+  ]
+ }
+}

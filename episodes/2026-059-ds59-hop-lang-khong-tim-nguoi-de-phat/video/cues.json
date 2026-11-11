@@ -1,0 +1,206 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 1.48,
+    "text": "Cả làng chỉ vào bác Thiết."
+  },
+  {
+    "beat": 1,
+    "t0": 1.48,
+    "t1": 3.92,
+    "text": "Chưa ai hỏi: vì sao chuyện này xảy ra được?"
+  },
+  {
+    "beat": 2,
+    "t0": 3.98,
+    "t1": 6.72,
+    "text": "Làng giờ có năm xóm. Sáng sau đêm chợ rối,"
+  },
+  {
+    "beat": 2,
+    "t0": 6.72,
+    "t1": 8.38,
+    "text": "cả làng họp ở sân đình."
+  },
+  {
+    "beat": 3,
+    "t0": 8.44,
+    "t1": 9.96,
+    "text": "Họp để tìm người có lỗi."
+  },
+  {
+    "beat": 3,
+    "t0": 9.96,
+    "t1": 12.06,
+    "text": "Bác Thiết đổi quả cân bị trách trước cả làng."
+  },
+  {
+    "beat": 3,
+    "t0": 12.06,
+    "t1": 14.36,
+    "text": "Bác nhận lỗi, chịu phạt. Cả làng hả giận."
+  },
+  {
+    "beat": 4,
+    "t0": 14.42,
+    "t1": 16.92,
+    "text": "Tháng sau, một người khác thấy lệ cân sai."
+  },
+  {
+    "beat": 4,
+    "t0": 16.92,
+    "t1": 19.78,
+    "text": "Anh lặng lẽ sửa, không nói ai. Rồi ai cũng giấu."
+  },
+  {
+    "beat": 5,
+    "t0": 20.22,
+    "t1": 22.58,
+    "text": "Cụ Bá đổi cách họp. Hỏi: chuyện gì xảy ra,"
+  },
+  {
+    "beat": 5,
+    "t0": 22.58,
+    "t1": 25.2,
+    "text": "và vì sao cách làm của làng để nó xảy ra được."
+  },
+  {
+    "beat": 5,
+    "t0": 25.2,
+    "t1": 27.08,
+    "text": "Mỗi việc sửa có một người nhận và hạn."
+  },
+  {
+    "beat": 5,
+    "t0": 27.08,
+    "t1": 29.0,
+    "text": "Cụ nhớ nhắc. Không ghi để phạt."
+  },
+  {
+    "beat": 5,
+    "t0": 29.0,
+    "t1": 31.34,
+    "text": "Giá: tốn một buổi, họp cả khi chuyện đã yên."
+  },
+  {
+    "beat": 6,
+    "t0": 31.93,
+    "t1": 34.97,
+    "text": "Trong hệ thống, đây là blameless postmortem:"
+  },
+  {
+    "beat": 6,
+    "t0": 34.97,
+    "t1": 37.37,
+    "text": "biên bản sau sự cố, không buộc tội người nào."
+  },
+  {
+    "beat": 7,
+    "t0": 37.43,
+    "t1": 39.57,
+    "text": "Biên bản ghi tác động, các yếu tố góp phần,"
+  },
+  {
+    "beat": 7,
+    "t0": 39.57,
+    "t1": 41.49,
+    "text": "và việc cần sửa. Hỏi vì sao hệ thống"
+  },
+  {
+    "beat": 7,
+    "t0": 41.49,
+    "t1": 43.91,
+    "text": "để lỗi xảy ra được, không hỏi ai gây ra."
+  },
+  {
+    "beat": 8,
+    "t0": 45.63,
+    "t1": 48.89,
+    "text": "Vì sao? Đổ lỗi dễ làm người ta giấu vấn đề. Mà đổi"
+  },
+  {
+    "beat": 8,
+    "t0": 48.89,
+    "t1": 51.55,
+    "text": "một người thì cách làm vẫn y nguyên, lỗi dễ lặp lại."
+  },
+  {
+    "beat": 9,
+    "t0": 52.27,
+    "t1": 53.95,
+    "text": "Nhưng không đổ lỗi không có nghĩa là không ai"
+  },
+  {
+    "beat": 9,
+    "t0": 53.95,
+    "t1": 56.43,
+    "text": "chịu trách nhiệm sửa. Mỗi việc sửa có một chủ,"
+  },
+  {
+    "beat": 9,
+    "t0": 56.43,
+    "t1": 58.99,
+    "text": "có ưu tiên, và được theo dõi đến khi xong."
+  },
+  {
+    "beat": 10,
+    "t0": 59.05,
+    "t1": 60.39,
+    "text": "Cái giá: tốn thời gian,"
+  },
+  {
+    "beat": 10,
+    "t0": 60.39,
+    "t1": 62.41,
+    "text": "và phải viết cả khi sự cố đã yên."
+  },
+  {
+    "beat": 11,
+    "t0": 62.47,
+    "t1": 65.09,
+    "text": "Khác với làng ở chỗ: không nhờ trí nhớ ai."
+  },
+  {
+    "beat": 11,
+    "t0": 65.09,
+    "t1": 67.97,
+    "text": "Ở nơi làm tốt, biên bản được ghi lại, chia sẻ rộng,"
+  },
+  {
+    "beat": 11,
+    "t0": 67.97,
+    "t1": 69.99,
+    "text": "và việc sửa được theo dõi đến khi xong."
+  },
+  {
+    "beat": 12,
+    "t0": 70.11,
+    "t1": 72.49,
+    "text": "Phạt một người thì lần sau cả làng giấu."
+  },
+  {
+    "beat": 12,
+    "t0": 72.49,
+    "t1": 74.51,
+    "text": "Sửa cách làm thì lần sau cả làng kể."
+  },
+  {
+    "beat": 13,
+    "t0": 75.66,
+    "t1": 78.68,
+    "text": "Nhưng rồi… chờ có chuyện mới học thì đắt."
+  },
+  {
+    "beat": 13,
+    "t0": 78.68,
+    "t1": 80.14,
+    "text": "Sao không tự tạo chuyện nhỏ?"
+  },
+  {
+    "beat": 14,
+    "t0": 80.5,
+    "t1": 83.06,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

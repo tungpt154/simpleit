@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:01,480
+Cả làng chỉ vào bác Thiết.
+
+2
+00:00:01,480 --> 00:00:03,920
+Chưa ai hỏi: vì sao chuyện này xảy ra được?
+
+3
+00:00:03,980 --> 00:00:06,720
+Làng giờ có năm xóm. Sáng sau đêm chợ rối,
+
+4
+00:00:06,720 --> 00:00:08,380
+cả làng họp ở sân đình.
+
+5
+00:00:08,440 --> 00:00:09,960
+Họp để tìm người có lỗi.
+
+6
+00:00:09,960 --> 00:00:12,060
+Bác Thiết đổi quả cân bị trách trước cả làng.
+
+7
+00:00:12,060 --> 00:00:14,360
+Bác nhận lỗi, chịu phạt. Cả làng hả giận.
+
+8
+00:00:14,420 --> 00:00:16,920
+Tháng sau, một người khác thấy lệ cân sai.
+
+9
+00:00:16,920 --> 00:00:19,780
+Anh lặng lẽ sửa, không nói ai. Rồi ai cũng giấu.
+
+10
+00:00:20,220 --> 00:00:22,580
+Cụ Bá đổi cách họp. Hỏi: chuyện gì xảy ra,
+
+11
+00:00:22,580 --> 00:00:25,200
+và vì sao cách làm của làng để nó xảy ra được.
+
+12
+00:00:25,200 --> 00:00:27,080
+Mỗi việc sửa có một người nhận và hạn.
+
+13
+00:00:27,080 --> 00:00:29,000
+Cụ nhớ nhắc. Không ghi để phạt.
+
+14
+00:00:29,000 --> 00:00:31,340
+Giá: tốn một buổi, họp cả khi chuyện đã yên.
+
+15
+00:00:31,930 --> 00:00:34,970
+Trong hệ thống, đây là blameless postmortem:
+
+16
+00:00:34,970 --> 00:00:37,370
+biên bản sau sự cố, không buộc tội người nào.
+
+17
+00:00:37,430 --> 00:00:39,570
+Biên bản ghi tác động, các yếu tố góp phần,
+
+18
+00:00:39,570 --> 00:00:41,490
+và việc cần sửa. Hỏi vì sao hệ thống
+
+19
+00:00:41,490 --> 00:00:43,910
+để lỗi xảy ra được, không hỏi ai gây ra.
+
+20
+00:00:45,630 --> 00:00:48,890
+Vì sao? Đổ lỗi dễ làm người ta giấu vấn đề. Mà đổi
+
+21
+00:00:48,890 --> 00:00:51,550
+một người thì cách làm vẫn y nguyên, lỗi dễ lặp lại.
+
+22
+00:00:52,270 --> 00:00:53,950
+Nhưng không đổ lỗi không có nghĩa là không ai
+
+23
+00:00:53,950 --> 00:00:56,430
+chịu trách nhiệm sửa. Mỗi việc sửa có một chủ,
+
+24
+00:00:56,430 --> 00:00:58,990
+có ưu tiên, và được theo dõi đến khi xong.
+
+25
+00:00:59,050 --> 00:01:00,390
+Cái giá: tốn thời gian,
+
+26
+00:01:00,390 --> 00:01:02,410
+và phải viết cả khi sự cố đã yên.
+
+27
+00:01:02,470 --> 00:01:05,090
+Khác với làng ở chỗ: không nhờ trí nhớ ai.
+
+28
+00:01:05,090 --> 00:01:07,970
+Ở nơi làm tốt, biên bản được ghi lại, chia sẻ rộng,
+
+29
+00:01:07,970 --> 00:01:09,990
+và việc sửa được theo dõi đến khi xong.
+
+30
+00:01:10,110 --> 00:01:12,490
+Phạt một người thì lần sau cả làng giấu.
+
+31
+00:01:12,490 --> 00:01:14,510
+Sửa cách làm thì lần sau cả làng kể.
+
+32
+00:01:15,660 --> 00:01:18,680
+Nhưng rồi… chờ có chuyện mới học thì đắt.
+
+33
+00:01:18,680 --> 00:01:20,140
+Sao không tự tạo chuyện nhỏ?
+
+34
+00:01:20,500 --> 00:01:23,060
+Follow kênh và ấn thích để không bỏ lỡ video mới!

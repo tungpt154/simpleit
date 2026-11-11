@@ -1,0 +1,171 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 82.14,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Đêm ấy, ai cũng chạy đi sửa. Mà chẳng ai nghe ai.",
+      "tts_text": "Đêm ấy, ai cũng chạy đi sửa. Mà chẳng ai nghe ai.",
+      "start": 0.0,
+      "duration": 3.04,
+      "seed": 9,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng giờ có năm xóm. Một đêm, đơn giao trễ hàng loạt. Anh Tuần đánh trống dồn.",
+      "tts_text": "Làng giờ có năm xóm. Một đêm, đơn giao trễ hàng loạt. Anh Tuần đánh trống dồn.",
+      "start": 3.65,
+      "duration": 4.72,
+      "seed": 3,
+      "asr_diffs": [
+        [
+          "trễ",
+          "chế"
+        ],
+        [
+          "dồn",
+          "rồi"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "10–19s",
+      "text": "Cả làng chạy ra. Người bảo đóng kho, người bảo mở. Mười người, mười lệnh ngược nhau. Bác Thiết nhận ba lệnh một lúc, đứng gãi đầu. Các xóm bên chờ hàng, không ai báo họ một lời.",
+      "tts_text": "Cả làng chạy ra. Người bảo đóng kho, người bảo mở. Mười người, mười lệnh ngược nhau. Bác Thiết nhận ba lệnh một lúc, đứng gãi đầu. Các xóm bên chờ hàng, không ai báo họ một lời.",
+      "start": 8.67,
+      "duration": 9.2,
+      "seed": 6,
+      "asr_diffs": [
+        [
+          "gãi",
+          "gái"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "19–33s",
+      "text": "Cụ Bá bước ra sân đình. Chỉ huy và người lo báo tin, cụ đã cử từ trước: anh Tuần chỉ huy, Cam báo tin cho các xóm. Ai cũng chỉ nghe một người. Một người ghi sổ diễn biến, thợ chỉ làm việc được giao. Việc đầu: chặn chỗ ùn lan ra. Tìm vì sao, để sau.",
+      "tts_text": "Cụ Bá bước ra sân đình. Chỉ huy và người lo báo tin, cụ đã cử từ trước: anh Tuần chỉ huy, Cam báo tin cho các xóm. Ai cũng chỉ nghe một người. Một người ghi sổ diễn biến, thợ chỉ làm việc được giao. Việc đầu: chặn chỗ ùn lan ra. Tìm vì sao, để sau.",
+      "start": 18.17,
+      "duration": 13.04,
+      "seed": 3,
+      "asr_diffs": [
+        [
+          "đình",
+          "đỉnh"
+        ],
+        [
+          "ùn",
+          "ủn"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "33–39s",
+      "text": "Cái giá: nên định vai từ trước, và tập đều. Kẻo đến lúc cháy mới đi chọn người thì dễ muộn.",
+      "tts_text": "Cái giá: nên định vai từ trước, và tập đều. Kẻo đến lúc cháy mới đi chọn người thì dễ muộn.",
+      "start": 31.51,
+      "duration": 4.96,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "kẻo",
+          "kéo"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "39–46s",
+      "text": "Trong hệ thống, đây là incident response, ứng phó sự cố. Người chỉ huy gọi là incident commander.",
+      "tts_text": "Trong hệ thống, đây là incident response, ứng phó sự cố. Người chỉ huy gọi là incident commander.",
+      "start": 36.77,
+      "duration": 5.68,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 7,
+      "planned": "46–54s",
+      "text": "Nguyên tắc unity of command: mỗi người chỉ báo cáo cho một người, để khỏi nhận lệnh ngược nhau. Ví dụ, việc chia vai: chỉ huy, báo tin, ghi chép, xử lý.",
+      "tts_text": "Nguyên tắc unity of command: mỗi người chỉ báo cáo cho một người, để khỏi nhận lệnh ngược nhau. Ví dụ, việc chia vai: chỉ huy, báo tin, ghi chép, xử lý.",
+      "start": 45.96,
+      "duration": 8.56,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "planned": "54–62s",
+      "text": "Ưu tiên chặn sự cố lan ra, gọi là containment. Tìm nguyên nhân gốc đi sau, nhưng vẫn nên giữ lại bằng chứng.",
+      "tts_text": "Ưu tiên chặn sự cố lan ra, gọi là containment. Tìm nguyên nhân gốc đi sau, nhưng vẫn nên giữ lại bằng chứng.",
+      "start": 54.82,
+      "duration": 6.0,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "ưu",
+          "lưu"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "62–68s",
+      "text": "Cái giá: vai và quyền nên định sẵn, rồi tập đều. Đến lúc cần mới tìm thì dễ muộn.",
+      "tts_text": "Cái giá: vai và quyền nên định sẵn, rồi tập đều. Đến lúc cần mới tìm thì dễ muộn.",
+      "start": 61.12,
+      "duration": 4.48,
+      "seed": 7,
+      "asr_diffs": []
+    },
+    {
+      "beat": 10,
+      "planned": "68–76s",
+      "text": "Khác với làng ở chỗ: sự cố nhỏ thì một người giữ nhiều vai. Sự cố lớn thì chỉ huy lo điều phối, không tự tay sửa.",
+      "tts_text": "Khác với làng ở chỗ: sự cố nhỏ thì một người giữ nhiều vai. Sự cố lớn thì chỉ huy lo điều phối, không tự tay sửa.",
+      "start": 65.9,
+      "duration": 6.32,
+      "seed": 3,
+      "asr_diffs": []
+    },
+    {
+      "beat": 11,
+      "planned": "76–80s",
+      "text": "Lúc cháy nhà không cần mười người chỉ huy. Cần một.",
+      "tts_text": "Lúc cháy nhà không cần mười người chỉ huy. Cần một.",
+      "start": 72.68,
+      "duration": 3.12,
+      "seed": 6,
+      "asr_diffs": []
+    },
+    {
+      "beat": 12,
+      "planned": "80–84s",
+      "text": "Nhưng rồi… sáng hôm sau, cả làng họp để tìm xem ai có lỗi.",
+      "tts_text": "Nhưng rồi… sáng hôm sau, cả làng họp để tìm xem ai có lỗi.",
+      "start": 76.1,
+      "duration": 3.12,
+      "seed": 3,
+      "asr_diffs": []
+    },
+    {
+      "beat": 13,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 79.82,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

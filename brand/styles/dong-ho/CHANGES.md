@@ -15,3 +15,5 @@ Base: `ukiyoe` (Lemo-Opuscar, library version 413a6bd). Default size changed to 
 **Kept from the base:** §1 essence (a complete woodblock print per shot, flat blocks, carved key line, misregistration, paper as the white), §5 motion (stillness, 8 fps figures, camera on ones, printing reveal), §6 camera grammar (wording adjusted: "mount" → "board behind"), §8 native moves (all kept; the "printing" move's order is flagged as a design choice), §10 engine family.
 
 **Not verified in sources** (flag for an expert): that the traditional order is key line first; that Đông Hồ colour blocks are strictly flat with a thick outline (a visual characteristic of the genre; the sources read do not describe it). `STYLE.md` §8 and §2 say so where it matters.
+
+**Cast (additive, 2026-11-11, series owner approved):** `demo/cast.js` gains `bacThiet` opt `bow` (head bowed, unsmiling, no hammer, holds a weight) and `danNonLa`/`danQuaiThao` opt `look` (face turned toward the speaker, arms hanging, nothing held). Defaults unchanged; used by ds58 beat 12 and ds59 hook. See `series/dinh-sinh/cast.md`.

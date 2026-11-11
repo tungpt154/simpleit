@@ -3,13 +3,13 @@ title: "Họp làng không tìm người để phạt"
 pillar: "SWE"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check            # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: publish-ready           # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại
-  qa: pending
+  fact_check: passed # vòng 3 (v1.2 concept xóm) passed 2026-11-11: 0 blocker / 0 major
+  qa: passed # 2026-11-11: 0 blocker / 0 major / 8 minor; chủ kênh xác nhận "ổn rồi" sau khi nghe VO+mix
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-11
 published:
   tiktok: ""
   youtube_shorts: ""

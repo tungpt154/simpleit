@@ -1,0 +1,319 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Cụ Bá tự cho\nđóng cây cầu",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 3
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Đình Sinh · năm xóm",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.7,
+    "w0": 14
+   },
+   {
+    "hold": true,
+    "w": 0.7,
+    "w0": 16
+   },
+   {
+    "hold": true,
+    "w": 0.7,
+    "w0": 20
+   },
+   {
+    "hold": true,
+    "w": 0.7,
+    "w0": 22
+   }
+  ]
+ },
+ "3": {
+  "c": [
+   {
+    "t": "Chưa lệ nào chạy thật",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 6
+   }
+  ],
+  "small": [
+   {
+    "t": "đợi cầu tự gãy mới biết → đắt",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "t": "Báo trước\ncả năm xóm",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 9
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 19
+   }
+  ],
+  "small": [
+   {
+    "t": "số đo: đơn chốt mỗi khắc",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "t": "giả thuyết: cầu đóng → số đơn gần như thường",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "Chỉ một cầu ·\nchỉ một khắc",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 9
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 20
+   }
+  ],
+  "small": [
+   {
+    "t": "tụt quá mức đã định → mở lại ngay",
+    "from": 1,
+    "to": 3
+   }
+  ]
+ },
+ "6": {
+  "c": [
+   {
+    "t": "Giờ hẹn ✓ · cầu dao ✓\nmột quầy gửi lại\ndồn dập ✗",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 11
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 21
+   }
+  ],
+  "small": [
+   {
+    "t": "số đơn tụt → mở cầu",
+    "from": 1,
+    "to": 3
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "t": "Ghi chỗ hỏng → sửa",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 8
+   }
+  ],
+  "small": [
+   {
+    "t": "Giá: tốn công · rủi ro thật",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "8": {
+  "c": [
+   {
+    "t": "CHAOS ENGINEERING",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 23
+   }
+  ],
+  "small": [
+   {
+    "t": "thí nghiệm để xây niềm tin",
+    "from": 0,
+    "to": 2
+   },
+   {
+    "t": "không phải phá bừa",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 2
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 12
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 19
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 30
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "blast radius =\nphạm vi ảnh hưởng ·\ngiữ nhỏ",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 13
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 21
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 29
+   }
+  ],
+  "small": [
+   {
+    "t": "điều kiện dừng và đường lui là khuyến nghị thực hành, không phải một phần của định nghĩa.",
+    "from": 1,
+    "to": 4
+   },
+   {
+    "t": "nên có: điều kiện dừng · đường lui",
+    "from": 1,
+    "to": 4
+   },
+   {
+    "t": "sửa → thử lại",
+    "from": 2,
+    "to": 4
+   },
+   {
+    "t": "không thấy chỗ yếu → thêm niềm tin",
+    "from": 3,
+    "to": 4
+   }
+  ]
+ },
+ "11": {
+  "c": [
+   {
+    "t": "Khác với làng:",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 17
+   }
+  ],
+  "small": [
+   {
+    "t": "hệ thống thường đổi liên tục → thử một lần chưa đủ",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "t": "thử lại · về sau nên tự động",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "\"Đừng đợi cây cầu tự gãy\nmới biết làng có chịu\nđược không.\"",
+    "w0": 0
+   }
+  ]
+ },
+ "13": {
+  "c": [
+   {
+    "t": "Năm xóm ·\nmột chợ chung",
+    "w0": 0
+   },
+   {
+    "hold": true,
+    "w": 1.6,
+    "w0": 3
+   }
+  ],
+  "small": [
+   {
+    "t": "Hết mùa 2",
+    "from": 0,
+    "to": 2
+   }
+  ]
+ }
+}

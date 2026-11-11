@@ -3,13 +3,13 @@ title: "Cố tình đóng cây cầu một khắc"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: publish-ready
 gates:
-  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại
-  qa: pending
+  fact_check: passed # vòng 2026-11-11 (v1.3): 0 blocker/0 major, 4 minor
+  qa: passed # QA 2026-11-11 (MD5 db8acf68): hình+kỹ thuật đạt (0 blocker/0 major, 9 minor); chủ kênh nghe VO+mix và xác nhận "ổn" 2026-11-11 (không ghi lỗi cụ thể; pronunciation.tsv chưa điền từng từ)
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-11
 published:
   tiktok: ""
   youtube_shorts: ""

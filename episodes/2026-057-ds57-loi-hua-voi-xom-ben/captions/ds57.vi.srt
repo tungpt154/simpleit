@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:02,880
+Hứa giao trong ngày. Mà đơn nằm lại bến tới tối.
+
+2
+00:00:02,940 --> 00:00:04,740
+Làng giờ có năm xóm. Làng hứa
+
+3
+00:00:04,740 --> 00:00:06,780
+với bốn xóm: mọi đơn giao trong ngày.
+
+4
+00:00:08,060 --> 00:00:11,820
+Hôm mưa, đò chậm. Hôm lò hỏng, thiếu hàng. Đơn trễ,
+
+5
+00:00:11,820 --> 00:00:14,380
+các xóm nhớ. Rồi chẳng xóm nào tin lời hứa nữa.
+
+6
+00:00:14,460 --> 00:00:16,860
+Cụ Bá bảo: đếm trước đã. Mỗi ngày,
+
+7
+00:00:16,860 --> 00:00:18,700
+anh Tuần đếm bao nhiêu đơn kịp trong ngày.
+
+8
+00:00:19,040 --> 00:00:21,100
+Lời hứa với xóm bên thì nhẹ hơn: chín mươi tám trên
+
+9
+00:00:21,100 --> 00:00:24,240
+một trăm đơn, tính theo tháng. Trễ quá mức thì đền.
+
+10
+00:00:24,510 --> 00:00:26,846
+Mục tiêu của làng mình chặt hơn: chín mươi chín.
+
+11
+00:00:26,846 --> 00:00:28,850
+Một đơn trên trăm được phép trễ.
+
+12
+00:00:28,850 --> 00:00:30,690
+Mỗi đơn trễ bỏ một vạch trên thanh gỗ.
+
+13
+00:00:30,690 --> 00:00:32,990
+Hết vạch, dừng đổi luật mới, lo sửa.
+
+14
+00:00:33,050 --> 00:00:35,070
+Cái giá: ngày nào cũng phải đếm.
+
+15
+00:00:35,070 --> 00:00:36,970
+Hết vạch, việc mới phải chờ.
+
+16
+00:00:37,330 --> 00:00:39,610
+Trong hệ thống, đây là SLI,
+
+17
+00:00:39,610 --> 00:00:42,050
+SLO, SLA và error budget.
+
+18
+00:00:42,250 --> 00:00:45,950
+SLI là số đo. SLO là mục tiêu cho số đo ấy,
+
+19
+00:00:45,950 --> 00:00:48,730
+trong một kỳ. SLA là cam kết với khách,
+
+20
+00:00:48,730 --> 00:00:50,510
+có hậu quả nếu không đạt.
+
+21
+00:00:52,370 --> 00:00:54,970
+SLO thường chặt hơn SLA.
+
+22
+00:00:54,970 --> 00:00:57,830
+Phần SLO cho phép không đạt là error budget.
+
+23
+00:00:57,830 --> 00:00:59,970
+Hết ngân sách, theo luật định từ trước,
+
+24
+00:00:59,970 --> 00:01:01,730
+thường tạm ngừng cái mới để lo sửa.
+
+25
+00:01:01,790 --> 00:01:03,590
+Một trăm phần trăm gần như luôn là mục tiêu
+
+26
+00:01:03,590 --> 00:01:06,510
+sai: đắt, khó đạt, mà khách ít phân biệt.
+
+27
+00:01:06,630 --> 00:01:08,390
+Khác với làng ở chỗ: trong hệ thống,
+
+28
+00:01:08,390 --> 00:01:10,510
+"trễ" không tự hiểu. Phải ghi rõ: đếm gì,
+
+29
+00:01:10,510 --> 00:01:12,230
+kỳ nào, cái gì không tính.
+
+30
+00:01:13,790 --> 00:01:15,190
+Hứa điều mình đo được.
+
+31
+00:01:15,190 --> 00:01:17,230
+Và chừa chỗ cho những ngày không như ý.
+
+32
+00:01:18,690 --> 00:01:21,510
+Nhưng rồi… một đêm, đơn trễ hàng loạt.
+
+33
+00:01:21,510 --> 00:01:23,570
+Cả làng chạy ra, mỗi người sửa một kiểu.
+
+34
+00:01:23,930 --> 00:01:26,490
+Follow kênh và ấn thích để không bỏ lỡ video mới!

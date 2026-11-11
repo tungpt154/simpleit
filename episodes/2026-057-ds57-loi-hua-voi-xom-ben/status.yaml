@@ -3,13 +3,13 @@ title: "Lời hứa với xóm bên"
 pillar: "SYS"            # ALG|SWE|IT|SYS|SEC|EXP|AI
 format: "series"            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
 languages: [vi]
-stage: fact-check             # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+stage: production            # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
 gates:
-  fact_check: pending # pending|failed|passed  # script đổi 2026-11-03 (concept xóm) — cần thu lại VO + fact-check lại
-  qa: pending
+  fact_check: passed # pending|failed|passed
+  qa: pending # QA vòng 2 (MD5 d4a1efd1): kỹ thuật/hình đạt (0 blocker, 0 major; MJ1/MJ2 đã sửa), chờ người nghe VO + mix (trễ/chẽ, Mục tiêu, Cụ Bá, chừa, đền, SLI/SLO/SLA/error budget, log drum). Xem qa.md
 tool: "lemo-opuscar"              # remotion|hyperframes|lemo-opuscar
 owner: ""
-updated: 2026-11-03
+updated: 2026-11-11
 published:
   tiktok: ""
   youtube_shorts: ""

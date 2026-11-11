@@ -257,6 +257,7 @@ def('baHai', 'Bà Hai', 'bán gạo ở chợ', 'khăn mỏ quạ · thúng gạ
 // —— Bác Thiết — blacksmith: broad chest in a teal rolled-sleeve jacket, yellow leather apron, red headband, thick brows, hammer ——
 def('bacThiet', 'Bác Thiết', 'thợ rèn', 'khăn đỏ · tạp dề da · búa', 440, (k, cx, by, s, dir = 1) => {
   const { shape, stroke, cut, dot, cutDot, face, hand, foot, limb } = k;
+  const bow = !!(k.opt || {}).bow, hx = bow ? 16 : 0, hy = bow ? 30 : 0, H = pts => pts.map(([x, y]) => [x + hx, y + hy]);   // bow: head lowered and forward
   k.at(cx, by, s * 1.0, dir, () => {
     shape([[-40, -128], [-2, -128], [-8, -16], [-42, -16]], 'K', { w: LT + 2 }); shape([[2, -128], [40, -128], [42, -16], [8, -16]], 'K', { w: LT + 2 });
     cut('K', [[-40, -64], [-8, -64]], 3); cut('K', [[8, -64], [40, -64]], 3);
@@ -269,15 +270,23 @@ def('bacThiet', 'Bác Thiết', 'thợ rèn', 'khăn đỏ · tạp dề da · b
     stroke([[-30, -208], [-56, -250]], LT + 2); stroke([[30, -208], [56, -250]], LT + 2);
     // arms: rolled teal sleeves above, bare forearms below
     limb([[-80, -238], [-110, -196]], [48, 42], ROBE); limb([[-110, -196], [-98, -132]], [40, 32], null); hand(-98, -124, 17);
-    limb([[82, -238], [118, -222]], [48, 42], ROBE); limb([[118, -222], [112, -286]], [40, 32], null); hand(112, -294, 17);
-    // hammer: wooden handle, black head
-    shape([[106, -306], [120, -306], [118, -372], [108, -372]], 'Y', { w: LT + 1, sharp: true });
-    shape([[74, -400], [154, -400], [154, -366], [74, -366]], 'K', { w: LW - 2, sharp: true }); cut('K', [[86, -390], [142, -390]], 3);
-    face(0, -306, 56, 1, { brow: 1.7 });
-    shape([[-56, -322], [56, -322], [56, -304], [-56, -304]], 'R', { w: LT + 1, sharp: true }); shape([[-58, -320], [-86, -334], [-74, -310]], 'R', { w: LT, sharp: true });
-    shape([[-54, -322], [-44, -358], [0, -368], [44, -358], [54, -322]], 'K', { w: LW - 3 });
-    dot('K', -20, -286, 2); dot('K', -6, -282, 2); dot('K', 8, -284, 2);
-    stroke(q([-48, -310], [-52, -292], [-46, -286], 4), LT - 1);
+    if (bow) {   // ds58 (additive, owner-approved 2026-11-11): opt.bow = head bowed, no smile, NO hammer, both arms down; the near hand holds a weight (quả cân) by its ring
+      limb([[82, -238], [104, -196]], [48, 42], ROBE); limb([[104, -196], [98, -132]], [40, 32], null); hand(98, -124, 17);
+      const wp = pts => pts.map(([x, y]) => [-112 + x * 1.9, -26 + y * 1.9]);
+      shape(wp([[-24, 0], [24, 0], [18, -34], [-18, -34]]), 'K', { w: LT + 1, sharp: true });
+      stroke(wp(q([-10, -34], [-12, -52], [0, -52], 4).concat(q([0, -52], [12, -52], [10, -34], 4))), LT + 2);
+    } else {
+      limb([[82, -238], [118, -222]], [48, 42], ROBE); limb([[118, -222], [112, -286]], [40, 32], null); hand(112, -294, 17);
+      // hammer: wooden handle, black head
+      shape([[106, -306], [120, -306], [118, -372], [108, -372]], 'Y', { w: LT + 1, sharp: true });
+      shape([[74, -400], [154, -400], [154, -366], [74, -366]], 'K', { w: LW - 2, sharp: true }); cut('K', [[86, -390], [142, -390]], 3);
+    }
+    face(hx, -306 + hy, 56, 1, bow ? { brow: .7, mouth: false } : { brow: 1.7 });
+    if (bow) stroke([[hx - 12, -276 + hy], [hx + 12, -276 + hy]], LT, { taper: [.2, .2] });   // flat, unsmiling mouth
+    shape(H([[-56, -322], [56, -322], [56, -304], [-56, -304]]), 'R', { w: LT + 1, sharp: true }); shape(H([[-58, -320], [-86, -334], [-74, -310]]), 'R', { w: LT, sharp: true });
+    shape(H([[-54, -322], [-44, -358], [0, -368], [44, -358], [54, -322]]), 'K', { w: LW - 3 });
+    dot('K', -20 + hx, -286 + hy, 2); dot('K', -6 + hx, -282 + hy, 2); dot('K', 8 + hx, -284 + hy, 2);
+    stroke(H(q([-48, -310], [-52, -292], [-46, -286], 4)), LT - 1);
   });
 });
 
@@ -493,9 +502,11 @@ def('danNonLa', 'Người dân', 'nón lá, tay cầm thư', 'nón lá · áo ch
     legs(k, { col: null }); foot(-22, -8); foot(24, -8);
     shape([[-62, -238], [-58, -120], [58, -120], [64, -238], [30, -256], [-30, -256]], ROBE, { w: LW });
     shape([[-60, -138], [60, -138], [60, -118], [-60, -118]], 'R', { w: LT + 1 }); stroke([[0, -252], [2, -120]], LT);
-    k.limb([[48, -232], [86, -214], [98, -180]], [30, 26, 22], ROBE); hand(92, -178, 14); letter(108, -190, .9);
+    const vo = k.opt || {};   // ds58 (additive): look = face turned toward the speaker, both arms hanging, nothing held
+    if (vo.look) { k.limb([[48, -232], [62, -190], [60, -142]], [30, 26, 22], ROBE); hand(60, -134, 14); }
+    else { k.limb([[48, -232], [86, -214], [98, -180]], [30, 26, 22], ROBE); hand(92, -178, 14); letter(108, -190, .9); }
     k.limb([[-62, -232], [-84, -200], [-70, -140]], [30, 26, 22], ROBE); hand(-70, -134, 14);
-    face(0, -296, 52, 1);
+    face(0, -296, 52, 1, { fx: vo.look ? 16 : 0 });
     shape([[0, -420], [-84, -322], [-40, -334], [0, -338], [40, -334], [84, -322]], 'Y', { w: LW });
     for (let i = 1; i < 5; i++) cut('Y', q([-(70 - i * 12), -(330 + i * 14)], [0, -(322 + i * 16)], [(70 - i * 12), -(330 + i * 14)], 6), 2.6);
     stroke([[-30, -332], [-34, -296]], LT); stroke([[30, -332], [34, -296]], LT);
@@ -512,8 +523,8 @@ def('danQuaiThao', 'Người dân', 'nón quai thao, thúng trên tay', 'nón qu
     shape([[-60, -170], [60, -170], [60, -150], [-60, -150]], 'Y', { w: LT + 1 });
     k.limb([[56, -232], [90, -210], [100, -170]], [30, 26, 22], ROBE); hand(94, -166, 14);
     k.limb([[-54, -230], [-80, -190], [-64, -140]], [30, 26, 22], ROBE); hand(-64, -138, 14);
-    shape(ell(-70, -112, 38, 26, 12), 'Y', { w: LT + 2 }); cut('Y', [[-100, -112], [-40, -112]], 2.6); cut('Y', [[-70, -134], [-70, -90]], 2.6);
-    face(0, -292, 50, 1);
+    if (!(k.opt || {}).look) { shape(ell(-70, -112, 38, 26, 12), 'Y', { w: LT + 2 }); cut('Y', [[-100, -112], [-40, -112]], 2.6); cut('Y', [[-70, -134], [-70, -90]], 2.6); }   // ds58: look = hands empty, face turned toward the speaker
+    face(0, -292, 50, 1, { fx: (k.opt || {}).look ? 16 : 0 });
     shape(ell(0, -336, 112, 34, 18), 'K', { w: LW }); cut('K', ell(0, -336, 80, 20, 18), 3, true); cut('K', ell(0, -336, 44, 10, 14), 2.6, true);
     shape(ell(0, -358, 40, 24, 12), 'K', { w: LW - 2 });
     [-1, 1].forEach(sd => {

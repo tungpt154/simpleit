@@ -1,0 +1,14 @@
+term	tts	status	note
+incident response		ear?	Nhịp 6. Cụm tiếng Anh; ASR (Whisper medium) nghe ra "Incident Response" ở cả lần sinh lẫn lần align; chưa có tai người.
+incident commander		ear?	Nhịp 6. ASR nghe ra "Incident Commander"; chưa có tai người.
+unity of command		ear?	Nhịp 7. ASR nghe ra "Unity of Command"; chưa có tai người.
+containment		ear?	Nhịp 8. ASR nghe ra "containment"; chưa có tai người.
+ưu tiên		ear?	Nhịp 8. ASR 10/10 hạt giống vẫn nghe "lưu tiên" ở 1 hạt (hạt giữ lại 2); align nghe đúng "Ưu tiên". Cần nghe.
+ùn		ear?	Nhịp 4. ASR nghe "ủn" (align) ở mọi hạt giống; cần nghe "chặn chỗ ùn lan ra".
+sân đình		ear?	Nhịp 4. ASR nghe "sân đỉnh"; cần nghe.
+trễ		ear?	Nhịp 2. ASR nghe "chễ/chế"; cần nghe "đơn giao trễ".
+dồn		ear?	Nhịp 2. ASR nghe "rồi" ("trống dồn"); cần nghe.
+gãi		ear?	Nhịp 3. ASR nghe "gái"; cần nghe "đứng gãi đầu".
+kẻo		ear?	Nhịp 5. ASR nghe "kéo"; cần nghe "Kẻo đến lúc cháy".
+cháy		ear?	Nhịp 11. ASR nghe "trái" ở một lần, đúng ở lần align; cần nghe "Lúc cháy nhà".
+Làng giờ		ear?	Nhịp 2, đầu câu. Align (Whisper) nghe "Tạm giờ" nhưng đây có thể chỉ là lỗi nhận dạng ở mép đoạn; cần nghe.

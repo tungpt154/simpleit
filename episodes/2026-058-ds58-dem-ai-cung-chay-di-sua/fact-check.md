@@ -189,3 +189,61 @@ Tải vào thư mục tạm ngoài repo, `pdftotext` rồi grep.
 ## Tổng kết vòng 2
 - Blocker: 0 · Major: 0 · Minor còn mở: 0 (F1–F9 đã sửa đúng; G1, G2 chỉ là ghi chú).
 - **Verdict: passed.** `status.yaml`: `gates.fact_check: passed`, `stage: fact-check`.
+
+---
+
+# Vòng 3 — kiểm lại độc lập script v1.3 (sau concept xóm v1.2 và "cụ Bá cử trước" v1.3)
+
+- **Script đã kiểm:** script.vi.md (v1.3, 2026-11-03)
+- **Người/agent kiểm:** fact-checker (độc lập)
+- **Ngày:** 2026-11-11
+- **Kết quả:** **passed** (0 blocker · 0 major · 2 minor, không chặn)
+
+## Phương pháp
+Tải lại vào `/tmp/fc58b/` (ngoài repo) các PDF S1 (bản Wayback của fema.gov), S2, S3, S4; chuyển bằng `pdftotext`, grep từng câu trích. Không dựa vào vòng 1–2 hay tóm tắt của researcher. Kết quả mở nguồn (nguyên văn khớp):
+- S1: "each individual only reports to one person"; "If one individual can simultaneously manage all major functional areas, no further organization is needed."; "These functions default to the Incident Commander or Unified Command until a section chief is assigned."; "clearly establish the command function at the beginning of an incident"; "Using ICS for every incident helps hone and maintain skills…"; "In Unified Command, there is no one 'commander.'"
+- S2: "the Incident Commander manages the organization and not the incident".
+- S3: Unity of Command "reports to and takes direction from only one person"; định nghĩa Incident Commander khớp.
+- S4 (SP 800-61r3): "Containment refers to preventing the expansion of an incident"; "Every response strategy decision has trade-offs"; "Collect and retain evidence from an incident in accordance with the organization's evidence preservation procedures…" (có điều kiện cân nhắc); "Procedures can be tested or exercised periodically…"; "Consider designating an incident lead for each incident."; GV.RR-02 "documented in an organization's policies" và "designated the authority necessary…". **Đếm "commander" trong toàn văn = 0; "NIMS" = 0** → ⚠ 58 đúng, script không gán incident commander cho NIST.
+
+## Khẳng định (đủ 12 nhịp, lời đọc + chữ trên màn hình)
+
+| # | Khẳng định | Vị trí | Loại | Nguồn | Verdict | Mức |
+|---|---|---|---|---|---|---|
+| 1 | Ai cũng chạy đi sửa, chẳng ai nghe ai; năm xóm; đêm giao trễ; mười người mười lệnh; bác Thiết nhận ba lệnh; các xóm không ai báo | nhịp 1–3 | ASSUMPTION | — | đúng nhãn, minh hoạ, không nêu nguyên nhân kỹ thuật, không số dân | — |
+| 2 | Cụ Bá cử trước chỉ huy (anh Tuần) và người báo tin (Cam); ghi sổ diễn biến; thợ làm việc được giao | nhịp 4 | ASSUMPTION | outline hàng 58 "cụ Bá cử trước" | khớp outline | — |
+| 3 | Việc đầu chặn chỗ ùn lan; tìm vì sao để sau | nhịp 4 | ASSUMPTION (truyện), FACT ở nhịp 8 | — | ok | — |
+| 4 | Cái giá: nên định vai từ trước, tập đều; dễ muộn | nhịp 5 | ASSUMPTION | — | giọng "nên/dễ" đúng mức NIST "can/may" | — |
+| 5 | Trong hệ thống: incident response = ứng phó sự cố | nhịp 6 | FACT [S4] | S4 | verified | — |
+| 6 | Người chỉ huy = incident commander; gốc NIMS/ICS (FEMA, Mỹ), không phải NIST | nhịp 6 VO + on-screen | FACT [S1][S3][S4] | S1, S3; S4 grep 0 | verified | — |
+| 7 | Ba ô vai (báo tin / documentation / operations) là ví dụ | nhịp 6 | FACT yếu / ví dụ | S1 PIO/Liaison, Documentation Unit, Operations | verified (có dòng "ví dụ…") | — |
+| 8 | Unity of command: mỗi người chỉ báo cáo cho một người, để khỏi nhận lệnh ngược nhau | nhịp 7 | FACT | S1, S3 | verified | — |
+| 9 | "Ví dụ, việc chia vai: chỉ huy, báo tin, ghi chép, xử lý" | nhịp 7 | ví dụ | S1, S4 RS.AN-06 | verified (đã đánh dấu "ví dụ, không phải danh sách chuẩn") | minor (M1) |
+| 10 | Containment = chặn sự cố lan ra; ưu tiên trước | nhịp 8 | FACT | S4 RS.MI-01 N1; RS.MA-03 N1 | verified (chữ "ưu tiên", không "luôn") | — |
+| 11 | Tìm nguyên nhân gốc đi sau, vẫn nên giữ bằng chứng | nhịp 8 | FACT | S4 RS.AN-03/07; S6 (B) bổ trợ | verified | — |
+| 12 | Vai và quyền nên định sẵn, tập đều; dễ muộn | nhịp 9 | FACT | S4 GV.RR-02, §2.3, ID.IM-02; S1 | verified | — |
+| 13 | Sự cố nhỏ thì một người giữ nhiều vai | nhịp 10 | FACT | S1 "no further organization is needed", Modular Organization | verified | — |
+| 14 | Sự cố lớn thì chỉ huy điều phối, không tự tay sửa | nhịp 10 | FACT | S2 ("especially in larger incidents… manages the organization and not the incident") | verified | — |
+| 15 | "Lúc cháy nhà không cần mười người chỉ huy. Cần một." | nhịp 11 | OPINION (câu kết series) | S1 Single IC (một thẩm quyền) | chấp nhận; đúng trong phạm vi một thẩm quyền, không nêu Unified Command | — (M2) |
+| 16 | Teaser: sáng hôm sau cả làng họp tìm xem ai có lỗi | nhịp 12 | ASSUMPTION | outline hàng 58–59 | khớp | — |
+
+## Kiểm theo yêu cầu
+- **⚠ 58 (outline):** NIST không có "commander" — đã kiểm lại bằng grep (0). VO/on-screen chỉ dẫn NIMS/ICS cho incident commander; không có câu "NIST khuyến nghị…", không "ngành IT dùng ICS". Bốn vai chỉ là ví dụ: VO nhịp 7 mở bằng "Ví dụ,", on-screen "ví dụ, không phải danh sách chuẩn". **Đạt.**
+- **Nhãn:** nhịp 1–5, 12 ASSUMPTION; nhịp 6–10 FACT có ID nguồn; nhịp 11 OPINION. Mọi thuật ngữ trên màn hình có nguồn hoặc là nhãn truyện. Không có con số thời gian/tỉ lệ (không dùng span of control 1:5). **Đạt.**
+- **Số âm tiết (lệnh bible §6, chạy nguyên văn trong thư mục tập):** `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` = **299**; header ghi 299 → khớp; ≤ 330 (dư 31). Mật độ: nhịp 3 = 38 âm tiết/9s (~253/phút), nhịp 4 = 58/14s (~249/phút), khớp lời header; QA bấm giờ như đã ghi. **Đạt.**
+- **Concept xóm:** VO dùng "Làng giờ có năm xóm", "Các xóm bên", "báo tin cho các xóm". Không còn "thị trấn", số dân, "các làng", "làng bên" ở VO/on-screen/visual (grep chỉ còn trong dòng lịch sửa). Tên: ông Sành, bà Tơ (khớp season-2 §4), anh Tuần (trương tuần, đèn lồng), Cam (trưởng trạm thư, khăn đỏ, túi chàm), ông Lành (thủ bạ, sổ), bác Thiết (thợ rèn), cụ Bá (trưởng làng) khớp `cast.md`. Quy ước ẩn dụ giữ (cuộn lệnh dấu đỏ, không thẻ tre/hòm thư/số hiệu/bảng; mõ chỉ ở nhịp 6). **Đạt.**
+- **Nối ds57:** ds57 nhịp 14 "một đêm, đơn trễ hàng loạt. Cả làng chạy ra, mỗi người sửa một kiểu" ↔ ds58 nhịp 1–3 (đêm, trống dồn, biển ở cổng chợ ở visual nhịp 2). Khớp, kể cả "Làng giờ có năm xóm" của ds57 nhịp 2.
+- **Nối ds59:** ds58 nhịp 12 (sáng hôm sau cả làng họp; bác Thiết cúi đầu, không chỉ tay/quát) ↔ ds59 nhịp 1–2 ("khớp hình teaser ds58 nhịp 12", "cái trống đã ngừng, ds58", "Làng giờ có năm xóm"). Tên tập sau = outline hàng 59. Khớp.
+- **Kiểm từng ⚠ (season-2 §2.5):** ⚠ 58 đạt (trên); ⚠ "chặn trước, tìm sau" đã hạ thành "ưu tiên" kèm giữ bằng chứng, đạt; ⚠ "tập trước/định vai trước" dùng "nên", đạt.
+- **Code:** không có code; `research/code/README.md` xác nhận. **Hook:** "Đêm ấy, ai cũng chạy đi sửa. Mà chẳng ai nghe ai." được nhịp 3 chứng minh, không hứa quá. **Tiêu đề** "Đêm ai cũng chạy đi sửa" khớp.
+- **Bảo mật/PII/ẩn danh:** không EXPERIENCE; không tên hãng, sản phẩm, công cụ ứng phó, sự cố thật; FEMA/NIMS/NIST chỉ là nguồn công khai; không exploit/CVE; luật 9 không áp dụng (phòng thủ/tổ chức). Luật 10–11 thuộc storyboard/QA/publish, chưa phát sinh. **Đạt.**
+- **Nguồn hạng:** mỗi giải pháp có ít nhất một nguồn A (S1–S4); S6 (B) chỉ bổ trợ; S5 (đã rút) không dùng trên video. Lưu ý: S1 vẫn phải đọc qua bản Wayback (đã khớp nguyên văn); caption dùng DOI NIST + trang training.fema.gov như đã ghi.
+
+## Danh sách lỗi và đề xuất (không chặn)
+- **M1 (minor, nhịp 7 nhãn):** nhãn "FACT [S1][S3]; vế chia vai FACT [S1][S4]" gọi vế "ví dụ chia vai" là FACT; thực chất là cách gom của tập (có nguồn từng vai). Đề xuất đổi nhãn thành "ví dụ (cách gom của tập), từng vai có nguồn [S1][S4]". Không ảnh hưởng VO.
+- **M2 (minor, nhịp 11):** nhãn OPINION chỉ nằm trong script; trên video là cartouche câu kết series, không kèm cụm đánh dấu quan điểm. Theo mọi tập trước và vì là câu kết do chủ series duyệt, chấp nhận; nếu muốn chặt hơn thì storyboard giữ đúng vai trò câu kết, không trình bày như số liệu.
+- Ghi chú truyện (không phải lỗi sự thật): nhịp 3 người trong làng không nghe ai dù chỉ huy đã được cử từ trước; nhịp 4 "cụ Bá bước ra sân đình" xử lý bằng việc cụ nhắc/đứng sau vai đã treo. Storyboard cần diễn rõ để người xem không hiểu "vai có sẵn nhưng không ai dùng" là chuyện lạ.
+
+## Tổng kết vòng 3
+- Blocker: 0 · Major: 0 · Minor: 2 (M1, M2, không chặn).
+- **Verdict: passed.** Việc còn lại ngoài gate: thu lại VO nhịp 2, 3, 4 và sinh lại captions/words/cues theo v1.2–v1.3 (status cũ đã ghi); chưa có file VO/video trong thư mục tập nên chưa có gì lệch.

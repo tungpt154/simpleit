@@ -1,0 +1,212 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 81.47,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Không ai ép. Cụ Bá tự cho đóng cây cầu.",
+      "tts_text": "Không ai ép. Cụ Bá tự cho đóng cây cầu.",
+      "start": 0.0,
+      "duration": 2.32,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "ai ép cụ",
+          "hại ếp cố"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "3–10s",
+      "text": "Làng giờ có năm xóm. Làng đã đặt nhiều lệ cho lúc cầu gãy: giờ hẹn, gửi lại giãn cách, cầu dao, cách bán khi đường đứt.",
+      "tts_text": "Làng giờ có năm xóm. Làng đã đặt nhiều lệ cho lúc cầu gãy: giờ hẹn, gửi lại giãn cách, cầu dao, cách bán khi đường đứt.",
+      "start": 3.05,
+      "duration": 6.08,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "hẹn",
+          "hèn"
+        ],
+        [
+          "giãn",
+          "rãng"
+        ],
+        [
+          "dao",
+          "rào"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "10–16s",
+      "text": "Nhưng chưa lệ nào chạy thật. Đợi cầu tự gãy mới biết, thì đắt.",
+      "tts_text": "Nhưng chưa lệ nào chạy thật. Đợi cầu tự gãy mới biết, thì đắt.",
+      "start": 9.43,
+      "duration": 3.28,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "lệ",
+          "lẽ"
+        ],
+        [
+          "cầu tự gãy",
+          "câu từ gãi"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "16–27s",
+      "text": "Cụ Bá chọn một ngày, báo cả năm xóm. Số đo bình thường: đơn chợ chốt xong mỗi khắc. Cụ đoán: cầu đóng, số đơn vẫn gần như thường.",
+      "tts_text": "Cụ Bá chọn một ngày, báo cả năm xóm. Số đo bình thường: đơn chợ chốt xong mỗi khắc. Cụ đoán: cầu đóng, số đơn vẫn gần như thường.",
+      "start": 13.23,
+      "duration": 6.96,
+      "seed": 9,
+      "asr_diffs": [
+        [
+          "chợ",
+          "chở"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "27–36s",
+      "text": "Chỉ đóng cầu sang xóm Chài, chỉ một khắc. Số đơn tụt quá mức đã định thì mở lại ngay. Có người đứng sẵn.",
+      "tts_text": "Chỉ đóng cầu sang xóm Chài, chỉ một khắc. Số đơn tụt quá mức đã định thì mở lại ngay. Có người đứng sẵn.",
+      "start": 20.63,
+      "duration": 5.6,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "chài",
+          "trài"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "36–45s",
+      "text": "Cầu đóng. Giờ hẹn chạy, cầu dao ngắt, chợ vẫn bán. Nhưng một quầy gửi lại dồn dập, số đơn tụt. Anh Tuần mở cầu.",
+      "tts_text": "Cầu đóng. Giờ hẹn chạy, cầu dao ngắt, chợ vẫn bán. Nhưng một quầy gửi lại dồn dập, số đơn tụt. Anh Tuần mở cầu.",
+      "start": 26.53,
+      "duration": 6.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nhưng",
+          "những"
+        ],
+        [
+          "quầy",
+          "quay"
+        ],
+        [
+          "dồn dập",
+          "ruôn dấp"
+        ],
+        [
+          "tuần",
+          "tuấn"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "45–52s",
+      "text": "Cả làng ghi lại chỗ hỏng để sửa. Giá: tốn công, và rủi ro là thật.",
+      "tts_text": "Cả làng ghi lại chỗ hỏng để sửa. Giá: tốn công, và rủi ro là thật.",
+      "start": 32.83,
+      "duration": 3.6,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "ro",
+          "do"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "52–59s",
+      "text": "Trong hệ thống, đây là chaos engineering: thí nghiệm để xây niềm tin rằng hệ thống chịu nổi sự cố khi chạy thật. Không phải phá bừa.",
+      "tts_text": "Trong hệ thống, đây là chaos engineering: thí nghiệm để xây niềm tin rằng hệ thống chịu nổi sự cố khi chạy thật. Không phải phá bừa.",
+      "start": 36.73,
+      "duration": 7.44,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 9,
+      "planned": "59–68s",
+      "text": "Bốn bước. Một: chọn số đo bình thường, gọi là steady state. Hai: đặt giả thuyết nó giữ nguyên. Ba: gây sự cố giống thật, như đường mạng bị cắt. Bốn: tìm chỗ giả thuyết sai.",
+      "tts_text": "Bốn bước. Một: chọn số đo bình thường, gọi là steady state. Hai: đặt giả thuyết nó giữ nguyên. Ba: gây sự cố giống thật, như đường mạng bị cắt. Bốn: tìm chỗ giả thuyết sai.",
+      "start": 44.47,
+      "duration": 9.76,
+      "seed": 5,
+      "asr_diffs": []
+    },
+    {
+      "beat": 10,
+      "planned": "68–75s",
+      "text": "Giữ phạm vi ảnh hưởng thật nhỏ, tức là thu hẹp blast radius. Nên có điều kiện dừng và đường lui. Thấy chỗ yếu thì sửa, rồi thử lại. Không thấy chỗ yếu thì thêm niềm tin.",
+      "tts_text": "Giữ phạm vi ảnh hưởng thật nhỏ, tức là thu hẹp blast radius. Nên có điều kiện dừng và đường lui. Thấy chỗ yếu thì sửa, rồi thử lại. Không thấy chỗ yếu thì thêm niềm tin.",
+      "start": 54.53,
+      "duration": 9.44,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 11,
+      "planned": "75–81s",
+      "text": "Khác với làng ở chỗ: hệ thống thường đổi liên tục, nên thử một lần chưa đủ. Phải thử lại, về sau nên tự động.",
+      "tts_text": "Khác với làng ở chỗ: hệ thống thường đổi liên tục, nên thử một lần chưa đủ. Phải thử lại, về sau nên tự động.",
+      "start": 65.08,
+      "duration": 5.44,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "đổi",
+          "đuổi"
+        ]
+      ]
+    },
+    {
+      "beat": 12,
+      "planned": "81–85s",
+      "text": "Đừng đợi cây cầu tự gãy mới biết làng có chịu được không.",
+      "tts_text": "Đừng đợi cây cầu tự gãy mới biết làng có chịu được không.",
+      "start": 71.85,
+      "duration": 2.88,
+      "seed": 6,
+      "asr_diffs": []
+    },
+    {
+      "beat": 13,
+      "planned": "85–90s",
+      "text": "Năm xóm, một chợ chung. Chợ vẫn mở.",
+      "tts_text": "Năm xóm, một chợ chung. Chợ vẫn mở.",
+      "start": 75.9,
+      "duration": 2.56,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 14,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 79.15,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

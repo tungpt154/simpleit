@@ -1,6 +1,6 @@
 # Fact-check — 2026-059-ds59-hop-lang-khong-tim-nguoi-de-phat
 
-- **Lưu ý 2026-11-03:** script đã đổi sang v1.2 (concept xóm: bỏ "thị trấn", số dân 19.000; VO nhịp 2 đổi). Kết luận kỹ thuật không đổi; các trích dẫn cũ giữ làm lịch sử. Cần fact-check lại bản v1.2.
+- **Lưu ý 2026-11-03:** script đã đổi sang v1.2 (concept xóm). **Đã fact-check lại ở Vòng 3 (2026-11-11): passed.** Các trích dẫn số dân ở vòng 1 giữ làm lịch sử.
 - **Script đã kiểm:** script.vi.md (v1)
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
@@ -181,4 +181,38 @@ Mở lại S1 (sre.google/sre-book/postmortem-culture), S2 (sre.google/workbook/
 
 ## Tổng kết vòng 2
 - Blocker: 0 · Major: 0 · Minor mới: 2 (G1, G2). F1–F6 đã sửa đúng, F7 chuyển publisher-prep.
+- **Verdict: passed.** `gates.fact_check: passed`, `stage: fact-check`.
+
+
+---
+
+# Vòng 3 — kiểm lại script v1.2 (concept xóm)
+
+- **Script đã kiểm:** script.vi.md (v1.2, 2026-11-03) · **Người kiểm:** fact-checker (độc lập) · **Ngày:** 2026-11-11
+- **Kết quả:** **passed** (0 blocker · 0 major · 1 minor mới H1, 1 nhắc lại G2). Kết luận kỹ thuật/nguồn của vòng 1–2 không đổi; không kiểm lại từ đầu.
+
+## Chỗ đã đổi v1.1 -> v1.2 và kết quả
+| Chỗ đổi | Kiểm | Kết quả |
+|---|---|---|
+| VO nhịp 2: "Làng giờ có năm xóm. Sáng sau đêm chợ rối, cả làng họp ở sân đình." (bỏ "Thị trấn Đình Sinh năm ấy có mười chín nghìn người") | Đối chiếu `season-2.md` §1 ("Không dùng": thị trấn, vùng, làng khác/làng bên cho xóm, mọi số dân); §3 (năm xóm: Chợ, Gốm, Chè, Chài, Lụa) | **Đạt.** Không số dân, không "thị trấn". "Làng giờ có năm xóm" đúng cách gọi mùa 2. ASSUMPTION, không phải khẳng định kỹ thuật. |
+| On-screen nhịp 2: cartouche "Đình Sinh · năm xóm" | như trên | **Đạt.** Bỏ "19.000 người". |
+| Nhịp 13 và visual: "cây cầu sang xóm Chài" (trước là "làng Chài") | §1 (nơi mới gọi là xóm); §3 (xóm Chài ven đầm) | **Đạt.** |
+| Quét toàn script bằng grep: `thị trấn`, `vùng`, `làng khác`, `làng bên`, `nghìn`, `mười chín`, số dạng nn.nnn, `dân số` | Chạy lại | **0 kết quả trong phần nội dung.** Chỉ xuất hiện ở ghi chú fact-checker và "Lịch sử sửa" (trích dẫn bản cũ, không lên video). Các từ "làng" còn lại ("cả làng", "cách làm của làng", "Khác với làng") chỉ làng Đình Sinh nói chung, đúng §1 (mùa 2 vẫn là một làng). |
+| Không còn chỗ nào gọi xóm là "làng" hay "trưởng làng" cho trưởng xóm | grep + đọc bảng | **Đạt.** "Trưởng làng" không xuất hiện. |
+| Độ dài | `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md \| wc -w` (mặc định và `LC_ALL=C`) | **323**, khớp header, <= 330 (dư 7). 13 nhịp. |
+| Kỹ thuật/nguồn nhịp 6-11 | So văn bản nhịp 6-11 với v1.1 | **Không đổi**, nên các verdict vòng 1-2 (S1-S6, hạng B/A, ⚠ 59) giữ nguyên. |
+
+## Teaser/tên tập khớp ds60
+- Tên tập sau "Cố tình đóng cây cầu một khắc" khớp tiêu đề ds60 và outline hàng 60. Teaser "chờ có chuyện mới học thì đắt. Sao không tự tạo chuyện nhỏ?" khớp cột "Mầm tập sau" hàng 59 và ý ds60 nhịp 3 ("Đợi cầu tự gãy mới biết, thì đắt").
+- Hình teaser (cầu sang xóm Chài buổi sáng, cụ Bá đầu cầu, chưa đóng cầu) khớp ds60 nhịp 1 (cụ Bá ở đầu cầu sang xóm Chài, tấm chắn "ĐÓNG"). ds60 v1.3 (2026-11-11) đổi câu chốt nhịp 13, không ảnh hưởng teaser ds59. ds60 không dùng số dân hay "thị trấn".
+- Ngược chiều: ds58 nhịp 12 teaser "Tập sau: Họp làng không tìm người để phạt" khớp tiêu đề ds59; hình bác Thiết cúi đầu khớp ds59 nhịp 1.
+
+## Phát hiện mới
+- **H1 (minor, lặp lời):** VO ds59 nhịp 2 mở bằng "Làng giờ có năm xóm." và ds60 nhịp 2 cũng mở bằng đúng câu này. Không sai sự thật, chỉ lặp ở hai tập liền kề. Đề xuất: giữ nếu chủ series muốn làm câu nhắc cố định của mùa; hoặc đổi ở một trong hai tập. Không chặn.
+- **G2 (nhắc lại, minor, chưa sửa):** mục "Lưu ý ngoài tập này" của script vẫn nói outline hàng 59 còn ghi "hạn" không nguồn và đề nghị đổi "anh thợ" -> "bác Thiết"; outline hàng 59 hiện đã đồng bộ (bác Thiết, "hạn" chỉ là chi tiết truyện). Ghi chú lỗi thời, không lên video.
+- **Việc kéo theo (không phải lỗi script):** header script ghi cần thu lại VO nhịp 2 và sinh lại captions/words/cues; thư mục `captions/`, `video/`, `exports/` của tập hiện trống, nên chưa có gì cũ cần bỏ. Phần fact-check ở trên (bảng vòng 1 dòng 2, mục Liên tục series) còn trích số dân 19.000 như lịch sử, đã có lưu ý đầu file.
+- Bảo mật/PII/ẩn danh: không đổi, đạt. Code: không có.
+
+## Tổng kết vòng 3
+- Blocker: 0 · Major: 0 · Minor mới: 1 (H1) · tồn G2.
 - **Verdict: passed.** `gates.fact_check: passed`, `stage: fact-check`.

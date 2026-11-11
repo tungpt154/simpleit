@@ -173,3 +173,34 @@ Kiểm riêng ba điểm lo ngại:
 
 ## Tổng kết vòng 2
 - Blocker: 0 · Major: 0 · Minor mới: 3 (N1–N3), không chặn. **passed.** `status.yaml`: `stage: fact-check`, `gates.fact_check: passed`.
+
+---
+
+## Vòng mới (2026-11-11) — script v1.3 (concept xóm 2026-11-03 + câu chốt nhịp 13)
+
+Phạm vi: chỉ các chỗ đổi (nhịp 2, nhịp 13, header, ghi chú, lịch sử sửa) và tính nhất quán với `season-2.md`. Nguồn kỹ thuật chaos engineering (nhịp 3–11) không đổi, không kiểm lại.
+
+### Đã kiểm
+| Hạng mục | Kết quả |
+|---|---|
+| Lệnh bible §6 chạy lại trên v1.3 | **301** (header ghi 301) ≤ 330. Khớp. |
+| Cấm của `season-2.md` §1 ("thị trấn", "vùng", "làng khác/làng bên", số dân) | grep script: không còn. "dân hai bên" (nhịp 1) là người dân, không phải số dân. OK. |
+| Nhịp 2 "Làng giờ có năm xóm" | Đúng §1/§3 (một làng, năm xóm). Cartouche "Đình Sinh · năm xóm", bản đồ xóm Chợ giữa + Gốm/Chè/Chài/Lụa khớp bảng §3. OK. |
+| Nhịp 13 "Năm xóm, một chợ chung. Chợ vẫn mở." | Không hứa điều sai: là chi tiết truyện, nhãn ASSUMPTION; không khẳng định kỹ thuật, không "làng không bao giờ gãy". "Chợ chung không được dừng" khớp §1; "chợ chung" khớp tên chương IV outline-s2. Không dùng "từ một làng đến năm xóm" nữa. OK. |
+| Teaser Mùa 3 | Không có "Nhưng rồi…", không có chữ về mùa sau (nhịp 13 ghi rõ). Đúng §6 (chưa quyết). "Hết mùa 2" có cơ sở (mùa 2 đã duyệt 2026-11-01, tương tự ds30). OK. |
+| Hình nhắc lại nhịp 13 (ds31, 36, 38, 47, 53) | Không đổi so với vòng 2. OK. |
+| ⚠ chính (chaos có kiểm soát), nguồn S1–S6 | Không đổi, không chạm tới. Giữ kết luận vòng 1–2. |
+
+### Phát hiện mới
+| # | Mức | Vị trí | Vấn đề | Đề xuất |
+|---|---|---|---|---|
+| V1 | minor | "Ghi chú cho fact-checker", mục Hư cấu (dòng 49) và mục KẾT MÙA (dòng 50) | Còn mô tả cũ: "nhịp 13 là dòng nhìn lại 'từ một làng đến năm xóm'" / "nhìn lại từ một làng đến năm xóm". Lệch với VO v1.3 và với chính lý do đổi (v1.3 nói đây là cách nói sai ngữ cảnh). Không ảnh hưởng lời đọc. | Đổi thành "dòng kết mùa 'Năm xóm, một chợ chung. Chợ vẫn mở.'". |
+| V2 | minor | Nhịp 13 "một chợ chung" so với ds53 | ds53 dùng "năm chợ", "chợ cả năm xóm" (mỗi xóm một chợ). "Một chợ chung" có thể bị đọc là mâu thuẫn. Hiểu được là "chợ chung" = mạng lưới chợ chung của năm xóm (outline chương IV), nhưng chưa nêu trong ghi chú. | Thêm một dòng ghi chú: "chợ chung" = hoạt động buôn bán chung của năm xóm (ẩn dụ vận hành chương IV), không phủ nhận "năm chợ" của ds53. Hoặc chủ series chọn từ khác. |
+| V3 | minor | `season-2.md` §6 (ngoài tập) | Vẫn viết "ds60 kết mùa bằng nhìn lại từ một làng đến năm xóm", cùng cụm đã bị coi là sai ngữ cảnh ở v1.3. | Chủ series/owner sửa tài liệu cho khớp. Không sửa trong tập này. |
+| N1 | minor (còn từ vòng 2) | Takeaway | Vẫn "vì hệ thống luôn đổi", lệch nhịp 11 "thường đổi". | Đổi "luôn" thành "thường". |
+
+Việc cần con người quyết (không chặn gate): teaser Mùa 3; câu "Chợ vẫn mở." giữ hay bỏ (không sai, chỉ là lựa chọn truyện).
+Cần thu lại VO nhịp 13 (v1.3) và nhịp 2 (v1.2) trước production, như lịch sử sửa đã ghi.
+
+### Tổng kết vòng mới
+- Blocker: 0 · Major: 0 · Minor: 4 (V1, V2, V3, N1), không chặn. **passed.** `status.yaml`: `stage: fact-check`, `gates.fact_check: passed`.

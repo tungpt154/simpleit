@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:02,560
+Không ai ép. Cụ Bá tự cho đóng cây cầu.
+
+2
+00:00:03,050 --> 00:00:05,170
+Làng giờ có năm xóm. Làng đã đặt nhiều lệ
+
+3
+00:00:05,170 --> 00:00:07,510
+cho lúc cầu gãy: giờ hẹn, gửi lại giãn cách,
+
+4
+00:00:07,510 --> 00:00:09,370
+cầu dao, cách bán khi đường đứt.
+
+5
+00:00:09,430 --> 00:00:11,090
+Nhưng chưa lệ nào chạy thật.
+
+6
+00:00:11,090 --> 00:00:12,950
+Đợi cầu tự gãy mới biết, thì đắt.
+
+7
+00:00:13,230 --> 00:00:15,590
+Cụ Bá chọn một ngày, báo cả năm xóm.
+
+8
+00:00:15,590 --> 00:00:17,890
+Số đo bình thường: đơn chợ chốt xong mỗi khắc.
+
+9
+00:00:17,890 --> 00:00:20,430
+Cụ đoán: cầu đóng, số đơn vẫn gần như thường.
+
+10
+00:00:20,630 --> 00:00:23,730
+Chỉ đóng cầu sang xóm Chài, chỉ một khắc. Số đơn tụt
+
+11
+00:00:23,730 --> 00:00:26,470
+quá mức đã định thì mở lại ngay. Có người đứng sẵn.
+
+12
+00:00:26,530 --> 00:00:29,730
+Cầu đóng. Giờ hẹn chạy, cầu dao ngắt, chợ vẫn bán.
+
+13
+00:00:29,730 --> 00:00:30,930
+Nhưng một quầy gửi lại dồn dập,
+
+14
+00:00:30,930 --> 00:00:32,770
+số đơn tụt. Anh Tuần mở cầu.
+
+15
+00:00:32,830 --> 00:00:34,630
+Cả làng ghi lại chỗ hỏng để sửa.
+
+16
+00:00:34,630 --> 00:00:36,670
+Giá: tốn công, và rủi ro là thật.
+
+17
+00:00:36,730 --> 00:00:39,590
+Trong hệ thống, đây là chaos engineering: thí
+
+18
+00:00:39,590 --> 00:00:41,630
+nghiệm để xây niềm tin rằng hệ thống chịu
+
+19
+00:00:41,630 --> 00:00:44,410
+nổi sự cố khi chạy thật. Không phải phá bừa.
+
+20
+00:00:44,470 --> 00:00:47,150
+Bốn bước. Một: chọn số đo bình thường, gọi
+
+21
+00:00:47,150 --> 00:00:50,410
+là steady state. Hai: đặt giả thuyết nó giữ nguyên.
+
+22
+00:00:50,410 --> 00:00:52,990
+Ba: gây sự cố giống thật, như đường mạng bị cắt.
+
+23
+00:00:52,990 --> 00:00:54,470
+Bốn: tìm chỗ giả thuyết sai.
+
+24
+00:00:54,530 --> 00:00:56,990
+Giữ phạm vi ảnh hưởng thật nhỏ, tức là thu hẹp
+
+25
+00:00:56,990 --> 00:01:00,250
+blast radius. Nên có điều kiện dừng và đường lui.
+
+26
+00:01:00,250 --> 00:01:02,390
+Thấy chỗ yếu thì sửa, rồi thử lại.
+
+27
+00:01:02,390 --> 00:01:04,210
+Không thấy chỗ yếu thì thêm niềm tin.
+
+28
+00:01:05,080 --> 00:01:07,320
+Khác với làng ở chỗ: hệ thống thường đổi liên tục,
+
+29
+00:01:07,320 --> 00:01:08,900
+nên thử một lần chưa đủ.
+
+30
+00:01:08,900 --> 00:01:10,760
+Phải thử lại, về sau nên tự động.
+
+31
+00:01:11,850 --> 00:01:13,690
+Đừng đợi cây cầu tự gãy mới biết
+
+32
+00:01:13,690 --> 00:01:14,970
+làng có chịu được không.
+
+33
+00:01:15,900 --> 00:01:18,700
+Năm xóm, một chợ chung. Chợ vẫn mở.
+
+34
+00:01:19,150 --> 00:01:21,710
+Follow kênh và ấn thích để không bỏ lỡ video mới!

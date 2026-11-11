@@ -1,0 +1,194 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 3.28,
+    "text": "Đêm ấy, ai cũng chạy đi sửa. Mà chẳng ai nghe ai."
+  },
+  {
+    "beat": 2,
+    "t0": 3.65,
+    "t1": 5.89,
+    "text": "Làng giờ có năm xóm. Một đêm,"
+  },
+  {
+    "beat": 2,
+    "t0": 5.89,
+    "t1": 8.61,
+    "text": "đơn giao trễ hàng loạt. Anh Tuần đánh trống dồn."
+  },
+  {
+    "beat": 3,
+    "t0": 8.67,
+    "t1": 11.62,
+    "text": "Cả làng chạy ra. Người bảo đóng kho, người bảo mở."
+  },
+  {
+    "beat": 3,
+    "t0": 11.62,
+    "t1": 13.59,
+    "text": "Mười người, mười lệnh ngược nhau."
+  },
+  {
+    "beat": 3,
+    "t0": 13.59,
+    "t1": 16.03,
+    "text": "Bác Thiết nhận ba lệnh một lúc, đứng gãi đầu."
+  },
+  {
+    "beat": 3,
+    "t0": 16.03,
+    "t1": 18.11,
+    "text": "Các xóm bên chờ hàng, không ai báo họ một lời."
+  },
+  {
+    "beat": 4,
+    "t0": 18.17,
+    "t1": 21.11,
+    "text": "Cụ Bá bước ra sân đình. Chỉ huy và người lo báo tin,"
+  },
+  {
+    "beat": 4,
+    "t0": 21.11,
+    "t1": 23.41,
+    "text": "cụ đã cử từ trước: anh Tuần chỉ huy, Cam báo tin"
+  },
+  {
+    "beat": 4,
+    "t0": 23.41,
+    "t1": 26.07,
+    "text": "cho các xóm. Ai cũng chỉ nghe một người. Một người"
+  },
+  {
+    "beat": 4,
+    "t0": 26.07,
+    "t1": 28.27,
+    "text": "ghi sổ diễn biến, thợ chỉ làm việc được giao."
+  },
+  {
+    "beat": 4,
+    "t0": 28.27,
+    "t1": 31.45,
+    "text": "Việc đầu: chặn chỗ ùn lan ra. Tìm vì sao, để sau."
+  },
+  {
+    "beat": 5,
+    "t0": 31.51,
+    "t1": 34.57,
+    "text": "Cái giá: nên định vai từ trước, và tập đều."
+  },
+  {
+    "beat": 5,
+    "t0": 34.57,
+    "t1": 36.71,
+    "text": "Kẻo đến lúc cháy mới đi chọn người thì dễ muộn."
+  },
+  {
+    "beat": 6,
+    "t0": 36.77,
+    "t1": 39.23,
+    "text": "Trong hệ thống, đây là incident response,"
+  },
+  {
+    "beat": 6,
+    "t0": 39.23,
+    "t1": 40.97,
+    "text": "ứng phó sự cố. Người chỉ huy"
+  },
+  {
+    "beat": 6,
+    "t0": 40.97,
+    "t1": 42.69,
+    "text": "gọi là incident commander."
+  },
+  {
+    "beat": 7,
+    "t0": 45.96,
+    "t1": 48.42,
+    "text": "Nguyên tắc unity of command: mỗi người chỉ báo cáo"
+  },
+  {
+    "beat": 7,
+    "t0": 48.42,
+    "t1": 51.7,
+    "text": "cho một người, để khỏi nhận lệnh ngược nhau. Ví dụ,"
+  },
+  {
+    "beat": 7,
+    "t0": 51.7,
+    "t1": 54.76,
+    "text": "việc chia vai: chỉ huy, báo tin, ghi chép, xử lý."
+  },
+  {
+    "beat": 8,
+    "t0": 54.82,
+    "t1": 57.86,
+    "text": "Ưu tiên chặn sự cố lan ra, gọi là containment."
+  },
+  {
+    "beat": 8,
+    "t0": 57.86,
+    "t1": 59.5,
+    "text": "Tìm nguyên nhân gốc đi sau,"
+  },
+  {
+    "beat": 8,
+    "t0": 59.5,
+    "t1": 61.06,
+    "text": "nhưng vẫn nên giữ lại bằng chứng."
+  },
+  {
+    "beat": 9,
+    "t0": 61.12,
+    "t1": 64.24,
+    "text": "Cái giá: vai và quyền nên định sẵn, rồi tập đều."
+  },
+  {
+    "beat": 9,
+    "t0": 64.24,
+    "t1": 65.84,
+    "text": "Đến lúc cần mới tìm thì dễ muộn."
+  },
+  {
+    "beat": 10,
+    "t0": 65.9,
+    "t1": 68.44,
+    "text": "Khác với làng ở chỗ: sự cố nhỏ thì một người giữ"
+  },
+  {
+    "beat": 10,
+    "t0": 68.44,
+    "t1": 71.26,
+    "text": "nhiều vai. Sự cố lớn thì chỉ huy lo điều phối,"
+  },
+  {
+    "beat": 10,
+    "t0": 71.26,
+    "t1": 72.46,
+    "text": "không tự tay sửa."
+  },
+  {
+    "beat": 11,
+    "t0": 72.68,
+    "t1": 76.04,
+    "text": "Lúc cháy nhà không cần mười người chỉ huy. Cần một."
+  },
+  {
+    "beat": 12,
+    "t0": 76.1,
+    "t1": 77.76,
+    "text": "Nhưng rồi… sáng hôm sau,"
+  },
+  {
+    "beat": 12,
+    "t0": 77.76,
+    "t1": 79.46,
+    "text": "cả làng họp để tìm xem ai có lỗi."
+  },
+  {
+    "beat": 13,
+    "t0": 79.82,
+    "t1": 82.38,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

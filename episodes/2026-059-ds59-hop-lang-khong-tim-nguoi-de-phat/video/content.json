@@ -1,0 +1,212 @@
+{
+  "total": 83.32,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Cả làng chỉ vào bác Thiết. Chưa ai hỏi: vì sao chuyện này xảy ra được?",
+      "tts_text": "Cả làng chỉ vào bác Thiết. Chưa ai hỏi: vì sao chuyện này xảy ra được?",
+      "start": 0.0,
+      "duration": 3.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bác",
+          "bắc"
+        ]
+      ],
+      "end": 3.98,
+      "overlay": "Cả làng chỉ một người · chưa ai hỏi \"vì sao\""
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Làng giờ có năm xóm. Sáng sau đêm chợ rối, cả làng họp ở sân đình.",
+      "tts_text": "Làng giờ có năm xóm. Sáng sau đêm chợ rối, cả làng họp ở sân đình.",
+      "start": 3.98,
+      "duration": 4.16,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "chợ rối",
+          "trợ dối"
+        ]
+      ],
+      "end": 8.44,
+      "overlay": "Cartouche: Đình Sinh · năm xóm · sáng sau đêm rối"
+    },
+    {
+      "beat": 3,
+      "planned": "9–16s",
+      "text": "Họp để tìm người có lỗi. Bác Thiết đổi quả cân bị trách trước cả làng. Bác nhận lỗi, chịu phạt. Cả làng hả giận.",
+      "tts_text": "Họp để tìm người có lỗi. Bác Thiết đổi quả cân bị trách trước cả làng. Bác nhận lỗi, chịu phạt. Cả làng hả giận.",
+      "start": 8.44,
+      "duration": 5.68,
+      "seed": 7,
+      "asr_diffs": [
+        [
+          "họp để",
+          "học đề"
+        ]
+      ],
+      "end": 14.42,
+      "overlay": "Họp để tìm người có lỗi · bác Thiết: nhận lỗi, chịu phạt"
+    },
+    {
+      "beat": 4,
+      "planned": "16–23s",
+      "text": "Tháng sau, một người khác thấy lệ cân sai. Anh lặng lẽ sửa, không nói ai. Rồi ai cũng giấu.",
+      "tts_text": "Tháng sau, một người khác thấy lệ cân sai. Anh lặng lẽ sửa, không nói ai. Rồi ai cũng giấu.",
+      "start": 14.42,
+      "duration": 5.12,
+      "seed": 2,
+      "asr_diffs": [],
+      "end": 20.22,
+      "overlay": "Tháng sau: thấy sai · lặng lẽ sửa · không nói · lần sau: ai cũng giấu"
+    },
+    {
+      "beat": 5,
+      "planned": "23–35s",
+      "text": "Cụ Bá đổi cách họp. Hỏi: chuyện gì xảy ra, và vì sao cách làm của làng để nó xảy ra được. Mỗi việc sửa có một người nhận và hạn. Cụ nhớ nhắc. Không ghi để phạt. Giá: tốn một buổi, họp cả khi chuyện đã yên.",
+      "tts_text": "Cụ Bá đổi cách họp. Hỏi: chuyện gì xảy ra, và vì sao cách làm của làng để nó xảy ra được. Mỗi việc sửa có một người nhận và hạn. Cụ nhớ nhắc. Không ghi để phạt. Giá: tốn một buổi, họp cả khi chuyện đã yên.",
+      "start": 20.22,
+      "duration": 10.88,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "ghi",
+          "nghi"
+        ],
+        [
+          "phạt",
+          "phát"
+        ]
+      ],
+      "end": 31.93,
+      "overlay": "Đổi cách họp: chuyện gì xảy ra · vì sao cách làm để nó xảy ra · mỗi việc sửa: một người nhận + hạn · không ghi để phạt · Giá: tốn một buổi, họp cả khi đã yên"
+    },
+    {
+      "beat": 6,
+      "planned": "35–40s",
+      "text": "Trong hệ thống, đây là blameless postmortem: biên bản sau sự cố, không buộc tội người nào.",
+      "tts_text": "Trong hệ thống, đây là blameless postmortem: biên bản sau sự cố, không buộc tội người nào.",
+      "start": 31.93,
+      "duration": 5.2,
+      "seed": 2,
+      "asr_diffs": [],
+      "end": 37.43,
+      "overlay": "BLAMELESS POSTMORTEM · biên bản sau sự cố · impact · contributing factors · action items"
+    },
+    {
+      "beat": 7,
+      "planned": "40–47s",
+      "text": "Biên bản ghi tác động, các yếu tố góp phần, và việc cần sửa. Hỏi vì sao hệ thống để lỗi xảy ra được, không hỏi ai gây ra.",
+      "tts_text": "Biên bản ghi tác động, các yếu tố góp phần, và việc cần sửa. Hỏi vì sao hệ thống để lỗi xảy ra được, không hỏi ai gây ra.",
+      "start": 37.43,
+      "duration": 6.24,
+      "seed": 4,
+      "asr_diffs": [],
+      "end": 45.63,
+      "overlay": "Hỏi: vì sao cách làm để lỗi xảy ra? · không hỏi: ai gây ra? · (dòng nhỏ) giả định mọi người có thiện chí, làm đúng với thông tin họ có · vẫn ghi rõ việc đã làm, không gắn tên lỗi"
+    },
+    {
+      "beat": 8,
+      "planned": "47–53s",
+      "text": "Vì sao? Đổ lỗi dễ làm người ta giấu vấn đề. Mà đổi một người thì cách làm vẫn y nguyên, lỗi dễ lặp lại.",
+      "tts_text": "Vì sao? Đổ lỗi dễ làm người ta giấu vấn đề. Mà đổi một người thì cách làm vẫn y nguyên, lỗi dễ lặp lại.",
+      "start": 45.63,
+      "duration": 5.68,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "giấu",
+          "dâu"
+        ]
+      ],
+      "end": 52.27,
+      "overlay": "Đổ lỗi → dễ giấu vấn đề · đổi một người → cách làm vẫn y nguyên → lỗi dễ lặp lại"
+    },
+    {
+      "beat": 9,
+      "planned": "53–60s",
+      "text": "Nhưng không đổ lỗi không có nghĩa là không ai chịu trách nhiệm sửa. Mỗi việc sửa có một chủ, có ưu tiên, và được theo dõi đến khi xong.",
+      "tts_text": "Nhưng không đổ lỗi không có nghĩa là không ai chịu trách nhiệm sửa. Mỗi việc sửa có một chủ, có ưu tiên, và được theo dõi đến khi xong.",
+      "start": 52.27,
+      "duration": 6.48,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 59.05,
+      "overlay": "Không đổ lỗi ≠ không ai chịu trách nhiệm sửa · mỗi việc sửa: owner + priority + theo dõi đến khi xong · (dòng nhỏ) cố ý gây hại: chuyện khác"
+    },
+    {
+      "beat": 10,
+      "planned": "60–65s",
+      "text": "Cái giá: tốn thời gian, và phải viết cả khi sự cố đã yên.",
+      "tts_text": "Cái giá: tốn thời gian, và phải viết cả khi sự cố đã yên.",
+      "start": 59.05,
+      "duration": 3.12,
+      "seed": 2,
+      "asr_diffs": [],
+      "end": 62.47,
+      "overlay": "Giá: tốn thời gian · viết cả khi đã yên"
+    },
+    {
+      "beat": 11,
+      "planned": "65–72s",
+      "text": "Khác với làng ở chỗ: không nhờ trí nhớ ai. Ở nơi làm tốt, biên bản được ghi lại, chia sẻ rộng, và việc sửa được theo dõi đến khi xong.",
+      "tts_text": "Khác với làng ở chỗ: không nhờ trí nhớ ai. Ở nơi làm tốt, biên bản được ghi lại, chia sẻ rộng, và việc sửa được theo dõi đến khi xong.",
+      "start": 62.47,
+      "duration": 7.28,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "nhờ trí",
+          "nhớ chi"
+        ],
+        [
+          "xong",
+          "sầm"
+        ]
+      ],
+      "end": 70.11,
+      "overlay": "Khác với làng: không nhờ trí nhớ · biên bản ghi lại, chia sẻ rộng · việc sửa theo dõi đến khi xong"
+    },
+    {
+      "beat": 12,
+      "planned": "72–77s",
+      "text": "Phạt một người thì lần sau cả làng giấu. Sửa cách làm thì lần sau cả làng kể.",
+      "tts_text": "Phạt một người thì lần sau cả làng giấu. Sửa cách làm thì lần sau cả làng kể.",
+      "start": 70.11,
+      "duration": 4.16,
+      "seed": 2,
+      "asr_diffs": [],
+      "end": 75.66,
+      "overlay": "Cartouche đỏ son: \"Phạt một người thì lần sau cả làng giấu. Sửa cách làm thì lần sau cả làng kể.\""
+    },
+    {
+      "beat": 13,
+      "planned": "77–81s",
+      "text": "Nhưng rồi… chờ có chuyện mới học thì đắt. Sao không tự tạo chuyện nhỏ?",
+      "tts_text": "Nhưng rồi… chờ có chuyện mới học thì đắt. Sao không tự tạo chuyện nhỏ?",
+      "start": 75.66,
+      "duration": 4.24,
+      "seed": 2,
+      "asr_diffs": [],
+      "end": 80.5,
+      "overlay": "Tập sau: Cố tình đóng cây cầu một khắc"
+    },
+    {
+      "beat": 14,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 80.5,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": [],
+      "end": 83.32,
+      "overlay": "Làng hư cấu · Giọng đọc TTS"
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Đơn nằm lại bến",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 4
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Đình Sinh · năm xóm",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 10
+   },
+   {
+    "hold": true,
+    "w": 0.4,
+    "w0": 14
+   }
+  ],
+  "small": [
+   {
+    "t": "hứa với bốn xóm: mọi đơn giao trong ngày",
+    "from": 1,
+    "to": 3
+   }
+  ],
+  "pause": 0.5
+ },
+ "3": {
+  "c": [
+   {
+    "t": "mưa: đò chậm\nlò hỏng: thiếu hàng",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 4
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 9
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 14
+   }
+  ],
+  "small": [
+   {
+    "t": "các xóm không còn tin lời hứa",
+    "from": 3,
+    "to": 4
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "t": "Đếm trước",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 6
+   }
+  ],
+  "small": [
+   {
+    "t": "mỗi ngày: bao nhiêu đơn kịp trong ngày",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "Lời hứa:\n98 trên 100 đơn",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 8
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 15
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 18
+   }
+  ],
+  "small": [
+   {
+    "t": "tính theo tháng",
+    "from": 2,
+    "to": 3
+   },
+   {
+    "t": "trễ quá mức → đền",
+    "from": 3,
+    "to": 4
+   }
+  ]
+ },
+ "6": {
+  "c": [
+   {
+    "t": "Mục tiêu của làng mình: 99 trên 100",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 10
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 17
+   },
+   {
+    "hold": true,
+    "w": 0.6,
+    "w0": 26
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 28
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 32
+   }
+  ],
+  "small": [
+   {
+    "t": "phần được phép trễ: 1 trên 100",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "t": "thanh gỗ có vạch",
+    "from": 2,
+    "to": 3
+   },
+   {
+    "t": "hết vạch → dừng luật mới, lo sửa",
+    "from": 3,
+    "to": 6
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "t": "Giá: đếm đều đặn",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 1.2,
+    "w0": 7
+   }
+  ],
+  "small": [
+   {
+    "t": "hết vạch: việc mới phải chờ",
+    "from": 1,
+    "to": 2
+   }
+  ],
+  "pause": 0.3
+ },
+ "8": {
+  "c": [
+   {
+    "t": "error budget",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 6
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 7
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 9
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "⚠ SLA ≠ SLO",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 4
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 15
+   }
+  ],
+  "small": [
+   {
+    "t": "Không có hậu quả rõ → thường chỉ là SLO",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "t": "hậu quả thường là giảm phí hay tín dụng, không phải bồi thường mọi thiệt hại",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "SLO chặt hơn SLA (thường)",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 14
+   }
+  ],
+  "small": [
+   {
+    "t": "error budget = 100% − SLO",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "t": "hết → theo luật định từ trước: thường tạm ngừng cái mới",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "11": {
+  "c": [
+   {
+    "t": "⚠ 100% gần như luôn là mục tiêu sai",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.6,
+    "w0": 11
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 14
+   }
+  ],
+  "small": [
+   {
+    "t": "đắt · khó đạt",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "t": "khách ít phân biệt",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "Khác với làng:",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 12
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 15
+   },
+   {
+    "hold": true,
+    "w": 0.5,
+    "w0": 17
+   },
+   {
+    "hold": true,
+    "w": 0.8,
+    "w0": 19
+   }
+  ],
+  "small": [
+   {
+    "t": "SLO nên nêu cách đo và điều kiện áp dụng",
+    "from": 0,
+    "to": 1
+   },
+   {
+    "t": "ví dụ: yêu cầu vượt hạn mức của khách có thể không tính",
+    "from": 1,
+    "to": 5
+   }
+  ],
+  "pause": 0.2
+ },
+ "13": {
+  "c": [
+   {
+    "t": "\"Hứa điều mình đo được. Và chừa chỗ cho những ngày không như ý.\"",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 5
+   }
+  ],
+  "pause": 1.4
+ },
+ "14": {
+  "c": [
+   {
+    "t": "Tập sau:\nĐêm ai cũng\nchạy đi sửa",
+    "w0": 0,
+    "min": 0.5,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 8
+   }
+  ]
+ }
+}

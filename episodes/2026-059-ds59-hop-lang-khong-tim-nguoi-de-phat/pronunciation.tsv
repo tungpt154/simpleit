@@ -1,0 +1,12 @@
+term	tts	status	note
+blameless postmortem		ear?	Nhịp 6. Cụm tiếng Anh, lấy từ điển chung (series/dinh-sinh/pronunciation.tsv, untested). ASR (Whisper medium) nghe ra "blameless post -mortem" ở lần align; chưa có tai người.
+bác Thiết		ear?	Nhịp 1. ASR nghe "bắc" ở cả lần sinh (hạt giống 0) lẫn lần align; cần nghe "bác Thiết".
+chợ rối		ear?	Nhịp 2. ASR nghe "trợ dối" (lần sinh) và "trợ rối" (align); cần nghe "đêm chợ rối".
+Họp để		ear?	Nhịp 3, đầu nhịp. ASR nghe "học đề" ở cả lần sinh và lần align (hạt giống 7 giữ lại); nghi đọc lệch "họp" thành "học"; cần nghe.
+ghi để phạt		ear?	Nhịp 5. ASR nghe "nghi đề phát"; cần nghe "Không ghi để phạt".
+giấu		ear?	Nhịp 8. ASR nghe "dâu vấn đề" (hạt giống 1 giữ lại); cần nghe "giấu vấn đề".
+Cái giá		ear?	Nhịp 10, đầu nhịp. Align nghe "Kẻ giá"; có thể chỉ là lỗi nhận dạng ở mép đoạn; cần nghe.
+nhờ trí nhớ		ear?	Nhịp 11. Lần sinh nghe "nhớ chi"; align nghe "chi nhớ ai"; cần nghe "không nhờ trí nhớ ai".
+Khác với làng		ear?	Nhịp 11, đầu nhịp. Align nghe "Các với làng"; có thể chỉ là mép đoạn; cần nghe.
+theo dõi đến khi xong		ear?	Nhịp 11. Lần sinh nghe "sầm" thay "xong"; align nghe đúng; cần nghe.
+xóm		ear?	Nhịp 2. Align nghe "5 xóm" (số hoá), đúng nghĩa; không phải lỗi.

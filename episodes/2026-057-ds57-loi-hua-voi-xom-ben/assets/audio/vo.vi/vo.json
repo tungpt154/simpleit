@@ -1,0 +1,262 @@
+{
+  "voice": "Thanh Bình",
+  "gap": 0.3,
+  "total": 86.25,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–3s",
+      "text": "Hứa giao trong ngày. Mà đơn nằm lại bến tới tối.",
+      "tts_text": "Hứa giao trong ngày. Mà đơn nằm lại bến tới tối.",
+      "start": 0.0,
+      "duration": 2.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "giao",
+          "sao"
+        ],
+        [
+          "bến",
+          "bên"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "3–9s",
+      "text": "Làng giờ có năm xóm. Làng hứa với bốn xóm: mọi đơn giao trong ngày.",
+      "tts_text": "Làng giờ có năm xóm. Làng hứa với bốn xóm: mọi đơn giao trong ngày.",
+      "start": 2.94,
+      "duration": 3.6,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "làng",
+          "lạng"
+        ],
+        [
+          "làng",
+          "lạng"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "9–17s",
+      "text": "Hôm mưa, đò chậm. Hôm lò hỏng, thiếu hàng. Đơn trễ, các xóm nhớ. Rồi chẳng xóm nào tin lời hứa nữa.",
+      "tts_text": "Hôm mưa, đò chậm. Hôm lò hỏng, thiếu hàng. Đơn trễ, các xóm nhớ. Rồi chẳng xóm nào tin lời hứa nữa.",
+      "start": 8.06,
+      "duration": 6.08,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "rồi",
+          "dù"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "17–23s",
+      "text": "Cụ Bá bảo: đếm trước đã. Mỗi ngày, anh Tuần đếm bao nhiêu đơn kịp trong ngày.",
+      "tts_text": "Cụ Bá bảo: đếm trước đã. Mỗi ngày, anh Tuần đếm bao nhiêu đơn kịp trong ngày.",
+      "start": 14.46,
+      "duration": 4.0,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "cụ",
+          "của"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "23–31s",
+      "text": "Lời hứa với xóm bên thì nhẹ hơn: chín mươi tám trên một trăm đơn, tính theo tháng. Trễ quá mức thì đền.",
+      "tts_text": "Lời hứa với xóm bên thì nhẹ hơn: chín mươi tám trên một trăm đơn, tính theo tháng. Trễ quá mức thì đền.",
+      "start": 19.04,
+      "duration": 4.96,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "đền",
+          "nền"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "31–40s",
+      "text": "Mục tiêu của làng mình chặt hơn: chín mươi chín. Một đơn trên trăm được phép trễ. Mỗi đơn trễ bỏ một vạch trên thanh gỗ. Hết vạch, dừng đổi luật mới, lo sửa.",
+      "tts_text": "Mục tiêu của làng mình chặt hơn: chín mươi chín. Một đơn trên trăm được phép trễ. Mỗi đơn trễ bỏ một vạch trên thanh gỗ. Hết vạch, dừng đổi luật mới, lo sửa.",
+      "start": 24.51,
+      "duration": 8.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mục",
+          "lúc"
+        ],
+        [
+          "trễ",
+          "chẽ"
+        ],
+        [
+          "trễ",
+          "chẽ"
+        ],
+        [
+          "thanh",
+          "thành"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "40–44s",
+      "text": "Cái giá: ngày nào cũng phải đếm. Hết vạch, việc mới phải chờ.",
+      "tts_text": "Cái giá: ngày nào cũng phải đếm. Hết vạch, việc mới phải chờ.",
+      "start": 33.05,
+      "duration": 3.68,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "planned": "44–49s",
+      "text": "Trong hệ thống, đây là SLI, SLO, SLA và error budget.",
+      "tts_text": "Trong hệ thống, đây là ét-eo-ai, ét-eo-ô, ét-eo-ây và error budget.",
+      "start": 37.33,
+      "duration": 4.48,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ét eo ai ét eo ô ét eo ây",
+          "sli slo sla"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "49–57s",
+      "text": "SLI là số đo. SLO là mục tiêu cho số đo ấy, trong một kỳ. SLA là cam kết với khách, có hậu quả nếu không đạt.",
+      "tts_text": "ét-eo-ai là số đo. ét-eo-ô là mục tiêu cho số đo ấy, trong một kỳ. ét-eo-ây là cam kết với khách, có hậu quả nếu không đạt.",
+      "start": 42.11,
+      "duration": 8.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ét eo ai",
+          "sli"
+        ],
+        [
+          "ét eo ô",
+          "slo"
+        ],
+        [
+          "ét eo ây",
+          "sla"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "57–64s",
+      "text": "SLO thường chặt hơn SLA. Phần SLO cho phép không đạt là error budget. Hết ngân sách, theo luật định từ trước, thường tạm ngừng cái mới để lo sửa.",
+      "tts_text": "ét-eo-ô thường chặt hơn ét-eo-ây. Phần ét-eo-ô cho phép không đạt là error budget. Hết ngân sách, theo luật định từ trước, thường tạm ngừng cái mới để lo sửa.",
+      "start": 52.29,
+      "duration": 9.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ét eo ô",
+          "slo"
+        ],
+        [
+          "ét eo ây",
+          "sla"
+        ],
+        [
+          "ét eo ô",
+          "slo"
+        ],
+        [
+          "lo",
+          "lau"
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "planned": "64–70s",
+      "text": "Một trăm phần trăm gần như luôn là mục tiêu sai: đắt, khó đạt, mà khách ít phân biệt.",
+      "tts_text": "Một trăm phần trăm gần như luôn là mục tiêu sai: đắt, khó đạt, mà khách ít phân biệt.",
+      "start": 61.79,
+      "duration": 4.48,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 12,
+      "planned": "70–77s",
+      "text": "Khác với làng ở chỗ: trong hệ thống, \"trễ\" không tự hiểu. Phải ghi rõ: đếm gì, kỳ nào, cái gì không tính.",
+      "tts_text": "Khác với làng ở chỗ: trong hệ thống, \"trễ\" không tự hiểu. Phải ghi rõ: đếm gì, kỳ nào, cái gì không tính.",
+      "start": 66.63,
+      "duration": 5.36,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "làng",
+          "làm"
+        ]
+      ]
+    },
+    {
+      "beat": 13,
+      "planned": "77–81s",
+      "text": "Hứa điều mình đo được. Và chừa chỗ cho những ngày không như ý.",
+      "tts_text": "Hứa điều mình đo được. Và chừa chỗ cho những ngày không như ý.",
+      "start": 73.79,
+      "duration": 3.2,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "chừa",
+          "chưa"
+        ]
+      ]
+    },
+    {
+      "beat": 14,
+      "planned": "81–85s",
+      "text": "Nhưng rồi… một đêm, đơn trễ hàng loạt. Cả làng chạy ra, mỗi người sửa một kiểu.",
+      "tts_text": "Nhưng rồi… một đêm, đơn trễ hàng loạt. Cả làng chạy ra, mỗi người sửa một kiểu.",
+      "start": 78.69,
+      "duration": 4.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "trễ",
+          "chế"
+        ],
+        [
+          "sửa",
+          "xửa"
+        ]
+      ]
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 83.93,
+      "duration": 2.32,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

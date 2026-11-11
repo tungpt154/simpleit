@@ -1,0 +1,127 @@
+1
+00:00:00,000 --> 00:00:03,280
+Đêm ấy, ai cũng chạy đi sửa. Mà chẳng ai nghe ai.
+
+2
+00:00:03,650 --> 00:00:05,890
+Làng giờ có năm xóm. Một đêm,
+
+3
+00:00:05,890 --> 00:00:08,610
+đơn giao trễ hàng loạt. Anh Tuần đánh trống dồn.
+
+4
+00:00:08,670 --> 00:00:11,620
+Cả làng chạy ra. Người bảo đóng kho, người bảo mở.
+
+5
+00:00:11,620 --> 00:00:13,590
+Mười người, mười lệnh ngược nhau.
+
+6
+00:00:13,590 --> 00:00:16,030
+Bác Thiết nhận ba lệnh một lúc, đứng gãi đầu.
+
+7
+00:00:16,030 --> 00:00:18,110
+Các xóm bên chờ hàng, không ai báo họ một lời.
+
+8
+00:00:18,170 --> 00:00:21,110
+Cụ Bá bước ra sân đình. Chỉ huy và người lo báo tin,
+
+9
+00:00:21,110 --> 00:00:23,410
+cụ đã cử từ trước: anh Tuần chỉ huy, Cam báo tin
+
+10
+00:00:23,410 --> 00:00:26,070
+cho các xóm. Ai cũng chỉ nghe một người. Một người
+
+11
+00:00:26,070 --> 00:00:28,270
+ghi sổ diễn biến, thợ chỉ làm việc được giao.
+
+12
+00:00:28,270 --> 00:00:31,450
+Việc đầu: chặn chỗ ùn lan ra. Tìm vì sao, để sau.
+
+13
+00:00:31,510 --> 00:00:34,570
+Cái giá: nên định vai từ trước, và tập đều.
+
+14
+00:00:34,570 --> 00:00:36,710
+Kẻo đến lúc cháy mới đi chọn người thì dễ muộn.
+
+15
+00:00:36,770 --> 00:00:39,230
+Trong hệ thống, đây là incident response,
+
+16
+00:00:39,230 --> 00:00:40,970
+ứng phó sự cố. Người chỉ huy
+
+17
+00:00:40,970 --> 00:00:42,690
+gọi là incident commander.
+
+18
+00:00:45,960 --> 00:00:48,420
+Nguyên tắc unity of command: mỗi người chỉ báo cáo
+
+19
+00:00:48,420 --> 00:00:51,700
+cho một người, để khỏi nhận lệnh ngược nhau. Ví dụ,
+
+20
+00:00:51,700 --> 00:00:54,760
+việc chia vai: chỉ huy, báo tin, ghi chép, xử lý.
+
+21
+00:00:54,820 --> 00:00:57,860
+Ưu tiên chặn sự cố lan ra, gọi là containment.
+
+22
+00:00:57,860 --> 00:00:59,500
+Tìm nguyên nhân gốc đi sau,
+
+23
+00:00:59,500 --> 00:01:01,060
+nhưng vẫn nên giữ lại bằng chứng.
+
+24
+00:01:01,120 --> 00:01:04,240
+Cái giá: vai và quyền nên định sẵn, rồi tập đều.
+
+25
+00:01:04,240 --> 00:01:05,840
+Đến lúc cần mới tìm thì dễ muộn.
+
+26
+00:01:05,900 --> 00:01:08,440
+Khác với làng ở chỗ: sự cố nhỏ thì một người giữ
+
+27
+00:01:08,440 --> 00:01:11,260
+nhiều vai. Sự cố lớn thì chỉ huy lo điều phối,
+
+28
+00:01:11,260 --> 00:01:12,460
+không tự tay sửa.
+
+29
+00:01:12,680 --> 00:01:16,040
+Lúc cháy nhà không cần mười người chỉ huy. Cần một.
+
+30
+00:01:16,100 --> 00:01:17,760
+Nhưng rồi… sáng hôm sau,
+
+31
+00:01:17,760 --> 00:01:19,460
+cả làng họp để tìm xem ai có lỗi.
+
+32
+00:01:19,820 --> 00:01:22,380
+Follow kênh và ấn thích để không bỏ lỡ video mới!

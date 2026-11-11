@@ -1,0 +1,206 @@
+[
+  {
+    "beat": 1,
+    "t0": 0.0,
+    "t1": 2.56,
+    "text": "Không ai ép. Cụ Bá tự cho đóng cây cầu."
+  },
+  {
+    "beat": 2,
+    "t0": 3.05,
+    "t1": 5.17,
+    "text": "Làng giờ có năm xóm. Làng đã đặt nhiều lệ"
+  },
+  {
+    "beat": 2,
+    "t0": 5.17,
+    "t1": 7.51,
+    "text": "cho lúc cầu gãy: giờ hẹn, gửi lại giãn cách,"
+  },
+  {
+    "beat": 2,
+    "t0": 7.51,
+    "t1": 9.37,
+    "text": "cầu dao, cách bán khi đường đứt."
+  },
+  {
+    "beat": 3,
+    "t0": 9.43,
+    "t1": 11.09,
+    "text": "Nhưng chưa lệ nào chạy thật."
+  },
+  {
+    "beat": 3,
+    "t0": 11.09,
+    "t1": 12.95,
+    "text": "Đợi cầu tự gãy mới biết, thì đắt."
+  },
+  {
+    "beat": 4,
+    "t0": 13.23,
+    "t1": 15.59,
+    "text": "Cụ Bá chọn một ngày, báo cả năm xóm."
+  },
+  {
+    "beat": 4,
+    "t0": 15.59,
+    "t1": 17.89,
+    "text": "Số đo bình thường: đơn chợ chốt xong mỗi khắc."
+  },
+  {
+    "beat": 4,
+    "t0": 17.89,
+    "t1": 20.43,
+    "text": "Cụ đoán: cầu đóng, số đơn vẫn gần như thường."
+  },
+  {
+    "beat": 5,
+    "t0": 20.63,
+    "t1": 23.73,
+    "text": "Chỉ đóng cầu sang xóm Chài, chỉ một khắc. Số đơn tụt"
+  },
+  {
+    "beat": 5,
+    "t0": 23.73,
+    "t1": 26.47,
+    "text": "quá mức đã định thì mở lại ngay. Có người đứng sẵn."
+  },
+  {
+    "beat": 6,
+    "t0": 26.53,
+    "t1": 29.73,
+    "text": "Cầu đóng. Giờ hẹn chạy, cầu dao ngắt, chợ vẫn bán."
+  },
+  {
+    "beat": 6,
+    "t0": 29.73,
+    "t1": 30.93,
+    "text": "Nhưng một quầy gửi lại dồn dập,"
+  },
+  {
+    "beat": 6,
+    "t0": 30.93,
+    "t1": 32.77,
+    "text": "số đơn tụt. Anh Tuần mở cầu."
+  },
+  {
+    "beat": 7,
+    "t0": 32.83,
+    "t1": 34.63,
+    "text": "Cả làng ghi lại chỗ hỏng để sửa."
+  },
+  {
+    "beat": 7,
+    "t0": 34.63,
+    "t1": 36.67,
+    "text": "Giá: tốn công, và rủi ro là thật."
+  },
+  {
+    "beat": 8,
+    "t0": 36.73,
+    "t1": 39.59,
+    "text": "Trong hệ thống, đây là chaos engineering: thí"
+  },
+  {
+    "beat": 8,
+    "t0": 39.59,
+    "t1": 41.63,
+    "text": "nghiệm để xây niềm tin rằng hệ thống chịu"
+  },
+  {
+    "beat": 8,
+    "t0": 41.63,
+    "t1": 44.41,
+    "text": "nổi sự cố khi chạy thật. Không phải phá bừa."
+  },
+  {
+    "beat": 9,
+    "t0": 44.47,
+    "t1": 47.15,
+    "text": "Bốn bước. Một: chọn số đo bình thường, gọi"
+  },
+  {
+    "beat": 9,
+    "t0": 47.15,
+    "t1": 50.41,
+    "text": "là steady state. Hai: đặt giả thuyết nó giữ nguyên."
+  },
+  {
+    "beat": 9,
+    "t0": 50.41,
+    "t1": 52.99,
+    "text": "Ba: gây sự cố giống thật, như đường mạng bị cắt."
+  },
+  {
+    "beat": 9,
+    "t0": 52.99,
+    "t1": 54.47,
+    "text": "Bốn: tìm chỗ giả thuyết sai."
+  },
+  {
+    "beat": 10,
+    "t0": 54.53,
+    "t1": 56.99,
+    "text": "Giữ phạm vi ảnh hưởng thật nhỏ, tức là thu hẹp"
+  },
+  {
+    "beat": 10,
+    "t0": 56.99,
+    "t1": 60.25,
+    "text": "blast radius. Nên có điều kiện dừng và đường lui."
+  },
+  {
+    "beat": 10,
+    "t0": 60.25,
+    "t1": 62.39,
+    "text": "Thấy chỗ yếu thì sửa, rồi thử lại."
+  },
+  {
+    "beat": 10,
+    "t0": 62.39,
+    "t1": 64.21,
+    "text": "Không thấy chỗ yếu thì thêm niềm tin."
+  },
+  {
+    "beat": 11,
+    "t0": 65.08,
+    "t1": 67.32,
+    "text": "Khác với làng ở chỗ: hệ thống thường đổi liên tục,"
+  },
+  {
+    "beat": 11,
+    "t0": 67.32,
+    "t1": 68.9,
+    "text": "nên thử một lần chưa đủ."
+  },
+  {
+    "beat": 11,
+    "t0": 68.9,
+    "t1": 70.76,
+    "text": "Phải thử lại, về sau nên tự động."
+  },
+  {
+    "beat": 12,
+    "t0": 71.85,
+    "t1": 73.69,
+    "text": "Đừng đợi cây cầu tự gãy mới biết"
+  },
+  {
+    "beat": 12,
+    "t0": 73.69,
+    "t1": 74.97,
+    "text": "làng có chịu được không."
+  },
+  {
+    "beat": 13,
+    "t0": 75.9,
+    "t1": 78.7,
+    "text": "Năm xóm, một chợ chung. Chợ vẫn mở."
+  },
+  {
+    "beat": 14,
+    "t0": 79.15,
+    "t1": 81.71,
+    "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+  }
+]

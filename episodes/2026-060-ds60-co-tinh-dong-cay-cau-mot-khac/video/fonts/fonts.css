@@ -1,0 +1,5 @@
+@font-face { font-family: 'Alfa'; src: url('AlfaSlabOne-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: 'NotoSerif'; src: url('NotoSerif.ttf'); font-weight: 100 900; font-stretch: 62.5% 100%; }
+@font-face { font-family: 'NotoSansMono'; src: url('NotoSansMono.ttf'); font-weight: 100 900; font-stretch: 62.5% 100%; }
+@font-face { font-family: 'NotoMath'; src: url('NotoSansMath-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: 'NotoSym'; src: url('NotoSansSymbols2-Regular.ttf'); font-weight: 400; }

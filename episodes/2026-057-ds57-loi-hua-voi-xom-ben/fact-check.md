@@ -4,7 +4,7 @@
 - **Lưu ý 2026-11-03:** script đã đổi sang v1.2 (concept xóm: bỏ "thị trấn", số dân 19.000; đổi tên nhân vật/xóm; VO nhịp 2, 3, 5 đổi). Kết luận kỹ thuật bên dưới không đổi; các trích dẫn cũ giữ làm lịch sử. Cần fact-check lại bản v1.2.
 - **Người/agent kiểm:** fact-checker (độc lập)
 - **Ngày:** 2026-11-01
-- **Kết quả:** vòng 1 **passed** (0 blocker · 0 major · 8 minor) · vòng 2 (script v1.1) **passed** (0 blocker · 0 major · 1 minor mới N1 + 3 ghi chú) — xem mục "Vòng 2" cuối file
+- **Kết quả:** vòng 3 (script v1.2, 2026-11-11) **passed** (0 blocker · 0 major · 2 minor, xem mục "Vòng 3" cuối file) · vòng 1 **passed** (0 blocker · 0 major · 8 minor) · vòng 2 (script v1.1) **passed** (0 blocker · 0 major · 1 minor mới N1 + 3 ghi chú) — xem mục "Vòng 2" cuối file
 
 Phương pháp: mình tự mở lại cả 10 nguồn, không dựa vào phần tóm tắt của researcher. Bản tải nằm ngoài repo (thư mục tạm), không commit. HTML chuyển sang văn bản bằng Python. PDF chuyển bằng `pdftotext`. Sau đó đối chiếu từng trích dẫn bằng chuỗi nguyên văn (chuẩn hoá khoảng trắng và dấu nháy).
 - **S1** (NIST SP 500-307, PDF, "April 2018", de Vaulx/Simmon/Bohn): có nguyên văn "binding agreement between the provider and customer", "Service Level Agreement (SLA) and Service Level Objectives (SLO), which are constituents of the SA" (§4.1.2), "pre-determined remedy", "A standard of measurement that describes the conditions and the rules for performing a measurement…" (§3.6), "reproducibility and verification", "through both its definition (e.g., expression, unit, rules)", "daily mean valid request response time" (Annex A.1). Mục §3.6, §4.1.2, §4.1.3 và A.1 có trong mục lục. **verified.**
@@ -186,3 +186,69 @@ Soát từng ⚠ và sắc thái trên v1.1:
 ## Tổng kết vòng 2
 - Blocker: 0 · Major: 0 · Minor mới: 1 (N1) · Ghi chú: 3 (N2–N4). F1–F8: 7 sửa xong, F6 còn sót N1.
 - **Verdict: passed.** `status.yaml`: `gates.fact_check: passed`, `stage: fact-check`. Được sang storyboard; nên sửa N1 trước hoặc trong storyboard. QA bấm giờ nhịp 10 và 14.
+
+
+---
+
+# Vòng 3 — script v1.2 (2026-11-11)
+
+- **Script đã kiểm:** script.vi.md v1.2 (2026-11-03, concept xóm)
+- **Người/agent kiểm:** fact-checker (độc lập, vòng 3)
+- **Kết quả:** **passed** (0 blocker · 0 major · 2 minor: M1 là N1 còn tồn, M2 mới · 2 ghi chú)
+
+## 1. Phương pháp
+Kiểm lại toàn bộ v1.2, không chỉ phần đổi. Tải lại 10 nguồn vào thư mục tạm ngoài repo (HTML sang văn bản; S1 bằng `pdftotext`) và đối chiếu chuỗi nguyên văn. Có trong nguồn:
+- S5: "typically more stringent", "has no error budget", "bad practice", "make a difference to your users", "pushing new updates", "eligible events", "compliance period".
+- S7: "100% is probably never the right reliability target", "impossible to achieve".
+- S8: "the SLO is a target percentage and the error budget is 100% minus the SLO".
+- S9: "we will halt all changes and releases other than P0 issues or security fixes until the service is back within its SLO"; "Halting change is undesirable; … permission to focus exclusively on reliability".
+- S6: "if there is no explicit consequence, then you are almost certainly looking at an SLO", "a rebate or a penalty", "should specify how they're measured and the conditions under which they're valid".
+- S4: "Failure to meet the agreement might have financial consequences", "SLOs can be higher", "observability window".
+- S2: "Represents a commitment between a service provider…".
+- S3: "Service Credit", "sole and exclusive remedy", "5-minute".
+- S1: "binding agreement", "pre-determined remedy".
+- S10: "out of quota" (ví dụ loại trừ trong SLA accounting).
+
+Code: không có code trên màn hình; `research/code/README.md` xác nhận không có demo. Không có gì để chạy.
+
+## 2. Khẳng định chính (lời đọc + chữ trên màn hình)
+
+| # | Nhịp | Khẳng định | Loại | Nguồn | Verdict |
+|---|---|---|---|---|---|
+| 1 | 1–3 | Biển "Mọi đơn giao trong ngày", đơn trễ, các xóm mất tin | ASSUMPTION (truyện) | — | OK, nhãn đúng |
+| 2 | 4 | SLI = đếm tỉ lệ đơn kịp trong ngày (bảng đếm anh Tuần) | ASSUMPTION; ẩn dụ SLI | S5, S6 | OK |
+| 3 | 5 | Lời hứa 98/100, theo tháng, trễ quá mức thì đền | ASSUMPTION (số minh hoạ) | S3, S4 (đền = tín dụng/giảm phí) | OK; "đền" không nói mức, không khái quát |
+| 4 | 6 | Mục tiêu 99/100; phần được phép trễ 1/100; hết thì dừng đổi luật mới | ASSUMPTION số; khái niệm FACT | S5, S8 (100% − SLO), S9 | verified |
+| 5 | 7 | Cái giá: đếm đều, việc mới có lúc chờ | FACT | S4, S5, S7–S9 | verified |
+| 6 | 8–9 | SLI là số đo; SLO là mục tiêu cho SLI trong một kỳ; SLA là cam kết có hậu quả | FACT | S2, S4, S5, S6 | verified |
+| 7 | 9 | "hậu quả thường là giảm phí hay tín dụng, không phải bồi thường mọi thiệt hại"; "không có hậu quả rõ → thường chỉ là SLO" | FACT | S3, S6 | verified, có hedge "thường" |
+| 8 | 10 | SLO thường chặt hơn SLA | FACT hedge | S5 ("typically more stringent"), S4 | verified |
+| 9 | 10 | Error budget = 100% − SLO; hết ngân sách thường tạm ngừng cái mới, theo luật định trước, có ngoại lệ | FACT hedge | S5, S8 (A và B); "tạm ngừng" S7, S9 (B) | verified. Hạng B cho vế "tạm ngừng" chấp nhận được vì nguồn gốc khái niệm ở SRE book và đã hedge "thường", "có ngoại lệ" |
+| 10 | 11 | 100% gần như luôn là mục tiêu sai: đắt, khó đạt, khách ít phân biệt; 100% → không còn error budget | FACT hedge | S5 (A), S7 | verified, không viết "không bao giờ" |
+| 11 | 12 | "trễ" phải định nghĩa bằng cách đo (đếm gì, kỳ nào, không tính gì); ví dụ yêu cầu vượt hạn mức có thể không tính | FACT | S1, S3, S5, S6, S10 | verified (xem N3 vòng 2, vẫn là ghi chú) |
+| 12 | 13 | Câu kết "Hứa điều mình đo được. Và chừa chỗ cho những ngày không như ý." | OPINION | — | Có nhãn OPINION; đúng về kỹ thuật |
+| 13 | 14 | Teaser đêm đơn trễ hàng loạt | ASSUMPTION | — | OK, khớp outline hàng 57 và ds58 nhịp 1–3 |
+
+Đơn giản hoá: không thành sai. Lời đọc không nói "SLO là nội bộ", "SLA gồm SLO", "vi phạm SLA". Ba hedge (thường chặt hơn, thường tạm ngừng, gần như luôn) còn nguyên trong VO và on-screen. Hook #1 được nhịp 3 chứng minh, không hứa điều nội dung không làm.
+
+## 3. Các điểm riêng cho v1.2
+- **Số âm tiết:** chạy nguyên văn lệnh bible §6 trong thư mục tập: `awk -F'|' '/^\| [0-9]/{print $4}' script.vi.md | wc -w` cho **294**, khớp header (294), dưới trần ≤ 330. Thời lượng 294/220 ≈ 80s, cộng outro ≈ 83s; bảng kết thúc ở 85s, cộng outro ≈ 88s, dưới mốc 90s. Bấm giờ thật ở QA.
+- **Concept xóm:** grep `thị trấn|Thị trấn|làng bên|mười chín|19.000|ông Gốm|bà Chè|ông Chài|bà Lụa` trong VO, on-screen, visual và hook: không còn. Chỉ còn trong dòng "Lịch sử sửa" v1.1→v1.2 (là lịch sử, chấp nhận). `brief.md` và `research/notes.md` không có từ cũ.
+- **Tên nhân vật và xóm:** ông Sành (xóm Gốm), bà Thơm (xóm Chè), ông Kình (xóm Chài), bà Tơ (xóm Lụa), xóm Chợ do cụ Bá trông: khớp `season-2.md` §1–3 và `cast.md` (trang phục nhịp 1, 2 đúng: tạp dề đen viền đỏ, tay dính đất). "Trưởng xóm", cụ Bá "trưởng làng" đúng quy ước. "Xóm bên" dùng cho xóm, không "làng bên". Cụ Bá "đã nghe các trưởng xóm góp ý" khớp quy tắc quyền quyết định (chốt 2026-11-03). Chị Lái không chung khung với Dừa, bà Tơ không chung khung với Mít: ghi đúng ở nhịp 2.
+- **Nhịp 2 VO "Làng giờ có năm xóm. Làng hứa với bốn xóm":** khớp `season-2.md` §1 (nhịp 2 chỉ nói tình hình hiện tại, không mốc dân số), "năm xóm" gồm xóm Chợ nên "bốn xóm" ngoài lõi là đúng.
+- **Liên tục:** ds56 nhịp 12 (ba trưởng xóm trước quầy bà Hai, teaser "Lời hứa với xóm bên") và ds58 nhịp 2 (biển "mọi đơn giao trong ngày" ở cổng chợ, "làng giờ có năm xóm") khớp ds57 v1.2. ds53 (quả cân, "cả năm xóm đã bán sai") và ds56 (công tắc) được nhắc bằng hình ở nhịp 6–7, không giảng lại. Outline hàng 57 khớp (SLO "mục tiêu của mình, thường chặt hơn lời hứa").
+- **Không tên hãng:** soát VO, on-screen, visual: không tên hãng hay số SLA thật; S3, S10 chỉ là nguồn nghiên cứu.
+- **Ẩn danh hoá/PII:** không có EXPERIENCE, không PII, không tên khách hàng. Pass. **Luật 9:** không phải tập bảo mật. **Luật 10:** căn giữa là việc storyboard/QA, script không nêu lệch tâm. **Luật 11:** không publish.
+- **Nhãn:** mọi dòng có nhãn; nhịp 13 OPINION; nhịp 8–12 FACT có ID nguồn; số 98/99/100 ghi ASSUMPTION và có nhãn "số trong truyện: ví dụ" trên màn hình.
+
+## 4. Finding vòng 3
+
+| # | Mức độ | Nhịp | Vấn đề | Đề xuất sửa |
+|---|---|---|---|---|
+| M1 | minor (ẩn dụ/visual; là N1 vòng 2, chưa sửa ở v1.2) | 9 | Visual vẫn ghi `SLI` (sổ trực), trái với nhịp 4 và 8 (SLI = bảng đếm của anh Tuần; sổ trực chỉ chép lại sự kiện). | Đổi thành `SLI` (bảng đếm). Không đổi VO, không đổi số âm tiết. Storyboard có thể áp dụng nếu scriptwriter chưa sửa. |
+| M2 | minor (tài liệu) | Header, "Ghi chú cho fact-checker" | Một số dòng cũ: header ghi "chạy trong thư mục tập 2026-11-03"; ghi chú TTS còn nói `pronunciation.tsv` chưa có SLI/SLO/SLA, thực tế đã có (dòng 192–195, `untested`); dòng cuối "Lịch sử sửa" ghi "cần thu lại VO… + fact-check lại" (nay đã xong fact-check). | Cập nhật ghi chú khi sửa lần sau; không ảnh hưởng nội dung video. |
+
+Ghi chú (không chặn): (1) N3 vòng 2 vẫn đúng: dòng nhỏ nhịp 12 lấy từ ví dụ SLA accounting của S10; hedge "có thể", "ví dụ" đủ an toàn. (2) VO nhịp 2, 3, 5 đã đổi sau lần thu trước: **phải thu lại VO và sinh lại captions/words/cues** (`video/`, `captions/`, `assets/audio/` hiện trống); kiểm bằng tai cách đọc SLI/SLO/SLA (`untested`).
+
+## 5. Verdict vòng 3
+Blocker: 0 · Major: 0 · Minor: 2 (M1, M2) · **PASSED**. Gate `fact_check: passed`. Được sang storyboard; nên sửa M1 trong storyboard hoặc ở script v1.3. QA bấm giờ nhịp 10 và 14.

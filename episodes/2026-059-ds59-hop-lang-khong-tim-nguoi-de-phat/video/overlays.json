@@ -1,0 +1,352 @@
+{
+ "1": {
+  "c": [
+   {
+    "t": "Cả làng chỉ một người · chưa ai hỏi \"vì sao\"",
+    "w0": 0,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 6
+   }
+  ]
+ },
+ "2": {
+  "c": [
+   {
+    "t": "Đình Sinh · năm xóm",
+    "w0": 0,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 5
+   }
+  ],
+  "small": [
+   {
+    "t": "sáng sau đêm rối",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "3": {
+  "c": [
+   {
+    "t": "Họp để tìm\nngười có lỗi",
+    "w0": 0,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 6
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 16
+   }
+  ],
+  "small": [
+   {
+    "t": "bác Thiết: nhận lỗi, chịu phạt",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "4": {
+  "c": [
+   {
+    "t": "Tháng sau: thấy sai ·\nlặng lẽ sửa ·\nkhông nói",
+    "w0": 0,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 9
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 16
+   }
+  ],
+  "small": [
+   {
+    "t": "lần sau: ai cũng giấu",
+    "from": 2,
+    "to": 3
+   }
+  ]
+ },
+ "5": {
+  "c": [
+   {
+    "t": "Đổi cách họp",
+    "w0": 0,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 11
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 22
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 31
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 34
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 38
+   }
+  ],
+  "small": [
+   {
+    "t": "chuyện gì xảy ra",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "t": "vì sao cách làm để nó xảy ra",
+    "from": 2,
+    "to": 3
+   },
+   {
+    "t": "mỗi việc sửa: một người nhận + hạn",
+    "from": 3,
+    "to": 5
+   },
+   {
+    "t": "không ghi để phạt",
+    "from": 5,
+    "to": 6
+   },
+   {
+    "t": "Giá: tốn một buổi, họp cả khi đã yên",
+    "from": 6,
+    "to": 7
+   }
+  ]
+ },
+ "6": {
+  "c": [
+   {
+    "t": "BLAMELESS POSTMORTEM",
+    "w0": 0,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 7
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 12
+   }
+  ],
+  "small": [
+   {
+    "t": "biên bản sau sự cố",
+    "from": 1,
+    "to": 3
+   }
+  ]
+ },
+ "7": {
+  "c": [
+   {
+    "t": "BLAMELESS POSTMORTEM",
+    "w0": 0,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 10
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 14
+   },
+   {
+    "hold": true,
+    "w": 1.0,
+    "w0": 24
+   }
+  ],
+  "small": [
+   {
+    "t": "giả định mọi người có thiện chí, làm đúng với thông tin họ có",
+    "from": 0,
+    "to": 4
+   },
+   {
+    "t": "vẫn ghi rõ việc đã làm, không gắn tên lỗi",
+    "from": 4,
+    "to": 5
+   }
+  ]
+ },
+ "8": {
+  "c": [
+   {
+    "t": "Đổ lỗi → dễ giấu\nvấn đề",
+    "w0": 0,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 11
+   }
+  ],
+  "small": [
+   {
+    "t": "đổi một người → cách làm vẫn y nguyên → lỗi dễ lặp lại",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "9": {
+  "c": [
+   {
+    "t": "Không đổ lỗi ≠\nkhông ai chịu\ntrách nhiệm sửa",
+    "w0": 0,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 14
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 20
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 23
+   }
+  ],
+  "small": [
+   {
+    "t": "mỗi việc sửa: owner + priority + theo dõi đến khi xong",
+    "from": 1,
+    "to": 4
+   }
+  ]
+ },
+ "10": {
+  "c": [
+   {
+    "t": "Giá: tốn thời gian",
+    "w0": 0,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 5
+   }
+  ],
+  "small": [
+   {
+    "t": "viết cả khi đã yên",
+    "from": 1,
+    "to": 2
+   }
+  ]
+ },
+ "11": {
+  "c": [
+   {
+    "t": "Khác với làng:",
+    "w0": 0,
+    "rate": 0
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 5
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 10
+   },
+   {
+    "hold": true,
+    "w": 0.9,
+    "w0": 22
+   }
+  ],
+  "small": [
+   {
+    "t": "không nhờ trí nhớ",
+    "from": 1,
+    "to": 2
+   },
+   {
+    "t": "biên bản ghi lại, chia sẻ rộng",
+    "from": 2,
+    "to": 3
+   },
+   {
+    "t": "việc sửa theo dõi đến khi xong",
+    "from": 3,
+    "to": 4
+   }
+  ]
+ },
+ "12": {
+  "c": [
+   {
+    "t": "\"Phạt một người thì lần sau cả làng giấu. Sửa cách làm thì lần sau cả làng kể.\"",
+    "w0": 0
+   }
+  ]
+ },
+ "13": {
+  "c": [
+   {
+    "t": "Tập sau:\nCố tình đóng cây cầu một khắc",
+    "w0": 0
+   }
+  ]
+ }
+}

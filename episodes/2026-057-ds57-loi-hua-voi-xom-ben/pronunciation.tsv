@@ -1,0 +1,5 @@
+term	tts	status	note
+SLI	ét-eo-ai	ear?	Nhịp 8, 9. Đọc từng chữ cái như API (series); ASR kiểm, người nghe lại.
+SLO	ét-eo-ô	ear?	Nhịp 8, 9, 10. Đọc từng chữ cái; ASR kiểm, người nghe lại.
+SLA	ét-eo-ây	ear?	Nhịp 8, 9, 10. Đọc từng chữ cái; ASR kiểm, người nghe lại.
+error budget		ear?	Nhịp 8, 10. Giữ nguyên (budget đã ear-ok ở series); ASR kiểm, người nghe lại.
