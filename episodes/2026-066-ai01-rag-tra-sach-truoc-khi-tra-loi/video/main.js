@@ -1,0 +1,10 @@
+const { build } = await import('./film.js');
+await Promise.all(['44px Itim', '40px Pangolin'].map(f => document.fonts.load(f, 'Aàảãạăằẳẵặâầẩẫậđêềểễệôồổỗộơờởỡợưừửữự0123456789')));
+const TLJ = await (await fetch('timeline.json')).json(), ONS = await (await fetch('onscreen.json')).json();
+const F = await build(TLJ, ONS);
+const ctx = document.getElementById('c').getContext('2d');
+window.F = F;
+window.DUR = F.dur; window.EV = F.ev; window.SUBS = F.subs;
+window.LABELS = t => F.labelsOf(t);
+window.render = t => F.render(ctx, t);
+window.READY = true;

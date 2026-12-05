@@ -1,0 +1,13 @@
+import { renderFilm, setTimeline, dur, subs, EVS, PUN } from './film.js';
+import { LAY } from './engine.js';
+const g = document.getElementById('c').getContext('2d');
+await Promise.all([700, 800].map(w => document.fonts.load(`${w} 40px Baloo2`, 'Aàảãạăằẳẵặâầẩẫậđêềểễệôồổỗộơờởỡợưừửữự0123456789?!:')));
+setTimeline(await (await fetch('timeline.json')).json());
+window.DUR = dur();
+window.EV = EVS;
+window.SUBS = subs();
+const Q = new URLSearchParams(location.search);
+window.render = t => renderFilm(g, t, { nosub: Q.has('nosub'), nopunch: Q.has('np') });
+window.LAYOUT = () => LAY.slice();
+window.TEXTS = t => LAY.filter(b => b.kind === 'text' && b.grp !== 'sub').map(b => ({ id: b.id, text: b.text, x0: b.x0, y0: b.y0, x1: b.x1, y1: b.y1 }));
+window.READY = true;

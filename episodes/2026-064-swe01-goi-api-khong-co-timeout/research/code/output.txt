@@ -1,0 +1,8 @@
+python 3.9.6 | requests 2.32.5 | urllib3 2.6.3 | macOS-27.2.1-arm64-arm-64bit
+1) requests.get(url) KHÔNG timeout: vẫn đang chờ sau 8.0s -> bị kill (kill sau 8s)
+2) timeout=(3, 5): requests.exceptions.ReadTimeout sau 5.03s
+   isinstance Timeout: True | ReadTimeout: True | ConnectTimeout: False
+   MRO: ['ReadTimeout', 'Timeout', 'RequestException', 'OSError', 'Exception']
+3) pool 3 luồng, 6 việc, server im lặng (mỗi việc timeout=(3,5)): ở giây thứ 2 mới có 3/6 việc bắt đầu (3 luồng đang bị giữ)
+   cả 6 việc xong sau 10.0s (2 đợt x ~5s), luồng được giải phóng
+4) timeout=(3, 5), server nhỏ giọt 1 byte/2s: KHÔNG lỗi, status 200, body 'xxxxx', tổng 10.0s (> 5s)

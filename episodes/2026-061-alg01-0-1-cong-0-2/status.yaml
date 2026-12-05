@@ -1,0 +1,16 @@
+id: 2026-061-alg01-0-1-cong-0-2
+title: "Vì sao 0.1 + 0.2 != 0.3?"
+pillar: ALG            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: explainer            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi]
+stage: qa     # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+gates:
+  fact_check: passed  # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-11-28
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

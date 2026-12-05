@@ -1,0 +1,307 @@
+{
+ "dur": 88.29,
+ "bpm": 108,
+ "s16": 0.1388888888888889,
+ "K": {
+  "b1_vandang": 6.6667,
+  "b3_code": 13.1944,
+  "b3_formula": 17.2222,
+  "b3_req": 18.0556,
+  "b4_10": 21.1111,
+  "b4_15": 25.1389,
+  "b4_model": 26.6667,
+  "b4_tang": 32.9167,
+  "b5_4": 37.7778,
+  "b5_335": 41.1111,
+  "b5_khoe": 41.9444,
+  "b6_ket": 47.6389,
+  "b6_330": 48.1944,
+  "b7_aws": 49.7222,
+  "b7_canhbao": 50.2778,
+  "b8_hetns": 58.8889,
+  "b8_112": 61.25,
+  "b8_ve100": 63.4722,
+  "b8_phu": 66.5278,
+  "b9_kn": 74.5833,
+  "b9_gh": 75.6944,
+  "b9_hay": 77.7778,
+  "beat1": 0.0,
+  "beat1_end": 7.36,
+  "beat2": 7.66,
+  "beat2_end": 11.66,
+  "beat3": 11.96,
+  "beat3_end": 20.28,
+  "beat4": 20.58,
+  "beat4_end": 33.54,
+  "beat5": 33.84,
+  "beat5_end": 43.36,
+  "beat6": 43.66,
+  "beat6_end": 48.86,
+  "beat7": 49.16,
+  "beat7_end": 55.0,
+  "beat8": 56.3,
+  "beat8_end": 72.29,
+  "beat9": 73.39,
+  "beat9_end": 83.39,
+  "beat10": 83.99,
+  "beat10_end": 86.79,
+  "rewind": 5.86,
+  "b3_push0": 11.96,
+  "b3_push1": 13.76,
+  "stop": 55.08,
+  "run": 56.3,
+  "b8_dive0": 60.85,
+  "b8_dive1": 62.0,
+  "b8_dive2": 63.7,
+  "b8_dive3": 65.0,
+  "end": 88.29
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "text": "Giả sử một dịch vụ\nchỉ lỗi 5 giây.",
+   "beat": 1,
+   "t1": 2.2,
+   "burn": true
+  },
+  {
+   "t0": 2.2,
+   "text": "Vậy mà trong mô phỏng này,\nsau 44 giây",
+   "beat": 1,
+   "t1": 4.68,
+   "burn": true
+  },
+  {
+   "t0": 4.68,
+   "text": "tải đã gấp 23,4 lần\nbình thường, và vẫn đang tăng.",
+   "beat": 1,
+   "t1": 7.66,
+   "burn": true
+  },
+  {
+   "t0": 7.66,
+   "text": "Tình huống giả định:\n100 client,",
+   "beat": 2,
+   "t1": 9.57,
+   "burn": true
+  },
+  {
+   "t0": 9.57,
+   "text": "mỗi client gửi\n1 request mỗi giây.",
+   "beat": 2,
+   "t1": 11.98,
+   "burn": true
+  },
+  {
+   "t0": 11.98,
+   "text": "Mỗi client chỉ có\nmột dòng retry:",
+   "beat": 3,
+   "t1": 13.58,
+   "burn": true
+  },
+  {
+   "t0": 13.58,
+   "text": "lỗi là thử lại ngay,\nkhông giới hạn.",
+   "beat": 3,
+   "t1": 15.38,
+   "burn": true
+  },
+  {
+   "t0": 15.38,
+   "text": "Nghe rất vô hại,\nnhưng mỗi lần thử lại là",
+   "beat": 3,
+   "t1": 17.58,
+   "burn": true
+  },
+  {
+   "t0": 17.58,
+   "text": "thêm một request nữa đổ\nvào dịch vụ đang lỗi.",
+   "beat": 3,
+   "t1": 20.58,
+   "burn": true
+  },
+  {
+   "t0": 20.58,
+   "text": "Giây thứ 10, dịch vụ lỗi.",
+   "beat": 4,
+   "t1": 22.2,
+   "burn": true
+  },
+  {
+   "t0": 22.2,
+   "text": "Request mới vẫn đến,\nretry chồng thêm.",
+   "beat": 4,
+   "t1": 24.0,
+   "burn": true
+  },
+  {
+   "t0": 24.0,
+   "text": "Giây thứ 15, dịch vụ khoẻ lại.",
+   "beat": 4,
+   "t1": 26.1,
+   "burn": true
+  },
+  {
+   "t0": 26.1,
+   "text": "Nhưng mô hình giả định:\nkhi quá tải, nó chỉ xử lý được",
+   "beat": 4,
+   "t1": 29.46,
+   "burn": true
+  },
+  {
+   "t0": 29.46,
+   "text": "40 req/s, nên retry giữ nó\nquá tải. Tải cứ tăng tiếp.",
+   "beat": 4,
+   "t1": 33.84,
+   "burn": true
+  },
+  {
+   "t0": 33.84,
+   "text": "Giới hạn thử lại\ntối đa 3 lần thì sao?",
+   "beat": 5,
+   "t1": 36.22,
+   "burn": true
+  },
+  {
+   "t0": 36.22,
+   "text": "Mỗi request vẫn có thể thành",
+   "beat": 5,
+   "t1": 37.98,
+   "burn": true
+  },
+  {
+   "t0": 37.98,
+   "text": "tối đa 4 lần gọi nếu\nlần nào cũng lỗi.",
+   "beat": 5,
+   "t1": 39.78,
+   "burn": true
+  },
+  {
+   "t0": 39.78,
+   "text": "Trong mô phỏng, tải vẫn khoảng\n335 sau khi dịch vụ đã khoẻ.",
+   "beat": 5,
+   "t1": 43.66,
+   "burn": true
+  },
+  {
+   "t0": 43.66,
+   "text": "Thêm backoff, giãn cách tăng\ndần, và jitter, độ ngẫu nhiên,",
+   "beat": 6,
+   "t1": 46.32,
+   "burn": true
+  },
+  {
+   "t0": 46.32,
+   "text": "tải vẫn kẹt quanh 330.",
+   "beat": 6,
+   "t1": 49.16,
+   "burn": true
+  },
+  {
+   "t0": 49.16,
+   "text": "Tài liệu của AWS\ncảnh báo: khi lỗi",
+   "beat": 7,
+   "t1": 51.16,
+   "burn": true
+  },
+  {
+   "t0": 51.16,
+   "text": "do quá tải,\nretry làm tăng tải có",
+   "beat": 7,
+   "t1": 52.96,
+   "burn": true
+  },
+  {
+   "t0": 52.96,
+   "text": "thể khiến tình hình\ntệ hơn đáng kể.",
+   "beat": 7,
+   "t1": 55.42,
+   "burn": true
+  },
+  {
+   "t0": 56.3,
+   "text": "Trong mô phỏng, chỉ khi\nthêm ngân sách retry,",
+   "beat": 8,
+   "t1": 58.414,
+   "burn": true
+  },
+  {
+   "t0": 58.414,
+   "text": "hết ngân sách là thôi\nkhông thử lại, tải mới đỉnh",
+   "beat": 8,
+   "t1": 61.04,
+   "burn": true
+  },
+  {
+   "t0": 61.04,
+   "text": "112 req/s rồi về 100,",
+   "beat": 8,
+   "t1": 63.62,
+   "burn": true
+  },
+  {
+   "t0": 63.62,
+   "text": "đổi lại một số request\nbị từ chối sớm.",
+   "beat": 8,
+   "t1": 65.7,
+   "burn": true
+  },
+  {
+   "t0": 65.7,
+   "text": "Nếu dịch vụ quá tải\nmà vẫn xử lý",
+   "beat": 8,
+   "t1": 67.86,
+   "burn": true
+  },
+  {
+   "t0": 67.86,
+   "text": "bình thường, trong\nmô phỏng mọi chính sách đều",
+   "beat": 8,
+   "t1": 69.92,
+   "burn": true
+  },
+  {
+   "t0": 69.92,
+   "text": "hồi phục; kết quả phụ\nthuộc giả định này.",
+   "beat": 8,
+   "t1": 72.64,
+   "burn": true
+  },
+  {
+   "t0": 73.39,
+   "text": "Từ mô phỏng này, khuyến\nnghị của mình: giới hạn",
+   "beat": 9,
+   "t1": 75.91,
+   "burn": true
+  },
+  {
+   "t0": 75.91,
+   "text": "số lần và giãn cách\nchưa chắc đủ, hãy thêm",
+   "beat": 9,
+   "t1": 78.49,
+   "burn": true
+  },
+  {
+   "t0": 78.49,
+   "text": "ngân sách retry, để dịch vụ\nlỗi còn đường hồi phục.",
+   "beat": 9,
+   "t1": 81.41,
+   "burn": true
+  },
+  {
+   "t0": 81.41,
+   "text": "Circuit breaker là\nchuyện của một tập khác.",
+   "beat": 9,
+   "t1": 83.83,
+   "burn": true
+  },
+  {
+   "t0": 83.99,
+   "t1": 87.39,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

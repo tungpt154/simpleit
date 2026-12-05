@@ -30,6 +30,10 @@ ap.add_argument("--gap-before", action="append", default=[], metavar="NHỊP=GI�
                 help="khoảng lặng RIÊNG trước một nhịp (vd. 14=0.8), thay cho --gap; có thể lặp lại. Mặc định: không dùng")
 ap.add_argument("--trim-tail", action="append", default=[], metavar="NHỊP=GIÂY",
                 help="cắt wav của một nhịp còn GIÂY giây (bỏ khoảng lặng/tiếng thừa ở đuôi do TTS); có thể lặp lại. Mặc định: không dùng")
+ap.add_argument("--verify-beat", action="append", default=[], metavar="NHỊP=N",
+                help="thử tới N hạt giống RIÊNG cho một nhịp (thay --verify), ưu tiên bản không còn lệch ở thuật ngữ trong --prefer; có thể lặp lại")
+ap.add_argument("--prefer", action="append", default=[], metavar="TỪ",
+                help="thuật ngữ cần nghe đúng: bản có lệch chứa TỪ bị xếp sau (chỉ dùng với --verify-beat)")
 ap.add_argument("--outro-gap", type=float, default=0.6, help="giây im lặng trước câu outro")
 ap.add_argument("--outro", dest="outro", action="store_true", default=None)
 ap.add_argument("--no-outro", dest="outro", action="store_false")
@@ -57,18 +61,23 @@ trim_tail = {int(k): float(v) for k, v in (x.split("=") for x in args.trim_tail)
 gap_before = {int(k): float(v) for k, v in (x.split("=") for x in args.gap_before)}
 
 
-def synth_best(text):
+verify_beat = {int(k): int(v) for k, v in (x.split("=") for x in args.verify_beat)}
+
+
+def synth_best(text, n=None):
     """Đọc `text`; với --verify N thì thử tới N hạt giống, giữ bản ít từ nghe sai nhất. Trả (wav, sr, seed, diffs)."""
-    if not args.verify:
+    n = n or args.verify
+    if not n:
         w, r = lib.synth(text, args.voice)
         return w, r, None, None
     best = None
-    for sd in range(args.verify):
+    key = lambda d: (sum(any(p.lower() in str(x[0]).lower() for p in args.prefer) for x in d), len(d))
+    for sd in range(n):
         w, r = lib.synth(text, args.voice, seed=sd)
         d = lib.word_diffs(text, lib.transcribe(w, r))
-        if best is None or len(d) < len(best[3]):
+        if best is None or key(d) < key(best[3]):
             best = (w, r, sd, d)
-        if not d:
+        if key(d) == (0, 0):
             break
     return best
 
@@ -76,7 +85,7 @@ for b in beats:
     if not b["vo"]:
         continue
     text = lib.apply_lexicon(b["vo"], pairs)
-    wav, sr, seed, diffs = synth_best(text)
+    wav, sr, seed, diffs = synth_best(text, verify_beat.get(b["beat"]))
     if b["beat"] in trim_tail:
         wav = wav[: int(trim_tail[b["beat"]] * sr)]
     dur = len(wav) / sr

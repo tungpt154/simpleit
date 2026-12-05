@@ -1,0 +1,18 @@
+# Từ điển riêng SYS-01: cột VO của script viết số bằng chữ số (phụ đề hiện số), TTS đọc theo cột tts. Ghi đè từ điển chung. Tái dùng cách viết đã có ở series/dinh-sinh/pronunciation.tsv (API, Fowler, Martin, monolith, microservice, service, log).
+term	tts	status	note
+12	mười hai	ok	beat 1 "12 service"
+Vòng 1	Vòng một	ok	beat 4
+Vòng 2	Vòng hai	ok	beat 5
+Vòng 3	Vòng ba	ok	beat 6
+Vòng 4	Vòng bốn	ok	beat 7
+microservices		ear?	số nhiều; "microservice" đã ok ở series Đình Sinh, bản có "s" chưa nghe. Nếu đọc sai thử "mai crô sơ vít"
+DevOps	đép ốp	ear?	beat 4; cần nghe
+cloud	cờ-lao	ear?	beat 4, 7, 9 ("hãng cloud"); cần nghe
+API	ây-pi-ai	fixed	tái dùng từ series Đình Sinh
+Fowler		ok	tái dùng từ series Đình Sinh
+Martin		ok	tái dùng từ series Đình Sinh
+monolith		ok	tái dùng từ series Đình Sinh
+service		ok	tái dùng từ series Đình Sinh
+module	mô-đun	ear?	beat 8; cần nghe
+app	áp	ear?	beat 1; cần nghe
+log		ear-ok	tái dùng từ series Đình Sinh

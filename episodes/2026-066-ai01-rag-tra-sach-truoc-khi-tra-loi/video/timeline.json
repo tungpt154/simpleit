@@ -1,0 +1,321 @@
+{
+ "dur": 77.07,
+ "bpm": 100,
+ "s16": 0.15,
+ "K": {
+  "b1_cong": 1.35,
+  "b1_may": 2.25,
+  "b1_chua": 3.3,
+  "b1_noibo": 4.05,
+  "b1_doan": 5.25,
+  "b2_rag": 6.9,
+  "b2_tra": 7.8,
+  "b2_roi": 8.55,
+  "b3_rag": 10.35,
+  "b3_3": 10.95,
+  "b3_b1": 11.7,
+  "b3_truy": 12.3,
+  "b3_toi": 13.2,
+  "b3_vi": 14.1,
+  "b3_prom": 15.75,
+  "b4_b2": 16.65,
+  "b4_ghep": 17.4,
+  "b4_prompt": 18.45,
+  "b4_tuc": 18.9,
+  "b4_b3": 20.7,
+  "b4_mohinh": 21.3,
+  "b4_dua": 21.75,
+  "b5_bang": 22.8,
+  "b5_dem": 24.0,
+  "b5_doan": 24.9,
+  "b5_6": 25.65,
+  "b5_nen": 26.55,
+  "b5_chon": 26.85,
+  "b5_he": 27.6,
+  "b5_khac": 28.95,
+  "b6_gia": 29.55,
+  "b6_dao": 30.75,
+  "b6_12": 31.5,
+  "b6_nam": 32.4,
+  "b6_them": 33.15,
+  "b6_kho": 34.5,
+  "b6_ma": 35.1,
+  "b7_thuat": 37.2,
+  "b7_rag": 37.65,
+  "b7_bai": 38.7,
+  "b7_nam": 39.0,
+  "b7_ytuong": 40.5,
+  "b7_bonho": 41.25,
+  "b7_voi": 42.3,
+  "b7_ngoai": 42.6,
+  "b7_ngaynay": 43.95,
+  "b7_dua": 46.65,
+  "b7_prompt": 47.4,
+  "b8_nhung": 50.1,
+  "b8_giam": 51.0,
+  "b8_khong": 51.6,
+  "b8_nc": 53.1,
+  "b8_6": 55.65,
+  "b8_yeu": 57.45,
+  "b8_tl": 58.05,
+  "b8_hoac": 59.55,
+  "b8_theo": 61.2,
+  "b8_doan": 61.95,
+  "b8_sai": 62.55,
+  "b8_kho": 63.45,
+  "b9_tom": 64.5,
+  "b9_rag": 65.4,
+  "b9_dua": 66.0,
+  "b9_prom": 67.2,
+  "b9_tra": 68.1,
+  "b9_phan": 69.0,
+  "b9_sau": 71.1,
+  "beat1": 0.0,
+  "beat1_end": 5.68,
+  "beat2": 5.98,
+  "beat2_end": 9.74,
+  "beat3": 10.04,
+  "beat3_end": 16.28,
+  "beat4": 16.58,
+  "beat4_end": 22.5,
+  "beat5": 22.8,
+  "beat5_end": 29.28,
+  "beat6": 29.58,
+  "beat6_end": 36.86,
+  "beat7": 37.16,
+  "beat7_end": 48.68,
+  "beat8": 49.98,
+  "beat8_end": 64.23,
+  "beat9": 64.53,
+  "beat9_end": 71.57,
+  "beat10": 72.77,
+  "beat10_end": 75.57
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 1.6,
+   "text": "Giả sử bạn hỏi chatbot:",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 1.6,
+   "t1": 3.3,
+   "text": "công ty cho nghỉ phép\nmấy ngày?",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 3.3,
+   "t1": 5.98,
+   "text": "Nó chưa thấy tài liệu\nnội bộ, nên có thể đoán.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 5.98,
+   "text": "Có một cách xử lý là RAG:",
+   "beat": 2,
+   "t1": 7.84,
+   "burn": true
+  },
+  {
+   "t0": 7.84,
+   "text": "tra tài liệu trước,\nrồi mới trả lời.",
+   "beat": 2,
+   "t1": 10.04,
+   "burn": true
+  },
+  {
+   "t0": 10.04,
+   "text": "RAG làm 3 bước.",
+   "beat": 3,
+   "t1": 11.78,
+   "burn": true
+  },
+  {
+   "t0": 11.78,
+   "text": "Bước 1: truy xuất đoạn\nliên quan tới câu hỏi.",
+   "beat": 3,
+   "t1": 14.12,
+   "burn": true
+  },
+  {
+   "t0": 14.12,
+   "text": "Vì thường không nhét vừa\ncả kho tài liệu vào prompt.",
+   "beat": 3,
+   "t1": 16.58,
+   "burn": true
+  },
+  {
+   "t0": 16.58,
+   "text": "Bước 2: ghép đoạn đó\nvà câu hỏi vào prompt,",
+   "beat": 4,
+   "t1": 18.86,
+   "burn": true
+  },
+  {
+   "t0": 18.86,
+   "text": "tức đoạn chữ gửi cho mô hình.",
+   "beat": 4,
+   "t1": 20.66,
+   "burn": true
+  },
+  {
+   "t0": 20.66,
+   "text": "Bước 3: mô hình\ntrả lời dựa trên đó.",
+   "beat": 4,
+   "t1": 22.8,
+   "burn": true
+  },
+  {
+   "t0": 22.8,
+   "text": "Bản mô phỏng đơn giản\nnày đếm từ trùng:",
+   "beat": 5,
+   "t1": 24.96,
+   "burn": true
+  },
+  {
+   "t0": 24.96,
+   "text": "đoạn nghỉ phép được\n6 điểm, nên được chọn.",
+   "beat": 5,
+   "t1": 27.64,
+   "burn": true
+  },
+  {
+   "t0": 27.64,
+   "text": "Hệ thật có thể truy xuất\nbằng cách khác.",
+   "beat": 5,
+   "t1": 29.58,
+   "burn": true
+  },
+  {
+   "t0": 29.58,
+   "text": "Giả sử mô hình trả lời theo\nđoạn đó: 12 ngày phép mỗi năm.",
+   "beat": 6,
+   "t1": 33.18,
+   "burn": true
+  },
+  {
+   "t0": 33.18,
+   "text": "Thêm tài liệu mới\nchỉ cần cập nhật kho",
+   "beat": 6,
+   "t1": 34.68,
+   "burn": true
+  },
+  {
+   "t0": 34.68,
+   "text": "tài liệu, mà không phải\nhuấn luyện lại mô hình.",
+   "beat": 6,
+   "t1": 37.16,
+   "burn": true
+  },
+  {
+   "t0": 37.16,
+   "text": "Thuật ngữ RAG đến từ\nmột bài báo năm 2020.",
+   "beat": 7,
+   "t1": 40.48,
+   "burn": true
+  },
+  {
+   "t0": 40.48,
+   "text": "Ý tưởng là kết\nhợp bộ nhớ mô hình",
+   "beat": 7,
+   "t1": 41.98,
+   "burn": true
+  },
+  {
+   "t0": 41.98,
+   "text": "đã học sẵn với bộ nhớ\nngoài tra cứu được.",
+   "beat": 7,
+   "t1": 44.02,
+   "burn": true
+  },
+  {
+   "t0": 44.02,
+   "text": "Ngày nay, RAG thường\nhiểu rộng hơn:",
+   "beat": 7,
+   "t1": 46.58,
+   "burn": true
+  },
+  {
+   "t0": 46.58,
+   "text": "đưa đoạn tìm được vào\nprompt của mô hình có sẵn.",
+   "beat": 7,
+   "t1": 49.18,
+   "burn": true
+  },
+  {
+   "t0": 50.04,
+   "text": "Nhưng RAG giúp giảm bịa\nchứ không triệt tiêu được.",
+   "beat": 8,
+   "t1": 53.06,
+   "burn": true
+  },
+  {
+   "t0": 53.06,
+   "text": "Một nghiên cứu năm 2023\nthấy, với 6 mô hình",
+   "beat": 8,
+   "t1": 56.04,
+   "burn": true
+  },
+  {
+   "t0": 56.04,
+   "text": "được thử, RAG vẫn\nyếu khi tài liệu",
+   "beat": 8,
+   "t1": 58.52,
+   "burn": true
+  },
+  {
+   "t0": 58.52,
+   "text": "không có đáp án,\nhoặc gặp thông tin sai.",
+   "beat": 8,
+   "t1": 61.22,
+   "burn": true
+  },
+  {
+   "t0": 61.22,
+   "text": "Theo mình, đoạn\ntìm được mà sai",
+   "beat": 8,
+   "t1": 62.84,
+   "burn": true
+  },
+  {
+   "t0": 62.84,
+   "text": "thì câu trả lời khó mà đúng.",
+   "beat": 8,
+   "t1": 64.53,
+   "burn": true
+  },
+  {
+   "t0": 64.53,
+   "text": "Tóm lại, RAG là đưa tài liệu",
+   "beat": 9,
+   "t1": 66.51,
+   "burn": true
+  },
+  {
+   "t0": 66.51,
+   "text": "liên quan vào prompt\ntrước khi mô hình trả lời.",
+   "beat": 9,
+   "t1": 68.97,
+   "burn": true
+  },
+  {
+   "t0": 68.97,
+   "text": "Phần truy xuất làm thế nào,\nmình sẽ nói ở các tập sau.",
+   "beat": 9,
+   "t1": 71.95,
+   "burn": true
+  },
+  {
+   "t0": 72.77,
+   "t1": 76.17,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

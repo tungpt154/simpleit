@@ -1,0 +1,294 @@
+{
+ "dur": 83.04,
+ "bpm": 96,
+ "s16": 0.15625,
+ "K": {
+  "b1_python": 1.875,
+  "b1_ketqua": 2.6562,
+  "b1_sonay": 4.5312,
+  "b2_bang": 6.25,
+  "b2_false": 8.125,
+  "b2_bug": 9.375,
+  "b2_js": 10.7812,
+  "b3_float": 16.7188,
+  "b3_64": 18.4375,
+  "b3_nhiphan": 20.0,
+  "b3_0": 21.875,
+  "b3_1": 22.1875,
+  "b4_13": 23.9062,
+  "b4_hetmai": 25.9375,
+  "b4_nhiphan": 27.3438,
+  "b4_110": 28.2812,
+  "b4_lapmai": 28.9062,
+  "b4_dung": 30.1562,
+  "b4_gandung": 32.6562,
+  "b5_01": 34.5312,
+  "b5_nhung": 36.0938,
+  "b5_sonay": 37.1875,
+  "b5_hoilon": 38.125,
+  "b6_hoilon": 40.7812,
+  "b6_03": 41.875,
+  "b6_hoinho": 42.9688,
+  "b6_phepcong": 44.0625,
+  "b6_chenh": 46.7188,
+  "b6_haidau": 48.75,
+  "b6_false": 49.6875,
+  "b7_thayvi": 53.4375,
+  "b7_isclose": 55.625,
+  "b7_coi": 57.3438,
+  "b7_dugan": 58.9062,
+  "b8_decimal": 62.9688,
+  "b8_chuoi": 64.5312,
+  "b8_truyen": 65.3125,
+  "b8_chep": 67.3438,
+  "b9_nen": 71.5625,
+  "b9_con": 75.625,
+  "beat1": 0.0,
+  "beat1_end": 5.04,
+  "beat2": 5.34,
+  "beat2_end": 12.46,
+  "beat3": 13.26,
+  "beat3_end": 22.54,
+  "beat4": 22.84,
+  "beat4_end": 33.24,
+  "beat5": 33.54,
+  "beat5_end": 39.22,
+  "beat6": 39.52,
+  "beat6_end": 50.4,
+  "beat7": 51.7,
+  "beat7_end": 59.86,
+  "beat8": 60.16,
+  "beat8_end": 68.4,
+  "beat9": 68.7,
+  "beat9_end": 78.14,
+  "beat10": 78.74,
+  "beat10_end": 81.54
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "text": "Gõ 0.1 cộng 0.2 vào Python.",
+   "beat": 1,
+   "t1": 2.333,
+   "burn": false
+  },
+  {
+   "t0": 2.333,
+   "text": "Kết quả không phải\n0.3, mà là số này.",
+   "beat": 1,
+   "t1": 5.34,
+   "burn": false
+  },
+  {
+   "t0": 5.34,
+   "text": "Hỏi tổng này có\nbằng 0.3 không,",
+   "beat": 2,
+   "t1": 7.86,
+   "burn": true
+  },
+  {
+   "t0": 7.86,
+   "text": "Python trả lời False. Đây\nkhông phải bug của Python.",
+   "beat": 2,
+   "t1": 10.441,
+   "burn": true
+  },
+  {
+   "t0": 10.441,
+   "text": "JavaScript cũng cho\nđúng kết quả này.",
+   "beat": 2,
+   "t1": 12.92,
+   "burn": true
+  },
+  {
+   "t0": 13.26,
+   "text": "Lý do nằm ở cách máy lưu số.",
+   "beat": 3,
+   "t1": 15.06,
+   "burn": true
+  },
+  {
+   "t0": 15.06,
+   "text": "Trên hầu hết máy tính hiện\nnay, float của Python là",
+   "beat": 3,
+   "t1": 17.36,
+   "burn": true
+  },
+  {
+   "t0": 17.36,
+   "text": "số dấu phẩy động 64 bit,\nlưu ở hệ nhị phân,",
+   "beat": 3,
+   "t1": 20.425,
+   "burn": true
+  },
+  {
+   "t0": 20.425,
+   "text": "tức chỉ dùng hai\nchữ số 0 và 1.",
+   "beat": 3,
+   "t1": 22.84,
+   "burn": true
+  },
+  {
+   "t0": 22.84,
+   "text": "Ở hệ thập phân, 1/3 là 0.333…,\nviết mãi không hết.",
+   "beat": 4,
+   "t1": 26.38,
+   "burn": true
+  },
+  {
+   "t0": 26.38,
+   "text": "Ở hệ nhị phân, 1/10\ncũng lặp mãi như vậy.",
+   "beat": 4,
+   "t1": 29.36,
+   "burn": true
+  },
+  {
+   "t0": 29.36,
+   "text": "Máy phải dừng ở một\nsố bit nhất định,",
+   "beat": 4,
+   "t1": 31.16,
+   "burn": true
+  },
+  {
+   "t0": 31.16,
+   "text": "nên chỉ lưu được\ngiá trị gần đúng.",
+   "beat": 4,
+   "t1": 33.54,
+   "burn": true
+  },
+  {
+   "t0": 33.54,
+   "text": "Python vẫn in ra 0.1 cho gọn.",
+   "beat": 5,
+   "t1": 35.663,
+   "burn": true
+  },
+  {
+   "t0": 35.663,
+   "text": "Nhưng thứ máy thật sự lưu\nlà số này, hơi lớn hơn 0.1.",
+   "beat": 5,
+   "t1": 39.52,
+   "burn": true
+  },
+  {
+   "t0": 39.52,
+   "text": "0.2 cũng được lưu hơi lớn hơn.",
+   "beat": 6,
+   "t1": 41.7,
+   "burn": true
+  },
+  {
+   "t0": 41.7,
+   "text": "Còn 0.3 lại được\nlưu hơi nhỏ hơn.",
+   "beat": 6,
+   "t1": 44.0,
+   "burn": true
+  },
+  {
+   "t0": 44.0,
+   "text": "Phép cộng không sai,\nđầu vào vốn đã lệch.",
+   "beat": 6,
+   "t1": 46.22,
+   "burn": true
+  },
+  {
+   "t0": 46.22,
+   "text": "Nên hai bên chênh\nnhau một chút xíu,",
+   "beat": 6,
+   "t1": 48.02,
+   "burn": true
+  },
+  {
+   "t0": 48.02,
+   "text": "và phép so sánh\nhai dấu bằng trả về False.",
+   "beat": 6,
+   "t1": 50.72,
+   "burn": true
+  },
+  {
+   "t0": 51.7,
+   "text": "Vậy so sánh số thực thế nào?\nThay vì hai dấu bằng,",
+   "beat": 7,
+   "t1": 54.68,
+   "burn": true
+  },
+  {
+   "t0": 54.68,
+   "text": "thường ta dùng hàm\nisclose trong module math.",
+   "beat": 7,
+   "t1": 56.62,
+   "burn": true
+  },
+  {
+   "t0": 56.62,
+   "text": "Nó coi hai số là bằng nhau\nkhi chúng đủ gần nhau.",
+   "beat": 7,
+   "t1": 60.16,
+   "burn": true
+  },
+  {
+   "t0": 60.16,
+   "text": "Cần số thập phân\nchính xác, như 0.1,",
+   "beat": 8,
+   "t1": 62.92,
+   "burn": true
+  },
+  {
+   "t0": 62.92,
+   "text": "thì dùng Decimal.\nNhớ tạo nó từ chuỗi.",
+   "beat": 8,
+   "t1": 65.3,
+   "burn": true
+  },
+  {
+   "t0": 65.3,
+   "text": "Truyền thẳng float vào,",
+   "beat": 8,
+   "t1": 67.0,
+   "burn": true
+  },
+  {
+   "t0": 67.0,
+   "text": "Decimal sẽ chép\nluôn cả phần lệch.",
+   "beat": 8,
+   "t1": 68.7,
+   "burn": true
+  },
+  {
+   "t0": 68.7,
+   "text": "Tóm lại: máy lưu\n0.1 ở dạng gần đúng.",
+   "beat": 9,
+   "t1": 71.34,
+   "burn": true
+  },
+  {
+   "t0": 71.34,
+   "text": "Nên với số thực,\nhãy so xem có đủ gần không,",
+   "beat": 9,
+   "t1": 73.98,
+   "burn": true
+  },
+  {
+   "t0": 73.98,
+   "text": "thay vì hai dấu bằng.\nCòn tính tiền thì sao?",
+   "beat": 9,
+   "t1": 76.28,
+   "burn": true
+  },
+  {
+   "t0": 76.28,
+   "text": "Mình để dành cho\nmột tập riêng.",
+   "beat": 9,
+   "t1": 78.66,
+   "burn": true
+  },
+  {
+   "t0": 78.74,
+   "t1": 82.14,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

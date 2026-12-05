@@ -1,0 +1,13 @@
+# Từ điển riêng AI-01: cột VO viết số bằng chữ số, TTS đọc theo cột tts. Ghi đè từ điển chung. Chưa nghe thử, mọi mục cách đọc đặc biệt để ear?.
+term	tts	status	note
+RAG	R A G	ear?	đọc từng chữ cái; nghe thử xem có đọc thành "rác" không
+prompt	prom	ear?	hoặc "prôm-pờ"; nghe thử
+chatbot	chat bốt	ear?
+2020	hai nghìn không trăm hai mươi	ear?
+2023	hai nghìn không trăm hai mươi ba	ear?	thêm theo VO nhịp 8 mới (v1.1)
+12 ngày	mười hai ngày	ok	
+6 điểm	sáu điểm	ok
+3 bước	ba bước	ok
+Bước 1	bước một	ok
+Bước 2	bước hai	ok
+Bước 3	bước ba	ok

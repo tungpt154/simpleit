@@ -1,0 +1,12 @@
+import { renderFilm, setTimeline, setData, buildEvents, subs, dur, textsAt } from './film.js';
+const g = document.getElementById('c').getContext('2d');
+await Promise.all([400, 500, 600].flatMap(w => [`${w} 40px STIX`, `italic ${w} 40px STIX`, `${w} 40px JBMono`]).map(f => document.fonts.load(f, 'Aàảãạăằẳẵặâầẩẫậđêềểễệôồổỗộơờởỡợưừửữự0123456789≈×→−Δ·')));
+setTimeline(await (await fetch('timeline.json')).json());
+setData(await (await fetch('data.json')).json());
+window.DUR = dur();
+window.EV = buildEvents();
+window.SUBS = subs();
+const Q = new URLSearchParams(location.search);
+window.render = t => renderFilm(g, t, { nosub: Q.has('nosub') });
+window.TEXTS = t => textsAt(g, t);
+window.READY = true;

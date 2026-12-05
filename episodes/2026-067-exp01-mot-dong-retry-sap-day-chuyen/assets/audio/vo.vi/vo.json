@@ -1,0 +1,163 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 86.79,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Giả sử một dịch vụ chỉ lỗi 5 giây. Vậy mà trong mô phỏng này, sau 44 giây tải đã gấp 23,4 lần bình thường, và vẫn đang tăng.",
+      "tts_text": "Giả sử một dịch vụ chỉ lỗi năm giây. Vậy mà trong mô phỏng này, sau bốn mươi bốn giây tải đã gấp hai mươi ba phẩy bốn lần bình thường, và vẫn đang tăng.",
+      "start": 0.0,
+      "duration": 7.36,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "8–12s",
+      "text": "Tình huống giả định: 100 client, mỗi client gửi 1 request mỗi giây.",
+      "tts_text": "Tình huống giả định: một trăm client, mỗi client gửi một rí-quét mỗi giây.",
+      "start": 7.66,
+      "duration": 4.0,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "12–20s",
+      "text": "Mỗi client chỉ có một dòng retry: lỗi là thử lại ngay, không giới hạn. Nghe rất vô hại, nhưng mỗi lần thử lại là thêm một request nữa đổ vào dịch vụ đang lỗi.",
+      "tts_text": "Mỗi client chỉ có một dòng retry: lỗi là thử lại ngay, không giới hạn. Nghe rất vô hại, nhưng mỗi lần thử lại là thêm một rí-quét nữa đổ vào dịch vụ đang lỗi.",
+      "start": 11.96,
+      "duration": 8.32,
+      "seed": 3,
+      "asr_diffs": [
+        [
+          "rí",
+          "dí"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "20–32s",
+      "text": "Giây thứ 10, dịch vụ lỗi. Request mới vẫn đến, retry chồng thêm. Giây thứ 15, dịch vụ khoẻ lại. Nhưng mô hình giả định: khi quá tải, nó chỉ xử lý được 40 req/s, nên retry giữ nó quá tải. Tải cứ tăng tiếp.",
+      "tts_text": "Giây thứ mười, dịch vụ lỗi. rí-quét mới vẫn đến, retry chồng thêm. Giây thứ mười lăm, dịch vụ khoẻ lại. Nhưng mô hình giả định: khi quá tải, nó chỉ xử lý được bốn mươi request mỗi giây, nên retry giữ nó quá tải. Tải cứ tăng tiếp.",
+      "start": 20.58,
+      "duration": 12.96,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "giây",
+          "dây"
+        ],
+        [
+          "rí quét",
+          "request"
+        ],
+        [
+          "chồng",
+          "trồng"
+        ],
+        [
+          "giây",
+          "dây"
+        ],
+        [
+          "giây",
+          "dây"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "32–42s",
+      "text": "Giới hạn thử lại tối đa 3 lần thì sao? Mỗi request vẫn có thể thành tối đa 4 lần gọi nếu lần nào cũng lỗi. Trong mô phỏng, tải vẫn khoảng 335 sau khi dịch vụ đã khoẻ.",
+      "tts_text": "Giới hạn thử lại tối đa ba lần thì sao? Mỗi rí-quét vẫn có thể thành tối đa bốn lần gọi nếu lần nào cũng lỗi. Trong mô phỏng, tải vẫn khoảng ba trăm ba mươi lăm sau khi dịch vụ đã khoẻ.",
+      "start": 33.84,
+      "duration": 9.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mỗi rí quét",
+          "mối request"
+        ],
+        [
+          "phỏng tải",
+          "phòng tài"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "42–47s",
+      "text": "Thêm backoff, giãn cách tăng dần, và jitter, độ ngẫu nhiên, tải vẫn kẹt quanh 330.",
+      "tts_text": "Thêm backoff, giãn cách tăng dần, và jitter, độ ngẫu nhiên, tải vẫn kẹt quanh ba trăm ba mươi.",
+      "start": 43.66,
+      "duration": 5.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "backoff giãn",
+          "bacoff dãng"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "47–53s",
+      "text": "Tài liệu của AWS cảnh báo: khi lỗi do quá tải, retry làm tăng tải có thể khiến tình hình tệ hơn đáng kể.",
+      "tts_text": "Tài liệu của ây-đáp-liu-ét cảnh báo: khi lỗi do quá tải, retry làm tăng tải có thể khiến tình hình tệ hơn đáng kể.",
+      "start": 49.16,
+      "duration": 5.84,
+      "seed": 5,
+      "asr_diffs": [
+        [
+          "ây đáp liu ét",
+          "aws"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "53–69s",
+      "text": "Trong mô phỏng, chỉ khi thêm ngân sách retry, hết ngân sách là thôi không thử lại, tải mới đỉnh 112 req/s rồi về 100, đổi lại một số request bị từ chối sớm. Nếu dịch vụ quá tải mà vẫn xử lý bình thường, trong mô phỏng mọi chính sách đều hồi phục; kết quả phụ thuộc giả định này.",
+      "tts_text": "Trong mô phỏng, chỉ khi thêm ngân sách retry, hết ngân sách là thôi không thử lại, tải mới đỉnh một trăm mười hai request mỗi giây rồi về một trăm, đổi lại một số rí-quét bị từ chối sớm. Nếu dịch vụ quá tải mà vẫn xử lý bình thường, trong mô phỏng mọi chính sách đều hồi phục; kết quả phụ thuộc giả định này.",
+      "start": 56.3,
+      "duration": 15.99,
+      "seed": 3,
+      "asr_diffs": [
+        [
+          "rí quét",
+          "di quép"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "69–80s",
+      "text": "Từ mô phỏng này, khuyến nghị của mình: giới hạn số lần và giãn cách chưa chắc đủ, hãy thêm ngân sách retry, để dịch vụ lỗi còn đường hồi phục. Circuit breaker là chuyện của một tập khác.",
+      "tts_text": "Từ mô phỏng này, khuyến nghị của mình: giới hạn số lần và giãn cách chưa chắc đủ, hãy thêm ngân sách retry, để dịch vụ lỗi còn đường hồi phục. Circuit breaker là chuyện của một tập khác.",
+      "start": 73.39,
+      "duration": 10.0,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "mô phỏng",
+          "mua phòng"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 83.99,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

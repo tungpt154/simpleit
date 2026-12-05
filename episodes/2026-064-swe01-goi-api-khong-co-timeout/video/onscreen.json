@@ -1,0 +1,10 @@
+{
+ "code": [
+  "requests.get(url)",
+  "requests.get(url,",
+  "    timeout=(3, 5))",
+  "timeout=None  # = chờ mãi"
+ ],
+ "read_timeout_measured_s": 5.03,
+ "drip_total_s": 10.0
+}

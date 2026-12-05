@@ -1,0 +1,151 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 81.54,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–5s",
+      "text": "Gõ 0.1 cộng 0.2 vào Python. Kết quả không phải 0.3, mà là số này.",
+      "tts_text": "Gõ không phẩy một cộng không phẩy hai vào Python. Kết quả không phải không phẩy ba, mà là số này.",
+      "start": 0.0,
+      "duration": 5.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "gõ",
+          "rõ"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "5–10.5s",
+      "text": "Hỏi tổng này có bằng 0.3 không, Python trả lời False. Đây không phải bug của Python. JavaScript cũng cho đúng kết quả này.",
+      "tts_text": "Hỏi tổng này có bằng không phẩy ba không, Python trả lời False. Đây không phải bug của Python. JavaScript cũng cho đúng kết quả này.",
+      "start": 5.34,
+      "duration": 7.12,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "10.5–19.5s",
+      "text": "Lý do nằm ở cách máy lưu số. Trên hầu hết máy tính hiện nay, float của Python là số dấu phẩy động 64 bit, lưu ở hệ nhị phân, tức chỉ dùng hai chữ số 0 và 1.",
+      "tts_text": "Lý do nằm ở cách máy lưu số. Trên hầu hết máy tính hiện nay, float của Python là số dấu phẩy động sáu mươi tư bit, lưu ở hệ nhị phân, tức chỉ dùng hai chữ số không và một.",
+      "start": 13.26,
+      "duration": 9.28,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "phẩy",
+          "phải"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "19.5–30s",
+      "text": "Ở hệ thập phân, 1/3 là 0.333…, viết mãi không hết. Ở hệ nhị phân, 1/10 cũng lặp mãi như vậy. Máy phải dừng ở một số bit nhất định, nên chỉ lưu được giá trị gần đúng.",
+      "tts_text": "Ở hệ thập phân, một phần ba là không phẩy ba ba ba, viết mãi không hết. Ở hệ nhị phân, một phần mười cũng lặp mãi như vậy. Máy phải dừng ở một số bit nhất định, nên chỉ lưu được giá trị gần đúng.",
+      "start": 22.84,
+      "duration": 10.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lặp",
+          "lập"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "30–35s",
+      "text": "Python vẫn in ra 0.1 cho gọn. Nhưng thứ máy thật sự lưu là số này, hơi lớn hơn 0.1.",
+      "tts_text": "Python vẫn in ra không phẩy một cho gọn. Nhưng thứ máy thật sự lưu là số này, hơi lớn hơn không phẩy một.",
+      "start": 33.54,
+      "duration": 5.68,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 6,
+      "planned": "35–45.5s",
+      "text": "0.2 cũng được lưu hơi lớn hơn. Còn 0.3 lại được lưu hơi nhỏ hơn. Phép cộng không sai, đầu vào vốn đã lệch. Nên hai bên chênh nhau một chút xíu, và phép so sánh hai dấu bằng trả về False.",
+      "tts_text": "không phẩy hai cũng được lưu hơi lớn hơn. Còn không phẩy ba lại được lưu hơi nhỏ hơn. Phép cộng không sai, đầu vào vốn đã lệch. Nên hai bên chênh nhau một chút xíu, và phép so sánh hai dấu bằng trả về False.",
+      "start": 39.52,
+      "duration": 10.88,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "false",
+          "force"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "45.5–52.5s",
+      "text": "Vậy so sánh số thực thế nào? Thay vì hai dấu bằng, thường ta dùng hàm isclose trong module math. Nó coi hai số là bằng nhau khi chúng đủ gần nhau.",
+      "tts_text": "Vậy so sánh số thực thế nào? Thay vì hai dấu bằng, thường ta dùng hàm isclose trong module math. Nó coi hai số là bằng nhau khi chúng đủ gần nhau.",
+      "start": 51.7,
+      "duration": 8.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "thực",
+          "thức"
+        ],
+        [
+          "isclose",
+          "exclose"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "52.5–59s",
+      "text": "Cần số thập phân chính xác, như 0.1, thì dùng Decimal. Nhớ tạo nó từ chuỗi. Truyền thẳng float vào, Decimal sẽ chép luôn cả phần lệch.",
+      "tts_text": "Cần số thập phân chính xác, như không phẩy một, thì dùng Decimal. Nhớ tạo nó từ chuỗi. Truyền thẳng float vào, Decimal sẽ chép luôn cả phần lệch.",
+      "start": 60.16,
+      "duration": 8.24,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "phân",
+          "phần"
+        ],
+        [
+          "truyền",
+          "chuyên"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "59–68s",
+      "text": "Tóm lại: máy lưu 0.1 ở dạng gần đúng. Nên với số thực, hãy so xem có đủ gần không, thay vì hai dấu bằng. Còn tính tiền thì sao? Mình để dành cho một tập riêng.",
+      "tts_text": "Tóm lại: máy lưu không phẩy một ở dạng gần đúng. Nên với số thực, hãy so xem có đủ gần không, thay vì hai dấu bằng. Còn tính tiền thì sao? Mình để dành cho một tập riêng.",
+      "start": 68.7,
+      "duration": 9.44,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "phẩy",
+          "phải"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 78.74,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

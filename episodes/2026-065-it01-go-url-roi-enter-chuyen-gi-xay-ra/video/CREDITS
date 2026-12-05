@@ -1,0 +1,9 @@
+IT-01 · Gõ URL rồi Enter: chuyện gì xảy ra? — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tải bằng tools/fonts.sh, không commit):
+  Inter — Rasmus Andersson et al. — https://github.com/google/fonts/tree/main/ofl/inter
+Sample nhạc: VCSL — Versilian Community Sample Library, Versilian Studios (CC0 1.0) — https://github.com/sgossner/VCSL : marimba, flute (staccato), harp, xylophone, glockenspiel, vibraphone, vibraphone_bowed
+Âm thanh khác (foley, nền): tổng hợp bằng code (numpy), không dùng file bên ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (người dùng xác nhận được phép dùng, 2026-11-27). Nhãn "Giọng đọc tạo bằng TTS (AI)" in ở cảnh cuối.
+Engine vẽ: chép và chỉnh từ thư viện Lemo-Opuscar, style transit-map (engine.js, gl.js, net.js: mạng tự dựng, không phải mạng giao thông thật).
+Mọi hình vẽ, biểu tượng (ổ khoá, cây DOM, mũi tên) vẽ bằng code; không dùng logo trình duyệt/hãng, ảnh chụp màn hình hay tên miền thật ngoài example.com (RFC 2606) và địa chỉ minh hoạ 203.0.113.7 (RFC 5737).

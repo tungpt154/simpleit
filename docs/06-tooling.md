@@ -21,6 +21,7 @@ Gợi ý mặc định:
 - `ALG`, `SWE`, `SYS`, `AI` (explainer, code) → **Remotion**.
 - Myth vs Fact, Interview Q, tập ngắn cần làm nhanh → **Hyperframes**.
 - `EXP` incident story, tập flagship, mở đầu series → **Lemo Opuscar**.
+- **Ngoại lệ: chuỗi 210 tập công nghệ** (`series/tech-shorts/style.md`) dùng **Remotion cho cả 7 series, kể cả EXP**, để tiết kiệm thời gian và chi phí.
 
 ## Remotion
 

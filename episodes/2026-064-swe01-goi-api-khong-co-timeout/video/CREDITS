@@ -1,0 +1,20 @@
+CREDITS — SWE-01 "Gọi API không có timeout nguy hiểm thế nào?" (living-screencast)
+
+Engine và khung dựng
+- Mã dựng phim (engine.js, core/render, core/audio) từ thư viện Lemo Opuscar (~/lemo-opuscar), theo style `living-screencast` (Mascot Screencast) và mã demo của style này làm mẫu cấu trúc. Treatment, cảnh, mascot "Tiến" và giao diện là của tập này.
+- Chưa có xác nhận chính thức từ LemoLab; không ghi là sản phẩm hay được LemoLab duyệt.
+
+Font (SIL Open Font License 1.1; bản OFL ở video/fonts/OFL-*.txt; tải bằng video/tools/fonts.sh, không commit)
+- Inter (The Inter Project Authors, https://github.com/rsms/inter): chữ giao diện và phụ đề.
+- JetBrains Mono (JetBrains): code và bộ đếm; tắt ligature.
+
+Nhạc và âm thanh (CC0 1.0; lấy qua core/audio/sampler.py)
+- Versilian Community Sample Library (Versilian Studios), CC0 1.0: contrabass pizzicato, harp, xylophone, vibraphone (bowed), cajón, hi-hat.
+- VS Chamber Orchestra: Community Edition (Versilian Studios), CC0 1.0: piano upright ("Keys/Upright Nr1").
+- Xung vuông 25 % (chiptune), foley, nền phòng: tổng hợp bằng numpy trong video/mix.py, không dùng mẫu ngoài.
+
+Giọng đọc
+- VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy cục bộ; người dùng xác nhận được phép dùng (2026-11-27). Nhãn "Giọng đọc tạo bằng TTS (AI)" hiện ở cảnh cuối.
+
+Hình
+- Nhân vật Tiến, giao diện trình soạn code, terminal, mọi biểu tượng: vẽ bằng code cho tập này. Không có ảnh, logo hay UI của sản phẩm thật.
