@@ -1,0 +1,5 @@
+scheme: http | host: localhost | path: /index.html
+getaddrinfo -> 127.0.0.1
+connected
+status line: HTTP/1.1 200 OK
+body: <html><body>Xin chao</body></html>

@@ -1,0 +1,16 @@
+id: 2026-066-ai01-rag-tra-sach-truoc-khi-tra-loi
+title: "RAG là gì? Tra sách trước khi trả lời"
+pillar: AI            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: explainer            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi]
+stage: fact-check
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-11-28
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

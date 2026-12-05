@@ -54,6 +54,8 @@ idea → brief → research → script → FACT-CHECK GATE → storyboard → pr
 | Giọng văn, cấu trúc script, phụ đề         | `docs/05-style-guide.md`              |
 | Chọn công cụ (Remotion/Hyperframes/Lemo)   | `docs/06-tooling.md`                  |
 | Kiểm chứng, nguồn, ẩn danh hoá             | `docs/07-fact-check-protocol.md`      |
+| Research đã có / dùng lại nguồn            | `research-library/README.md` (catalog, topic-map, topics/) |
+| Chuỗi 210 tập công nghệ (ALG/SYS/SEC/SWE/IT/AI/EXP) | `backlog/ke_hoach_210_video_cong_nghe.md`, `series/tech-shorts/style.md` |
 | Thuật ngữ Việt–Anh                         | `docs/glossary.md`                    |
 | Vai trò các agent                          | `.claude/agents/*.md`                 |
 | Template từng bước                         | `templates/episode/`                  |

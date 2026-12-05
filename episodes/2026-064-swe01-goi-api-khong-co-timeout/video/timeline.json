@@ -1,0 +1,340 @@
+{
+ "dur": 82.36,
+ "bpm": 112,
+ "s16": 0.13392857142857142,
+ "K": {
+  "b1_8": 1.0714,
+  "b1_khongloi": 2.8125,
+  "b1_voquay": 3.4821,
+  "b1_chuyen": 4.5536,
+  "b2_goi": 6.1607,
+  "b2_server": 6.5625,
+  "b2_ketnoi": 7.0982,
+  "b2_khongtra": 7.6339,
+  "b2_con": 8.5714,
+  "b2_cho": 9.6429,
+  "b2_macdinh": 10.3125,
+  "b2_timeout": 10.9821,
+  "b2_gioihan": 12.1875,
+  "b3_req": 13.9286,
+  "b3_gannhu": 15.2679,
+  "b3_dat": 17.4107,
+  "b3_neukhong": 18.6161,
+  "b3_treo": 19.9554,
+  "b3_vohan": 21.1607,
+  "b4_request": 23.3036,
+  "b4_giu": 24.1071,
+  "b4_luong": 24.2411,
+  "b4_ketnoi": 24.6429,
+  "b4_nhieu": 25.4464,
+  "b4_can": 26.9196,
+  "b4_loi": 27.8571,
+  "b4_lanra": 28.2589,
+  "b4_hethong": 28.7946,
+  "b5_luong3": 30.0,
+  "b5_viec6": 30.6696,
+  "b5_server": 31.3393,
+  "b5_giay": 32.6786,
+  "b5_two": 33.0804,
+  "b5_moi": 33.4821,
+  "b5_luong3b": 35.0893,
+  "b5_viec3": 36.1607,
+  "b5_docach": 37.7679,
+  "b5_keo": 39.6429,
+  "b6_cach": 41.6518,
+  "b6_timeout": 43.125,
+  "b6_bang": 43.5268,
+  "b6_ba": 43.7946,
+  "b6_nam": 44.0625,
+  "b6_sodau": 44.8661,
+  "b6_ketnoi": 45.6696,
+  "b6_sosau": 46.4732,
+  "b6_server": 47.5446,
+  "b6_tinh": 48.75,
+  "b6_byte": 49.2857,
+  "b7_chaylai": 51.0268,
+  "b7_five": 52.0982,
+  "b7_requests": 52.9018,
+  "b7_rt": 53.5714,
+  "b7_chuongtrinh": 54.6429,
+  "b7_xuly": 55.8482,
+  "b7_thayvi": 56.7857,
+  "b7_conso": 58.125,
+  "b7_may": 58.5268,
+  "b8_timeout": 60.2679,
+  "b8_khongphai": 60.5357,
+  "b8_thoigian": 62.1429,
+  "b8_tinh": 62.6786,
+  "b8_server": 63.8839,
+  "b8_moi": 64.6875,
+  "b8_hai": 64.8214,
+  "b8_thi": 65.625,
+  "b8_du": 66.5625,
+  "b8_muoi": 67.5,
+  "b8_none": 68.4375,
+  "b8_chomai": 68.9732,
+  "b9_so": 69.9107,
+  "b9_giatri": 71.9196,
+  "b9_con": 73.2589,
+  "b9_loigoi": 73.6607,
+  "b9_dat": 74.5982,
+  "b9_timeout": 74.8661,
+  "b9_dung": 75.5357,
+  "b9_khongai": 76.7411,
+  "beat1": 0.0,
+  "beat1_end": 5.6,
+  "beat2": 5.9,
+  "beat2_end": 13.18,
+  "beat3": 13.48,
+  "beat3_end": 21.56,
+  "beat4": 21.86,
+  "beat4_end": 29.38,
+  "beat5": 29.68,
+  "beat5_end": 40.8,
+  "beat6": 41.7,
+  "beat6_end": 49.62,
+  "beat7": 51.02,
+  "beat7_end": 59.66,
+  "beat8": 59.96,
+  "beat8_end": 69.64,
+  "beat9": 69.94,
+  "beat9_end": 77.46,
+  "beat10": 78.06,
+  "beat10_end": 80.86,
+  "click": 49.78
+ },
+ "cues": [
+  {
+   "t0": 0.04,
+   "text": "Dòng code này chạy đã\n8 giây mà vẫn chưa xong.",
+   "beat": 1,
+   "t1": 2.16,
+   "burn": true
+  },
+  {
+   "t0": 2.16,
+   "text": "Không lỗi, chỉ có\nvòng quay xoay mãi.",
+   "beat": 1,
+   "t1": 4.1,
+   "burn": true
+  },
+  {
+   "t0": 4.1,
+   "text": "Chuyện gì đang xảy ra?",
+   "beat": 1,
+   "t1": 5.9,
+   "burn": true
+  },
+  {
+   "t0": 5.9,
+   "text": "Mình gọi tới một server nhận\nkết nối nhưng không trả lời.",
+   "beat": 2,
+   "t1": 8.74,
+   "burn": true
+  },
+  {
+   "t0": 8.74,
+   "text": "Còn requests cứ ngồi chờ,\nvì mặc định không có timeout,",
+   "beat": 2,
+   "t1": 11.2,
+   "burn": true
+  },
+  {
+   "t0": 11.2,
+   "text": "tức là không giới\nhạn thời gian chờ.",
+   "beat": 2,
+   "t1": 13.48,
+   "burn": true
+  },
+  {
+   "t0": 13.48,
+   "text": "Tài liệu requests\nnói rõ: gần như mọi",
+   "beat": 3,
+   "t1": 15.52,
+   "burn": true
+  },
+  {
+   "t0": 15.52,
+   "text": "request ở production\nđều nên đặt timeout.",
+   "beat": 3,
+   "t1": 17.6,
+   "burn": true
+  },
+  {
+   "t0": 17.6,
+   "text": "Nếu không, chương trình có thể\ntreo rất lâu, thậm chí vô hạn.",
+   "beat": 3,
+   "t1": 21.86,
+   "burn": true
+  },
+  {
+   "t0": 21.86,
+   "text": "Vì sao nguy hiểm? Request đang\nchờ vẫn giữ luồng và kết nối.",
+   "beat": 4,
+   "t1": 24.8,
+   "burn": true
+  },
+  {
+   "t0": 24.8,
+   "text": "Nhiều request cùng chờ\nthì tài nguyên cạn dần,",
+   "beat": 4,
+   "t1": 27.08,
+   "burn": true
+  },
+  {
+   "t0": 27.08,
+   "text": "và lỗi có thể lan\nra cả hệ thống.",
+   "beat": 4,
+   "t1": 29.68,
+   "burn": true
+  },
+  {
+   "t0": 29.68,
+   "text": "Thử với 3 luồng và 6 việc,\nserver vẫn im lặng.",
+   "beat": 5,
+   "t1": 32.04,
+   "burn": true
+  },
+  {
+   "t0": 32.04,
+   "text": "Ở giây thứ 2,\nmới có 3 việc được chạy.",
+   "beat": 5,
+   "t1": 34.44,
+   "burn": true
+  },
+  {
+   "t0": 34.44,
+   "text": "3 luồng đều bị giữ,\n3 việc còn lại xếp hàng.",
+   "beat": 5,
+   "t1": 37.06,
+   "burn": true
+  },
+  {
+   "t0": 37.06,
+   "text": "Đó là cách một\nrequest chờ lâu có",
+   "beat": 5,
+   "t1": 39.04,
+   "burn": true
+  },
+  {
+   "t0": 39.04,
+   "text": "thể kéo theo cả\nnhững việc khác.",
+   "beat": 5,
+   "t1": 41.2,
+   "burn": true
+  },
+  {
+   "t0": 41.7,
+   "text": "Cách sửa chỉ là một tham\nsố: timeout bằng (3, 5).",
+   "beat": 6,
+   "t1": 44.02,
+   "burn": true
+  },
+  {
+   "t0": 44.02,
+   "text": "Số đầu là thời\ngian chờ kết nối.",
+   "beat": 6,
+   "t1": 46.122,
+   "burn": true
+  },
+  {
+   "t0": 46.122,
+   "text": "Số sau là thời gian chờ server",
+   "beat": 6,
+   "t1": 47.922,
+   "burn": true
+  },
+  {
+   "t0": 47.922,
+   "text": "gửi dữ liệu,\ntính giữa các byte.",
+   "beat": 6,
+   "t1": 49.98,
+   "burn": true
+  },
+  {
+   "t0": 51.02,
+   "text": "Chạy lại: sau khoảng 5 giây,\nrequests ném ra ReadTimeout.",
+   "beat": 7,
+   "t1": 53.8,
+   "burn": true
+  },
+  {
+   "t0": 53.8,
+   "text": "Chương trình biết có chuyện và\nxử lý được, thay vì đứng im.",
+   "beat": 7,
+   "t1": 57.14,
+   "burn": true
+  },
+  {
+   "t0": 57.14,
+   "text": "Con số này mình\nđo trên một máy.",
+   "beat": 7,
+   "t1": 59.96,
+   "burn": true
+  },
+  {
+   "t0": 59.96,
+   "text": "Nhưng timeout không phải\ngiới hạn tổng thời gian.",
+   "beat": 8,
+   "t1": 62.14,
+   "burn": true
+  },
+  {
+   "t0": 62.14,
+   "text": "Thời gian chờ đọc\ntính giữa các byte.",
+   "beat": 8,
+   "t1": 63.94,
+   "burn": true
+  },
+  {
+   "t0": 63.94,
+   "text": "Server nhỏ giọt\nmỗi 2 giây một byte",
+   "beat": 8,
+   "t1": 65.9,
+   "burn": true
+  },
+  {
+   "t0": 65.9,
+   "text": "thì không lỗi,\ndù cả request chạy tới",
+   "beat": 8,
+   "t1": 67.7,
+   "burn": true
+  },
+  {
+   "t0": 67.7,
+   "text": "10 giây. Truyền None\nthì cũng chờ mãi.",
+   "beat": 8,
+   "t1": 69.94,
+   "burn": true
+  },
+  {
+   "t0": 69.94,
+   "text": "Số (3, 5) chỉ là ví dụ,\ngiá trị đúng tuỳ dịch vụ.",
+   "beat": 9,
+   "t1": 72.7,
+   "burn": true
+  },
+  {
+   "t0": 72.7,
+   "text": "Còn với mỗi lời gọi mạng,\nhãy đặt timeout rõ ràng,",
+   "beat": 9,
+   "t1": 75.28,
+   "burn": true
+  },
+  {
+   "t0": 75.28,
+   "text": "đừng để code chờ\nmãi mà không ai hay.",
+   "beat": 9,
+   "t1": 77.84,
+   "burn": true
+  },
+  {
+   "t0": 78.06,
+   "t1": 81.46,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

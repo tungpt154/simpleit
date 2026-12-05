@@ -1,0 +1,11 @@
+6 | Nghi phep: nhan vien duoc nghi 12 ngay phep moi nam.
+0 | VPN: bat VPN truoc khi truy cap he thong noi bo.
+2 | Mat khau: doi mat khau moi 90 ngay.
+0 | Ho tro: gui yeu cau qua cong ticket noi bo.
+---
+Chi tra loi dua tren tai lieu sau. Neu khong co, noi khong biet.
+Tai lieu:
+- Nghi phep: nhan vien duoc nghi 12 ngay phep moi nam.
+Cau hoi: Moi nam duoc nghi bao nhieu ngay phep?
+
+(Buoc cuoi: gui prompt nay cho mo hinh. Toy nay khong goi mo hinh.)

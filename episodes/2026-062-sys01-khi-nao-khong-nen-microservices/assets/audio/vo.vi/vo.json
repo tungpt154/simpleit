@@ -1,0 +1,154 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 87.2,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–6s",
+      "text": "Giả sử một app nhỏ bị tách thành 12 service. Gọi hàm giờ thành gọi qua mạng, và lỗi nằm ở đâu, rất khó lần ra.",
+      "tts_text": "Giả sử một áp nhỏ bị tách thành mười hai service. Gọi hàm giờ thành gọi qua mạng, và lỗi nằm ở đâu, rất khó lần ra.",
+      "start": 0.0,
+      "duration": 6.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "áp",
+          "app"
+        ],
+        [
+          "hàm giờ",
+          "hamster"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "6–14s",
+      "text": "Microservices là chia ứng dụng thành các service nhỏ, mỗi service chạy tiến trình riêng, gọi nhau qua API. Lợi ích có thật: triển khai độc lập.",
+      "tts_text": "Microservices là chia ứng dụng thành các service nhỏ, mỗi service chạy tiến trình riêng, gọi nhau qua ây-pi-ai. Lợi ích có thật: triển khai độc lập.",
+      "start": 6.46,
+      "duration": 8.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ây pi ai",
+          "api"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "14–26s",
+      "text": "Cái giá: gọi qua mạng tốn hơn gọi hàm và có thể lỗi, dữ liệu khó nhất quán, phải vận hành nhiều thành phần. Log một yêu cầu rải ở nhiều service, phải ghép lại. Mình chơi bốn vòng nhé, phán quyết là cách mình rút ra từ các tài liệu.",
+      "tts_text": "Cái giá: gọi qua mạng tốn hơn gọi hàm và có thể lỗi, dữ liệu khó nhất quán, phải vận hành nhiều thành phần. Log một yêu cầu rải ở nhiều service, phải ghép lại. Mình chơi bốn vòng nhé, phán quyết là cách mình rút ra từ các tài liệu.",
+      "start": 14.84,
+      "duration": 12.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "log",
+          "lọc"
+        ],
+        [
+          "rải",
+          "giải"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "26–35s",
+      "text": "Vòng 1: đội chưa quen hệ phân tán. Tài liệu kiến trúc của hãng cloud nói: cần văn hoá DevOps trưởng thành, gồm cả triển khai và giám sát hệ thống tốt. Nếu chưa có, theo mình: chưa nên!",
+      "tts_text": "Vòng một: đội chưa quen hệ phân tán. Tài liệu kiến trúc của hãng cờ-lao nói: cần văn hoá đép ốp trưởng thành, gồm cả triển khai và giám sát hệ thống tốt. Nếu chưa có, theo mình: chưa nên!",
+      "start": 27.38,
+      "duration": 9.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cờ",
+          "cửa"
+        ],
+        [
+          "đép",
+          "đẹp"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "35–43s",
+      "text": "Vòng 2: chưa hiểu rõ nghiệp vụ. Ranh giới service dễ lệch, và theo Fowler, chuyển chức năng giữa service khó hơn nhiều so với monolith. Theo mình: chưa nên!",
+      "tts_text": "Vòng hai: chưa hiểu rõ nghiệp vụ. Ranh giới service dễ lệch, và theo Fowler, chuyển chức năng giữa service khó hơn nhiều so với monolith. Theo mình: chưa nên!",
+      "start": 37.52,
+      "duration": 8.96,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "ranh",
+          "danh"
+        ],
+        [
+          "lệch",
+          "lạch"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "43–50s",
+      "text": "Vòng 3: sản phẩm mới, chưa chắc có người dùng. Đây là ý kiến, không phải định luật: Fowler khuyên bắt đầu bằng monolith, dù giới kiến trúc chưa thống nhất.",
+      "tts_text": "Vòng ba: sản phẩm mới, chưa chắc có người dùng. Đây là ý kiến, không phải định luật: Fowler khuyên bắt đầu bằng monolith, dù giới kiến trúc chưa thống nhất.",
+      "start": 46.78,
+      "duration": 7.52,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 7,
+      "planned": "50–58s",
+      "text": "Vòng 4: domain nghiệp vụ phức tạp, thay đổi thường xuyên, đội đủ năng lực vận hành. Theo bảng chọn kiến trúc của hãng cloud, microservices hợp. Theo mình: nên cân nhắc!",
+      "tts_text": "Vòng bốn: domain nghiệp vụ phức tạp, thay đổi thường xuyên, đội đủ năng lực vận hành. Theo bảng chọn kiến trúc của hãng cờ-lao, microservices hợp. Theo mình: nên cân nhắc!",
+      "start": 54.6,
+      "duration": 8.88,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "đội",
+          "đổi"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "58–66s",
+      "text": "Chưa chắc? Fowler gợi ý: vẫn một monolith, nhưng chia module rõ ràng. Theo mình, cách này không đảm bảo tách sau sẽ dễ, nhưng giữ hệ thống đơn giản chừng nào còn được.",
+      "tts_text": "Chưa chắc? Fowler gợi ý: vẫn một monolith, nhưng chia mô-đun rõ ràng. Theo mình, cách này không đảm bảo tách sau sẽ dễ, nhưng giữ hệ thống đơn giản chừng nào còn được.",
+      "start": 63.78,
+      "duration": 8.48,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 9,
+      "planned": "66–76s",
+      "text": "Tài liệu kiến trúc của hãng cloud viết: mỗi service đơn giản hơn, nhưng cả hệ thống phức tạp hơn so với monolith tương đương. Theo mình, microservices không tệ: đúng chỗ thì tốt, sai chỗ thì đắt.",
+      "tts_text": "Tài liệu kiến trúc của hãng cờ-lao viết: mỗi service đơn giản hơn, nhưng cả hệ thống phức tạp hơn so với monolith tương đương. Theo mình, microservices không tệ: đúng chỗ thì tốt, sai chỗ thì đắt.",
+      "start": 73.16,
+      "duration": 10.64,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 84.4,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

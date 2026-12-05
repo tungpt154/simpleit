@@ -1,0 +1,21 @@
+# Từ điển riêng SWE-01: cột VO của script viết số bằng chữ số (phụ đề hiện số), TTS đọc theo cột tts. Ghi đè từ điển chung. Cụm dài khớp trước.
+term	tts	status	note
+timeout	tham-ao	ear?	theo series/dinh-sinh/pronunciation.tsv (2026-10-26): đọc như "tham ao"; cần nghe lại
+ReadTimeout	rít tham-ao	ear?	tên ngoại lệ; tách "Read" + "timeout"; cần nghe
+requests		ok	giữ nguyên cách đọc tiếng Anh (chọn R1_0, 2026-12-01)
+request	ri-quét	ok	từ điển chung
+get	gét	ear?	chỉ xuất hiện trong chữ trên hình; VO không đọc, giữ để phòng
+None	none	ear?	chọn N5_1 (2026-12-01); viết thường "none"
+byte	bai	ear?	cần nghe
+production	prô-đắc-sần	ear?	cần nghe
+server	xơ-vờ	ear?	từ điển chung ghi ok (giữ nguyên); đổi lại nếu nghe ổn
+code		ok	từ điển chung
+(3, 5)	ba, năm	ok	cặp (kết nối, đọc)
+8 giây	tám giây	ok
+5 giây	năm giây	ok
+10 giây	mười giây	ok
+mỗi 2 giây	mỗi hai giây	ok
+thứ 2	thứ hai	ok	giây thứ 2
+3 luồng	ba luồng	ok
+6 việc	sáu việc	ok
+3 việc	ba việc	ok

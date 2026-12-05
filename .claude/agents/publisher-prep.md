@@ -30,5 +30,10 @@ Bạn chuẩn bị nội dung đăng bài. Đọc `CLAUDE.md`, `docs/01-editoria
 - Checklist nghe lấy timestamp từ `assets/audio/vo.vi/vo.json` của bản hiện hành, đối chiếu storyboard; không chép mốc lịch sử trong QA hoặc mốc ước lượng của script. Tách số đo bản mới khỏi báo cáo hash cũ; chưa đo/kiểm link thì ghi rõ, không suy từ tập mẫu.
 - Sau khi viết, người điều phối phải rà chéo đủ và đúng thứ tự các mục như ds39; chân mô tả đủ 4 lần/file, URL ⊂ `sources.md`, gate khớp `status.yaml`, hashtag đúng quy ước.
 
+## Chuẩn `publish.md` của chuỗi 210 tập công nghệ (người dùng yêu cầu 2026-11-28)
+- Cấu trúc đầy đủ như chuẩn Đình Sinh ở trên, nhưng **chân mô tả, hashtag và quy ước** lấy từ `series/tech-shorts/publish-notes.md`, KHÔNG dùng dòng "làng hư cấu" hay `#chuyenlangdinhsinh`.
+- Không đưa mã tập (ALG-01…) vào tiêu đề hay caption. Số viết bằng chữ số. Tập tiếp theo lấy từ `backlog/ke_hoach_210_video_cong_nghe.md` theo lịch đăng xoay vòng (§9).
+- File và thông số lấy từ `exports/` và `qa.md` của bản hiện hành. Chú ý: một tập có thể có nhiều lần QA (bản cũ / bản mới), chỉ dùng lần mới nhất.
+
 ## Không được
 - Đăng bài, gọi API của nền tảng, hoặc dùng credentials. Publish là việc của con người.

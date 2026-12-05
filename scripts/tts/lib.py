@@ -28,6 +28,7 @@ def read_vo_beats(script_path: Path) -> list[dict]:
         vo = cols[2]
         vo = vo.replace("*(tiếng mõ)*", "").replace("**", "").replace("*", "")
         vo = re.sub(r"\s+", " ", vo).strip()
+        vo = re.sub(r"\s*\(\d+\)$", "", vo)  # số đếm âm tiết "(23)" ở cuối nhịp là ghi chú của người viết, không phải lời đọc
         beats.append({"beat": int(m.group(1)), "time": cols[1], "vo": vo})
     return beats
 
@@ -52,7 +53,7 @@ def apply_lexicon(text: str, pairs: list[tuple[str, str]]) -> str:
     """Thay thuật ngữ bằng cách viết dành cho TTS. Khớp không phân biệt hoa thường, theo ranh giới từ, cụm dài trước."""
     placeholders: dict[str, str] = {}
     for i, (term, tts) in enumerate(pairs):
-        key = f"\u0001{i}\u0002"
+        key = f"\u0001Q{i}Q\u0002"  # chữ bao quanh số: khoá không còn khớp luật số thuần (lỗi cũ: "DevOps"→khoá 12→"mười hai")
         pat = re.compile(r"(?<![\w\-])" + re.escape(term).replace(r"\ ", r"[\s\-]") + r"(?![\w\-])", re.IGNORECASE)
         if pat.search(text):
             text = pat.sub(key, text)
