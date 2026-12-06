@@ -1,0 +1,20 @@
+tiny ids: [7, 3, 9, 3, 5, 7]
+nested: duplicates [3, 7] comparisons 15
+set:    duplicates [3, 7] lookups 6
+measured unique n=100: nested comparisons=4950, set lookups=100
+measured unique n=1000: nested comparisons=499500, set lookups=1000
+formula n=1000: pairs=499500  vs lookups=1000  ratio=499.5
+formula n=1000000: pairs=499999500000  vs lookups=1000000  ratio=499999.5
+unhashable: list -> unhashable type: 'list'
+unhashable: dict -> unhashable type: 'dict'
+unhashable: set -> unhashable type: 'set'
+tuple containing list: unhashable type: 'list'
+{1, 1.0, True} -> {1}
+all-same-hash: 1000 inserts -> __eq__ calls = 605201
+sys.getsizeof list(1M ints) container only: 8000056 bytes
+sys.getsizeof set(1M ints)  container only: 33554648 bytes
+set method, n=1,000,000 random ids in [0,1e9): 0.104 s, duplicates found=488
+nested method, n=3,000: 0.173 s (4498500 comparisons)
+extrapolated nested n=1,000,000 at the same rate: ~19197 s (estimate, not measured)
+python 3.9.6
+OK

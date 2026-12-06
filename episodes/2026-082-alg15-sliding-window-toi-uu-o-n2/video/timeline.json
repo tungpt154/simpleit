@@ -1,0 +1,309 @@
+{
+ "dur": 73.81,
+ "K": {
+  "b1_100": 0.28,
+  "b1_50": 2.26,
+  "b1_lai": 3.78,
+  "b1_25": 4.78,
+  "b1_cong": 6.14,
+  "b1_chua": 7.54,
+  "b1_150": 7.9,
+  "b1_vd": 9.66,
+  "b2_6": 11.54,
+  "b2_3": 12.88,
+  "b2_4": 14.02,
+  "b2_lon": 14.9,
+  "b2_9": 15.4,
+  "b2_thang": 16.06,
+  "b2_cong": 17.32,
+  "b3_chung": 19.66,
+  "b3_truot": 20.9,
+  "b3_them": 21.56,
+  "b3_mat": 22.5,
+  "b3_vay": 23.86,
+  "b3_cong": 24.78,
+  "b3_tru": 25.6,
+  "b4_dong": 27.14,
+  "b4_tai": 28.68,
+  "b4_ten": 30.54,
+  "b5_nk": 32.52,
+  "b5_n2": 33.56,
+  "b5_nua": 35.84,
+  "b5_truot": 37.78,
+  "b5_sau": 38.68,
+  "b5_hai": 39.32,
+  "b5_kphu": 40.38,
+  "b5_tong": 41.32,
+  "b6_nho": 42.6,
+  "b6_6": 43.94,
+  "b6_ca": 45.02,
+  "b6_loi": 46.66,
+  "b7_cong": 48.8,
+  "b7_doan": 50.74,
+  "b7_dai": 51.72,
+  "b7_gia": 52.4,
+  "b7_nhu": 54.5,
+  "b7_am": 55.94,
+  "b7_on": 56.38,
+  "b7_con": 57.08,
+  "b7_mach": 57.26,
+  "b7_khi": 59.1,
+  "b7_chi": 60.66,
+  "b7_bai": 62.96,
+  "b8_dung": 64.79,
+  "b8_chi": 66.91,
+  "b8_khi": 68.07,
+  "b8_phep": 68.93,
+  "b9_follow": 69.81,
+  "b7_on_end": 57.02,
+  "beat1": 0.0,
+  "beat1_end": 10.64,
+  "beat2": 10.94,
+  "beat2_end": 18.14,
+  "beat3": 18.44,
+  "beat3_end": 26.6,
+  "beat4": 26.9,
+  "beat4_end": 31.7,
+  "beat5": 32.0,
+  "beat5_end": 42.0,
+  "beat6": 42.3,
+  "beat6_end": 48.3,
+  "beat7": 48.6,
+  "beat7_end": 63.87,
+  "beat8": 64.17,
+  "beat8_end": 69.21,
+  "beat9": 69.81,
+  "beat9_end": 72.61,
+  "sil1_a": 56.6,
+  "sil1_b": 57.05,
+  "sil2_a": 63.76,
+  "sil2_b": 64.2,
+  "dur": 73.81,
+  "end": 73.81,
+  "tts0": 70.01,
+  "peel7b": 56.83
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.74,
+   "text": "Mảng 100.000 số. Tìm tổng\nlớn nhất của 50.000 số",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.78,
+   "t1": 6.04,
+   "text": "liền nhau. Tính lại từng đoạn:\ngần 2,5 tỉ phép cộng.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 6.08,
+   "t1": 8.88,
+   "text": "Cộng số mới, trừ số cũ:\nchưa tới 150 nghìn phép cộng,",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 8.92,
+   "t1": 10.9,
+   "text": "trừ. Đều là ví dụ giả định.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 10.94,
+   "t1": 13.82,
+   "text": "Ví dụ nhỏ: 6 số, mỗi cửa sổ\nlà 3 số liền nhau.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 13.86,
+   "t1": 15.96,
+   "text": "Có 4 cửa sổ, lớn nhất là 9.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 16.0,
+   "t1": 18.4,
+   "text": "Cách thẳng: cửa sổ nào cũng\ncộng lại từ đầu.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 18.44,
+   "t1": 20.8,
+   "text": "Nhưng hai cửa sổ kề nhau\nchung k trừ 1 số.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 20.84,
+   "t1": 23.76,
+   "text": "Trượt một bước chỉ thêm một\nsố ở cuối và mất một số ở đầu.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 23.8,
+   "t1": 26.86,
+   "text": "Vậy đừng cộng lại: cộng\nsố mới, trừ số vừa rời đi.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 26.9,
+   "t1": 28.58,
+   "text": "Trong code chỉ là một dòng.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 28.62,
+   "t1": 30.44,
+   "text": "Tài liệu Python cũng có công\nthức cùng ý,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 30.48,
+   "t1": 31.96,
+   "text": "tên moving_average.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 32.0,
+   "t1": 35.74,
+   "text": "Tính lại là O(n·k), chỉ thành\nO(n²) khi k tỉ lệ với n,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 35.78,
+   "t1": 37.68,
+   "text": "như k cỡ nửa n ở ví dụ đầu.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 37.72,
+   "t1": 40.28,
+   "text": "Cửa sổ trượt: sau cửa sổ đầu,\nmỗi bước 2 phép,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 40.32,
+   "t1": 42.26,
+   "text": "không phụ thuộc k:\ntổng cỡ n.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 42.3,
+   "t1": 43.84,
+   "text": "Mảng nhỏ thì chưa thấy lợi:",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 43.88,
+   "t1": 46.56,
+   "text": "6 số ở trên, cả hai cách\nđều 8 phép.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 46.6,
+   "t1": 48.56,
+   "text": "Lợi ích lộ ra khi n và k lớn.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 48.6,
+   "t1": 50.78,
+   "text": "Cách cộng mới, trừ cũ dùng\nđược khi cửa sổ là đoạn",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 50.82,
+   "t1": 52.3,
+   "text": "liên tiếp, độ dài cố định,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 52.34,
+   "t1": 54.4,
+   "text": "và giá trị cập nhật được\nbằng thêm rồi bỏ,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 54.44,
+   "t1": 56.98,
+   "text": "như tổng hay trung bình.\nSố âm vẫn ổn.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 57.02,
+   "t1": 59.0,
+   "text": "Còn max của cửa sổ thì\nkhông trừ được:",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 59.04,
+   "t1": 60.56,
+   "text": "khi số lớn nhất rời đi,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 60.6,
+   "t1": 64.13,
+   "text": "chỉ từ max cũ thì không biết\nmax mới. Bài đó cần cách khác.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 64.17,
+   "t1": 66.81,
+   "text": "Tóm lại: đừng tính lại phần\nchung giữa hai cửa sổ.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 66.85,
+   "t1": 69.77,
+   "text": "Chỉ cập nhật phần thay đổi,\nkhi bài toán cho phép.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 69.81,
+   "t1": 73.21,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 9,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   56.6,
+   57.05
+  ],
+  [
+   63.76,
+   64.2
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

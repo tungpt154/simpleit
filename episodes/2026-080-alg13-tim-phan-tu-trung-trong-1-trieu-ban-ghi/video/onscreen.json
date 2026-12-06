@@ -1,0 +1,95 @@
+{
+ "formula": "n(n-1)/2",
+ "code1": [
+  "ids = [7, 3, 9, 3, 5, 7]",
+  "",
+  "# cach 1: so sanh moi cap",
+  "pairs = 0",
+  "for i in range(len(ids)):",
+  "    for j in range(i + 1, len(ids)):",
+  "        pairs += 1",
+  "        if ids[i] == ids[j]:",
+  "            print(\"trung:\", ids[i])"
+ ],
+ "code2": [
+  "ids = [7, 3, 9, 3, 5, 7]",
+  "",
+  "# cach 2: dung set",
+  "seen = set()",
+  "for x in ids:",
+  "    if x in seen:",
+  "        print(\"trung:\", x)",
+  "    seen.add(x)"
+ ],
+ "code6": [
+  "ids = [7, 3, 9, 3, 5, 7]",
+  "seen_list = []",
+  "dups = []",
+  "for x in ids:",
+  "    if x in seen_list:",
+  "        print(\"trung:\", x)",
+  "        dups.append(x)",
+  "    seen_list.append(x)"
+ ],
+ "res1": [
+  "trung: 7",
+  "trung: 3"
+ ],
+ "res2": [
+  "trung: 3",
+  "trung: 7"
+ ],
+ "last": "so cap: 15 | so lan tra set: 6",
+ "ids": [
+  7,
+  3,
+  9,
+  3,
+  5,
+  7
+ ],
+ "pairs6": 15,
+ "pairsN": "499.999.500.000",
+ "lookN": "1.000.000",
+ "table": [
+  [
+   "n = 6",
+   "15 cặp"
+  ],
+  [
+   "n = 1.000",
+   "499.500"
+  ],
+  [
+   "n = 1.000.000",
+   "499.999.500.000"
+  ]
+ ],
+ "list_bytes": "8.000.056",
+ "set_bytes": "33.554.648",
+ "gl": 8000056,
+ "gs": 33554648,
+ "mem_list": "list 1.000.000 int: 8.000.056 byte",
+ "mem_set": "set 1.000.000 int: 33.554.648 byte",
+ "big_line": "1.000.000 id → 1.000.000 lần tra",
+ "te_in": "{[1, 2]}",
+ "te_out": "TypeError: unhashable type: 'list'",
+ "set_in": "{1, 1.0, True}",
+ "set_out": "{1}",
+ "ne1": "\"a\" != \"A\"",
+ "ne2": "\"a\" != \"a \"",
+ "outro_words": [
+  "Follow",
+  "kênh",
+  "và",
+  "ấn",
+  "thích",
+  "để",
+  "không",
+  "bỏ",
+  "lỡ",
+  "video",
+  "mới!"
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

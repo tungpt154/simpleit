@@ -1,0 +1,22 @@
+# Từ điển riêng SYS-21: cột VO của script viết số bằng chữ số (phụ đề hiện số), TTS đọc theo cột tts. Ghi đè từ điển chung.
+term	tts	status	note
+example.com/aB3dE9x	ex-am-pồ chấm com gạch chéo a bi ba đi e chín ích	ear?	beat 1; cần nghe
+URL	u a eo	ear?	nhiều beat
+ID	ai đi	ear?	beat 4
+HTTP	hát tê tê pê	ear?	beat 7
+base62	bây sáu mươi hai	ear?	beat 4
+server	sơ-vơ	ear?	beat 4, 7
+redirect	redirect	ear?	beat 7; giữ nguyên chữ, TTS đọc tiếng Anh (Whisper nghe đúng)
+cache	cache	ear?	beat 7, 8; giữ nguyên chữ, TTS đọc tiếng Anh (Whisper nghe đúng)
+token	token	ear?	beat 9; giữ nguyên chữ, TTS đọc tiếng Anh (Whisper nghe đúng)
+brute-force	brute-force	ear?	beat 9; giữ nguyên chữ, TTS đọc tiếng Anh (Whisper nghe đúng)
+62	sáu mươi hai	ok	beat 3
+3,5	ba phẩy năm	ok	beat 3
+7	bảy	ok	beat 3, 4, 5
+10	mười	ok	beat 5
+15	mười lăm	ok	beat 5
+301	ba trăm linh một	ok	beat 7
+302	ba trăm linh hai	ok	beat 7
+2016	hai nghìn không trăm mười sáu	ok	beat 9
+5	năm	ok	beat 9
+6	sáu	ok	beat 9

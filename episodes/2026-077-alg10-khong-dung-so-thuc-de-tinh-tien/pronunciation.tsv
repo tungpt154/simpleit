@@ -1,0 +1,33 @@
+# Từ điển riêng ALG-10: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ. Ghi đè từ điển chung. Chưa nghe thử. Khớp theo cụm dài trước (0.10 trước 0.1; 1.000.000 trước 0.).
+term	tts	status	note
+1.000.000	một triệu	ear?	nhịp 3
+100000	một trăm nghìn	ear?	nhịp 3
+0.10	không phẩy mười	ear?	nhịp 3; hoặc "không phẩy một không", nghe thử
+0.1	không phẩy một	ear?	nhịp 1, 2, 5
+0.3	không phẩy ba	ear?	nhịp 1, 5
+19.99	mười chín phẩy chín mươi chín	ear?	nhịp 4
+1999	một nghìn chín trăm chín mươi chín	ear?	nhịp 4
+7.325	bảy phẩy ba trăm hai mươi lăm	ear?	nhịp 7
+7.33	bảy phẩy ba mươi ba	ear?	nhịp 7
+7.32	bảy phẩy ba mươi hai	ear?	nhịp 7
+nhân 100	nhân một trăm	ear?	nhịp 8
+ISO 4217	ai ét ô bốn nghìn hai trăm mười bảy	ear?	nhịp 8; có thể đọc "bốn hai một bảy", nghe thử
+về 2 chữ số	về hai chữ số	ear?	nhịp 6
+có 2 chữ số	có hai chữ số	ear?	nhịp 8
+có 0,	có không,	ear?	nhịp 8 (VND và JPY có 0)
+có 3.	có ba.	ear?	nhịp 8 (KWD có 3)
+lệch 1 cent	lệch một xen	ear?	nhịp 7
+cent	xen	ear?	nhịp 4, 7
+HALF_UP	hốp úp	ear?	nhịp 7, tên mode ROUND_HALF_UP; có thể giữ nguyên chữ
+DOWN	đao	ear?	nhịp 7, tên mode ROUND_DOWN; có thể giữ nguyên chữ
+USD	u ét đê	ear?	nhịp 8, đọc theo chữ cái
+EUR	e u a	ear?	nhịp 8, đọc theo chữ cái
+VND	vê en đê	ear?	nhịp 8
+JPY	giây pi quai	ear?	nhịp 8, đọc theo chữ cái
+KWD	ca đáp-liu đê	ear?	nhịp 8, đọc theo chữ cái
+quantize	quan-tai	ear?	nhịp 6; có thể giữ nguyên chữ
+Decimal	đê-xi-mồ	ear?	nhịp 5, 6, 9; có thể giữ nguyên chữ
+float	phờ-lốt	ear?	nhịp 2, 3, 5; có thể giữ nguyên chữ
+bug	bắc	ear?	nhịp 2
+False	phôn	ear?	nhịp 1
+Python	Python	ear?	giữ nguyên chữ

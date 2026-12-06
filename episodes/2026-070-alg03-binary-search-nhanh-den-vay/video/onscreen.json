@@ -1,0 +1,150 @@
+{
+ "code": [
+  "def find(a, x):",
+  "  low, high = 0, len(a) - 1",
+  "  while low <= high:",
+  "    mid = (low + high) // 2",
+  "    if a[mid] == x:",
+  "      return mid",
+  "    if a[mid] < x:",
+  "      low = mid + 1",
+  "    else:",
+  "      high = mid - 1",
+  "  return -1"
+ ],
+ "a16": [
+  "2",
+  "5",
+  "8",
+  "11",
+  "14",
+  "17",
+  "20",
+  "23",
+  "26",
+  "29",
+  "32",
+  "35",
+  "38",
+  "41",
+  "44",
+  "47"
+ ],
+ "x": "38",
+ "steps": [
+  {
+   "k": 1,
+   "low": 0,
+   "high": 15,
+   "mid": 7,
+   "v": 23,
+   "rel": "<",
+   "act": "low = mid + 1",
+   "bar": "low=0 high=15 mid=7",
+   "result": "a[mid]=23 < 38 → low = mid + 1"
+  },
+  {
+   "k": 2,
+   "low": 8,
+   "high": 15,
+   "mid": 11,
+   "v": 35,
+   "rel": "<",
+   "act": "low = mid + 1",
+   "bar": "low=8 high=15 mid=11 · 35 < 38"
+  },
+  {
+   "k": 3,
+   "low": 12,
+   "high": 15,
+   "mid": 13,
+   "v": 41,
+   "rel": ">",
+   "act": "high = mid - 1",
+   "bar": "low=12 high=15 mid=13 · 41 > 38"
+  },
+  {
+   "k": 4,
+   "low": 12,
+   "high": 12,
+   "mid": 12,
+   "v": 38,
+   "rel": "=",
+   "act": "tim thay",
+   "bar": "low=12 high=12 mid=12 · 38 = 38 → thấy"
+  }
+ ],
+ "chain": "Khoảng cần xét trước mỗi bước: 16 → 8 → 4 → 1",
+ "seq13": 13,
+ "bin4": 4,
+ "chip_bin": "chia đôi: 4 lần",
+ "chip_seq": "tuần tự: 13 lần",
+ "N": "1.000.000",
+ "binN": "20",
+ "table": [
+  {
+   "n": "16",
+   "seq": "16",
+   "bin": "5",
+   "formula_only": false
+  },
+  {
+   "n": "1.000",
+   "seq": "1.000",
+   "bin": "10",
+   "formula_only": false
+  },
+  {
+   "n": "1.000.000",
+   "seq": "1.000.000",
+   "bin": "20",
+   "formula_only": false
+  },
+  {
+   "n": "1.000.000.000",
+   "seq": "1.000.000.000",
+   "bin": "30",
+   "formula_only": true
+  }
+ ],
+ "bound": "2^19 = 524.288 < 1.000.000 < 2^20 = 1.048.576",
+ "note_worst": "20 là trường hợp xấu nhất; tìm 38 chỉ cần 4",
+ "idx38": "12",
+ "bisect_call": "bisect_left(a, 38)",
+ "unsorted": "[8, 2, 14, 5, 11, 17, 20, 23]",
+ "unsorted_list": [
+  "8",
+  "2",
+  "14",
+  "5",
+  "11",
+  "17",
+  "20",
+  "23"
+ ],
+ "miss": [
+  "8",
+  "14"
+ ],
+ "miss_txt": "find bỏ sót: 8 và 14",
+ "cnt20": 20,
+ "outro_words": [
+  "Follow",
+  "kênh",
+  "và",
+  "ấn",
+  "thích",
+  "để",
+  "không",
+  "bỏ",
+  "lỡ",
+  "video",
+  "mới!"
+ ],
+ "hook_seq": "1.000.000",
+ "hook_bin": "20",
+ "take3": "tối đa 20 lần với 1.000.000 phần tử",
+ "label_n": "n = 1.000.000 phần tử đã sắp xếp · số lần so sánh do code đếm",
+ "find_target": "tìm x = 38",
+ "cond_seq": "1. đã sắp xếp"
+}

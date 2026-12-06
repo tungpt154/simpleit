@@ -1,0 +1,338 @@
+{
+ "dur": 79.42,
+ "K": {
+  "b1_khong": 1.9,
+  "b1_xet": 5.04,
+  "b1_499": 5.54,
+  "b1_cap": 6.88,
+  "b1_chi": 8.26,
+  "b1_999": 8.64,
+  "b1_buoc": 9.42,
+  "b1_day": 10.34,
+  "b1_gia": 11.7,
+  "b2_vong": 13.3,
+  "b2_thu": 14.18,
+  "b2_cap9": 14.54,
+  "b2_noi": 15.2,
+  "b2_cap17": 16.4,
+  "b2_tang": 17.0,
+  "b2_n2": 17.26,
+  "b2_pp": 17.56,
+  "b3_y": 19.0,
+  "b3_day": 20.2,
+  "b3_cong": 21.12,
+  "b3_tong": 22.82,
+  "b3_nho": 24.18,
+  "b3_tien": 24.82,
+  "b3_lon": 25.8,
+  "b3_lui": 26.54,
+  "b4_n1": 27.88,
+  "b4_n3": 28.24,
+  "b4_n4": 28.52,
+  "b4_n6": 28.8,
+  "b4_n8": 29.22,
+  "b4_n11": 29.8,
+  "b4_n15": 29.98,
+  "b4_tgt": 30.32,
+  "b4_10": 30.56,
+  "b4_chi": 31.44,
+  "b4_ra": 32.3,
+  "b4_trong": 33.54,
+  "b4_vong": 33.76,
+  "b4_12": 35.02,
+  "b5_gia": 38.92,
+  "b5_1": 39.2,
+  "b5_8": 39.62,
+  "b5_10": 40.3,
+  "b5_thi": 40.98,
+  "b5_giua": 42.38,
+  "b5_von": 43.36,
+  "b5_nen": 45.38,
+  "b5_bo": 45.88,
+  "b5_dap": 46.72,
+  "b6_mang": 47.98,
+  "b6_n1": 49.28,
+  "b6_n3": 49.68,
+  "b6_n4": 49.98,
+  "b6_n8": 50.62,
+  "b6_n6": 50.88,
+  "b6_tgt": 51.28,
+  "b6_12": 51.5,
+  "b6_co": 52.1,
+  "b6_4": 52.38,
+  "b6_8": 52.84,
+  "b6_nhung": 53.14,
+  "b6_bao": 53.86,
+  "b6_co2": 54.26,
+  "b6_sap": 55.0,
+  "b6_tim": 55.72,
+  "b7_sap": 57.84,
+  "b7_ton": 58.54,
+  "b7_phan": 60.2,
+  "b7_nen": 61.66,
+  "b7_van": 63.66,
+  "b7_n2": 64.18,
+  "b7_khi": 65.08,
+  "b8_tom": 66.1,
+  "b8_du": 69.4,
+  "b8_moi": 70.5,
+  "b8_loai": 70.72,
+  "b8_khong": 72.66,
+  "b9_follow": 75.42,
+  "b9_kenh": 75.8,
+  "beat1": 0.0,
+  "beat1_end": 12.08,
+  "beat2": 12.38,
+  "beat2_end": 17.98,
+  "beat3": 18.28,
+  "beat3_end": 27.24,
+  "beat4": 27.54,
+  "beat4_end": 35.7,
+  "beat5": 36.0,
+  "beat5_end": 47.12,
+  "beat6": 47.42,
+  "beat6_end": 56.3,
+  "beat7": 56.6,
+  "beat7_end": 65.8,
+  "beat8": 66.1,
+  "beat8_end": 74.82,
+  "beat9": 75.42,
+  "beat9_end": 78.22,
+  "sil1_a": 54.47,
+  "sil1_b": 54.9,
+  "sil2_a": 72.22,
+  "sil2_b": 72.64,
+  "dur": 79.42,
+  "end": 79.42
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 1.86,
+   "text": "Mảng 1.000 số đã sắp xếp,",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 1.9,
+   "t1": 3.98,
+   "text": "không có cặp nào đạt\ntổng target.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 4.02,
+   "t1": 7.78,
+   "text": "Hai vòng lặp lồng nhau\nxét hết 499.500 cặp.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 7.82,
+   "t1": 10.3,
+   "text": "Hai con trỏ chỉ cần\n999 bước.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 10.34,
+   "t1": 12.34,
+   "text": "Đây là số đếm trên\nví dụ giả định.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 12.38,
+   "t1": 15.16,
+   "text": "Cách thẳng: hai vòng for\nlồng nhau, thử mọi cặp.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 15.2,
+   "t1": 18.24,
+   "text": "n(n-1)/2 cặp, tăng theo\nn bình phương.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 18.28,
+   "t1": 21.08,
+   "text": "Hai con trỏ: i đứng ở đầu\nmảng, j ở cuối.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 21.12,
+   "t1": 24.14,
+   "text": "Cộng a[i] với a[j]. Tổng\nbằng target thì xong.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 24.18,
+   "t1": 27.5,
+   "text": "Nhỏ hơn thì i tiến một bước,\nlớn hơn thì j lùi một bước.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 27.54,
+   "t1": 31.4,
+   "text": "Mảng 1, 3, 4, 6, 8, 11, 15,\ntarget 10.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 31.44,
+   "t1": 33.5,
+   "text": "Chỉ 6 lần cộng là ra\n4 cộng 6,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 33.54,
+   "t1": 35.96,
+   "text": "trong khi vòng lồng nhau\nphải xét tới 12 cặp.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 36.0,
+   "t1": 37.66,
+   "text": "Vì sao bỏ qua được các cặp?",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 37.7,
+   "t1": 40.94,
+   "text": "Vì mảng tăng dần. Giả sử\n1 cộng 8 đã nhỏ hơn 10.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 40.98,
+   "t1": 43.32,
+   "text": "Thì 1 cộng bất kỳ số nào\ncòn lại giữa i và j,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 43.36,
+   "t1": 45.34,
+   "text": "vốn không lớn hơn 8,\ncũng nhỏ hơn 10.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 45.38,
+   "t1": 47.38,
+   "text": "Nên bỏ 1 không làm\nmất đáp án.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 47.42,
+   "t1": 49.06,
+   "text": "Điều kiện: mảng phải\nđã sắp xếp.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 49.1,
+   "t1": 52.06,
+   "text": "Với 1, 3, 4, 8, 6 và\ntarget 12,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 52.1,
+   "t1": 54.96,
+   "text": "có 4 cộng 8, nhưng\nhai con trỏ báo không có.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 55.0,
+   "t1": 56.56,
+   "text": "Sắp xếp trước thì tìm ra.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 56.6,
+   "t1": 58.5,
+   "text": "Nếu chưa sắp xếp, phải\nsắp xếp trước,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 58.54,
+   "t1": 60.16,
+   "text": "tốn O(n log n).",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 60.2,
+   "t1": 63.62,
+   "text": "Phần quét là O(n), nên tổng\nlà O(n log n),",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 63.66,
+   "t1": 66.06,
+   "text": "vẫn nhanh hơn O(n^2)\nkhi n lớn.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 66.1,
+   "t1": 68.0,
+   "text": "Tóm lại, ở bài tìm cặp,",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 68.04,
+   "t1": 70.46,
+   "text": "hai con trỏ giảm vòng lặp\nnhờ dữ liệu có thứ tự,",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 70.5,
+   "t1": 72.62,
+   "text": "mỗi bước loại một phần tử\nmà không mất đáp án.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 72.66,
+   "t1": 75.38,
+   "text": "Không có thứ tự thì lập\nluận này không còn đúng.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 75.42,
+   "t1": 78.82,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 9,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   54.47,
+   54.9
+  ],
+  [
+   72.22,
+   72.64
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

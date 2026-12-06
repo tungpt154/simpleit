@@ -1,0 +1,8 @@
+ALG-13 · Tìm phần tử trùng trong 1 triệu bản ghi — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; tools/fonts.sh tải từ google/fonts, ghim một commit; không commit font; giấy phép ở fonts/OFL-*.txt): Inter (Rasmus Andersson), IBM Plex Mono (IBM Corp., RFN "Plex"), Noto Sans Math (Google; chỉ cho ⌊ ⌋).
+Nhạc (CC0 1.0): VCSL — Versilian Community Sample Library (marimba, xylophone, vibraphone, glockenspiel); VS Chamber Orchestra: Community Edition (contrabass pizz, upright piano).
+Âm thanh khác: tổng hợp bằng code (foley bảng tính, hat), không dùng file ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: do research/code/research/code/snippet.py, list_in_demo.py, output.txt tính (assert), qua video/tools/make_onscreen.py → onscreen.json. Trích nguồn trên hình: Python docs (Time complexity), chỉ tên nguồn.
+Vỏ bảng tính vẽ bằng code, chung chung, không tên/biểu tượng/màu của sản phẩm nào.
+Phong cách: Lemo-Opuscar, style spreadsheet (STYLE.md của thư viện). Engine: video/engine.js + film.js viết riêng cho khổ dọc theo STYLE.md §10 (demo của style là khổ ngang 1920×1080, lấy từ `setup.sh demo spreadsheet` để đối chiếu sau treatment).

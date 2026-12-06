@@ -1,0 +1,10 @@
+[A] stack ra: ['3', '2', '1'] | queue ra: ['1', '2', '3']
+[B] pop(0) dich n-1 phan tu; pop() cuoi dich 0 phan tu (mo hinh, n = 1, 2, 10, 1000)
+[C] n = 10: rut het bang list.pop(0): 45 lan dich; deque.popleft: 0 lan dich
+[C] n = 1000: rut het bang list.pop(0): 499500 lan dich; deque.popleft: 0 lan dich
+[C] n = 100000: rut het bang list.pop(0): 4999950000 lan dich; deque.popleft: 0 lan dich
+[D] undo: thu tu hoan tac = delete, type (hanh dong gan nhat truoc)
+[E] BFS (queue): ['A', 'B', 'C', 'D', 'E'] | DFS (stack): ['A', 'B', 'D', 'C', 'E']
+[F] pop/popleft tren rong -> IndexError
+[G] deque: ca hai dau pop/popleft hoat dong
+Python 3.9.6 macOS-27.2.1-arm64-arm-64bit

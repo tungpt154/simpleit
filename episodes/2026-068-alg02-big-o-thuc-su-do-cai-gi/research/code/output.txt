@@ -1,0 +1,37 @@
+### step_count.py
+n      a(n)=100*n   b(n)=n*n
+10     1000         100
+100    10000        10000
+1000   100000       1000000
+b it buoc hon a khi n = 1 .. 99
+b bang a khi n = [100]
+b nhieu buoc hon a khi n >= 101
+n=10     b/a = 0.1
+n=100    b/a = 1
+n=1000   b/a = 10
+n=10000  b/a = 100
+f(n)=3n^2+5n+7: voi c=4, n0 nho nhat = 7
+f(n)/n^2 tai n=10^6: 3.000005000007
+        1 = 1.00
+   log2 n = 9.97
+        n = 1,000.00
+ n log2 n = 9,965.78
+      n^2 = 1,000,000.00
+      2^n = 1.072e301 (302 chu so)
+all asserts passed
+### onscreen.py
+10 1000 100
+100 10000 10000
+1000 100000 1000000
+all asserts passed
+### timing_vs_steps.py
+Python 3.9.6 macOS-27.2.1-arm64-arm-64bit
+vong lap Python : 0.0771 s / 5 lan (n = 1000000)
+sum() co san    : 0.0153 s / 5 lan (n = 1000000)
+ti le           : 5.1x
+all asserts passed
+### node/python version
+Python 3.9.6
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131

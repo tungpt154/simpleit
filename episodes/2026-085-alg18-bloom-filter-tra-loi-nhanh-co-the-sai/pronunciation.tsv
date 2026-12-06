@@ -1,0 +1,26 @@
+# Từ điển riêng ALG-18: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ. Ghi đè từ điển chung. Chưa nghe thử. Khớp theo cụm dài trước.
+term	tts	status	note
+0.05%	không phẩy không năm phần trăm	ear?	nhịp 6
+2.3%	hai phẩy ba phần trăm	ear?	nhịp 6
+15%	mười lăm phần trăm	ear?	nhịp 6
+1000	một nghìn	ear?	nhịp 6
+0.1	không phẩy một	ear?	chỉ trên hình (Cassandra); nếu đọc
+0.01	không phẩy không một	ear?	chỉ trên hình (Cassandra); nếu đọc
+16 bit	mười sáu bit	ear?	nhịp 3, 6
+k bằng 3	ca bằng ba	ear?	nhịp 3
+k bit	ca bit	ear?	nhịp 3, 4, 5
+k lần	ca lần	ear?	nhịp 3
+m bit	em bit	ear?	nhịp 3
+Bloom filter	blum phin-tờ	ear?	nhịp 1, 8, 9; có thể giữ nguyên chữ
+counting	cao-ting	ear?	nhịp 8; có thể giữ nguyên chữ
+database	đây-ta-bét	ear?	nhịp 1; có thể giữ nguyên chữ
+false positive	false positive	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 5; có thể giữ nguyên chữ
+Bigtable	big table	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 7; có thể giữ nguyên chữ
+SSTable	ét ét tây-bồ	ear?	nhịp 7
+binh	bình	ear?	nhịp 3 (tên giả định)
+dung	dũng	ear?	nhịp 4 (tên giả định)
+an	an	ear?	nhịp 3, 4 (tên giả định)
+0	không	ear?	số trần, thêm tự động 2026-12-06
+1	một	ear?	số trần, thêm tự động 2026-12-06
+4	bốn	ear?	số trần, thêm tự động 2026-12-06
+8	tám	ear?	số trần, thêm tự động 2026-12-06

@@ -1,0 +1,17 @@
+2026-12-06T14:26:40Z
+Python 3.9.6
+keys=10000 (hypothetical)  N=4 -> 5
+theory: mod N moves N/(N+1)=0.800; ring expected 1/(N+1)=0.200 (Karger Thm 4.4)
+vnodes=  1: mod moved= 7955 (0.795) | ring moved= 2774 (0.277) | ring keys moved to OLD node=0 | mod keys moved between OLD nodes=5980 | ring balance max/mean=1.81 min/mean=0.30
+vnodes= 10: mod moved= 7955 (0.795) | ring moved= 1449 (0.145) | ring keys moved to OLD node=0 | mod keys moved between OLD nodes=5980 | ring balance max/mean=1.46 min/mean=0.75
+vnodes=100: mod moved= 7955 (0.795) | ring moved= 2049 (0.205) | ring keys moved to OLD node=0 | mod keys moved between OLD nodes=5980 | ring balance max/mean=1.10 min/mean=0.88
+vnodes=200: mod moved= 7955 (0.795) | ring moved= 1868 (0.187) | ring keys moved to OLD node=0 | mod keys moved between OLD nodes=5980 | ring balance max/mean=1.08 min/mean=0.93
+
+N= 4->  5: mod 0.795 (theory 0.800) | ring(100 vn) 0.205 (theory 0.200)
+N= 9-> 10: mod 0.895 (theory 0.900) | ring(100 vn) 0.099 (theory 0.100)
+N=19-> 20: mod 0.955 (theory 0.950) | ring(100 vn) 0.062 (theory 0.050)
+N=99->100: mod 0.990 (theory 0.990) | ring(100 vn) 0.009 (theory 0.010)
+
+ring 100 vn, 20 different key sets: mean=0.199 min=0.191 max=0.207
+
+ALL ASSERTS PASSED

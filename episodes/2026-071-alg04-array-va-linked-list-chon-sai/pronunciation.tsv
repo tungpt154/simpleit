@@ -1,0 +1,26 @@
+# Từ điển riêng ALG-04: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ. Ghi đè từ điển chung. Chưa nghe thử. Khoá dài đặt trước khoá ngắn.
+term	tts	status	note
+O(1)	ô của một	ear?	nhịp 5, 8
+O(n)	ô của en	ear?	nếu xuất hiện trong VO
+n	en	ear?	biến n đứng riêng, nhịp 5
+i	i	ear?	nhịp 3 'ô thứ i'
+next	next	ear?	tên thuộc tính, nhịp 3
+deque	đéc	ear?	nhịp 9; đọc 'deck' theo tiếng Anh, cần nghe
+Array	Array	ear?	giữ nguyên chữ
+array	array	ear?	giữ nguyên chữ
+Linked list	Linked list	ear?	giữ nguyên chữ
+linked list	linked list	ear?	giữ nguyên chữ
+Python	Python	ear?	giữ nguyên chữ
+list	list	ear?	giữ nguyên chữ
+code	code	ear?	giữ nguyên chữ
+Binary search	Binary search	ear?	nhịp 9
+1.000.000 phần tử	một triệu phần tử	ok	nhịp 1
+900.000	chín trăm nghìn	ok	nhịp 1
+500.000	năm trăm nghìn	ok	nhịp 4
+499.999	bốn trăm chín mươi chín nghìn chín trăm chín mươi chín	ok	nhịp 6
+999.999	chín trăm chín mươi chín nghìn chín trăm chín mươi chín	ok	nhịp 8
+mất 1 bước	mất một bước	ok	nhịp 1
+1 bước là	một bước là	ok	nhịp 2
+chỉ 1 bước	chỉ một bước	ok	nhịp 8
+cần 2 phép gán	cần hai phép gán	ok	nhịp 5
+ở 2 đầu	ở hai đầu	ok	nhịp 9

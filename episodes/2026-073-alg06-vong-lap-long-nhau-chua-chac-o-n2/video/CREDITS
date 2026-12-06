@@ -1,0 +1,6 @@
+ALG-06 · Vì sao vòng lặp lồng nhau chưa chắc là O(n²)? — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; tools/fonts.sh): Inter (Rasmus Andersson), IBM Plex Mono (IBM Corp.), Noto Sans Math (Google).
+Nhạc (CC0 1.0): VCSL — Versilian Community Sample Library (marimba, vibraphone, glockenspiel); VS Chamber Orchestra: Community Edition (contrabass pizz).
+Tiếng máy vẽ: tổng hợp bằng code. Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local; nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Số và code trên hình: research/code/onscreen_alg06.py và check_b_reset.py (assert) → video/tools/make_onscreen.py → onscreen.json.
+Phong cách: Lemo-Opuscar, style pen-plotter. Thư viện ở máy này không có engine/demo của style (chỉ STYLE.md, DEMO.md, style.json): engine canvas 2D viết riêng (video/engine.js, film.js).

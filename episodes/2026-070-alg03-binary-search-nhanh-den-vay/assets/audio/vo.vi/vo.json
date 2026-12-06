@@ -1,0 +1,158 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 71.16,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Tìm một số trong một triệu số đã sắp xếp. Tìm lần lượt, tối đa một triệu lần so sánh. Chia đôi, tối đa 20 lần.",
+      "tts_text": "Tìm một số trong một triệu số đã sắp xếp. Tìm lần lượt, tối đa một triệu lần so sánh. Chia đôi, tối đa hai mươi lần.",
+      "start": 0,
+      "duration": 6.16,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "8–14s",
+      "text": "Một lần so sánh là đọc một phần tử rồi đối chiếu với số cần tìm, cho cả hai cách.",
+      "tts_text": "Một lần so sánh là đọc một phần tử rồi đối chiếu với số cần tìm, cho cả hai cách.",
+      "start": 6.46,
+      "duration": 4.16,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "14–24s",
+      "text": "Thử với 16 số đã sắp xếp, tìm 38. Phần tử ở giữa nhỏ hơn 38. Vì đã sắp xếp, mọi phần tử bên trái nó cũng nhỏ hơn, nên bỏ cả nửa đó.",
+      "tts_text": "Thử với mười sáu số đã sắp xếp, tìm ba mươi tám. Phần tử ở giữa nhỏ hơn ba mươi tám. Vì đã sắp xếp, mọi phần tử bên trái nó cũng nhỏ hơn, nên bỏ cả nửa đó.",
+      "start": 10.92,
+      "duration": 9.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "thử",
+          "hử"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "24–32s",
+      "text": "Mỗi lần so sánh, khoảng cần xét co lại còn nhiều nhất một nửa. Chỉ bốn lần là thấy. Tìm lần lượt mất 13 lần.",
+      "tts_text": "Mỗi lần so sánh, khoảng cần xét co lại còn nhiều nhất một nửa. Chỉ bốn lần là thấy. Tìm lần lượt mất mười ba lần.",
+      "start": 20.26,
+      "duration": 5.68,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "cần",
+          "cân"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "32–46s",
+      "text": "Hai chỉ số low và high giữ một điều: nếu số cần tìm có trong mảng, nó nằm trong khoảng từ low đến high. Phần tử giữa nhỏ hơn thì dời low lên, lớn hơn thì kéo high xuống. Low vượt high nghĩa là không có.",
+      "tts_text": "Hai chỉ số low và high giữ một điều: nếu số cần tìm có trong mảng, nó nằm trong khoảng từ low đến high. Phần tử giữa nhỏ hơn thì dời low lên, lớn hơn thì kéo high xuống. Low vượt high nghĩa là không có.",
+      "start": 26.24,
+      "duration": 9.76,
+      "seed": 8,
+      "asr_diffs": [
+        [
+          "high",
+          "hay"
+        ],
+        [
+          "mảng",
+          "ngạng"
+        ],
+        [
+          "phần tử giữa",
+          "phân từ giữ"
+        ],
+        [
+          "high",
+          "hay"
+        ],
+        [
+          "high",
+          "hình"
+        ]
+      ],
+      "note": "high đồng bộ: cắt mẫu \"high\" ở \"từ low đến high\" ghép vào 3 chỗ còn lại (2026-12-06)"
+    },
+    {
+      "beat": 6,
+      "planned": "46–58s",
+      "text": "Cứ gấp đôi danh sách, số lần so sánh tối đa chỉ tăng thêm một. Gấp đôi từ 1, phải 20 lần mới vượt một triệu, nên tối đa là 20. Đó là O(log n); tìm lần lượt là O(n).",
+      "tts_text": "Cứ gấp đôi danh sách, số lần so sánh tối đa chỉ tăng thêm một. Gấp đôi từ một, phải hai mươi lần mới vượt một triệu, nên tối đa là hai mươi. Đó là ô của lốc en; tìm lần lượt là ô của en.",
+      "start": 36.3,
+      "duration": 10.8,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "lốc en tìm lần",
+          "lokn tim lân"
+        ],
+        [
+          "en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "58–68s",
+      "text": "Nhưng có điều kiện. Danh sách phải sắp xếp, và phải truy cập được phần tử giữa ngay, như mảng hay list Python. Nếu chưa sắp xếp, kết quả sai chứ không chỉ chậm.",
+      "tts_text": "Nhưng có điều kiện. Danh sách phải sắp xếp, và phải truy cập được phần tử giữa ngay, như mảng hay list Python. Nếu chưa sắp xếp, kết quả sai chứ không chỉ chậm.",
+      "start": 47.4,
+      "duration": 8.8,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "planned": "68–73s",
+      "text": "Python có sẵn module bisect, nhưng nó trả vị trí chèn, không phải có hay không.",
+      "tts_text": "Python có sẵn mô-đun bisect, nhưng nó trả vị trí chèn, không phải có hay không.",
+      "start": 56.5,
+      "duration": 4.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bisect",
+          "bx"
+        ],
+        [
+          "chèn",
+          "trèn"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "73–81s",
+      "text": "Tóm lại: dữ liệu đã sắp xếp, mỗi lần so sánh bỏ ít nhất khoảng một nửa, nên một triệu phần tử chỉ cần tối đa 20 lần.",
+      "tts_text": "Tóm lại: dữ liệu đã sắp xếp, mỗi lần so sánh bỏ ít nhất khoảng một nửa, nên một triệu phần tử chỉ cần tối đa hai mươi lần.",
+      "start": 61.2,
+      "duration": 6.56,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 68.36,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

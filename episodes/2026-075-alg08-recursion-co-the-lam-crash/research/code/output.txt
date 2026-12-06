@@ -1,0 +1,13 @@
+[ENV] Python 3.9.6 CPython Darwin arm64
+[A] sys.getrecursionlimit() = 1000
+[B] total(10) = 55 | total(100) = 5050
+[C] total_bad(10) -> RecursionError: maximum recursion depth exceeded
+[C] issubclass(RecursionError, RuntimeError) = True
+[D] total(100000) co dieu kien dung nhung van -> RecursionError: maximum recursion depth exceeded in comparison
+[E] n lon nhat total(n) chay duoc khi goi tu ham max_ok_n (tham khao; phu thuoc phien ban va so frame da dung): 996
+[F] vong lap total(100000) = 5000050000
+[G] bien the tail total(100000, 0) -> RecursionError: maximum recursion depth exceeded in comparison
+[H] limit=3000: total(2500) = 3126250
+[H] setrecursionlimit(5) khong loi o muc module (do sau hien tai nho); ghi nhan
+[I] stack tuong minh total(100000) = 5000050000
+OK: moi assert dat

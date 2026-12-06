@@ -1,0 +1,328 @@
+{
+ "dur": 74.76,
+ "K": {
+  "b1_direct": 1.04,
+  "b1_4": 1.48,
+  "b1_via": 2.02,
+  "b1_C": 2.38,
+  "b1_3": 2.98,
+  "b1_q": 3.7,
+  "b1_gd": 6.42,
+  "b2_dothi": 8.4,
+  "b2_node": 9.6,
+  "b2_edge": 10.58,
+  "b2_w": 11.66,
+  "b2_cost": 12.8,
+  "b3_dij": 14.2,
+  "b3_open": 17.02,
+  "b3_tong": 17.76,
+  "b3_A": 20.68,
+  "b3_C": 21.26,
+  "b3_B": 21.56,
+  "b3_D": 22.04,
+  "b3_E": 22.28,
+  "b3_path": 22.56,
+  "b3_7": 23.14,
+  "b4_pop": 25.2,
+  "b4_noi": 26.66,
+  "b4_doi": 26.96,
+  "b4_push": 28.22,
+  "b4_bo": 29.34,
+  "b4_res": 29.94,
+  "b5_gd": 31.72,
+  "b5_nhung": 33.22,
+  "b5_luoi": 34.58,
+  "b5_dich": 35.96,
+  "b5_9": 36.18,
+  "b5_mo55": 37.0,
+  "b5_55": 37.48,
+  "b6_them": 39.16,
+  "b6_h": 39.28,
+  "b6_tren": 40.88,
+  "b6_man": 41.96,
+  "b6_mo": 43.04,
+  "b6_neu": 45.06,
+  "b6_vanto": 46.8,
+  "b6_cung": 47.74,
+  "b6_10": 48.6,
+  "b7_co": 49.32,
+  "b7_92": 51.18,
+  "b7_82": 52.54,
+  "b7_con": 53.54,
+  "b7_con2": 55.14,
+  "b7_tra": 56.76,
+  "b7_10": 57.44,
+  "b7_2": 58.02,
+  "b8_osrm": 59.74,
+  "b8_con": 60.16,
+  "b8_val": 61.68,
+  "b8_astar": 62.46,
+  "b9_tom": 64.24,
+  "b9_dt": 65.42,
+  "b9_dij": 66.28,
+  "b9_a": 68.26,
+  "b10_follow": 70.76,
+  "beat1": 0.0,
+  "beat1_end": 7.12,
+  "beat2": 7.42,
+  "beat2_end": 13.9,
+  "beat3": 14.2,
+  "beat3_end": 23.64,
+  "beat4": 23.94,
+  "beat4_end": 30.66,
+  "beat5": 30.96,
+  "beat5_end": 38.56,
+  "beat6": 38.86,
+  "beat6_end": 49.02,
+  "beat7": 49.32,
+  "beat7_end": 58.36,
+  "beat8": 58.66,
+  "beat8_end": 63.94,
+  "beat9": 64.24,
+  "beat9_end": 70.16,
+  "beat10": 70.76,
+  "beat10_end": 73.56,
+  "sil1_a": 13.78,
+  "sil1_b": 14.28,
+  "sil2_a": 44.52,
+  "sil2_b": 45.03,
+  "sil3_a": 48.92,
+  "sil3_b": 49.36,
+  "dur": 74.76,
+  "end": 74.76
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 3.66,
+   "text": "Từ A sang B, đi thẳng mất 4,\nvòng qua C chỉ mất 3.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 3.7,
+   "t1": 5.46,
+   "text": "Vậy máy tìm đường ngắn nhất\nthế nào?",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 5.5,
+   "t1": 7.38,
+   "text": "Mọi số trong video là\nví dụ giả định.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 7.42,
+   "t1": 9.56,
+   "text": "Bản đồ được coi là đồ thị\ncó trọng số:",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 9.6,
+   "t1": 11.62,
+   "text": "giao lộ là nút,\nđoạn đường là cạnh,",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 11.66,
+   "t1": 14.16,
+   "text": "trọng số là chi phí, như\nđộ dài hay thời gian.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 14.2,
+   "t1": 16.98,
+   "text": "Dijkstra, công bố năm 1959,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 17.02,
+   "t1": 18.9,
+   "text": "mở lần lượt nút có tổng\nchi phí từ điểm xuất phát",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 18.94,
+   "t1": 22.24,
+   "text": "nhỏ nhất. Ở đây thứ tự là\nA, C, B, D,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 22.28,
+   "t1": 23.9,
+   "text": "E, đường tới E tốn 7.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 23.94,
+   "t1": 26.62,
+   "text": "Trong Python, heapq giữ nút\nnhỏ nhất ở đầu.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 26.66,
+   "t1": 28.98,
+   "text": "Nó không đổi mục tại chỗ,\nnên ta đẩy mục mới vào",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 29.02,
+   "t1": 30.92,
+   "text": "và bỏ mục cũ khi lấy ra.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 30.96,
+   "t1": 33.18,
+   "text": "Dijkstra giả định trọng số\nkhông âm.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 33.22,
+   "t1": 35.92,
+   "text": "Nhưng nó mở theo mọi hướng:\nlưới 10x10 không tường,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 35.96,
+   "t1": 38.82,
+   "text": "đích cách 9 bước, nó mở\n55 nút trên lưới này.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 38.86,
+   "t1": 40.84,
+   "text": "A* thêm h, ước lượng phần\nđường còn lại;",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 40.88,
+   "t1": 43.0,
+   "text": "trên lưới này h là khoảng\ncách Manhattan.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 43.04,
+   "t1": 45.02,
+   "text": "Nó mở nút có g cộng h\nnhỏ nhất.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 45.06,
+   "t1": 47.7,
+   "text": "Nếu h không đánh giá quá cao,\nđường vẫn tối ưu.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 47.74,
+   "t1": 49.28,
+   "text": "Cùng lưới đó, A* mở 10 nút.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 49.32,
+   "t1": 52.32,
+   "text": "Có tường thì lợi giảm:\nDijkstra mở 92 nút,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 52.36,
+   "t1": 55.1,
+   "text": "A* mở 82, con số phụ\nthuộc cách phá hoà,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 55.14,
+   "t1": 57.14,
+   "text": "Còn h đánh giá quá cao\nthì A* có thể trả đường",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 57.18,
+   "t1": 58.62,
+   "text": "tốn 10 thay vì 2.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 58.66,
+   "t1": 61.5,
+   "text": "Engine mã nguồn mở như OSRM\ncòn thêm tiền xử lý,",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 61.54,
+   "t1": 64.2,
+   "text": "còn Valhalla dựa trên A*,\ngồm cả A* hai chiều.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 64.24,
+   "t1": 66.24,
+   "text": "Tóm lại: bản đồ là đồ thị;",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 66.28,
+   "t1": 68.22,
+   "text": "Dijkstra mở theo chi phí\ntăng dần;",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 68.26,
+   "t1": 70.72,
+   "text": "A* thêm ước lượng không quá\ncao để đi có hướng.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 70.76,
+   "t1": 74.16,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   13.78,
+   14.28
+  ],
+  [
+   44.52,
+   45.03
+  ],
+  [
+   48.92,
+   49.36
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

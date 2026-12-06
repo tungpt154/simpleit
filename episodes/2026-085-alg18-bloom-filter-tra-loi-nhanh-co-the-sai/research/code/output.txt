@@ -1,0 +1,11 @@
+tiny: bits = 0111001011100010
+tiny: an    -> maybe
+tiny: dung  -> definitely not
+n=1000 items, 100000 never-added queries (hypothetical data)
+bits/item  m      k  theory_fp  measured_fp  fraction_of_1_bits  false_neg
+4          4000   3  0.1469     0.1508       0.530               0
+8          8000   6  0.0216     0.0227       0.534               0
+10         10000  7  0.0082     0.0080       0.502               0
+16         16000  11 0.0005     0.0004       0.495               0
+after clearing bits of user0: other real members now reported 'definitely not': 2
+ALL ASSERTS PASSED

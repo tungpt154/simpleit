@@ -1,0 +1,5 @@
+ALG-09 — third-party assets
+Fonts: Archivo (Omnibus-Type, SIL OFL 1.1); IBM Plex Mono (IBM, SIL OFL 1.1) — fetched from github.com/google/fonts, texts in video/fonts/OFL-*.txt.
+Music samples: VCSL / VSCO 2 CE (CC0) via Lemo-Opuscar sampler (vibraphone, marimba, glockenspiel, upright, contrabass_pizz).
+Foley/kick/hat/sine: synthesised (numpy). Voice: project TTS (Hải Đăng, VieNeu), AI-generated.
+Engine written for this film following STYLE.md of Lemo-Opuscar "swiss-motion"; the film is original and does not copy any historical poster.

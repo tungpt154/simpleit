@@ -1,0 +1,7 @@
+ALG-15 · Sliding Window: tối ưu một bài toán O(n²) — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; tải từ google/fonts, không commit): Patrick Hand (chữ tay, có tiếng Việt), Be Vietnam Pro (phụ đề), JetBrains Mono (code).
+Nhạc (sample CC0 1.0, đối chiếu INSTRUMENTS.md của Lemo-Opuscar; không dùng CC-BY): jazz bass (Karoryfer Samples), guitar nylon (FreePats), vibraphone / woodblock / shaker / harp / glockenspiel (Versilian Community Sample Library, VCSL), bassoon staccato (VSCO 2 CE / VS Chamber Orchestra CE). Chi tiết thực dùng: video/out/instruments.txt.
+Âm thanh khác: foley tổng hợp bằng code (core/audio/sfx.py + video/mix.py).
+Giọng đọc: VieNeu-TTS, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: research/code/window_demo.py + snippet.py → video/tools/make_onscreen.py (assert) → onscreen.json.
+Phong cách: Lemo-Opuscar, style marker-paper (bản dựng riêng bằng Canvas 2D, không dùng pen.js của demo — không có trong bản checkout). Mọi hình vẽ bằng mã.

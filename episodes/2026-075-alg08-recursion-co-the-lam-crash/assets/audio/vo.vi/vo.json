@@ -1,0 +1,189 @@
+{
+ "voice": "Hải Đăng",
+ "gap": 0.3,
+ "total": 75.94,
+ "beats": [
+  {
+   "beat": 1,
+   "planned": "0–7s",
+   "text": "Hàm này cộng dồn các số đến n, và nó đúng. Với n bằng 100, chạy tốt. Với n bằng 100000, Python báo lỗi.",
+   "tts_text": "Hàm này cộng dồn các số đến en, và nó đúng. Với en bằng một trăm, chạy tốt. Với en bằng một trăm nghìn, Python báo lỗi.",
+   "start": 0.0,
+   "duration": 6.4,
+   "seed": 0,
+   "asr_diffs": [
+    [
+     "en",
+     "n"
+    ],
+    [
+     "en",
+     "n"
+    ],
+    [
+     "en",
+     "n"
+    ]
+   ]
+  },
+  {
+   "beat": 2,
+   "planned": "7–15s",
+   "text": "Mỗi lần hàm gọi chính nó, lời gọi mới chiếm thêm một chỗ trên call stack. Lời gọi cũ vẫn đứng đó chờ kết quả.",
+   "tts_text": "Mỗi lần hàm gọi chính nó, lời gọi mới chiếm thêm một chỗ trên call stack. Lời gọi cũ vẫn đứng đó chờ kết quả.",
+   "start": 6.7,
+   "duration": 5.68,
+   "seed": 2,
+   "asr_diffs": []
+  },
+  {
+   "beat": 3,
+   "planned": "15–22s",
+   "text": "Đến khi gặp điều kiện dừng, kết quả mới được trả ngược về từng lời gọi. Thiếu điều kiện dừng thì hàm gọi mãi.",
+   "tts_text": "Đến khi gặp điều kiện dừng, kết quả mới được trả ngược về từng lời gọi. Thiếu điều kiện dừng thì hàm gọi mãi.",
+   "start": 12.68,
+   "duration": 5.2,
+   "seed": 1,
+   "asr_diffs": []
+  },
+  {
+   "beat": 4,
+   "planned": "22–31s",
+   "text": "Nhưng CPython chặn trước khi stack tràn. Trình thông dịch đặt giới hạn khoảng 1000 lời gọi lồng nhau, mặc định của CPython. Vượt giới hạn, Python dừng bằng lỗi RecursionError.",
+   "tts_text": "Nhưng xi Python chặn trước khi stack tràn. Trình thông dịch đặt giới hạn khoảng một nghìn lời gọi lồng nhau, mặc định của xi Python. Vượt giới hạn, Python dừng bằng lỗi RecursionError.",
+   "start": 18.18,
+   "duration": 9.44,
+   "seed": 0,
+   "asr_diffs": [
+    [
+     "xi python",
+     "cpython"
+    ],
+    [
+     "tràn",
+     "chàn"
+    ],
+    [
+     "định",
+     "bệnh"
+    ],
+    [
+     "xi python",
+     "cpython"
+    ],
+    [
+     "recursionerror",
+     "recursion error"
+    ]
+   ]
+  },
+  {
+   "beat": 5,
+   "planned": "31–38s",
+   "text": "RecursionError là lỗi bình thường, bắt được bằng try và except. Với giới hạn mặc định, máy không sập. Chương trình chỉ dừng nếu không ai bắt lỗi.",
+   "tts_text": "RecursionError là lỗi bình thường, bắt được bằng try và ếch xép. Với giới hạn mặc định, máy không sập. Chương trình chỉ dừng nếu không ai bắt lỗi.",
+   "start": 27.92,
+   "duration": 7.44,
+   "seed": 0,
+   "asr_diffs": [
+    [
+     "recursionerror",
+     "recursion error"
+    ],
+    [
+     "ếch xép",
+     "accept"
+    ]
+   ]
+  },
+  {
+   "beat": 6,
+   "planned": "38–47s",
+   "text": "Còn hàm của mình đã có điều kiện dừng đúng. Nhưng độ sâu cỡ 100000 lời gọi vượt xa giới hạn, nên vẫn lỗi. Thuật toán không sai.",
+   "tts_text": "Còn hàm của mình đã có điều kiện dừng đúng. Nhưng độ sâu cỡ một trăm nghìn lời gọi vượt xa giới hạn, nên vẫn lỗi. Thuật toán không sai.",
+   "start": 35.66,
+   "duration": 7.04,
+   "seed": 0,
+   "asr_diffs": [
+    [
+     "dừng",
+     "rừng"
+    ],
+    [
+     "giới",
+     "dưới"
+    ]
+   ]
+  },
+  {
+   "beat": 7,
+   "planned": "47–52s",
+   "text": "Khi độ sâu có thể lớn, viết lại bằng vòng lặp. Với 100000, vòng lặp ra kết quả.",
+   "tts_text": "Khi độ sâu có thể lớn, viết lại bằng vòng lặp. Với một trăm nghìn, vòng lặp ra kết quả.",
+   "start": 43.0,
+   "duration": 4.56,
+   "seed": 0,
+   "asr_diffs": []
+  },
+  {
+   "beat": 8,
+   "planned": "52–63s",
+   "text": "Viết lại kiểu tail call cũng không cứu được, vì CPython không tối ưu tail call. Theo Guido van Rossum, người tạo Python, hồi đó lý do là giữ stack trace dễ đọc khi debug.",
+   "tts_text": "Viết lại kiểu tail call cũng không cứu được, vì xi Python không tối ưu tail call. Theo Guido van Rossum, người tạo Python, hồi đó lý do là giữ stack trace dễ đọc khi debug.",
+   "start": 47.86,
+   "duration": 9.52,
+   "seed": 3,
+   "asr_diffs": [
+    [
+     "xi python",
+     "cpython"
+    ],
+    [
+     "guido",
+     "widow"
+    ]
+   ]
+  },
+  {
+   "beat": 9,
+   "planned": "63–71s",
+   "text": "Theo quan điểm của mình, đệ quy không xấu. Với cây hay đồ thị, nó thường đọc dễ hơn. Chỉ cần đổi khi độ sâu có thể lớn.",
+   "tts_text": "Theo quan điểm của mình, đệ quy không xấu. Với cây hay đồ thị, nó thường đọc dễ hơn. Chỉ cần đổi khi độ sâu có thể lớn.",
+   "start": 57.68,
+   "duration": 6.32,
+   "seed": 0,
+   "asr_diffs": []
+  },
+  {
+   "beat": 10,
+   "planned": "71–80s",
+   "text": "Tóm lại: mỗi lời gọi chiếm một chỗ trên stack, CPython cho khoảng 1000 chỗ. Vượt thì RecursionError. Điều kiện dừng đúng chưa đủ nếu dữ liệu quá sâu.",
+   "tts_text": "Tóm lại: mỗi lời gọi chiếm một chỗ trên stack, xi Python cho khoảng một nghìn chỗ. Vượt thì RecursionError. Điều kiện dừng đúng chưa đủ nếu dữ liệu quá sâu.",
+   "start": 64.3,
+   "duration": 8.24,
+   "seed": 0,
+   "asr_diffs": [
+    [
+     "xi",
+     "xin"
+    ],
+    [
+     "thì recursionerror",
+     "thí vi cursion error"
+    ]
+   ],
+   "note": "beat_10.wav lấy từ lần tạo trước (seed 0, Whisper nghe \"xin Python\"); cùng độ dài nên ghép lại vo.vi.wav"
+  },
+  {
+   "beat": 11,
+   "kind": "outro",
+   "planned": "outro",
+   "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+   "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+   "start": 73.14,
+   "duration": 2.8,
+   "seed": 0,
+   "asr_diffs": []
+  }
+ ]
+}

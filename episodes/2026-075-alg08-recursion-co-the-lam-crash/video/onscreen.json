@@ -1,0 +1,41 @@
+{
+ "code": {
+  "ok": [
+   "def total(n):",
+   "    if n == 0:",
+   "        return 0",
+   "    return n + total(n - 1)"
+  ],
+  "bad": [
+   "def total(n):",
+   "    return n + total(n - 1)"
+  ],
+  "loop": [
+   "def total(n):",
+   "    s = 0",
+   "    while n > 0:",
+   "        s += n",
+   "        n -= 1",
+   "    return s"
+  ],
+  "tail": [
+   "def total(n, a=0):",
+   "    if n == 0:",
+   "        return a",
+   "    return total(n-1, a+n)"
+  ]
+ },
+ "limit": 1000,
+ "v10": 55,
+ "v100": 5050,
+ "big": 5000050000,
+ "errC": "maximum recursion depth exceeded",
+ "trace": [
+  0,
+  1,
+  3,
+  6
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+ "py": "3.9.6"
+}

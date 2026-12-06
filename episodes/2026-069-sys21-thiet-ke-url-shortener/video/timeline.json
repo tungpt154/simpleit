@@ -1,0 +1,311 @@
+{
+ "dur": 83.16,
+ "bpm": 100,
+ "s16": 0.15,
+ "K": {
+  "b1_link": 0.3,
+  "b1_short": 1.05,
+  "b1_code": 2.7,
+  "b1_vidu": 4.65,
+  "b1_hai": 6.3,
+  "b1_tao": 6.9,
+  "b1_tra": 7.5,
+  "b1_chuyen": 8.1,
+  "b2_luu": 11.25,
+  "b2_ma": 11.55,
+  "b2_khoa": 13.05,
+  "b3_62": 14.55,
+  "b3_thuong": 15.6,
+  "b3_hoa": 16.05,
+  "b3_so": 16.65,
+  "b3_url": 18.15,
+  "b3_7": 19.2,
+  "b3_mu": 20.25,
+  "b3_35": 21.0,
+  "b4_cach1": 24.3,
+  "b4_id": 25.05,
+  "b4_base": 26.25,
+  "b4_khong": 27.45,
+  "b4_doan": 29.25,
+  "b4_nhieu": 30.6,
+  "b5_bam": 33.3,
+  "b5_cat": 34.2,
+  "b5_de": 35.4,
+  "b5_trung": 36.45,
+  "b5_mp": 37.05,
+  "b5_10": 37.8,
+  "b5_15": 39.15,
+  "b6_theo": 41.25,
+  "b6_chuoi": 42.15,
+  "b6_kt": 42.9,
+  "b6_kho": 43.8,
+  "b6_nhung": 44.4,
+  "b6_moi": 44.85,
+  "b7_server": 47.4,
+  "b7_redirect": 48.15,
+  "b7_301": 49.05,
+  "b7_302": 51.3,
+  "b7_voi": 52.8,
+  "b7_cache": 53.55,
+  "b7_luot": 56.55,
+  "b7_can": 57.75,
+  "b7_302b": 58.95,
+  "b8_sua": 62.7,
+  "b9_nc": 66.0,
+  "b9_token": 67.8,
+  "b9_quet": 69.3,
+  "b9_linh": 71.7,
+  "b9_kt": 74.1,
+  "b10_sinh": 76.65,
+  "b10_tra": 77.7,
+  "beat1": 0,
+  "beat1_end": 8.72,
+  "beat2": 9.02,
+  "beat2_end": 13.82,
+  "beat3": 14.12,
+  "beat3_end": 22.28,
+  "beat4": 22.58,
+  "beat4_end": 32.42,
+  "beat5": 32.72,
+  "beat5_end": 40.48,
+  "beat6": 40.78,
+  "beat6_end": 46.22,
+  "beat7": 46.52,
+  "beat7_end": 60.16,
+  "beat8": 60.46,
+  "beat8_end": 64.62,
+  "beat9": 64.92,
+  "beat9_end": 74.76,
+  "beat10": 75.06,
+  "beat10_end": 78.26,
+  "beat11": 78.86,
+  "beat11_end": 81.66
+ },
+ "cues": [
+  {
+   "t0": 0,
+   "text": "Một link dài thành\nexample.com/aB3dE9x.",
+   "beat": 1,
+   "t1": 4.64,
+   "burn": true
+  },
+  {
+   "t0": 4.64,
+   "text": "Ví dụ minh hoạ thôi. Bên\ntrong có hai việc chính:",
+   "beat": 1,
+   "t1": 6.78,
+   "burn": true
+  },
+  {
+   "t0": 6.78,
+   "text": "tạo mã, và tra mã\nđể chuyển hướng.",
+   "beat": 1,
+   "t1": 9.02,
+   "burn": true
+  },
+  {
+   "t0": 9.02,
+   "text": "Giả định link được mở\nnhiều hơn được tạo.",
+   "beat": 2,
+   "t1": 11.04,
+   "burn": true
+  },
+  {
+   "t0": 11.04,
+   "text": "Ta lưu cặp mã và URL\ngốc, lấy mã làm khoá.",
+   "beat": 2,
+   "t1": 14.12,
+   "burn": true
+  },
+  {
+   "t0": 14.12,
+   "text": "Mã dùng 62 ký tự:\nchữ thường, chữ hoa,",
+   "beat": 3,
+   "t1": 16.58,
+   "burn": true
+  },
+  {
+   "t0": 16.58,
+   "text": "chữ số, đều dùng\nthẳng trong URL.",
+   "beat": 3,
+   "t1": 19.04,
+   "burn": true
+  },
+  {
+   "t0": 19.04,
+   "text": "Với 7 ký tự có 62 mũ 7,\nkhoảng 3,5 nghìn tỉ mã.",
+   "beat": 3,
+   "t1": 22.58,
+   "burn": true
+  },
+  {
+   "t0": 22.58,
+   "text": "Sinh mã có ba\ncách. Cách một: lấy",
+   "beat": 4,
+   "t1": 25.04,
+   "burn": true
+  },
+  {
+   "t0": 25.04,
+   "text": "ID tăng dần rồi\nđổi sang base62.",
+   "beat": 4,
+   "t1": 27.44,
+   "burn": true
+  },
+  {
+   "t0": 27.44,
+   "text": "Không trùng vì ID duy\nnhất, nhưng mã kế tiếp",
+   "beat": 4,
+   "t1": 29.72,
+   "burn": true
+  },
+  {
+   "t0": 29.72,
+   "text": "có thể đoán được, và nhiều\nserver thì phát ID khó.",
+   "beat": 4,
+   "t1": 32.72,
+   "burn": true
+  },
+  {
+   "t0": 32.72,
+   "text": "Cách hai: băm URL rồi cắt lấy",
+   "beat": 5,
+   "t1": 34.84,
+   "burn": true
+  },
+  {
+   "t0": 34.84,
+   "text": "7 ký tự. Dễ làm,\nnhưng có thể trùng.",
+   "beat": 5,
+   "t1": 36.98,
+   "burn": true
+  },
+  {
+   "t0": 36.98,
+   "text": "Mô phỏng của mình\nvới 10 triệu URL",
+   "beat": 5,
+   "t1": 38.78,
+   "burn": true
+  },
+  {
+   "t0": 38.78,
+   "text": "giả ra 15 URL trùng mã.",
+   "beat": 5,
+   "t1": 40.78,
+   "burn": true
+  },
+  {
+   "t0": 40.78,
+   "text": "Cách ba, theo mình: sinh chuỗi\nngẫu nhiên rồi kiểm tra trùng.",
+   "beat": 6,
+   "t1": 43.72,
+   "burn": true
+  },
+  {
+   "t0": 43.72,
+   "text": "Khó đoán hơn, nhưng mỗi lần\ntạo phải tra thêm một lần.",
+   "beat": 6,
+   "t1": 46.52,
+   "burn": true
+  },
+  {
+   "t0": 46.52,
+   "text": "Khi mở link, server tra\nmã rồi trả redirect HTTP.",
+   "beat": 7,
+   "t1": 50.06,
+   "burn": true
+  },
+  {
+   "t0": 50.06,
+   "text": "301 là chuyển vĩnh viễn,\n302 là tạm thời.",
+   "beat": 7,
+   "t1": 53.44,
+   "burn": true
+  },
+  {
+   "t0": 53.44,
+   "text": "Với 301, cache có\nthể dùng lại mà",
+   "beat": 7,
+   "t1": 55.36,
+   "burn": true
+  },
+  {
+   "t0": 55.36,
+   "text": "không hỏi server, nên lượt\nbấm có thể bị đếm thiếu.",
+   "beat": 7,
+   "t1": 58.42,
+   "burn": true
+  },
+  {
+   "t0": 58.42,
+   "text": "Cần đếm thì chọn 302.",
+   "beat": 7,
+   "t1": 60.46,
+   "burn": true
+  },
+  {
+   "t0": 60.46,
+   "text": "Mã hay được mở thì\nđể trong cache;",
+   "beat": 8,
+   "t1": 62.66,
+   "burn": true
+  },
+  {
+   "t0": 62.66,
+   "text": "sửa hoặc xoá link\nphải xoá cả cache.",
+   "beat": 8,
+   "t1": 64.92,
+   "burn": true
+  },
+  {
+   "t0": 64.92,
+   "text": "Mặt trái: một nghiên\ncứu năm 2016 cho thấy",
+   "beat": 9,
+   "t1": 67.72,
+   "burn": true
+  },
+  {
+   "t0": 67.72,
+   "text": "token 5 đến 6 ký tự quét\nđược bằng brute-force.",
+   "beat": 9,
+   "t1": 70.66,
+   "burn": true
+  },
+  {
+   "t0": 70.66,
+   "text": "Link riêng tư\nvẫn cần kiểm soát",
+   "beat": 9,
+   "t1": 73.0,
+   "burn": true
+  },
+  {
+   "t0": 73.0,
+   "text": "truy cập, và nên\nkiểm tra đích.",
+   "beat": 9,
+   "t1": 75.06,
+   "burn": true
+  },
+  {
+   "t0": 75.06,
+   "text": "Tóm lại, rút gọn\nlink là chuyện",
+   "beat": 10,
+   "t1": 76.86,
+   "burn": true
+  },
+  {
+   "t0": 76.86,
+   "text": "sinh mã không\ntrùng và tra nhanh.",
+   "beat": 10,
+   "t1": 78.78,
+   "burn": true
+  },
+  {
+   "t0": 78.86,
+   "t1": 82.26,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 11,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

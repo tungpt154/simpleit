@@ -1,0 +1,24 @@
+# Từ điển riêng ALG-15: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ. Ghi đè từ điển chung. Chưa nghe thử. Khớp theo cụm dài trước.
+term	tts	status	note
+100.000	một trăm nghìn	ear?	nhịp 1
+50.000	năm mươi nghìn	ear?	nhịp 1
+2,5 tỉ	hai phẩy năm tỉ	ear?	nhịp 1
+150 nghìn	một trăm năm mươi nghìn	ear?	nhịp 1
+O(n·k)	ô n nhân ca	ear?	nhịp 5; có thể đọc "ô của n nhân ca", nghe thử
+O(n²)	ô n bình phương	ear?	nhịp 5; có thể "ô của n bình phương"
+moving_average	moving average	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 4; có thể giữ nguyên chữ
+max	max	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 7
+code	cốt	ear?	nhịp 4
+k cỡ nửa n	ca cỡ nửa n	ear?	nhịp 5
+k lớn	ca lớn	ear?	nhịp 5, 6
+phụ thuộc k	phụ thuộc ca	ear?	nhịp 5
+n và k	n và ca	ear?	nhịp 6
+cỡ n	cỡ n	ear?	nhịp 5; chữ n đọc "en"
+Python	Python	ear?	giữ nguyên chữ
+1	một	ear?	số trần, thêm tự động 2026-12-06
+2	hai	ear?	số trần, thêm tự động 2026-12-06
+3	ba	ear?	số trần, thêm tự động 2026-12-06
+4	bốn	ear?	số trần, thêm tự động 2026-12-06
+6	sáu	ear?	số trần, thêm tự động 2026-12-06
+8	tám	ear?	số trần, thêm tự động 2026-12-06
+9	chín	ear?	số trần, thêm tự động 2026-12-06

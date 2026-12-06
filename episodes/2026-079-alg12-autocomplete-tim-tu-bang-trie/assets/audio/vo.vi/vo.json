@@ -1,0 +1,177 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 76.52,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Gõ car, ra car, card, care, cart. 8 từ này là dữ liệu giả định. Làm sao tìm nhanh mà không xét từng từ?",
+      "tts_text": "Gõ ca, ra ca, các, ke, cát. tám từ này là dữ liệu giả định. Làm sao tìm nhanh mà không xét từng từ?",
+      "start": 0.0,
+      "duration": 6.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "gõ ca ra ca các ke",
+          "vọ cà da cà"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "8–13s",
+      "text": "Cách đơn giản là kiểm từng từ trong danh sách. Trie đi thẳng tới nhánh của tiền tố.",
+      "tts_text": "Cách đơn giản là kiểm từng từ trong danh sách. trai đi thẳng tới nhánh của tiền tố.",
+      "start": 6.38,
+      "duration": 4.16,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "từng từ",
+          "tương tư"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "13–24s",
+      "text": "Trie, từ retrieval, đọc là try. Mỗi cạnh là một ký tự, các từ chung phần đầu dùng chung đường đi. 8 từ, 27 ký tự, chỉ 13 node, tính cả gốc.",
+      "tts_text": "trai, từ ri-tri-vồ, đọc là trai. Mỗi cạnh là một ký tự, các từ chung phần đầu dùng chung đường đi. tám từ, hai mươi bảy ký tự, chỉ mười ba nốt, tính cả gốc.",
+      "start": 10.84,
+      "duration": 8.8,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "từ ri tri vồ đọc",
+          "tư vi chi vô độc"
+        ],
+        [
+          "gốc",
+          "khóc"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "24–33s",
+      "text": "Tìm car: đi theo từng ký tự, đúng 3 bước, không phụ thuộc số từ trong cây. Gõ cx thì dừng sau 1 bước: không có đường, không có gợi ý.",
+      "tts_text": "Tìm ca: đi theo từng ký tự, đúng ba bước, không phụ thuộc số từ trong cây. Gõ xê ích-xì thì dừng sau một bước: không có đường, không có gợi ý.",
+      "start": 19.94,
+      "duration": 7.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "từng",
+          "tầng"
+        ],
+        [
+          "xê ích",
+          "xe"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "33–46s",
+      "text": "Từ đó, duyệt cây con bên dưới, ra car, card, care, cart theo thứ tự chữ cái. Chỉ bước tìm node tăng theo độ dài tiền tố; bước liệt kê tăng theo số node phải duyệt, nên tiền tố ngắn như c thường kéo cả cây con lớn.",
+      "tts_text": "Từ đó, duyệt cây con bên dưới, ra ca, các, ke, cát theo thứ tự chữ cái. Chỉ bước tìm nốt tăng theo độ dài tiền tố; bước liệt kê tăng theo số nốt phải duyệt, nên tiền tố ngắn như xê thường kéo cả cây con lớn.",
+      "start": 27.44,
+      "duration": 11.2,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "ra",
+          "giá"
+        ],
+        [
+          "các ke cát",
+          "cắt cây cắt"
+        ],
+        [
+          "kê",
+          "cây"
+        ],
+        [
+          "xê",
+          "c"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "46–54s",
+      "text": "ca không phải từ trong danh sách, mà vẫn có gợi ý. Còn car vừa là từ, vừa là tiền tố của card, care, cart, nên cần cờ kết thúc từ.",
+      "tts_text": "ca không phải từ trong danh sách, mà vẫn có gợi ý. Còn ca vừa là từ, vừa là tiền tố của các, ke, cát, nên cần cờ kết thúc từ.",
+      "start": 38.94,
+      "duration": 7.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ca",
+          "cá"
+        ],
+        [
+          "ke",
+          "kè"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "54–66s",
+      "text": "Cái giá là bộ nhớ: trong demo, mỗi node là một dict. 26 từ chung tiền tố pre, 104 ký tự, chỉ 30 node. 1000 từ ngẫu nhiên 10 chữ cái, ra 8509 node, vì ít chia sẻ.",
+      "tts_text": "Cái giá là bộ nhớ: trong demo, mỗi nốt là một đích. hai mươi sáu từ chung tiền tố pri, một trăm lẻ bốn ký tự, chỉ ba mươi nốt. một nghìn từ ngẫu nhiên mười chữ cái, ra tám nghìn năm trăm lẻ chín nốt, vì ít chia sẻ.",
+      "start": 46.28,
+      "duration": 11.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chung tiền",
+          "trung tiện"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "66–76s",
+      "text": "Trie không phải cách duy nhất: danh sách sắp xếp kèm bisect cho cùng kết quả trên 9 tiền tố thử. Demo này chưa gồm xếp hạng; thứ tự ở đây chỉ là chữ cái.",
+      "tts_text": "trai không phải cách duy nhất: danh sách sắp xếp kèm bai-sếch cho cùng kết quả trên chín tiền tố thử. Demo này chưa gồm xếp hạng; thứ tự ở đây chỉ là chữ cái.",
+      "start": 58.34,
+      "duration": 8.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bai sếch",
+          "bài sách"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "76–84s",
+      "text": "Tóm lại: trie đi theo tiền tố tới đúng nhánh rồi liệt kê, đổi lại bằng bộ nhớ. Demo này chưa gồm xếp hạng.",
+      "tts_text": "Tóm lại: trai đi theo tiền tố tới đúng nhánh rồi liệt kê, đổi lại bằng bộ nhớ. Demo này chưa gồm xếp hạng.",
+      "start": 67.44,
+      "duration": 5.68,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "trai",
+          "tra"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 73.72,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

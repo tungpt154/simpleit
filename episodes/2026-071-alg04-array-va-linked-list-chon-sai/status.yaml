@@ -1,0 +1,16 @@
+id: 2026-071-alg04-array-va-linked-list-chon-sai
+title: "Array và Linked List: chọn sai sẽ thế nào?"
+pillar: ""            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: ""            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi, en]
+stage: production    # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+gates:
+  fact_check: passed   # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-12-06
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

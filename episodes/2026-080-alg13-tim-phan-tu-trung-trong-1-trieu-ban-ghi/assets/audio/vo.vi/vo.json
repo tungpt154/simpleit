@@ -1,0 +1,221 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 75.4,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Bảng có 1 triệu id khách, và vài id bị nhập hai lần. Làm sao tìm ra? Dữ liệu trong video đều là ví dụ giả định.",
+      "tts_text": "Bảng có một triệu ai đi khách, và vài ai đi bị nhập hai lần. Làm sao tìm ra? Dữ liệu trong video đều là ví dụ giả định.",
+      "start": 0.0,
+      "duration": 6.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ai đi",
+          "id"
+        ],
+        [
+          "vài ai đi",
+          "vai id"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "8–18s",
+      "text": "Cách thứ nhất: so từng cặp bằng hai vòng lặp lồng nhau. 6 id đã phải so 15 cặp. Với 1 triệu id khác nhau, công thức cho khoảng 500 tỉ cặp.",
+      "tts_text": "Cách thứ nhất: so từng cặp bằng hai vòng lặp lồng nhau. sáu ai đi đã phải so mười lăm cặp. Với một triệu ai đi khác nhau, công thức cho khoảng năm trăm tỉ cặp.",
+      "start": 6.94,
+      "duration": 8.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lặp",
+          "lạp"
+        ],
+        [
+          "ai đi",
+          "id"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "18–24s",
+      "text": "Số cặp tăng cỡ bình phương của n, gọi là O(n²). Đó là tốc độ tăng, không phải số giây.",
+      "tts_text": "Số cặp tăng cỡ bình phương của n, gọi là ô của n bình phương. Đó là tốc độ tăng, không phải số giây.",
+      "start": 15.4,
+      "duration": 5.52,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "giây",
+          "dây"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "24–36s",
+      "text": "Cách thứ hai: dùng set. Duyệt một lần, mỗi id hỏi set đã thấy chưa, rồi thêm vào. 1 triệu id thì 1 triệu lần tra. Mỗi lần tra trung bình O(1), nên tổng trung bình O(n).",
+      "tts_text": "Cách thứ hai: dùng xét. Duyệt một lần, mỗi ai đi hỏi xét đã thấy chưa, rồi thêm vào. một triệu ai đi thì một triệu lần tra. Mỗi lần tra trung bình ô của một, nên tổng trung bình ô của n.",
+      "start": 21.22,
+      "duration": 9.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xét",
+          "set"
+        ],
+        [
+          "ai đi",
+          "id"
+        ],
+        [
+          "xét",
+          "set"
+        ],
+        [
+          "ai đi",
+          "id"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "36–43s",
+      "text": "Cái giá là bộ nhớ: set phải giữ mọi id đã thấy. Con số trên hình chỉ là một lần đo trên một máy.",
+      "tts_text": "Cái giá là bộ nhớ: xét phải giữ mọi ai đi đã thấy. Con số trên hình chỉ là một lần đo trên một máy.",
+      "start": 30.88,
+      "duration": 4.96,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "mọi ai đi",
+          "mà adi"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "43–50s",
+      "text": "Cẩn thận: if x in list trong vòng lặp trông gọn, nhưng mỗi lần tra là O(n), nên tổng vẫn là O(n²).",
+      "tts_text": "Cẩn thận: if x in list trong vòng lặp trông gọn, nhưng mỗi lần tra là ô của n, nên tổng vẫn là ô của n bình phương.",
+      "start": 36.14,
+      "duration": 6.48,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lặp",
+          "lạp"
+        ],
+        [
+          "tra",
+          "cha"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "50–62s",
+      "text": "Phần tử của set phải hashable, tức có giá trị băm không đổi. List không phải, nên bỏ vào set sẽ báo TypeError. Đổi bản ghi sang tuple (nếu mọi phần tử trong tuple hashable), hoặc chỉ lấy trường id. Set không giữ thứ tự.",
+      "tts_text": "Phần tử của xét phải hát-sờ-bồ, tức có giá trị băm không đổi. List không phải, nên bỏ vào xét sẽ báo Type Error. Đổi bản ghi sang tắp-pồ (nếu mọi phần tử trong tắp-pồ hát-sờ-bồ), hoặc chỉ lấy trường ai đi. xét không giữ thứ tự.",
+      "start": 42.92,
+      "duration": 12.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "phần",
+          "phân"
+        ],
+        [
+          "xét",
+          "set"
+        ],
+        [
+          "hát sờ bồ",
+          "hard servo"
+        ],
+        [
+          "xét",
+          "set"
+        ],
+        [
+          "type",
+          "thịp"
+        ],
+        [
+          "tắp pồ",
+          "tupple"
+        ],
+        [
+          "phần",
+          "phân"
+        ],
+        [
+          "tắp pồ hát sờ bồ",
+          "tupple hard servo"
+        ],
+        [
+          "ai đi xét",
+          "id set"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "62–72s",
+      "text": "Trùng là gì cũng cần định nghĩa: 1, 1.0 và True là cùng một phần tử, còn \"a\" và \"A\" thì khác. Theo mình, cắt khoảng trắng hay đổi chữ thường là quyết định nghiệp vụ.",
+      "tts_text": "Trùng là gì cũng cần định nghĩa: một, một phẩy không và tru là cùng một phần tử, còn \"a\" và \"A\" thì khác. Theo mình, cắt khoảng trắng hay đổi chữ thường là quyết định nghiệp vụ.",
+      "start": 56.02,
+      "duration": 8.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "trùng",
+          "chung"
+        ],
+        [
+          "tru",
+          "chu"
+        ],
+        [
+          "nghiệp",
+          "nhiệm"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "72–80s",
+      "text": "Tóm lại: tìm trùng bằng set, trung bình O(n), đổi lại tốn bộ nhớ. O(1) chỉ là trung bình, xấu nhất vẫn có thể thành O(n).",
+      "tts_text": "Tóm lại: tìm trùng bằng xét, trung bình ô của n, đổi lại tốn bộ nhớ. ô của một chỉ là trung bình, xấu nhất vẫn có thể thành ô của n.",
+      "start": 64.4,
+      "duration": 7.6,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xét",
+          "set"
+        ],
+        [
+          "bộ",
+          "mộ"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 72.6,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

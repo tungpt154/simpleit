@@ -1,0 +1,16 @@
+id: 2026-076-alg09-sorting-n-log-n-co-luon-tot-hon-n2
+title: "Sorting O(n log n) có luôn tốt hơn O(n²)?"
+pillar: ""            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: ""            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi, en]
+stage: qa        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed  # điều kiện: chủ kênh nghe phát âm (Merge, Timsort, hằng, kề) + duyệt ngoại lệ cỡ chữ; xem qa.md
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-12-06
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

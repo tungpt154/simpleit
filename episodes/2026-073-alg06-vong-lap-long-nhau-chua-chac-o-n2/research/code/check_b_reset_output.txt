@@ -1,0 +1,14 @@
+dong khac B: ['def b_reset(n):', '    j = 0']
+n=   10  B=    10  b_reset=      55  b_reset_full=     100
+n=  100  B=   100  b_reset=    5050  b_reset_full=   10000
+n= 1000  B=  1000  b_reset=  500500  b_reset_full= 1000000
+b_reset(200)/b_reset(100) = 3.9802
+b_reset(n)/n^2 n=1000: 0.5005
+doubling: n*ceil(log2 n) dung voi moi 2<=n<600; 10,100,1000 -> [40, 700, 10000]
+heuristic gap doi n, n log n: 100->200: 700 -> 1600, ti le 2.286
+heuristic gap doi n, n log n: 1000->2000: ti le 2.200
+heuristic gap doi n, n(n-1)/2: 1000->2000: ti le 4.002
+const 3:  [30, 300, 3000]
+range(i): so lan vong trong o i=0..5 = [0, 1, 2, 3, 4, 5] -> TANG dan, khong ngan dan
+range(i+1,n) (S2 2-SUM): n=6 o i=0..5 = [5, 4, 3, 2, 1, 0] -> ngan dan
+ALL ASSERTS PASSED

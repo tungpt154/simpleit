@@ -1,0 +1,11 @@
+1 Hàm này cộng dồn các số đến n và nó đúng. Với n bằng 100 chạy tốt, với n bằng 100 .000 quay thần bảo lỗi.
+2 Mỗi lần hàm gọi chính nó, lời gọi mới chiếm thêm một chỗ trên call stack, lời gọi cũ vẫn đứng đó chờ kết quả.
+3 Đến khi gặp điều kiện dừng, kết quả mới được trả ngược về từng lời gọi. Thiếu điều kiện dừng thì hàm gọi mãi.
+4 Nhưng CPython chặn trước khi stack chàn, trình thông dịch đặt giới hạn khoảng 1 nghìn lời gọi lồng nhau mặc bệnh của CPython. Vờ giới hạn, Python dừng bằng lỗi Recursion Error.
+5 Recursion error là lỗi bình thường, bắt được bằng Try và Accept, với giới hạn mặc định máy không sập, chương trình chỉ dừng nếu không ai bắt lỗi.
+6 Còn hàm của mình đã có điều kiện rừng đúng, nhưng độ sâu cỡ 100 .000 lời gọi vượt xa dưới hạn nên vẫn lỗi, thuật toán không sai.
+7 Khi độ sâu có thể lớn, viết lại bằng vòng lặp với 100 .000 vòng lặp ra kết quả.
+8 Viết lại kiểu tail call cũng không cứu được vì CPython không tối ưu tail call. Theo Widow Van Rossum, người tạo Python, hồi đó lý do là giữ stack trace dễ đọc khi debug.
+9 Theo quan điểm của mình, đệ quy không xấu, với cây hay đồ thị, nó thường đọc dễ hơn, chỉ cần đổi khi độ sâu có thể lớn.
+10 Tóm lại, mỗi lời gọi chiếm một chỗ trên stack, xin Python, cho khoảng 1000 chỗ, vượt thí vi Cursion Error, điều kiện dừng đúng chưa đủ nếu dữ liệu quá sâu.
+11 Follow kênh và ấn thích để không bỏ lỡ video mới.

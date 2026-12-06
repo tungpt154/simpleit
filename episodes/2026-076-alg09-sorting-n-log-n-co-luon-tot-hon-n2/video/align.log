@@ -1,0 +1,10 @@
+1 Một nghìn số gần như đã sắp xếp, chỉ một cặp kè nhau đứng sai chỗ, insertion sort O của N bình phương, cần một nghìn phép so sánh, mở sort O của N lớp N, cần 4 .933.
+2 Một phép so sánh là một lần hỏi thứ tự giữa hai phần tử, cái nào đứng trước. Dữ liệu trên hình là ví dụ dựng sẵn.
+3 Insertion sort lùi từng phần tử về đúng chỗ và dừng ngay khi gặp phần tử không lớn hơn nó. Mảng đã đúng thứ tự thì mỗi phần tử chỉ hỏi một lần. N chịu một phép so sánh.
+4 Merge soft thuần tùy vẫn tốn khoảng một nửa nLog nPhép so sánh, kể cả khi mảng đã đúng thứ tự.
+5 Giờ xáo trộn 1 .000 số ngẫu nhiên, insertion sort cần 250 .099 phép so sánh gần bằng n bình phương chiều 4, merge sort chỉ cần 8 .705.
+6 Big O chỉ nói về tốc độ tăng khi n lớn và bỏ qua hàng số.
+7 Với dữ liệu ngẫu nhiên, merge sort trung bình ít phép so sánh hơn ngay từ n nhỏ. Insertion sort thắng nhờ dữ liệu gần đúng thứ tự.
+8 Nhưng số so sánh không phải mọi chi phí, nên thư viện thật dùng like. Team sort của Python nhận các đoạn đã đúng thứ tự có sẵn, nên mảng đã sắp xếp chỉ cần n -1 phép so sánh và dùng binary insertion sort cho đoạn ngắn. Java cũng dùng insertion sort cho phần nhỏ, với ngưỡng riêng.
+9 Tóm lại, với dữ liệu ngẫu nhiên và n lớn, O của n lốc n thắng, nhưng hàng số và hình dạng dữ liệu vẫn quan trọng.
+10 Follow kênh và ấn thích để không bỏ lỡ video mới.

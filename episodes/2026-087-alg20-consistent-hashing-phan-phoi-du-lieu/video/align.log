@@ -1,0 +1,9 @@
+1 Cụm cache 4 nút, thêm nút thứ 5, trên dư channel thì khoảng 80 % khóa phải đổi nút, vòng băm chỉ khoảng 20%, đây là mô phỏng, dữ liệu giả định.
+2 Cách quen thuộc, băm khóa rồi chia dư cho nở, đổi nơ từ 4 sang 5 phần dư đổi gần hết, Azure cũng nêu thêm hoặc bớt sắc sẽ gắn lại hầu hết khóa.
+3 Còn phí hơn, 5 .980 khóa chỉ xáo giữa các nút cũ không sang nút mới, với ca sơ bản sao đó nằm ở nút không còn được tra tới.
+4 Vòng băm, coi không gian băm là một vòng tròn. Mỗi nút có vị trí trên vòng, khóa băm ra một vị trí rồi đi theo chiều kim đồng hồ tới nút đầu tiên.
+5 Thêm nốt E, chỉ khóa mà đi theo chiều kim đồng hồ gặp điểm của E đầu tiên mới đổi chủ và đều sang E. Mô phỏng 2049 khóa chuyển, không khóa chuyển giữa các nốt cũ.
+6 Tỷ lệ này khoảng 1 phần N cộng 1 với N là số nút cũ, đó là kỳ vọng chứ không đảm bảo. Từ 99 lên 100 nút chia dư đổi 99 % khóa, vòng chỉ không phải 9%.
+7 Nhưng nếu mỗi nút chỉ 1 điểm tài bị lệch, nút nặng nhất gấp 1 ,81 lần trung bình, giải pháp là virtual node mỗi nút có nhiều điểm trên vòng với 100 điểm còn 1 ,10, đổi lại phải lưu nhiều điểm hơn.
+8 Tóm lại, chia dư 6 gần hết khóa khi đổi n. Vòng băm kèm Virtual Note chỉ chuyển khoảng một phần n cộng một khóa và chỉ sang nút mới.
+9 Follow kênh và ấn thích để không bỏ lỡ video mới.

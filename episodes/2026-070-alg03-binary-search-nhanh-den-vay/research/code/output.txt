@@ -1,0 +1,33 @@
+# ALG-03 output (moi so tren man hinh lay tu day)
+python 3.9.6 Darwin arm64
+
+[A] n = 16, mang: 2 5 8 11 14 17 20 23 26 29 32 35 38 41 44 47
+tim x = 38
+  buoc 1: low= 0 high=15 mid= 7 a[mid]=23 < 38  -> low = mid + 1
+  buoc 2: low= 8 high=15 mid=11 a[mid]=35 < 38  -> low = mid + 1
+  buoc 3: low=12 high=15 mid=13 a[mid]=41 > 38  -> high = mid - 1
+  buoc 4: low=12 high=12 mid=12 a[mid]=38 = 38  -> tim thay
+  do dai khoang can xet truoc moi buoc: [16, 8, 4, 1]
+  tim tuan tu cung x = 38: 13 lan so sanh (chi so 12)
+  so phan tu tim thay sau 1,2,3,4,5 lan so sanh: [1, 2, 4, 8, 1]
+  n = 16: toi da tuan tu = 16, toi da chia doi = 5
+
+[B] n = 1.000.000
+  tim tuan tu - xau nhat: 1.000.000 lan so sanh
+  chia doi - xau nhat (quet moi x): 20 lan so sanh
+  log2(1.000.000) = 19.9316 ; floor + 1 = 20
+  ty le 1.000.000 / 20 = 50.000
+
+[C] n, toi da tuan tu, toi da chia doi (= floor(log2 n)+1; dong n = 10^9 chi theo cong thuc, khong quet)
+  16 16 5
+  1.000 1000 10
+  1.000.000 1000000 20
+  1.000.000.000 1000000000 30
+  (cong thuc floor(log2 n)+1 da doi chieu bang dem that voi n = 1,2,3,4,7,8,15,16,17,100,1000,1000000)
+
+[D] bisect_left(a16, 38) = 12 ; bisect_right(a16, 38) = 13 ; bisect_left(a16, 39) = 13
+[E] mang khong sap xep [8, 2, 14, 5, 11, 17, 20, 23] -> find bo sot: [8, 14]
+[F] mo phong int 32 bit: low=1073741824 high=1073741834 low+high=2147483658 -> -2147483638; low+(high-low)//2 = 1073741829; 2^31-1 = 2147483647
+    Python int khong tran: (low+high)//2 = 1073741829
+
+ALL ASSERTS PASSED

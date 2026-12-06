@@ -1,0 +1,166 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 77.56,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–9s",
+      "text": "Tên đăng nhập này có người dùng chưa? Bloom filter kiểm tra bằng một mảng bit nhỏ, nhưng đôi khi trả lời sai, và chỉ sai theo một hướng, khi ta chỉ thêm phần tử. Tên trong video là ví dụ giả định.",
+      "tts_text": "Tên đăng nhập này có người dùng chưa? blum phin-tờ kiểm tra bằng một mảng bit nhỏ, nhưng đôi khi trả lời sai, và chỉ sai theo một hướng, khi ta chỉ thêm phần tử. Tên trong video là ví dụ giả định.",
+      "start": 0.0,
+      "duration": 9.68,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "blum phin",
+          "blomfint"
+        ],
+        [
+          "mảng",
+          "mạng"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "9–13s",
+      "text": "Nó chỉ có hai câu trả lời: chắc chắn không có, hoặc có thể có.",
+      "tts_text": "Nó chỉ có hai câu trả lời: chắc chắn không có, hoặc có thể có.",
+      "start": 9.98,
+      "duration": 3.44,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "13–21s",
+      "text": "Một mảng m bit toàn 0. Thêm phần tử: băm k lần, đặt k bit thành 1. Ví dụ 16 bit, k bằng 3, thêm an, binh, chi.",
+      "tts_text": "Một mảng em bit toàn không. Thêm phần tử: băm ca lần, đặt ca bit thành một. Ví dụ mười sáu bit, ca bằng ba, thêm an, bình, chi.",
+      "start": 13.72,
+      "duration": 7.12,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mảng em bit",
+          "mả mp"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "21–29s",
+      "text": "Kiểm tra: chỉ cần một bit bằng 0 là chắc chắn không có, như chữ dung. Cả k bit bằng 1 là có thể có, như chữ an.",
+      "tts_text": "Kiểm tra: chỉ cần một bit bằng không là chắc chắn không có, như chữ dũng. Cả ca bit bằng một là có thể có, như chữ an.",
+      "start": 21.14,
+      "duration": 6.64,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "29–40s",
+      "text": "Sai ở đâu? Bit có thể do phần tử khác đặt. Nếu k bit của chuỗi lạ tình cờ đều là 1, ta nhận \"có thể có\" sai: false positive. Phần tử đã thêm thì luôn đủ k bit bằng 1, nên không bị bỏ sót, miễn là không xoá bit.",
+      "tts_text": "Sai ở đâu? Bit có thể do phần tử khác đặt. Nếu ca bit của chuỗi lạ tình cờ đều là một, ta nhận \"có thể có\" sai: false positive. Phần tử đã thêm thì luôn đủ ca bit bằng một, nên không bị bỏ sót, miễn là không xoá bit.",
+      "start": 28.08,
+      "duration": 12.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "sai",
+          "xai"
+        ],
+        [
+          "sót",
+          "sort"
+        ],
+        [
+          "xóa",
+          "gióa"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "40–54s",
+      "text": "Đổi bộ nhớ lấy độ chính xác. Thử với 1000 phần tử giả định: 4 bit mỗi phần tử sai khoảng 15%, 8 bit khoảng 2.3%, 16 bit khoảng 0.05%. Số đo khớp gần công thức, vốn chỉ là xấp xỉ.",
+      "tts_text": "Đổi bộ nhớ lấy độ chính xác. Thử với một nghìn phần tử giả định: bốn bit mỗi phần tử sai khoảng mười lăm phần trăm, tám bit khoảng hai phẩy ba phần trăm, mười sáu bit khoảng không phẩy không năm phần trăm. Số đo khớp gần công thức, vốn chỉ là xấp xỉ.",
+      "start": 41.02,
+      "duration": 13.12,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "sai",
+          "xa"
+        ],
+        [
+          "xấp xỉ",
+          "sub c"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "54–61s",
+      "text": "Bigtable có thể dùng nó để biết một SSTable có thể chứa dữ liệu hay không, giảm số lần đọc đĩa.",
+      "tts_text": "big table có thể dùng nó để biết một ét ét tây-bồ có thể chứa dữ liệu hay không, giảm số lần đọc đĩa.",
+      "start": 54.44,
+      "duration": 5.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "big table",
+          "bigtable"
+        ],
+        [
+          "ét ét tây bồ",
+          "ss table"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "61–73s",
+      "text": "Bloom filter không lưu phần tử nên không liệt kê được. Đặt bit về 0 để xoá sẽ làm hỏng bộ lọc, vì bit dùng chung; cần counting Bloom filter.",
+      "tts_text": "blum phin-tờ không lưu phần tử nên không liệt kê được. Đặt bit về không để xoá sẽ làm hỏng bộ lọc, vì bit dùng chung; cần cao-ting blum phin-tờ.",
+      "start": 60.58,
+      "duration": 7.92,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "blum phin tờ",
+          "blumfinter"
+        ],
+        [
+          "liệt",
+          "được"
+        ],
+        [
+          "ting blum phin tờ",
+          "tinh blumfinter"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "73–80s",
+      "text": "Tóm lại: chắc chắn không có thì bỏ qua việc tốn kém. Có thể có thì vẫn phải kiểm tra ở nguồn thật.",
+      "tts_text": "Tóm lại: chắc chắn không có thì bỏ qua việc tốn kém. Có thể có thì vẫn phải kiểm tra ở nguồn thật.",
+      "start": 68.8,
+      "duration": 5.36,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 74.76,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

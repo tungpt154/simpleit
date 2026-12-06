@@ -1,0 +1,269 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 74.36,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–10s",
+      "text": "Ví dụ giả định, hai hàm. Hàm A làm 100 nhân n bước, tức O(n). Hàm B làm n nhân n bước, tức O(n²). Với n bằng 10, hàm nào ít bước hơn?",
+      "tts_text": "Ví dụ giả định, hai hàm. hàm a làm một trăm nhân en bước, tức ô của en. hàm bê làm en nhân en bước, tức ô của en bình phương. Với en bằng mười, hàm nào ít bước hơn?",
+      "start": 0.0,
+      "duration": 8.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "en",
+          "em"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "bê làm en",
+          "b là mang"
+        ],
+        [
+          "en bước",
+          "em đước"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "10–15s",
+      "text": "Đếm thử. Hàm A mất 1000 bước, hàm B chỉ mất 100. Hàm O(n²) lại ít bước hơn.",
+      "tts_text": "Đếm thử. hàm a mất một nghìn bước, hàm bê chỉ mất một trăm. Hàm ô của en bình phương lại ít bước hơn.",
+      "start": 8.54,
+      "duration": 5.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bê",
+          "b"
+        ],
+        [
+          "ô",
+          "o"
+        ],
+        [
+          "en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "15–22s",
+      "text": "Tăng n lên 100, số bước của hai hàm bằng nhau. Đến n bằng 1000, hàm B nhiều bước gấp 10 lần hàm A.",
+      "tts_text": "Tăng en lên một trăm, số bước của hai hàm bằng nhau. Đến en bằng một nghìn, hàm bê nhiều bước gấp mười lần hàm a.",
+      "start": 14.52,
+      "duration": 5.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "en",
+          "em"
+        ],
+        [
+          "đến en",
+          "đẩy nên"
+        ],
+        [
+          "bê",
+          "b"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "22–34s",
+      "text": "Vậy Big O mô tả cái gì? Nó không cho biết bao nhiêu giây. Big O mô tả số bước tăng nhanh cỡ nào khi n lớn dần. Nói gọn, đó là cận trên của tốc độ tăng, khi n đủ lớn.",
+      "tts_text": "Vậy bích ô mô tả cái gì? Nó không cho biết bao nhiêu giây. bích ô mô tả số bước tăng nhanh cỡ nào khi en lớn dần. Nói gọn, đó là cận trên của tốc độ tăng, khi en đủ lớn.",
+      "start": 20.02,
+      "duration": 9.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bích ô",
+          "big o"
+        ],
+        [
+          "bích ô",
+          "big o"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "nói gọn",
+          "nó gọi"
+        ],
+        [
+          "en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "34–44s",
+      "text": "Vì thế Big O bỏ hằng số nhân và số hạng nhỏ. Ví dụ 3n² + 5n + 7 chỉ viết là O(n²), vì khi n lớn, n² lấn át phần còn lại.",
+      "tts_text": "Vì thế bích ô bỏ hằng số nhân và số hạng nhỏ. Ví dụ ba en bình phương cộng năm en cộng bảy chỉ viết là ô của en bình phương, vì khi en lớn, en bình phương lấn át phần còn lại.",
+      "start": 29.52,
+      "duration": 9.2,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "ô",
+          "o"
+        ],
+        [
+          "hằng",
+          "hàng"
+        ],
+        [
+          "ô",
+          "o"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "lấn",
+          "lớn"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "44–53s",
+      "text": "Số 100 của hàm A cũng biến mất trong O(n). Nhưng hằng số vẫn ảnh hưởng đến thời gian thật. Hai hàm cùng O(n) có thể chạy nhanh chậm khác nhau.",
+      "tts_text": "Số một trăm của hàm a cũng biến mất trong ô của en. Nhưng hằng số vẫn ảnh hưởng đến thời gian thật. Hai hàm cùng ô của en có thể chạy nhanh chậm khác nhau.",
+      "start": 39.02,
+      "duration": 7.6,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "biến",
+          "điên"
+        ],
+        [
+          "hằng",
+          "hàng"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "53–59s",
+      "text": "Các mức thường gặp, từ tăng chậm đến tăng nhanh: O(1), O(log n), O(n), O(n log n), O(n²).",
+      "tts_text": "Các mức thường gặp, từ tăng chậm đến tăng nhanh: ô của một, ô của lốc en, ô của en, ô của en lốc en, ô của en bình phương.",
+      "start": 46.92,
+      "duration": 6.56,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "ô",
+          "o"
+        ],
+        [
+          "lốc en ô",
+          "log n o"
+        ],
+        [
+          "en ô",
+          "n log n o"
+        ],
+        [
+          "en lốc en ô của en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "59–67s",
+      "text": "Muốn biết bao nhiêu giây, hãy đo bằng timeit hoặc profiler. Big O chỉ giúp đoán xu hướng khi n lớn lên.",
+      "tts_text": "Muốn biết bao nhiêu giây, hãy đo bằng time it hoặc profiler. bích ô chỉ giúp đoán xu hướng khi en lớn lên.",
+      "start": 53.78,
+      "duration": 5.92,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "bích ô",
+          "big o"
+        ],
+        [
+          "en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "67–77s",
+      "text": "Tóm lại: Big O không đo giây, mà đo số bước tăng theo n. Với n nhỏ, hàm O(n) chưa chắc ít bước hơn hàm O(n²). Nhưng khi n đủ lớn, hàm có số bước tăng chậm hơn sẽ ít bước hơn.",
+      "tts_text": "Tóm lại: bích ô không đo giây, mà đo số bước tăng theo en. Với en nhỏ, hàm ô của en chưa chắc ít bước hơn hàm ô của en bình phương. Nhưng khi en đủ lớn, hàm có số bước tăng chậm hơn sẽ ít bước hơn.",
+      "start": 60.0,
+      "duration": 10.96,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "giây",
+          "dây"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 71.56,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+[A] SNIPPET: 14 dong, dong dai nhat 26 ky tu
+
+[B] khoa -> tong ma ky tu -> bucket (M = 8)
+  cat  sum=312  bucket=0
+  dog  sum=314  bucket=2
+  ant  sum=323  bucket=3
+  bee  sum=300  bucket=4
+  fox  sum=333  bucket=5
+  owl  sum=338  bucket=2
+  bucket -> khoa: {0: ['cat'], 2: ['dog', 'owl'], 3: ['ant'], 4: ['bee'], 5: ['fox']}
+  bucket co collision: {2: ['dog', 'owl']}
+  so so sanh khi tra tung khoa:
+    get('cat'): 1 so sanh
+    get('dog'): 1 so sanh
+    get('ant'): 1 so sanh
+    get('bee'): 1 so sanh
+    get('fox'): 1 so sanh
+    get('owl'): 2 so sanh
+  tong 7, trung binh 1.17 / khoa
+  get('emu') (khong co): bucket 7, 0 so sanh
+
+[C] n = 1000 khoa 'user0'..'user999', hash tu viet (poly 31), dem so sanh khi tra moi khoa
+  M=8     load factor n/M=125.000  TB so sanh=63.00   toi da=127  chuoi dai nhat=127
+  M=64    load factor n/M=15.625   TB so sanh=15.13   toi da=40   chuoi dai nhat=40
+  M=512   load factor n/M=1.953    TB so sanh=2.60    toi da=7    chuoi dai nhat=7
+  M=1024  load factor n/M=0.977    TB so sanh=2.18    toi da=6    chuoi dai nhat=6
+  M=4096  load factor n/M=0.244    TB so sanh=1.07    toi da=2    chuoi dai nhat=2
+  hash tu te h(k)=0 (M=1024): TB so sanh=500.5 toi da=1000 chuoi dai nhat=1000
+  tim tuan tu tren list 1000 phan tu: trung binh 500.5, toi da 1000
+  hash 'tong ma' yeu: 'listen' va 'silent' cung tong = 655 (khac khoa, cung hash)
+  hash 'tong ma' voi 1000 khoa 'userN', M=1024: TB so sanh=23.91 toi da=70 chuoi dai nhat=70
+
+[D] Python dict
+  khoa list     -> TypeError: unhashable type: 'list'
+  khoa dict     -> TypeError: unhashable type: 'dict'
+  khoa set      -> TypeError: unhashable type: 'set'
+  hash(0..3) = [0, 1, 2, 3] ; hash(1) == hash(1.0) == hash(True)
+  hash('cat') o 2 tien trinh khac nhau (PYTHONHASHSEED=1 / 2): 9192183876107073912 / 4774113740004469931
+  (nen hinh dung ham tu viet h(), khong dung hash() cua str)
+  sys.hash_info.width = 64 ; algorithm = siphash24
+
+Moi truong: Python 3.9.6, Darwin arm64
+OK: tat ca assert deu qua

@@ -1,0 +1,180 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 72.52,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Tìm một tên trong 1.000 tên. Tìm lần lượt, trung bình 500,5 lần so sánh. Dùng bảng băm đủ rộng, trung bình chỉ khoảng 1 lần.",
+      "tts_text": "Tìm một tên trong một nghìn tên. Tìm lần lượt, trung bình năm trăm phẩy năm lần so sánh. Dùng bảng băm đủ rộng, trung bình chỉ khoảng một lần.",
+      "start": 0.0,
+      "duration": 6.88,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "rộng",
+          "rậu"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "8–18s",
+      "text": "Cách làm: hàm băm biến khoá thành số, chia lấy dư cho số ô ra chỉ số ô. Ví dụ 6 khoá, 8 ô, hàm chỉ cộng mã ký tự để minh hoạ.",
+      "tts_text": "Cách làm: hàm băm biến khoá thành số, chia lấy dư cho số ô ra chỉ số ô. Ví dụ sáu khoá, tám ô, hàm chỉ cộng mã ký tự để minh hoạ.",
+      "start": 7.18,
+      "duration": 7.44,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "18–23s",
+      "text": "Tra dog: tính lại chỉ số, nhảy thẳng tới ô đó, không duyệt cả danh sách.",
+      "tts_text": "Tra dog: tính lại chỉ số, nhảy thẳng tới ô đó, không duyệt cả danh sách.",
+      "start": 14.92,
+      "duration": 3.92,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "tra dog",
+          "cha bóc"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "23–35s",
+      "text": "Nhưng dog và owl cùng rơi vào ô 2. Đó là collision, chuyện bình thường, không làm mất dữ liệu. Mỗi ô giữ một chuỗi ngắn, nên tra owl chỉ so thêm một khoá: 2 lần so sánh.",
+      "tts_text": "Nhưng dog và owl cùng rơi vào ô hai. Đó là collision, chuyện bình thường, không làm mất dữ liệu. Mỗi ô giữ một chuỗi ngắn, nên tra owl chỉ so thêm một khoá: hai lần so sánh.",
+      "start": 19.14,
+      "duration": 9.12,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "dog",
+          "doc"
+        ],
+        [
+          "owl",
+          "ao"
+        ],
+        [
+          "ô",
+          "ao"
+        ],
+        [
+          "tra owl",
+          "chao ao"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "35–42s",
+      "text": "Code chỉ vài dòng: put cất cặp vào ô, get tính lại ô rồi duyệt chuỗi trong đó.",
+      "tts_text": "Code chỉ vài dòng: put cất cặp vào ô, get tính lại ô rồi duyệt chuỗi trong đó.",
+      "start": 28.56,
+      "duration": 4.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "code",
+          "có"
+        ],
+        [
+          "ô get",
+          "o kết"
+        ],
+        [
+          "ô",
+          "o"
+        ],
+        [
+          "duyệt",
+          "diệt"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "42–55s",
+      "text": "Vì sao O(1)? Nếu hàm băm chia khoá khá đều và bảng đủ rộng, chuỗi mỗi ô vẫn ngắn, nên tra cứu là O(1) trung bình. Bảng chật thì chuỗi dài ra, vì vậy bảng thật được nới rộng khi đầy.",
+      "tts_text": "Vì sao ô của một? Nếu hàm băm chia khoá khá đều và bảng đủ rộng, chuỗi mỗi ô vẫn ngắn, nên tra cứu là ô của một trung bình. Bảng chật thì chuỗi dài ra, vì vậy bảng thật được nới rộng khi đầy.",
+      "start": 33.1,
+      "duration": 10.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "hàm",
+          "ham"
+        ],
+        [
+          "chật",
+          "chặt"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "55–62s",
+      "text": "Ngược lại, hàm băm tệ dồn mọi khoá vào một ô thì chuỗi dài bằng cả danh sách, và tra cứu thành O(n). Tập sau sẽ nói kỹ.",
+      "tts_text": "Ngược lại, hàm băm tệ dồn mọi khoá vào một ô thì chuỗi dài bằng cả danh sách, và tra cứu thành ô của en. Tập sau sẽ nói kỹ.",
+      "start": 43.48,
+      "duration": 6.96,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "en",
+          "em"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "62–76s",
+      "text": "Python dict cũng là bảng băm, nhưng theo mã nguồn CPython, nó dùng open addressing: khoá đụng độ được cất vào ô khác trong mảng, không dùng chuỗi. Hình trên chỉ là mô hình đơn giản. Khoá phải có mã băm không đổi, nên list không làm khoá được.",
+      "tts_text": "Python dict cũng là bảng băm, nhưng theo mã nguồn CPython, nó dùng open addressing: khoá đụng độ được cất vào ô khác trong mảng, không dùng chuỗi. Hình trên chỉ là mô hình đơn giản. Khoá phải có mã băm không đổi, nên list không làm khoá được.",
+      "start": 50.74,
+      "duration": 12.64,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "python dict",
+          "pythondick"
+        ],
+        [
+          "đụng",
+          "đúc"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "76–82s",
+      "text": "Tóm lại: hàm băm chọn ô, ta nhảy thẳng tới đó, nên với hàm băm tốt, tra cứu là O(1) trung bình.",
+      "tts_text": "Tóm lại: hàm băm chọn ô, ta nhảy thẳng tới đó, nên với hàm băm tốt, tra cứu là ô của một trung bình.",
+      "start": 63.68,
+      "duration": 5.44,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "tra cứu",
+          "chắc yếu"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 69.72,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

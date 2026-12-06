@@ -1,0 +1,190 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 72.86,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Đẩy 1, 2, 3 vào hai chỗ. Một chỗ lấy ra 3, 2, 1. Chỗ kia lấy ra 1, 2, 3. Đó là stack và queue.",
+      "tts_text": "Đẩy một, hai, ba vào hai chỗ. Một chỗ lấy ra ba, hai, một. Chỗ kia lấy ra một, hai, ba. Đó là stack và kiu.",
+      "start": 0.0,
+      "duration": 5.92,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "kiu",
+          "kill"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "8–21s",
+      "text": "Stack là vào sau, ra trước, gọi tắt LIFO. Ví dụ giả định: chồng đĩa, đĩa đặt lên cuối cùng được lấy ra đầu tiên. Trong Python, list dùng làm stack: append để đẩy vào, pop không chỉ số để lấy ra.",
+      "tts_text": "Stack là vào sau, ra trước, gọi tắt lai-phô. Ví dụ giả định: chồng đĩa, đĩa đặt lên cuối cùng được lấy ra đầu tiên. Trong Python, list dùng làm stack: append để đẩy vào, pop không chỉ số để lấy ra.",
+      "start": 6.22,
+      "duration": 10.96,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lai phô",
+          "life o"
+        ],
+        [
+          "chồng",
+          "trồng"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "21–30s",
+      "text": "Queue là vào trước, ra trước, gọi tắt FIFO. Cũng là ví dụ giả định: hàng chờ, ai đến trước được phục vụ trước. Với queue, dùng collections.deque và lấy bằng popleft.",
+      "tts_text": "kiu là vào trước, ra trước, gọi tắt phai-phô. Cũng là ví dụ giả định: hàng chờ, ai đến trước được phục vụ trước. Với kiu, dùng collections đéc và lấy bằng pop left.",
+      "start": 17.48,
+      "duration": 8.88,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "kiu",
+          "queue"
+        ],
+        [
+          "kiu",
+          "queue"
+        ],
+        [
+          "đéc",
+          "deck"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "30–47s",
+      "text": "Sao không dùng list cho queue? Vẫn ra đúng thứ tự, nhưng lấy ở đầu list thì mọi phần tử còn lại phải dịch một ô. Rút hết hàng đợi 1.000 phần tử bằng pop(0), mô hình đếm ra gần nửa triệu lần dịch. Còn deque được thiết kế để lấy ở hai đầu đều nhanh.",
+      "tts_text": "Sao không dùng list cho kiu? Vẫn ra đúng thứ tự, nhưng lấy ở đầu list thì mọi phần tử còn lại phải dịch một ô. Rút hết hàng đợi một nghìn phần tử bằng pop không, mô hình đếm ra gần nửa triệu lần dịch. Còn đéc được thiết kế để lấy ở hai đầu đều nhanh.",
+      "start": 26.66,
+      "duration": 12.48,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "còn đéc",
+          "con deck"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "47–55s",
+      "text": "Hàng 10 phần tử chỉ cần 45 lần dịch; hàng 100.000 phần tử, mô hình đếm ra gần 5 tỷ lần dịch. Đổi lại, deque truy cập phần tử ở giữa chậm hơn list.",
+      "tts_text": "Hàng 10 phần tử chỉ cần 45 lần dịch; hàng một trăm nghìn phần tử, mô hình đếm ra gần năm tỷ lần dịch. Đổi lại, đéc truy cập phần tử ở giữa chậm hơn list.",
+      "start": 39.44,
+      "duration": 8.4,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "đéc",
+          "deck"
+        ],
+        [
+          "phần",
+          "phân"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "55–68s",
+      "text": "Duyệt đồ thị theo chiều rộng, BFS, dùng queue: ra A B C D E. Duyệt theo chiều sâu, DFS, dùng stack tường minh: ra A B D C E. Hoàn tác, undo, giống stack, ví dụ giả định: việc gần nhất hoàn tác trước.",
+      "tts_text": "Duyệt đồ thị theo chiều rộng, bê ép ét, dùng kiu: ra a bê xê đê e. Duyệt theo chiều sâu, đê ép ét, dùng stack tường minh: ra a bê đê xê e. Hoàn tác, an-đu, giống stack, ví dụ giả định: việc gần nhất hoàn tác trước.",
+      "start": 48.14,
+      "duration": 11.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "duyệt đồ",
+          "rượt đầu"
+        ],
+        [
+          "bê ép ét",
+          "bfs"
+        ],
+        [
+          "kiu",
+          "q"
+        ],
+        [
+          "a bê xê đê e duyệt",
+          "abcde rượt"
+        ],
+        [
+          "đê ép ét",
+          "dfs"
+        ],
+        [
+          "tường minh",
+          "thường mình"
+        ],
+        [
+          "a bê đê xê e",
+          "abdce"
+        ],
+        [
+          "an đu",
+          "andu"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "68–73s",
+      "text": "Stack và queue là quy tắc lấy ra, không phải một cấu trúc lưu trữ riêng.",
+      "tts_text": "Stack và kiu là quy tắc lấy ra, không phải một cấu trúc lưu trữ riêng.",
+      "start": 59.64,
+      "duration": 3.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "kiu",
+          "kill"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "73–80s",
+      "text": "Tóm lại: stack ra phần tử vào sau cùng, queue ra phần tử vào đầu tiên. Dùng list cho stack, deque cho queue.",
+      "tts_text": "Tóm lại: stack ra phần tử vào sau cùng, kiu ra phần tử vào đầu tiên. Dùng list cho stack, đéc cho kiu.",
+      "start": 63.7,
+      "duration": 5.76,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "kiu",
+          "queue"
+        ],
+        [
+          "đéc",
+          "đặt"
+        ],
+        [
+          "kiu",
+          "queue"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 70.06,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

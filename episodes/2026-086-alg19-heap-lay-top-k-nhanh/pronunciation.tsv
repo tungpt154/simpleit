@@ -1,0 +1,28 @@
+# Từ điển riêng ALG-19: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ. Ghi đè từ điển chung. Chưa nghe thử. Khớp theo cụm dài trước (n log k trước n log n; heap[0] trước heap).
+term	tts	status	note
+1 triệu	một triệu	ear?	nhịp 1
+100000	một trăm nghìn	ear?	nhịp 5
+n log k	en lốc ca	ear?	nhịp 5; nghe thử "lốc" hay "lô-ga"
+n log n	en lốc en	ear?	nhịp 2, 5
+heap[0]	híp không	ear?	nhịp 3, 4, 6
+min-heap	min híp	ear?	nhịp 3, 7
+heapq	híp kiu	ear?	nhịp 3
+heap	híp	ear?	nhịp 3-7; có thể giữ nguyên chữ
+sorted()	sót-tịt	ear?	nhịp 7; có thể đọc "sót"
+sort	sót	ear?	nhịp 6
+tuple	tấp-pồ	ear?	nhịp 6; có thể giữ nguyên chữ
+k bằng 10	ca bằng mười	ear?	nhịp 5
+k gần n	ca gần en	ear?	nhịp 7
+cỡ k	cỡ ca	ear?	nhịp 7
+cỡ 3	cỡ ba	ear?	nhịp 3
+Python	Python	ear?	giữ nguyên chữ
+3	ba	ear?	số trần, thêm tự động 2026-12-06
+8	tám	ear?	số trần, thêm tự động 2026-12-06
+10	mười	ear?	số trần, thêm tự động 2026-12-06
+30	ba mươi	ear?	số trần, thêm tự động 2026-12-06
+64	sáu mươi bốn	ear?	số trần, thêm tự động 2026-12-06
+77	bảy mươi bảy	ear?	số trần, thêm tự động 2026-12-06
+88	tám mươi tám	ear?	số trần, thêm tự động 2026-12-06
+91	chín mươi mốt	ear?	số trần, thêm tự động 2026-12-06
+95	chín mươi lăm	ear?	số trần, thêm tự động 2026-12-06
+131	một trăm ba mươi mốt	ear?	số trần, thêm tự động 2026-12-06

@@ -1,0 +1,1 @@
+snippet ok: ['A', 'C', 'D']

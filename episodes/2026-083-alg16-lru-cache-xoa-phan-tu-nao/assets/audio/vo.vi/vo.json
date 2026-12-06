@@ -1,0 +1,192 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 73.0,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Cache chỉ chứa được 3 phần tử và đã đầy. Phần tử mới đến, bỏ cái nào? Key A, B, C, D là ví dụ giả định.",
+      "tts_text": "cache chỉ chứa được ba phần tử và đã đầy. Phần tử mới đến, bỏ cái nào? ki A, B, C, D là ví dụ giả định.",
+      "start": 0.0,
+      "duration": 5.76,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "cache",
+          "các"
+        ],
+        [
+          "giả",
+          "giá"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "8–16s",
+      "text": "LRU, least recently used, bỏ phần tử lâu nhất chưa được dùng. Nó hợp khi lần dùng gần đây đoán tốt lần dùng sắp tới.",
+      "tts_text": "eo a diu, least recently used, bỏ phần tử lâu nhất chưa được dùng. Nó hợp khi lần dùng gần đây đoán tốt lần dùng sắp tới.",
+      "start": 6.06,
+      "duration": 6.88,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "eo a diu",
+          "lru"
+        ],
+        [
+          "tử",
+          "từ"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "16–28s",
+      "text": "Thêm A, B, C. Đọc A. Thêm D. Cache đầy nên bỏ B, không phải A. A vào đầu tiên nhưng vừa được đọc, mà đọc cũng là dùng. Thứ tự cũ đến mới giờ là C, A, D.",
+      "tts_text": "Thêm A, B, C. Đọc A. Thêm D. cache đầy nên bỏ B, không phải A. A vào đầu tiên nhưng vừa được đọc, mà đọc cũng là dùng. Thứ tự cũ đến mới giờ là C, A, D.",
+      "start": 13.24,
+      "duration": 9.44,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 4,
+      "planned": "28–39s",
+      "text": "Làm sao nhanh? Hash map tìm node theo key, trung bình O(1). Danh sách liên kết đôi giữ thứ tự cũ đến mới. Có node trong tay, tháo ra chỉ cần sửa hai con trỏ, không phải duyệt.",
+      "tts_text": "Làm sao nhanh? hát mép tìm nốt theo ki, trung bình ô một. Danh sách liên kết đôi giữ thứ tự cũ đến mới. Có nốt trong tay, tháo ra chỉ cần sửa hai con trỏ, không phải duyệt.",
+      "start": 22.98,
+      "duration": 9.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ki",
+          "ký"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "39–48s",
+      "text": "Mỗi lần get, đưa node về phía mới nhất. Khi đầy, bỏ node phía cũ nhất và xóa key khỏi map. Thêm key đã có chỉ làm mới, không bỏ ai.",
+      "tts_text": "Mỗi lần ghét, đưa nốt về phía mới nhất. Khi đầy, bỏ nốt phía cũ nhất và xóa ki khỏi mép. Thêm ki đã có chỉ làm mới, không bỏ ai.",
+      "start": 32.96,
+      "duration": 7.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ghét",
+          "get"
+        ],
+        [
+          "ki",
+          "key"
+        ],
+        [
+          "ki",
+          "key"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "48–58s",
+      "text": "Bản Python thuần của functools.lru_cache cũng dùng dict và danh sách liên kết đôi. Với maxsize 2, gọi 1, 2, 1, 3, 2, 1 cho 1 hit và 5 miss.",
+      "tts_text": "Bản Python thuần của lru cache cũng dùng đích và danh sách liên kết đôi. Với mác xai hai, gọi một, hai, một, ba, hai, một cho một hít và năm mít.",
+      "start": 40.3,
+      "duration": 8.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lru cache",
+          "elocache"
+        ],
+        [
+          "đích",
+          "bích"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "58–66s",
+      "text": "Redis có allkeys-lru, nhưng chỉ xấp xỉ LRU: lấy mẫu ngẫu nhiên vài key rồi bỏ key lâu nhất chưa truy cập trong mẫu, vì LRU thật tốn thêm bộ nhớ.",
+      "tts_text": "rê-đít có all keys lru, nhưng chỉ xấp xỉ eo a diu: lấy mẫu ngẫu nhiên vài ki rồi bỏ ki lâu nhất chưa truy cập trong mẫu, vì eo a diu thật tốn thêm bộ nhớ.",
+      "start": 48.6,
+      "duration": 8.48,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "rê đít",
+          "vedit"
+        ],
+        [
+          "all keys lru",
+          "onki ze laurel"
+        ],
+        [
+          "xấp",
+          "sắp"
+        ],
+        [
+          "eo a diu",
+          "lrz"
+        ],
+        [
+          "eo a diu",
+          "lrz"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "66–73s",
+      "text": "Lưu ý: O(1) là trung bình, vì dựa vào dict. Bản tự cài này chưa an toàn khi nhiều thread cùng dùng.",
+      "tts_text": "Lưu ý: ô một là trung bình, vì dựa vào đích. Bản tự cài này chưa an toàn khi nhiều thờ-rét cùng dùng.",
+      "start": 57.38,
+      "duration": 5.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cài",
+          "cao"
+        ],
+        [
+          "rét",
+          "z"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "73–81s",
+      "text": "Tóm lại: LRU bỏ phần tử lâu chưa dùng nhất. Hash map cộng danh sách liên kết đôi giúp get và put nhanh, trung bình O(1).",
+      "tts_text": "Tóm lại: eo a diu bỏ phần tử lâu chưa dùng nhất. hát mép cộng danh sách liên kết đôi giúp ghét và pút nhanh, trung bình ô một.",
+      "start": 62.88,
+      "duration": 6.72,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "eo a diu",
+          "la diêu"
+        ],
+        [
+          "hát mép",
+          "hardmap"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 70.2,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

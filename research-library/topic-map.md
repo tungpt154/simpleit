@@ -10,25 +10,25 @@
 | Tập | Chủ đề | Topic | Research có sẵn | Trạng thái |
 |---|---|---|---|---|
 | ALG-01 | Vì sao `0.1 + 0.2 != 0.3`? | `floating-point-ieee754` |  | — |
-| ALG-02 | Big O thực sự đo cái gì? | `big-o` |  | — |
-| ALG-03 | Vì sao Binary Search nhanh đến vậy? | `binary-search` |  | — |
-| ALG-04 | Array và Linked List: chọn sai sẽ thế nào? | `array-vs-linked-list` |  | — |
-| ALG-05 | Hash Map tìm dữ liệu O(1) bằng cách nào? | `hash-table` |  | — |
-| ALG-06 | Vì sao vòng lặp lồng nhau chưa chắc là O(n²)? | `complexity-analysis` |  | — |
-| ALG-07 | Stack và Queue có gì đặc biệt? | `stack-queue` | [ds04~][ds04] | ◐ |
-| ALG-08 | Recursion có thể làm chương trình crash? | `recursion-call-stack` |  | — |
-| ALG-09 | Sorting O(n log n) có luôn tốt hơn O(n²)? | `sorting` |  | — |
-| ALG-10 | Vì sao không nên dùng số thực để tính tiền? | `money-decimal` |  | — |
-| ALG-11 | Ứng dụng bản đồ tìm đường ngắn nhất thế nào? | `shortest-path` |  | — |
-| ALG-12 | Autocomplete tìm từ nhanh bằng cách nào? | `trie` |  | — |
-| ALG-13 | Tìm phần tử trùng trong 1 triệu bản ghi | `hash-set-dedup` |  | — |
-| ALG-14 | Two Pointers giúp giảm vòng lặp ra sao? | `two-pointers` |  | — |
-| ALG-15 | Sliding Window: tối ưu một bài toán O(n²) | `sliding-window` |  | — |
-| ALG-16 | LRU Cache biết xóa phần tử nào? | `lru-cache` | [ds16~][ds16] | ◐ |
-| ALG-17 | Vì sao nhiều database dùng B-Tree cho index? | `b-tree` |  | — |
-| ALG-18 | Bloom Filter trả lời nhanh nhưng có thể sai? | `bloom-filter` |  | — |
-| ALG-19 | Heap giúp lấy Top K nhanh như thế nào? | `heap-top-k` |  | — |
-| ALG-20 | Consistent Hashing giúp phân phối dữ liệu ra sao? | `consistent-hashing` | [ds44][ds44] | ◐ |
+| ALG-02 | Big O thực sự đo cái gì? | `big-o` | [alg02](topics/big-o.md) | ● |
+| ALG-03 | Vì sao Binary Search nhanh đến vậy? | `binary-search` | [alg03](topics/binary-search.md) | ● |
+| ALG-04 | Array và Linked List: chọn sai sẽ thế nào? | `array-vs-linked-list` | [alg04](topics/array-vs-linked-list.md) | ● |
+| ALG-05 | Hash Map tìm dữ liệu O(1) bằng cách nào? | `hash-table` | [alg05](topics/hash-table.md) | ● |
+| ALG-06 | Vì sao vòng lặp lồng nhau chưa chắc là O(n²)? | `complexity-analysis` | [alg06](topics/complexity-analysis.md) | ● |
+| ALG-07 | Stack và Queue có gì đặc biệt? | `stack-queue` | [alg07](topics/stack-queue.md), [ds04~][ds04] | ● |
+| ALG-08 | Recursion có thể làm chương trình crash? | `recursion-call-stack` | [alg08](topics/recursion-call-stack.md) | ● |
+| ALG-09 | Sorting O(n log n) có luôn tốt hơn O(n²)? | `sorting` | [alg09](topics/sorting.md) | ● |
+| ALG-10 | Vì sao không nên dùng số thực để tính tiền? | `money-decimal` | [alg10](topics/money-decimal.md) | ● |
+| ALG-11 | Ứng dụng bản đồ tìm đường ngắn nhất thế nào? | `shortest-path` | [alg11](topics/shortest-path.md) | ● |
+| ALG-12 | Autocomplete tìm từ nhanh bằng cách nào? | `trie` | [alg12](topics/trie.md) | ● |
+| ALG-13 | Tìm phần tử trùng trong 1 triệu bản ghi | `hash-set-dedup` | [alg13](topics/hash-set-dedup.md) | ● |
+| ALG-14 | Two Pointers giúp giảm vòng lặp ra sao? | `two-pointers` | [alg14](topics/two-pointers.md) | ● |
+| ALG-15 | Sliding Window: tối ưu một bài toán O(n²) | `sliding-window` | [alg15](topics/sliding-window.md) | ● |
+| ALG-16 | LRU Cache biết xóa phần tử nào? | `lru-cache` | [alg16](topics/lru-cache.md), [ds16~][ds16] | ● |
+| ALG-17 | Vì sao nhiều database dùng B-Tree cho index? | `b-tree` | [alg17](topics/b-tree.md) | ● |
+| ALG-18 | Bloom Filter trả lời nhanh nhưng có thể sai? | `bloom-filter` | [alg18](topics/bloom-filter.md) | ● |
+| ALG-19 | Heap giúp lấy Top K nhanh như thế nào? | `heap-top-k` | [alg19](topics/heap-top-k.md) | ● |
+| ALG-20 | Consistent Hashing giúp phân phối dữ liệu ra sao? | `consistent-hashing` | [alg20](topics/consistent-hashing.md), [ds44][ds44] | ● |
 | ALG-21 | Greedy: chọn tốt nhất hiện tại có luôn đúng? | `greedy` |  | — |
 | ALG-22 | Dynamic Programming có thực sự khó? | `dynamic-programming` |  | — |
 | ALG-23 | BFS và DFS khác nhau ở đâu? | `bfs-dfs` |  | — |
@@ -64,7 +64,7 @@
 | SYS-18 | Saga Pattern thay thế transaction phân tán thế nào? | `saga` | [ds19][ds19] | ◐ |
 | SYS-19 | CQRS có đáng để triển khai? | `cqrs` | [ds41~][ds41] | ◐ |
 | SYS-20 | Event Sourcing có phải lưu mọi sự kiện? | `event-sourcing` | [ds41][ds41] | ◐ |
-| SYS-21 | Thiết kế URL Shortener trong 90 giây | `url-shortener` |  | — |
+| SYS-21 | Thiết kế URL Shortener trong 90 giây | `url-shortener` | [sys21](topics/url-shortener.md) | ● |
 | SYS-22 | Thiết kế hệ thống chat realtime | `realtime-chat` |  | — |
 | SYS-23 | Thiết kế hệ thống Notification | `notification-system` | [ds42~][ds42] | ◐ |
 | SYS-24 | Thiết kế hệ thống Upload File lớn | `large-file-upload` |  | — |

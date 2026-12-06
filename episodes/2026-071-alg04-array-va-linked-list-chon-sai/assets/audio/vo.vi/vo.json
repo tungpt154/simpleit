@@ -1,0 +1,195 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 72.98,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–6s",
+      "text": "1.000.000 phần tử, lấy phần tử thứ 900.000. Array mất 1 bước. Linked list mất 900.000 bước.",
+      "tts_text": "một triệu phần tử, lấy phần tử thứ chín trăm nghìn. Array mất một bước. Linked list mất chín trăm nghìn bước.",
+      "start": 0.0,
+      "duration": 5.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "linked list",
+          "linklist"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "6–14s",
+      "text": "1 bước là đọc, dịch hay nhảy qua một phần tử, hoặc một phép gán con trỏ. Đó là số thao tác do code đếm, không phải giây.",
+      "tts_text": "một bước là đọc, dịch hay nhảy qua một phần tử, hoặc một phép gán con trỏ. Đó là số thao tác do code đếm, không phải giây.",
+      "start": 6.06,
+      "duration": 6.88,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "trỏ",
+          "trò"
+        ],
+        [
+          "code",
+          "cốt"
+        ],
+        [
+          "giây",
+          "dây"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "14–23s",
+      "text": "Array là dãy ô đánh chỉ số, nên đi thẳng tới ô thứ i. Linked list chỉ có con trỏ next, nên code này phải đi từ đầu, từng nút một.",
+      "tts_text": "Array là dãy ô đánh chỉ số, nên đi thẳng tới ô thứ i. Linked list chỉ có con trỏ next, nên code này phải đi từ đầu, từng nút một.",
+      "start": 13.24,
+      "duration": 7.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "i linked",
+          "y link"
+        ],
+        [
+          "trỏ",
+          "chỏ"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "23–31s",
+      "text": "Chèn vào giữa array thì phải dịch các phần tử phía sau. Chèn tại vị trí 500.000 là dịch 500.000 phần tử.",
+      "tts_text": "Chèn vào giữa array thì phải dịch các phần tử phía sau. Chèn tại vị trí năm trăm nghìn là dịch năm trăm nghìn phần tử.",
+      "start": 20.58,
+      "duration": 5.44,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chèn",
+          "trend"
+        ],
+        [
+          "chèn",
+          "trend"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "31–39s",
+      "text": "Linked list chỉ cần 2 phép gán, nếu đã có sẵn nút đứng trước. Khi đó là O(1), không phụ thuộc n.",
+      "tts_text": "Linked list chỉ cần hai phép gán, nếu đã có sẵn nút đứng trước. Khi đó là ô của một, không phụ thuộc en.",
+      "start": 26.32,
+      "duration": 5.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "linked list",
+          "linklist"
+        ],
+        [
+          "sẵn",
+          "xã"
+        ],
+        [
+          "en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "39–46s",
+      "text": "Chưa có nút thì phải đi tìm: 499.999 bước nhảy, rồi mới nối. Rẻ ở chỗ nối, đắt ở chỗ tìm.",
+      "tts_text": "Chưa có nút thì phải đi tìm: bốn trăm chín mươi chín nghìn chín trăm chín mươi chín bước nhảy, rồi mới nối. Rẻ ở chỗ nối, đắt ở chỗ tìm.",
+      "start": 32.14,
+      "duration": 6.96,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 7,
+      "planned": "46–54s",
+      "text": "Hai bên gần bằng nhau về số bước, nhưng đừng suy ra bằng nhau về giây. Một bước dịch và một bước nhảy con trỏ không cùng giá.",
+      "tts_text": "Hai bên gần bằng nhau về số bước, nhưng đừng suy ra bằng nhau về giây. Một bước dịch và một bước nhảy con trỏ không cùng giá.",
+      "start": 39.4,
+      "duration": 6.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nhưng đừng",
+          "những đường"
+        ],
+        [
+          "giây",
+          "dây"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "54–64s",
+      "text": "Xoá phần tử đầu thì khác: array dịch 999.999 phần tử, linked list chỉ 1 bước. Còn thêm vào cuối array là O(1) tính trung bình.",
+      "tts_text": "Xoá phần tử đầu thì khác: array dịch chín trăm chín mươi chín nghìn chín trăm chín mươi chín phần tử, linked list chỉ một bước. Còn thêm vào cuối array là ô của một tính trung bình.",
+      "start": 45.94,
+      "duration": 8.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "linked",
+          "link"
+        ],
+        [
+          "ô",
+          "o"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "64–74s",
+      "text": "Python list là array, không phải linked list. Cần thêm bớt ở 2 đầu thì nên dùng deque. Binary search ở tập trước cũng cần truy cập theo chỉ số nhanh.",
+      "tts_text": "Python list là array, không phải linked list. Cần thêm bớt ở hai đầu thì nên dùng đéc. Binary search ở tập trước cũng cần truy cập theo chỉ số nhanh.",
+      "start": 54.88,
+      "duration": 8.0,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "đéc",
+          "nex"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "74–82s",
+      "text": "Vậy hãy chọn theo thao tác chính của bạn: lấy theo chỉ số, hay xoá ở đầu, hay đã có nút. Mỗi cái hợp với một kiểu việc.",
+      "tts_text": "Vậy hãy chọn theo thao tác chính của bạn: lấy theo chỉ số, hay xoá ở đầu, hay đã có nút. Mỗi cái hợp với một kiểu việc.",
+      "start": 63.18,
+      "duration": 6.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cái",
+          "cây"
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 70.18,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}
