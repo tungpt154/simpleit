@@ -1,0 +1,16 @@
+id: 2026-083-alg16-lru-cache-xoa-phan-tu-nao
+title: "LRU Cache biết xóa phần tử nào?"
+pillar: ALG            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: ""            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi, en]
+stage: qa        # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed
+tool: "lemo-opuscar"
+owner: ""
+updated: 2026-12-07
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

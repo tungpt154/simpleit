@@ -1,0 +1,11 @@
+# Từ điển riêng SEC-08: TTS đọc theo cột tts; từ tiếng Anh ưu tiên đọc theo âm Anh (Whisper-en kiểm 2026-12-07). Khớp cụm dài trước.
+term	tts	status	note
+RFC 9846	RFC chín tám bốn sáu	ear?	nhịp 2; số đọc từng chữ số (như SEC-06); ASR-en: 'RFC 9846' FAIL (ZF-C9846), 'RFC chín tám bốn sáu' PASS (RFC-9-846), đọc nghìn FAIL; NGHE KỸ
+Let's Encrypt	Let's Encrypt	ear?	nhịp 4; ASR-en PASS cả 3 biến thể, giữ nguyên
+HTTPS	H T T P S	ear?	nhịp 2, 6, 8; ASR-en: nguyên chữ và tách chữ đều PASS, chọn tách chữ cho ổn định
+HTTP	H T T P	ear?	nhịp 2; ASR-en: cả hai PASS, chọn tách chữ
+HTML	H T M L	ear?	nhịp 1, 7; ASR-en: 'HTML' nguyên FAIL (Xtml), 'H T M L' PASS
+TLS	T L S	ear?	nhịp 1, 2; ASR-en: cả 3 biến thể PASS, chọn T L S
+XSS	XSS	ear?	nhịp 6, 7; ASR-en: nguyên chữ PASS, 'X S S' PASS, 'ex ess ess' FAIL
+RFC	RFC	ear?	ASR-en PASS
+web	web	ear?	nhịp 3, 8; ASR-en PASS

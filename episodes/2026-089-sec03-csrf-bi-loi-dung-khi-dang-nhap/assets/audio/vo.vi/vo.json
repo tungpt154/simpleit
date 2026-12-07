@@ -1,0 +1,144 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 82.06,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Ví dụ giả định: bạn đang đăng nhập bank.example. Mở một trang khác, trình duyệt có thể bị lừa gửi request chuyển tiền tới ngân hàng. Lỗi này tên là CSRF.",
+      "tts_text": "Ví dụ giả định: bạn đang đăng nhập bank example. Mở một trang khác, trình duyệt có thể bị lừa gửi request chuyển tiền tới ngân hàng. Lỗi này tên là CSRF.",
+      "start": 0.0,
+      "duration": 9.28,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chuyển",
+          "truyền"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "8–18s",
+      "text": "Vì sao? Trình duyệt tự gửi cookie của site đích kèm request, kể cả khi request do trang khác kích hoạt. Nếu server chỉ dựa vào cookie, nó không phân biệt được request thật với request giả.",
+      "tts_text": "Vì sao? Trình duyệt tự gửi cookie của site đích kèm request, kể cả khi request do trang khác kích hoạt. Nếu server chỉ dựa vào cookie, nó không phân biệt được request thật với request giả.",
+      "start": 9.58,
+      "duration": 10.4,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "trình",
+          "chình"
+        ],
+        [
+          "đích",
+          "dick"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "18–27s",
+      "text": "Mình mô phỏng bằng Python, dữ liệu giả. Server chỉ kiểm cookie sẽ chấp nhận cả request thật lẫn request giả: số dư từ 100 còn 40.",
+      "tts_text": "Mình mô phỏng bằng Python, dữ liệu giả. Server chỉ kiểm cookie sẽ chấp nhận cả request thật lẫn request giả: số dư từ một trăm còn bốn mươi.",
+      "start": 20.28,
+      "duration": 8.0,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 4,
+      "planned": "27–38s",
+      "text": "Cách phòng phổ biến nhất là CSRF token: mỗi session một token bí mật, khó đoán. Server so token trong request với token đã lưu. Trang khác không có token, nên request giả bị từ chối, còn request thật vẫn qua.",
+      "tts_text": "Cách phòng phổ biến nhất là CSRF token: mỗi session một token bí mật, khó đoán. Server so token trong request với token đã lưu. Trang khác không có token, nên request giả bị từ chối, còn request thật vẫn qua.",
+      "start": 28.58,
+      "duration": 12.56,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "so",
+          "show"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "38–48s",
+      "text": "Theo OWASP, lớp bổ sung: kiểm Origin, hoặc Referer nếu thiếu Origin. Không khớp site của mình thì từ chối. Không có header nào xác nhận được nguồn thì cũng từ chối, vì thiếu header không chứng minh là cùng origin.",
+      "tts_text": "Theo OWASP, lớp bổ sung: kiểm Origin, hoặc Referer nếu thiếu Origin. Không khớp site của mình thì từ chối. Không có header nào xác nhận được nguồn thì cũng từ chối, vì thiếu header không chứng minh là cùng origin.",
+      "start": 41.44,
+      "duration": 12.56,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "owasp",
+          "ov cap isv"
+        ],
+        [
+          "site",
+          "sai"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "48–60s",
+      "text": "SameSite cũng chỉ là lớp bổ sung, không thay được token. Đừng giả định trình duyệt nào cũng tự bật; hãy đặt SameSite rõ ràng. Đừng dùng GET để đổi trạng thái: Lax vẫn gửi cookie khi điều hướng từ trang khác bằng GET.",
+      "tts_text": "SameSite cũng chỉ là lớp bổ sung, không thay được token. Đừng giả định trình duyệt nào cũng tự bật; hãy đặt SameSite rõ ràng. Đừng dùng GET để đổi trạng thái: lax vẫn gửi cookie khi điều hướng từ trang khác bằng GET.",
+      "start": 54.3,
+      "duration": 11.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "samesite",
+          "samesize"
+        ],
+        [
+          "samesite",
+          "samesize"
+        ],
+        [
+          "lax",
+          "lux"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "60–66s",
+      "text": "Nếu app có XSS, các biện pháp chống CSRF có thể bị vượt qua. Đó là lỗi khác.",
+      "tts_text": "Nếu app có XSS, các biện pháp chống CSRF có thể bị vượt qua. Đó là lỗi khác.",
+      "start": 66.44,
+      "duration": 5.52,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "planned": "66–72s",
+      "text": "Tóm lại: đừng coi cookie là bằng chứng duy nhất. Theo mình, request nào đổi trạng thái cũng nên có CSRF token.",
+      "tts_text": "Tóm lại: đừng coi cookie là bằng chứng duy nhất. Theo mình, request nào đổi trạng thái cũng nên có CSRF token.",
+      "start": 72.26,
+      "duration": 6.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "csrf",
+          "csg app"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 79.26,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 78.22,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–12s",
+      "text": "Mảng 1.000 số đã sắp xếp, không có cặp nào đạt tổng target. Hai vòng lặp lồng nhau xét hết 499.500 cặp. Hai con trỏ chỉ cần 999 bước. Đây là số đếm trên ví dụ giả định.",
+      "tts_text": "Mảng một nghìn số đã sắp xếp, không có cặp nào đạt tổng target. Hai vòng lặp lồng nhau xét hết bốn trăm chín mươi chín nghìn năm trăm cặp. Hai con trỏ chỉ cần chín trăm chín mươi chín bước. Đây là số đếm trên ví dụ giả định.",
+      "start": 0.0,
+      "duration": 12.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lặp",
+          "lập"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "12–19s",
+      "text": "Cách thẳng: hai vòng for lồng nhau, thử mọi cặp. n(n-1)/2 cặp, tăng theo n bình phương.",
+      "tts_text": "Cách thẳng: hai vòng for lồng nhau, thử mọi cặp. n nhân n trừ một, chia hai cặp, tăng theo n bình phương.",
+      "start": 12.38,
+      "duration": 5.6,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "for lồng",
+          "phô lỏng"
+        ],
+        [
+          "n",
+          "nở"
+        ],
+        [
+          "n",
+          "nở"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "19–31s",
+      "text": "Hai con trỏ: i đứng ở đầu mảng, j ở cuối. Cộng a[i] với a[j]. Tổng bằng target thì xong. Nhỏ hơn thì i tiến một bước, lớn hơn thì j lùi một bước.",
+      "tts_text": "Hai con trỏ: i đứng ở đầu mảng, j ở cuối. Cộng a của i với a của j. Tổng bằng target thì xong. Nhỏ hơn thì i tiến một bước, lớn hơn thì j lùi một bước.",
+      "start": 18.28,
+      "duration": 8.96,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "i",
+          "y"
+        ],
+        [
+          "mảng j",
+          "mạng dây"
+        ],
+        [
+          "i",
+          "y"
+        ],
+        [
+          "j tổng",
+          "dây tầng"
+        ],
+        [
+          "i",
+          "y"
+        ],
+        [
+          "j",
+          "dây"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "31–40s",
+      "text": "Mảng 1, 3, 4, 6, 8, 11, 15, target 10. Chỉ 6 lần cộng là ra 4 cộng 6, trong khi vòng lồng nhau phải xét tới 12 cặp.",
+      "tts_text": "Mảng một, ba, bốn, sáu, tám, mười một, mười lăm, target mười. Chỉ sáu lần cộng là ra bốn cộng sáu, trong khi vòng lồng nhau phải xét tới mười hai cặp.",
+      "start": 27.54,
+      "duration": 8.16,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "40–52s",
+      "text": "Vì sao bỏ qua được các cặp? Vì mảng tăng dần. Giả sử 1 cộng 8 đã nhỏ hơn 10. Thì 1 cộng bất kỳ số nào còn lại giữa i và j, vốn không lớn hơn 8, cũng nhỏ hơn 10. Nên bỏ 1 không làm mất đáp án.",
+      "tts_text": "Vì sao bỏ qua được các cặp? Vì mảng tăng dần. Giả sử một cộng tám đã nhỏ hơn mười. Thì một cộng bất kỳ số nào còn lại giữa i và j, vốn không lớn hơn tám, cũng nhỏ hơn mười. Nên bỏ một không làm mất đáp án.",
+      "start": 36.0,
+      "duration": 11.12,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "i",
+          "y"
+        ],
+        [
+          "j",
+          "dây"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "52–62s",
+      "text": "Điều kiện: mảng phải đã sắp xếp. Với 1, 3, 4, 8, 6 và target 12, có 4 cộng 8, nhưng hai con trỏ báo không có. Sắp xếp trước thì tìm ra.",
+      "tts_text": "Điều kiện: mảng phải đã sắp xếp. Với một, ba, bốn, tám, sáu và target mười hai, có bốn cộng tám, nhưng hai con trỏ báo không có. Sắp xếp trước thì tìm ra.",
+      "start": 47.42,
+      "duration": 8.88,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 7,
+      "planned": "62–73s",
+      "text": "Nếu chưa sắp xếp, phải sắp xếp trước, tốn O(n log n). Phần quét là O(n), nên tổng là O(n log n), vẫn nhanh hơn O(n^2) khi n lớn.",
+      "tts_text": "Nếu chưa sắp xếp, phải sắp xếp trước, tốn ô của n lôg n. Phần quét là ô của n, nên tổng là ô của n lôg n, vẫn nhanh hơn ô của n bình phương khi n lớn.",
+      "start": 56.6,
+      "duration": 9.2,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "lôg",
+          "lô thân"
+        ],
+        [
+          "lôg",
+          "lô thân"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "73–83s",
+      "text": "Tóm lại: ở bài tìm cặp, hai con trỏ giảm vòng lặp nhờ dữ liệu có thứ tự, mỗi bước loại một phần tử mà không mất đáp án. Không có thứ tự thì lập luận này không còn đúng.",
+      "tts_text": "Tóm lại: ở bài tìm cặp, hai con trỏ giảm vòng lặp nhờ dữ liệu có thứ tự, mỗi bước loại một phần tử mà không mất đáp án. Không có thứ tự thì lập luận này không còn đúng.",
+      "start": 66.1,
+      "duration": 8.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "tìm",
+          "team"
+        ],
+        [
+          "lặp nhờ",
+          "lập nhiều"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 75.42,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

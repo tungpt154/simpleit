@@ -1,0 +1,6 @@
+ALG-14 · Two Pointers giúp giảm vòng lặp ra sao? — tài sản bên thứ ba trong phim
+Font: VT323 (SIL OFL 1.1; tools/fonts.sh tải từ google/fonts, không commit); giấy phép ở fonts/OFL-VT323.txt.
+Nhạc và âm thanh: tổng hợp hoàn toàn bằng mã (video/mix.py, core/audio/sfx.py của Lemo-Opuscar); không dùng sample hay tệp ngoài.
+Giọng đọc: VieNeu-TTS, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: research/code/two_pointers_demo.py + snippet.py → video/tools/make_onscreen.py (assert) → onscreen.json.
+Phong cách: Lemo-Opuscar, style ascii-crt; term.js và crt.js chép từ demo của style (sửa: khổ dọc, chữ Việt, độ cong), film.js viết mới. Mọi hình là ký tự trên lưới ô; ✓ ✗ → vẽ bằng nét.

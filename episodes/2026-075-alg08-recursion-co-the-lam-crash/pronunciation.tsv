@@ -1,0 +1,17 @@
+# Từ điển riêng ALG-08: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ (TTS đọc tiếng Anh tốt hơn phiên âm). Ghi đè từ điển chung. Chưa nghe thử.
+term	tts	status	note
+RecursionError	RecursionError	đã nghe qua Whisper 2026-12-06	nhịp 4, 5, 10; giữ nguyên chữ, rủi ro đọc sai, nghe thử
+CPython	xi Python	đã nghe qua Whisper 2026-12-06	nhịp 4, 10; giữ nguyên chữ
+Python	Python	đã nghe qua Whisper 2026-12-06	giữ nguyên chữ
+call stack	call stack	đã nghe qua Whisper 2026-12-06	nhịp 2
+stack trace	stack trace	đã nghe qua Whisper 2026-12-06	nhịp 8
+stack	stack	đã nghe qua Whisper 2026-12-06	nhịp 4, 10
+tail call	tail call	đã nghe qua Whisper 2026-12-06	nhịp 8
+try	try	đã nghe qua Whisper 2026-12-06	nhịp 5
+except	ếch xép	đã nghe qua Whisper 2026-12-06	nhịp 5
+debug	debug	đã nghe qua Whisper 2026-12-06	nhịp 8
+Guido van Rossum	Guido van Rossum	đã nghe qua Whisper 2026-12-06	nhịp 8; nếu sai thì thử "Ghi-đô van Rót-sưm"
+n	en	đã nghe qua Whisper 2026-12-06	biến n đứng riêng
+100000	một trăm nghìn	ok	nhịp 1, 6, 7
+1000	một nghìn	ok	nhịp 4, 10
+100	một trăm	ok	nhịp 1

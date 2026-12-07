@@ -1,0 +1,13 @@
+cookie_only  real  : 200
+cookie_only  forged: 200
+balance after cookie_only (100-10-50): 40
+token        real  : 200
+token        forged: 403
+token        wrong : 403
+balance after token (100-10): 90
+origin       real  : 200
+origin       forged: 403
+origin       no hdr: 403
+balance after origin (100-10): 90
+no cookie: 401
+ALL ASSERTS PASSED

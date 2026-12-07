@@ -1,0 +1,10 @@
+put A ['A'] evict=None
+put B ['A', 'B'] evict=None
+put C ['A', 'B', 'C'] evict=None
+get A ['B', 'C', 'A'] evict=None
+put D ['C', 'A', 'D'] evict=B
+final ['A', 'D', 'C']
+update-refresh ok ['x', 'z']
+differential test vs OrderedDict: 5 capacities x 20000 ops OK
+lru_cache CacheInfo(hits=1, misses=5, maxsize=2, currsize=2)
+done

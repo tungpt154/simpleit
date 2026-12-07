@@ -1,0 +1,41 @@
+{
+ "t1_in": [
+  "input: <b>hi</b>"
+ ],
+ "t1_sai": [
+  "SAI  : <p><b>hi</b></p>"
+ ],
+ "t1_dung": [
+  "DUNG : <p>&lt;b&gt;",
+  "       hi&lt;/b&gt;</p>"
+ ],
+ "t2_in": [
+  "input: <script>",
+  "       alert(1)</script>"
+ ],
+ "t2_sai": [
+  "SAI  : <p><script>",
+  "       alert(1)</script></p>"
+ ],
+ "code_sai": [
+  "# SAI: ghep thang vao HTML",
+  "def render(c):",
+  "    return f\"<p>{c}</p>\""
+ ],
+ "code_dung": [
+  "# DUNG: escape truoc khi ghep",
+  "import html",
+  "def render(c):",
+  "    return f\"<p>",
+  "↪      {html.escape(c)}</p>\""
+ ],
+ "esc_call": "html.escape(c)",
+ "lt": [
+  "&lt;",
+  "<"
+ ],
+ "gt": [
+  "&gt;",
+  ">"
+ ]
+}

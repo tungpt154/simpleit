@@ -13,6 +13,9 @@ Quy tắc: cột **Dùng trên video** là cách viết chuẩn. Giải thích d
 | load balancer | load balancer (bộ cân bằng tải) | Chia request ra nhiều server |
 | SQL injection | SQL injection | Chèn câu lệnh SQL độc hại qua dữ liệu đầu vào |
 | hashing | hash / băm | Biến dữ liệu thành chuỗi cố định, không đảo ngược được |
+| hash table | bảng băm (hash table) | Cấu trúc dùng hàm băm biến khoá thành chỉ số ô để nhảy thẳng tới dữ liệu; tra cứu O(1) là trung bình, không phải mọi trường hợp |
+| bucket | ô (bucket) | Một ô của bảng băm; nhiều khoá có thể rơi vào cùng một ô |
+| collision | collision (đụng độ) | Hai khoá khác nhau cho cùng một ô của bảng băm; bình thường, không làm mất dữ liệu |
 | encryption | mã hoá (encryption) | Biến dữ liệu thành dạng chỉ người có khoá mới đọc được |
 | LLM | LLM (mô hình ngôn ngữ lớn) | Mô hình AI được huấn luyện để dự đoán và sinh văn bản |
 | RAG | RAG | Cho AI tra tài liệu trước rồi mới trả lời |

@@ -1,0 +1,13 @@
+ALG-02 · Big O thực sự đo cái gì? — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tải bằng tools/fonts.sh từ google/fonts, ghim một commit; không commit font; giấy phép ở fonts/OFL-*.txt):
+  Newsreader — The Newsreader Project Authors (Production Type) — tiêu đề, phụ đề
+  Patrick Hand — Patrick Wagesreiter — chữ viết tay (thay Caveat vì Caveat thiếu nhiều nguyên âm tiếng Việt)
+  IBM Plex Mono — IBM Corp., Reserved Font Name "Plex" — code, số trục (tắt ligature)
+Engine hình: video/engine.js — bản chép từ Lemo-Opuscar styles/dataviz/demo/engine.js (đổi khổ canvas 1080×1920); film.js viết riêng cho tập này.
+Sample nhạc: VCSL — Versilian Community Sample Library, Versilian Studios (CC0 1.0) — https://github.com/sgossner/VCSL : marimba, vibraphone, vibraphone_bowed, glockenspiel
+Âm thanh khác (foley chì/giấy/gỗ, nền phòng yên): tổng hợp bằng code (numpy, core/audio/sfx.py), không dùng file bên ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (người dùng xác nhận được phép dùng, 2026-11-27). Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: hai hàm GIẢ ĐỊNH a(n)=100·n, b(n)=n·n do code tính (research/code/step_count.py, onscreen_alg02.py), không phải số đo thật; không dùng dữ liệu ngoài.
+Trích dẫn nguồn trên hình (SourceTag): MIT 6.006, ICS 311 (Đại học Hawaii), tài liệu Python (timeit) — chỉ tên nguồn, xem script.vi.md / research/sources.md.
+Phong cách: Lemo-Opuscar, style dataviz (STYLE.md của thư viện).

@@ -1,0 +1,23 @@
+# Từ điển riêng SEC-03: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ Latin (yêu cầu người dùng 2026-12-07). ASR en (Whisper) kiểm 2026-12-07; chưa nghe thử.
+term	tts	status	note
+bank.example	bank example	ear?	nhịp 1; ASR en: mọi biến thể FAIL nhưng 'Bank Example' nghe ra 'example bank' (đủ hai từ); ưu tiên nghe
+100	một trăm	ear?	nhịp 3
+40	bốn mươi	ear?	nhịp 3
+CSRF	CSRF	ear?	ASR en PASS (CSRF và C S R F); giữ nguyên
+XSS	XSS	ear?	ASR en PASS
+OWASP	OWASP	ear?	ASR en FAIL mọi biến thể (OWASP, O WASP, Oh wasp, O W A S P, Owasp, Oh-wasp, O-WASP...) nghe ra OVCAP/OWASD; không dùng phiên âm Việt; ƯU TIÊN NGHE nhịp 5
+SameSite	SameSite	ear?	ASR en FAIL mọi biến thể (SameSite, same site, Same Site...) nghe ra SameSci/SimSight; giữ nguyên chữ; ƯU TIÊN NGHE nhịp 6 (3 lần)
+Lax	lax	ear?	ASR en: 'Lax' FAIL (nghe Lux), 'lax' PASS; dùng chữ thường
+Origin	Origin	ear?	ASR en PASS
+origin	origin	ear?	ASR en PASS
+Referer	Referer	ear?	ASR en FAIL mọi biến thể (Referer, referrer, Referrer, referer, Refer er, Re-ferrer...); từ gốc viết sai chính tả của 'referrer'; giữ nguyên chữ; ƯU TIÊN NGHE nhịp 5
+header	header	ear?	ASR en PASS
+GET	GET	ear?	ASR en 'FAIL' nhưng nghe ra 'GAT'/'Gate' (/get/ bị ASR viết lệch), có thể là nhiễu ASR; ƯU TIÊN NGHE nhịp 6 (2 lần)
+Python	Python	ear?	ASR en PASS
+cookie	cookie	ear?	ASR en PASS
+token	token	ear?	ASR en PASS
+session	session	ear?	ASR en PASS
+request	request	ear?	ASR en PASS
+server	server	ear?	ASR en PASS
+app	app	ear?	ASR en PASS
+site	site	ear?	ASR en PASS

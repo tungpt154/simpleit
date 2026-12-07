@@ -1,0 +1,43 @@
+{
+ "code": [
+  "def insertion(a):",
+  "    n = 0",
+  "    for i in range(1, len(a)):",
+  "        j = i",
+  "        while j > 0:",
+  "            n += 1",
+  "            if a[j-1] <= a[j]:",
+  "                break",
+  "            a[j-1], a[j] = a[j], a[j-1]",
+  "            j -= 1",
+  "    return n"
+ ],
+ "n": "1.000",
+ "hook_ins": "1.000",
+ "hook_merge": "4.933",
+ "hook_ins_v": 1000,
+ "hook_merge_v": 4933,
+ "srt_ins": "999",
+ "srt_merge": "4.932",
+ "srt_merge_v": 4932,
+ "srt_py": "999",
+ "rnd_ins": "250.099",
+ "rnd_merge": "8.705",
+ "rnd_ins_v": 250099,
+ "rnd_merge_v": 8705,
+ "n2_4": "250.000",
+ "half": "4.983",
+ "d8": {
+  "ins": "18,98",
+  "merge": "15,72",
+  "insv": 18.975,
+  "mergev": 15.72
+ },
+ "d16": {
+  "ins": "71,65",
+  "merge": "45,72",
+  "insv": 71.645,
+  "mergev": 45.715
+ },
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

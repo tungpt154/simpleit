@@ -1,0 +1,33 @@
+# Từ điển riêng ALG-14: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ. Ghi đè từ điển chung. Chưa nghe thử. Khớp theo cụm dài trước.
+term	tts	status	note
+499.500	bốn trăm chín mươi chín nghìn năm trăm	ear?	nhịp 1
+1.000	một nghìn	ear?	nhịp 1
+999	chín trăm chín mươi chín	ear?	nhịp 1
+n(n-1)/2	n nhân n trừ một, chia hai	ear?	nhịp 2
+O(n log n)	ô của n lôg n	ear?	nhịp 7; nghe thử, có thể "ô n lôg n"
+O(n^2)	ô của n bình phương	ear?	nhịp 7
+O(n)	ô của n	ear?	nhịp 7
+n bình phương	n bình phương	ear?	nhịp 2
+a[i]	a của i	ear?	nhịp 3
+a[j]	a của j	ear?	nhịp 3
+target	target	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 1, 3, 4, 6; có thể giữ nguyên chữ
+12 cặp	mười hai cặp	ear?	nhịp 4
+6 bước	sáu bước	ear?	nhịp 4
+6 lần cộng	sáu lần cộng	ear?	nhịp 4 (sau m1)
+1 cộng bất kỳ	một cộng bất kỳ	ear?	nhịp 5 (sau m2)
+4 cộng 6	bốn cộng sáu	ear?	nhịp 4
+1 cộng 8	một cộng tám	ear?	nhịp 5
+nhỏ hơn 10	nhỏ hơn mười	ear?	nhịp 5
+lớn hơn 8	lớn hơn tám	ear?	nhịp 5
+bỏ 1	bỏ một	ear?	nhịp 5
+4 cộng 8	bốn cộng tám	ear?	nhịp 6
+target 12	target mười hai	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 6
+target 10	target mười	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 4
+Hai con trỏ	Hai con trỏ	ear?	giữ nguyên
+1	một	ear?	số trần, thêm tự động 2026-12-06
+3	ba	ear?	số trần, thêm tự động 2026-12-06
+4	bốn	ear?	số trần, thêm tự động 2026-12-06
+6	sáu	ear?	số trần, thêm tự động 2026-12-06
+8	tám	ear?	số trần, thêm tự động 2026-12-06
+11	mười một	ear?	số trần, thêm tự động 2026-12-06
+15	mười lăm	ear?	số trần, thêm tự động 2026-12-06

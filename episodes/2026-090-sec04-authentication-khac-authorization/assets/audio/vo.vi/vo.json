@@ -1,0 +1,138 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 76.34,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "An đăng nhập đúng password, rồi vẫn đọc được ghi chú của Bình. Đây là demo dữ liệu giả, cho thấy authentication khác authorization.",
+      "tts_text": "An đăng nhập đúng password, rồi vẫn đọc được ghi chú của Bình. Đây là demo dữ liệu giả, cho thấy authentication khác authorization.",
+      "start": 0.0,
+      "duration": 7.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chú",
+          "trú"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "8–21s",
+      "text": "Authentication trả lời câu hỏi: bạn là ai. Ví dụ, password đúng giúp xác minh danh tính. Authorization trả lời câu hỏi khác: bạn được phép làm gì. Thông thường, authentication đến trước, rồi mới tới authorization.",
+      "tts_text": "Authentication trả lời câu hỏi: bạn là ai. Ví dụ, password đúng giúp xác minh danh tính. Authorization trả lời câu hỏi khác: bạn được phép làm gì. Thông thường, authentication đến trước, rồi mới tới authorization.",
+      "start": 7.66,
+      "duration": 12.32,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "21–27s",
+      "text": "Hàm login nhận tên và password. Đúng thì trả về user, sai thì trả None.",
+      "tts_text": "Hàm login nhận tên và password. Đúng thì trả về user, sai thì trả Nunn.",
+      "start": 20.28,
+      "duration": 4.08,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "nunn",
+          "nần"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "27–36s",
+      "text": "Bản đầu chỉ cần có user là trả về tài liệu bất kỳ. An đăng nhập đúng, nên đọc được tài liệu của Bình.",
+      "tts_text": "Bản đầu chỉ cần có user là trả về tài liệu bất kỳ. An đăng nhập đúng, nên đọc được tài liệu của Bình.",
+      "start": 24.66,
+      "duration": 5.2,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "bình",
+          "mình"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "36–50s",
+      "text": "Bản sửa kiểm tra từng tài liệu: chỉ owner hoặc admin mới được đọc, còn lại bị từ chối. Đó là deny by default.",
+      "tts_text": "Bản sửa kiểm tra từng tài liệu: chỉ owner hoặc admin mới được đọc, còn lại bị từ chối. Đó là deny-by-default.",
+      "start": 30.16,
+      "duration": 6.16,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "sửa",
+          "xử"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "50–64s",
+      "text": "Trên HTTP, 401 nghĩa là thiếu hoặc sai thông tin xác thực. 403 nghĩa là server hiểu request nhưng từ chối, thường gặp khi đã đăng nhập mà không đủ quyền. Một số hệ thống trả 404 để giấu sự tồn tại của tài liệu.",
+      "tts_text": "Trên HTTP, bốn trăm linh một nghĩa là thiếu hoặc sai thông tin xác thực. bốn trăm linh ba nghĩa là server hiểu request nhưng từ chối, thường gặp khi đã đăng nhập mà không đủ quyền. Một số hệ thống trả bốn trăm linh bốn để giấu sự tồn tại của tài liệu.",
+      "start": 36.62,
+      "duration": 13.18,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 7,
+      "planned": "64–73s",
+      "text": "Kiểm quyền phải làm ở server, trên mỗi request. Ẩn nút trên giao diện chỉ giúp trải nghiệm tốt hơn. Nó không được là thứ quyết định ai được truy cập, vì phía client dễ bị vượt qua.",
+      "tts_text": "Kiểm quyền phải làm ở server, trên mỗi request. Ẩn nút trên giao diện chỉ giúp trải nghiệm tốt hơn. Nó không được là thứ quyết định ai được truy cập, vì phía client dễ bị vượt qua.",
+      "start": 50.1,
+      "duration": 8.48,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "ẩn",
+          "ấn"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "73–79s",
+      "text": "Broken Access Control xếp số 1 trong OWASP Top 10 bản 2025.",
+      "tts_text": "Broken Access Control xếp số một trong Owe wasp Top ten bản hai nghìn không trăm hai mươi lăm.",
+      "start": 58.88,
+      "duration": 4.96,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "owe wasp",
+          "owasd"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "79–88s",
+      "text": "Tóm lại: authentication là bạn là ai, authorization là bạn được làm gì. Theo mình, mỗi lần đọc dữ liệu, hãy tự hỏi: user này có quyền với tài liệu này không?",
+      "tts_text": "Tóm lại: authentication là bạn là ai, authorization là bạn được làm gì. Theo mình, mỗi lần đọc dữ liệu, hãy tự hỏi: user này có quyền với tài liệu này không?",
+      "start": 64.14,
+      "duration": 8.8,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 73.54,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

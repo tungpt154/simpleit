@@ -1,0 +1,6 @@
+ALG-08 · Recursion có thể làm chương trình crash? — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; tools/fonts.sh tải từ google/fonts, ghim một commit; không commit font; giấy phép ở fonts/OFL-*.txt): Chakra Petch (Cadson Demak), IBM Plex Mono (IBM Corp., RFN "Plex").
+Âm thanh: nhạc, foley, hum tổng hợp bằng code (không dùng sample/file ngoài).
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: research/code/onscreen_alg08.py (Python 3.9.6, assert) qua video/tools/make_onscreen.py → onscreen.json. Trích: Guido van Rossum, blog Neopythonic, 2009 (một câu ngắn có ghi nguồn); docs.python.org 3.14 (S8) chỉ nêu tên nguồn.
+Phong cách: Lemo-Opuscar, style hologram-hud (STYLE.md). Engine: video/engine.js + film.js viết riêng cho khổ dọc (thư viện máy này không có demo/engine).

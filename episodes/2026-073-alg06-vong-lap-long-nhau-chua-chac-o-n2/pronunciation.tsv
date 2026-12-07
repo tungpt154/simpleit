@@ -1,0 +1,23 @@
+# Từ điển riêng ALG-06: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ (TTS đọc tiếng Anh tốt hơn phiên âm). Ghi đè từ điển chung. Chưa nghe thử.
+term	tts	status	note
+O(n)	ô của en	ear?	nhịp 7
+3n	ba en	ear?	nhịp 7
+n bằng 1000	en bằng một nghìn	ear?	nhịp 1
+1.000.000	một triệu	ok	nhịp 1
+1.000	một nghìn	ok	nhịp 1
+đoạn A	đoạn a	ear?	nhịp 1, 3
+đoạn B	đoạn bê	ear?	nhịp 1, 4
+n	en	ear?	biến n đứng riêng
+ops	óp	ear?	tên biến, nhịp 2
+range	range	ear?	nhịp 6, giữ nguyên chữ, TTS đọc tiếng Anh
+thứ i	thứ ai	ear?	nhịp 6
+chạy i lần	chạy ai lần	ear?	nhịp 6
+j	gi	ear?	tên biến, nhịp 4, 5
+cộng một	cộng một	ok	nhịp 2
+về 0	về không	ok	nhịp 4
+bằng 0	bằng không	ok	nhịp 5
+n trừ 1 chia 2	en trừ một chia hai	ok	nhịp 6
+cố định 3 lần	cố định ba lần	ok	nhịp 7
+gấp 4	gấp bốn	ok	nhịp 3, 8
+gấp 2	gấp hai	ok	nhịp 4, 8
+là n	là en	ear?	nhịp 4, 8

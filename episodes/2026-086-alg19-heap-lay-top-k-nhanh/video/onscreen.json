@@ -1,0 +1,126 @@
+{
+ "code": [
+  "import heapq",
+  "",
+  "def top_k(nums, k):",
+  "    heap = []",
+  "    for x in nums:",
+  "        if len(heap) < k:",
+  "            heapq.heappush(heap, x)",
+  "        elif x > heap[0]:",
+  "            heapq.heapreplace(heap, x)",
+  "    return sorted(heap, reverse=True)",
+  "",
+  "scores = [52, 91, 17, 88, 64, 95, 30, 77]",
+  "print(top_k(scores, 3))",
+  "assert top_k(scores, 3) == sorted(scores, reverse=True)[:3]"
+ ],
+ "code14wrap": [
+  "assert top_k(scores, 3) ==",
+  "    sorted(scores, reverse=True)[:3]"
+ ],
+ "scoreswrap": [
+  "scores = [52, 91, 17, 88,",
+  "          64, 95, 30, 77]"
+ ],
+ "scores": [
+  52,
+  91,
+  17,
+  88,
+  64,
+  95,
+  30,
+  77
+ ],
+ "k": 3,
+ "steps": [
+  {
+   "x": 52,
+   "h0": 52,
+   "group": [
+    52
+   ],
+   "act": "push"
+  },
+  {
+   "x": 91,
+   "h0": 52,
+   "group": [
+    91,
+    52
+   ],
+   "act": "push"
+  },
+  {
+   "x": 17,
+   "h0": 17,
+   "group": [
+    91,
+    52,
+    17
+   ],
+   "act": "push"
+  },
+  {
+   "x": 88,
+   "h0": 52,
+   "group": [
+    91,
+    88,
+    52
+   ],
+   "act": "replace"
+  },
+  {
+   "x": 64,
+   "h0": 64,
+   "group": [
+    91,
+    88,
+    64
+   ],
+   "act": "replace"
+  },
+  {
+   "x": 95,
+   "h0": 88,
+   "group": [
+    95,
+    91,
+    88
+   ],
+   "act": "replace"
+  },
+  {
+   "x": 30,
+   "h0": 88,
+   "group": [
+    95,
+    91,
+    88
+   ],
+   "act": "skip"
+  },
+  {
+   "x": 77,
+   "h0": 88,
+   "group": [
+    95,
+    91,
+    88
+   ],
+   "act": "skip"
+  }
+ ],
+ "n": 100000,
+ "k2": 10,
+ "rnd": 131,
+ "asc": 100000,
+ "tree": [
+  17,
+  91,
+  52
+ ],
+ "py": "Python 3.9.6"
+}

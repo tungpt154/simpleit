@@ -1,0 +1,65 @@
+{
+ "code": [
+  "from collections import deque",
+  "",
+  "stack = []",
+  "queue = deque()",
+  "for x in [1, 2, 3]:",
+  "    stack.append(x)",
+  "    queue.append(x)",
+  "",
+  "print(stack.pop())",
+  "print(stack.pop())",
+  "print(stack.pop())",
+  "print(queue.popleft())",
+  "print(queue.popleft())",
+  "print(queue.popleft())"
+ ],
+ "stack_out": "3, 2, 1",
+ "queue_out": "1, 2, 3",
+ "table": [
+  [
+   "n = 10: 45",
+   10,
+   45
+  ],
+  [
+   "n = 1.000: 499.500",
+   1000,
+   499500
+  ],
+  [
+   "n = 100.000: 4.999.950.000",
+   100000,
+   4999950000
+  ]
+ ],
+ "formula": "n(n-1)/2",
+ "bfs": "A B C D E",
+ "dfs": "A B D C E",
+ "undo_in": "go, type, delete",
+ "undo_out": [
+  "delete",
+  "type"
+ ],
+ "big": "n = 100.000 → 4.999.950.000 lần dịch (mô hình)",
+ "edges": [
+  [
+   "A",
+   "B"
+  ],
+  [
+   "A",
+   "C"
+  ],
+  [
+   "B",
+   "D"
+  ],
+  [
+   "C",
+   "E"
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

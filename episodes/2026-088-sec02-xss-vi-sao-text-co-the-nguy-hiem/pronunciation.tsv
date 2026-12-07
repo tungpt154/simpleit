@@ -1,0 +1,34 @@
+# Từ điển riêng SEC-02 (XSS): TTS đọc theo cột tts; thuật ngữ tiếng Anh đọc đúng tiếng Anh (kiểm Whisper-en 2026-12-07). Không có số/ký hiệu trong VO nên không có dòng số. Chưa nghe thử.
+term	tts	status	note
+html.escape	HTML dot escape	ear?	nhịp 5; ASR-en PASS (cả 'html dot escape')
+Content Security Policy	Content Security Policy	ear?	nhịp 9; ASR-en PASS
+input filtering	input filtering	ear?	nhịp 8; ASR-en PASS
+output encoding	output encoding	ear?	nhịp 6; ASR-en PASS
+thẻ b	thẻ bee	ear?	nhịp 3, 4: chữ cái b của thẻ <b>; 'bee' = tên chữ cái tiếng Anh; ASR một chữ cái không đáng tin, NGHE KỸ
+chữ hi	chữ hi	ear?	nhịp 3; ASR-en PASS 'hi'
+XSS	XSS	ear?	nhịp 1, 2, 9; ASR-en PASS khi để nguyên
+HTML	H T M L	ear?	nhịp 1, 3, 6; viết liền ASR nghe 'Xtml' (FAIL), tách chữ cái PASS
+innerHTML	inner H T M L	ear?	nhịp 7; viết liền FAIL, 'inner HTML' FAIL, 'inner H T M L' PASS
+textContent	textContent	ear?	nhịp 7; ASR-en PASS ('text content')
+autoescape	autoescape	ear?	nhịp 7; ASR-en PASS
+Jinja2	Jinja two	ear?	nhịp 7; số 2 đọc 'two'. ASR-en FAIL mọi biến thể ('Xenia 2', 'Genia 2'; nghe gần đúng Jinja); NGHE KỸ, ưu tiên
+HttpOnly	HTTP only	ear?	nhịp 9; ASR-en PASS ('HTTP-only'); 'http only' thường FAIL
+CSP	CSP	ear?	nhịp 9; ASR-en PASS
+OWASP	Oh wasp	ear?	nhịp 6, 8; ASR-en FAIL mọi biến thể ('OWASD' gần nhất, mất âm p cuối); không dùng phiên âm Việt; NGHE KỸ, ưu tiên
+MITRE	Miter	ear?	nhịp 6; 'Miter' là cách đọc tiếng Anh đúng của MITRE (my-ter); ASR PASS cho 'Miter'
+JavaScript	JavaScript	ear?	nhịp 6, 7, 9; ASR-en PASS
+URL	U R L	ear?	nhịp 6; viết liền ASR nghe 'UDL' (FAIL), tách chữ cái PASS
+f-string	f string	ear?	nhịp 3; 'f-string' FAIL ('AppStream'), 'f string' PASS
+comment	com ment	ear?	nhịp 3; 'comment' FAIL ('Command'), 'com ment' PASS; nghe kỹ
+escape	escape	ear?	nhịp 5, 6, 10; ASR-en PASS
+cookie	cookie	ear?	nhịp 9; ASR-en PASS
+template	template	ear?	nhịp 7, 10; ASR-en PASS
+encoding	encoding	ear?	nhịp 6; ASR-en PASS
+browser	browser	ear?	nhịp 2, 5; ASR-en PASS
+script	script	ear?	nhịp 4, 8; ASR-en PASS
+terminal	terminal	ear?	nhịp 1; ASR-en PASS
+demo	demo	ear?	nhịp 1; ASR-en PASS
+render	render	ear?	nhịp 3; ASR-en PASS
+code	code	ear?	nhịp 2; ASR-en PASS; từ điển chung đã có
+input	input	ear?	nhịp 8; ASR-en PASS
+text	text	ear?	nhịp 7, 10; giữ nguyên

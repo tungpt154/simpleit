@@ -1,0 +1,57 @@
+onscreen.json OK: 14 dòng code; res_good [GOOD] key trong bundle: [] ; 38 nhãn
+timeline.json: dur 63.5 | 26 cụm; ngắn nhất [(1.53, 'nhưng người dùng của trang/có thể đọc được.'), (1.57, 'nên trình duyệt phải tải/nó về.'), (1.61, 'vì bản cũ có thể đã bị tải về.'), (1.76, 'key này có được phép/công khai không?')]
+sampler: ../Workspace/simple-it/anthon/episodes/2026-096-sec10-khong-de-api-key-trong-frontend/video/mix.py plays cellos_pizz, marimba, glockenspiel, upright, hand_chimes
+✓ sample libraries ready: vcsl, vsco2ce
+mix.wav 63.5 s | lời hơn nhạc 14.0 dB | hơn foley 12.0 dB
+frames 1271
+txt    lệch lớn nhất 0.00 px (id  @ 0.00s, 1970 mẫu)
+sub    lệch lớn nhất 0.00 px (id  @ 0.00s, 3403 mẫu)
+stamp  lệch lớn nhất 0.00 px (id  @ 0.00s, 1084 mẫu)
+code   lệch lớn nhất 0.00 px (id  @ 0.00s, 117 mẫu)
+chip   lệch lớn nhất 0.00 px (id  @ 0.00s, 27 mẫu)
+frames 635 (bỏ qua 30 khung đang chuyển máy)
+overlap: 0
+tight: 0
+outside: 0
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-096-sec10-khong-de-api-key-trong-frontend/exports/subtitles_vi.srt 26 cues
+w1 0/635  1s
+w0 0/635  1s
+w2 0/635  2s
+w1 60/635  4s
+w0 60/635  4s
+w2 60/635  4s
+w1 120/635  6s
+w0 120/635  6s
+w2 120/635  7s
+w1 180/635  9s
+w0 180/635  9s
+w2 180/635  9s
+w1 240/635  11s
+w0 240/635  11s
+w2 240/635  12s
+w1 300/635  14s
+w0 300/635  14s
+w2 300/635  14s
+w1 360/635  16s
+w0 360/635  16s
+w2 360/635  17s
+w1 420/635  19s
+w0 420/635  19s
+w2 420/635  20s
+w1 480/635  22s
+w0 480/635  22s
+w2 480/635  22s
+w1 540/635  24s
+w0 540/635  24s
+w2 540/635  25s
+w1 600/635  27s
+w0 600/635  27s
+w2 600/635  27s
+done /Users/tungpt/Workspace/simple-it/anthon/episodes/2026-096-sec10-khong-de-api-key-trong-frontend/video/out/video.mp4 1905 frames 29s
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-096-sec10-khong-de-api-key-trong-frontend/exports/sec10-khong-de-api-key-trong-frontend.vi.mp4
+    I:         -14.0 LUFS
+    LRA:         2.1 LU
+    Peak:       -1.4 dBFS
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-096-sec10-khong-de-api-key-trong-frontend/video/out/still/po_6.4.jpg 30ms
+trước: -14.05 LUFS, -1.42 dBTP
+EXIT 0

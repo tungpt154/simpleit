@@ -1,0 +1,9 @@
+AI-01 · RAG là gì? Tra sách trước khi trả lời — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tools/fonts.sh tải, không commit):
+  Itim — Cadson Demak — https://github.com/google/fonts/tree/main/ofl/itim  (chữ viết tay trên bảng; nét đơn sinh từ glyph bằng tools/strokefont.py)
+  Pangolin — Google Fonts — https://github.com/google/fonts/tree/main/ofl/pangolin  (phụ đề)
+Sample nhạc (CC0 1.0): Versilian Community Sample Library, Versilian Studios — https://github.com/sgossner/VCSL : marimba, harp, glockenspiel
+Âm thanh khác (kalimba, bass pizzicato, woodblock, foley nét bút/nam châm/tẩy, tiếng phòng): tổng hợp bằng code (numpy), không dùng file bên ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (chủ kênh xác nhận được phép dùng, 2026-11-27). Nhãn AI hiện ở cảnh cuối.
+Engine vẽ: chép và chỉnh từ thư viện Lemo-Opuscar, style whiteboard (engine/wb.js).

@@ -1,0 +1,10 @@
+1 Bạn bật cost cho API nhưng một dòng curve vẫn gọi được nó nếu API không đổi token. Vậy cost làm gì?
+2 Thông thường, trình duyệt không cho JavaScript ở Origin này đọc dữ liệu của Origin khác. COS là cách máy chủ cho phép một Origin được đọc.
+3 Trong demo, máy chủ chỉ cho Origin App, Example. Chương trình Python gửi Origin Other Example vẫn đọc được dữ liệu. Nó không phải trình duyệt nên không có bức kiểm cause.
+4 Với yêu cầu đơn giản, như get thường, yêu cầu vẫn tới máy chủ. Chinh duyệt chỉ chặn JavaScript đọc phản hồi nếu máy chủ không cho origin đó.
+5 Yêu cầu phức tạp hơn, ví dụ kèm header authorization thì trinh duyệt gửi pre -fly hỏi trước. Lúc đó chỉ yêu cầu hỏi trước tới máy chủ. Yêu cầu thật chỉ gửi nếu pre -fly qua.
+6 Đường dẫn riêng, không có token, trả 401. Dù Origin được phép, có token thì được giữ liệu. Token và kiểm quyền ở từng đường dẫn mới là phần bảo vệ AFI.
+7 Cores không vô dụng nhưng cấu hình quá rộng, như phản chiếu mọi Origin kèm đăng nhập là mở cổng cho JavaScript lạ đọc dữ liệu người dùng, chỉ cho Origin cần thiết.
+8 Tóm lại, COS quyết định JavaScript ở Origin khác có được đọc phản hồi hay không? Bảo vệ API vẫn cần token và kiểm quyền. Theo mình, hãy coi COS ở cài đặt cho trình duyệt, không phải khóa cửa API.
+401 Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn
+402 Follow kênh và ấn thích để không bỏ lỡ video mới.

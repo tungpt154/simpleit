@@ -1,0 +1,5 @@
+SEC-09 "CORS có phải cơ chế bảo mật API?" — pictogram-motion (Lemo-Opuscar, ngữ pháp của style; engine tự viết)
+Hình: toàn bộ vẽ bằng code Canvas2D (hoa văn lưới, pictogram hình học). Không logo/ảnh/footage bên thứ ba; không logo Python/trình duyệt/hãng.
+Nhạc và foley: tổng hợp bằng numpy (video/mix.py), không sample ngoài.
+Font: Inter Tight (SIL OFL 1.1), JetBrains Mono (SIL OFL 1.1) — tải bằng tools/fonts.sh vào video/fonts, không commit.
+Giọng đọc: VieNeu v3 Turbo, giọng Hải Đăng (scripts/tts, xem assets/LICENSES.md); faster-whisper chỉ để căn mốc (MIT).

@@ -1,0 +1,25 @@
+# Từ điển riêng ALG-17: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ. Ghi đè từ điển chung. Chưa nghe thử. Khớp theo cụm dài trước.
+term	tts	status	note
+1 triệu	một triệu	ear?	nhịp 1, 4
+1 tỉ	một tỉ	ear?	nhịp 5
+100 mũ 3	một trăm mũ ba	ear?	nhịp 4
+100 nhánh	một trăm nhánh	ear?	nhịp 1, 4
+500 nhánh	năm trăm nhánh	ear?	nhịp 5
+15/16	mười lăm phần mười sáu	ear?	nhịp 6
+8 kB	tám ki-lô-bai	ear?	nhịp 3
+20 tầng	hai mươi tầng	ear?	nhịp 1, 4
+30	ba mươi	ear?	nhịp 5
+3 tầng	ba tầng	ear?	nhịp 1, 4
+4 tầng	bốn tầng	ear?	nhịp 5
+2 nhánh	hai nhánh	ear?	nhịp 4
+Tìm 1 khoá	Tìm một khoá	ear?	nhịp 1
+B-tree	B tree	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 2, 7, 8; có thể đọc "bi tri", nghe thử
+PostgreSQL	Post-gres Q L	ear?	nhịp 2, 3; nghe thử
+InnoDB	In-nô-đi-bi	ear?	nhịp 2; nghe thử
+MySQL	mai ét-kiu-eo	ear?	nhịp 2
+SQLite	ét-kiu-eo-lai	ear?	nhịp 2
+clustered	clustered	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 6; nghe thử
+cỡ 1 triệu	cỡ một triệu	ear?	nhịp 1
+index	in-đếch	ear?	nhịp 2, 6, 7
+Hash	hát	ear?	nhịp 7
+database	đa-ta-bê	ear?	nhịp 2, 3

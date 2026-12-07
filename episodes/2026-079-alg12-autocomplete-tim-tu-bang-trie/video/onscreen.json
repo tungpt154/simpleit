@@ -1,0 +1,435 @@
+{
+ "py": "Python 3.9.6",
+ "words": [
+  "car",
+  "card",
+  "care",
+  "cart",
+  "cat",
+  "do",
+  "dog",
+  "done"
+ ],
+ "matches": [
+  "car",
+  "card",
+  "care",
+  "cart"
+ ],
+ "ca_result": [
+  "car",
+  "card",
+  "care",
+  "cart",
+  "cat"
+ ],
+ "nodes": [
+  {
+   "name": "",
+   "parent": null,
+   "ch": null,
+   "is_word": false,
+   "kids": [
+    "c",
+    "d"
+   ],
+   "level": 0
+  },
+  {
+   "name": "c",
+   "parent": "",
+   "ch": "c",
+   "is_word": false,
+   "kids": [
+    "a"
+   ],
+   "level": 1
+  },
+  {
+   "name": "ca",
+   "parent": "c",
+   "ch": "a",
+   "is_word": false,
+   "kids": [
+    "r",
+    "t"
+   ],
+   "level": 2
+  },
+  {
+   "name": "car",
+   "parent": "ca",
+   "ch": "r",
+   "is_word": true,
+   "kids": [
+    "d",
+    "e",
+    "t"
+   ],
+   "level": 3
+  },
+  {
+   "name": "card",
+   "parent": "car",
+   "ch": "d",
+   "is_word": true,
+   "kids": [],
+   "level": 4
+  },
+  {
+   "name": "care",
+   "parent": "car",
+   "ch": "e",
+   "is_word": true,
+   "kids": [],
+   "level": 4
+  },
+  {
+   "name": "cart",
+   "parent": "car",
+   "ch": "t",
+   "is_word": true,
+   "kids": [],
+   "level": 4
+  },
+  {
+   "name": "cat",
+   "parent": "ca",
+   "ch": "t",
+   "is_word": true,
+   "kids": [],
+   "level": 3
+  },
+  {
+   "name": "d",
+   "parent": "",
+   "ch": "d",
+   "is_word": false,
+   "kids": [
+    "o"
+   ],
+   "level": 1
+  },
+  {
+   "name": "do",
+   "parent": "d",
+   "ch": "o",
+   "is_word": true,
+   "kids": [
+    "g",
+    "n"
+   ],
+   "level": 2
+  },
+  {
+   "name": "dog",
+   "parent": "do",
+   "ch": "g",
+   "is_word": true,
+   "kids": [],
+   "level": 3
+  },
+  {
+   "name": "don",
+   "parent": "do",
+   "ch": "n",
+   "is_word": false,
+   "kids": [
+    "e"
+   ],
+   "level": 3
+  },
+  {
+   "name": "done",
+   "parent": "don",
+   "ch": "e",
+   "is_word": true,
+   "kids": [],
+   "level": 4
+  }
+ ],
+ "n_words": 8,
+ "n_chars": 27,
+ "n_nodes": 13,
+ "sub_c": 7,
+ "sub_car": 4,
+ "sub_ca": 6,
+ "steps": {
+  "c": 1,
+  "ca": 2,
+  "car": 3,
+  "care": 4
+ },
+ "miss_steps": 1,
+ "code": {
+  "A": {
+   "raw": [
+    "def autocomplete_scan(words, prefix):",
+    "    return [w for w in words if w.startswith(prefix)]"
+   ],
+   "rows": [
+    [
+     "def autocomplete_scan(words, prefix):"
+    ],
+    [
+     "    return [w for w in words",
+     "        if w.startswith(prefix)]"
+    ]
+   ],
+   "flat": [
+    "def autocomplete_scan(words, prefix):",
+    "    return [w for w in words",
+    "        if w.startswith(prefix)]"
+   ]
+  },
+  "B": {
+   "raw": [
+    "    def insert(self, word):",
+    "        node = self.root",
+    "        for ch in word:",
+    "            if ch not in node.children:",
+    "                node.children[ch] = Node()",
+    "                self.node_count += 1",
+    "            node = node.children[ch]",
+    "        node.is_word = True"
+   ],
+   "rows": [
+    [
+     "    def insert(self, word):"
+    ],
+    [
+     "        node = self.root"
+    ],
+    [
+     "        for ch in word:"
+    ],
+    [
+     "            if ch not in node.children:"
+    ],
+    [
+     "                node.children[ch] = Node()"
+    ],
+    [
+     "                self.node_count += 1"
+    ],
+    [
+     "            node = node.children[ch]"
+    ],
+    [
+     "        node.is_word = True"
+    ]
+   ],
+   "flat": [
+    "    def insert(self, word):",
+    "        node = self.root",
+    "        for ch in word:",
+    "            if ch not in node.children:",
+    "                node.children[ch] = Node()",
+    "                self.node_count += 1",
+    "            node = node.children[ch]",
+    "        node.is_word = True"
+   ]
+  },
+  "C": {
+   "raw": [
+    "    def find_prefix_node(self, prefix):",
+    "        \"\"\"Walk len(prefix) edges. Returns (node or None, steps).\"\"\"",
+    "        node = self.root",
+    "        steps = 0",
+    "        for ch in prefix:",
+    "            if ch not in node.children:",
+    "                return None, steps",
+    "            node = node.children[ch]",
+    "            steps += 1",
+    "        return node, steps"
+   ],
+   "rows": [
+    [
+     "    def find_prefix_node(self, prefix):"
+    ],
+    [
+     "        \"\"\"Walk len(prefix) edges. Returns (node",
+     "            or None, steps).\"\"\""
+    ],
+    [
+     "        node = self.root"
+    ],
+    [
+     "        steps = 0"
+    ],
+    [
+     "        for ch in prefix:"
+    ],
+    [
+     "            if ch not in node.children:"
+    ],
+    [
+     "                return None, steps"
+    ],
+    [
+     "            node = node.children[ch]"
+    ],
+    [
+     "            steps += 1"
+    ],
+    [
+     "        return node, steps"
+    ]
+   ],
+   "flat": [
+    "    def find_prefix_node(self, prefix):",
+    "        \"\"\"Walk len(prefix) edges. Returns (node",
+    "            or None, steps).\"\"\"",
+    "        node = self.root",
+    "        steps = 0",
+    "        for ch in prefix:",
+    "            if ch not in node.children:",
+    "                return None, steps",
+    "            node = node.children[ch]",
+    "            steps += 1",
+    "        return node, steps"
+   ]
+  },
+  "D": {
+   "raw": [
+    "    def autocomplete(self, prefix):",
+    "        node, _ = self.find_prefix_node(prefix)",
+    "        out = []",
+    "        if node is None:",
+    "            return out",
+    "",
+    "        def collect(n, acc):",
+    "            if n.is_word:",
+    "                out.append(acc)",
+    "            for ch in sorted(n.children):",
+    "                collect(n.children[ch], acc + ch)",
+    "",
+    "        collect(node, prefix)",
+    "        return out"
+   ],
+   "rows": [
+    [
+     "    def autocomplete(self, prefix):"
+    ],
+    [
+     "        node, _ = self.find_prefix_node(prefix)"
+    ],
+    [
+     "        out = []"
+    ],
+    [
+     "        if node is None:"
+    ],
+    [
+     "            return out"
+    ],
+    [
+     ""
+    ],
+    [
+     "        def collect(n, acc):"
+    ],
+    [
+     "            if n.is_word:"
+    ],
+    [
+     "                out.append(acc)"
+    ],
+    [
+     "            for ch in sorted(n.children):"
+    ],
+    [
+     "                collect(n.children[ch],",
+     "                    acc + ch)"
+    ],
+    [
+     ""
+    ],
+    [
+     "        collect(node, prefix)"
+    ],
+    [
+     "        return out"
+    ]
+   ],
+   "flat": [
+    "    def autocomplete(self, prefix):",
+    "        node, _ = self.find_prefix_node(prefix)",
+    "        out = []",
+    "        if node is None:",
+    "            return out",
+    "",
+    "        def collect(n, acc):",
+    "            if n.is_word:",
+    "                out.append(acc)",
+    "            for ch in sorted(n.children):",
+    "                collect(n.children[ch],",
+    "                    acc + ch)",
+    "",
+    "        collect(node, prefix)",
+    "        return out"
+   ]
+  },
+  "E": {
+   "raw": [
+    "def autocomplete_bisect(sorted_words, prefix):",
+    "    i = bisect.bisect_left(sorted_words, prefix)",
+    "    out = []",
+    "    while i < len(sorted_words) and sorted_words[i].startswith(prefix):",
+    "        out.append(sorted_words[i])",
+    "        i += 1",
+    "    return out"
+   ],
+   "rows": [
+    [
+     "def autocomplete_bisect(sorted_words, prefix):"
+    ],
+    [
+     "    i = bisect.bisect_left(sorted_words, prefix)"
+    ],
+    [
+     "    out = []"
+    ],
+    [
+     "    while i < len(sorted_words)",
+     "        and sorted_words[i].startswith(prefix):"
+    ],
+    [
+     "        out.append(sorted_words[i])"
+    ],
+    [
+     "        i += 1"
+    ],
+    [
+     "    return out"
+    ]
+   ],
+   "flat": [
+    "def autocomplete_bisect(sorted_words, prefix):",
+    "    i = bisect.bisect_left(sorted_words, prefix)",
+    "    out = []",
+    "    while i < len(sorted_words)",
+    "        and sorted_words[i].startswith(prefix):",
+    "        out.append(sorted_words[i])",
+    "        i += 1",
+    "    return out"
+   ]
+  }
+ },
+ "shared": {
+  "words": 26,
+  "chars": 104,
+  "nodes": 30
+ },
+ "rand": {
+  "words": 1000,
+  "chars": 10000,
+  "nodes": 8509
+ },
+ "ratio_shared": 0.28846153846153844,
+ "ratio_rand": 0.8509,
+ "bis": {
+  "words": 973,
+  "prefixes": 9
+ }
+}

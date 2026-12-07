@@ -1,0 +1,8 @@
+Python 3.9.6 | macOS-27.2.1-arm64-arm-64bit | arm64
+2000 loi goi moi lan, 5 lan; don vi: micro giay, trung vi moi lan chay
+lan 1: ham=0.125 us | http loopback=115.6 us | ti le ~ 925x
+lan 2: ham=0.125 us | http loopback=115.2 us | ti le ~ 921x
+lan 3: ham=0.125 us | http loopback=114.7 us | ti le ~ 918x
+lan 4: ham=0.083 us | http loopback=115.2 us | ti le ~ 1388x
+lan 5: ham=0.084 us | http loopback=115.5 us | ti le ~ 1374x
+trung vi qua cac lan: ham=0.125 us, http loopback=115.2 us

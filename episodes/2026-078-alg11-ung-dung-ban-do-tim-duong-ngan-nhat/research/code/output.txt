@@ -1,0 +1,10 @@
+Dijkstra thu tu mo nut: [('A', 0), ('C', 1), ('B', 3), ('D', 4), ('E', 7)]
+dist: {'A': 0, 'B': 3, 'C': 1, 'D': 4, 'E': 7}
+duong A->E: ['A', 'C', 'B', 'D', 'E'] chi phi 7
+Luoi 10x10, 8 o tuong
+Dijkstra: chi phi 25 so nut mo 92
+A* (Manhattan): chi phi 25 so nut mo 82
+Khong tuong: Dijkstra 9 55 | A* 9 10
+h=0 -> chi phi 2 | h(A)=100 (qua cao) -> chi phi 10
+Trong so am: Dijkstra bao dist[C] = 3 (that su S-B-A-C = 3-2+1 = 2)
+OK

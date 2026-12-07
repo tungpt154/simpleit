@@ -1,0 +1,16 @@
+id: 2026-082-alg15-sliding-window-toi-uu-o-n2
+title: "Sliding Window: tối ưu một bài toán O(n²)"
+pillar: ALG            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: ""            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi, en]
+stage: qa         # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-12-07
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

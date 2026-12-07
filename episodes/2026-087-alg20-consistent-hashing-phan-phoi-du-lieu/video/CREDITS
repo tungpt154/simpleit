@@ -1,0 +1,7 @@
+ALG-20 · Consistent Hashing giúp phân phối dữ liệu ra sao? — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; tools/fonts.sh tải từ google/fonts, không commit): Be Vietnam Pro (chữ), JetBrains Mono (code); giấy phép ở fonts/.
+Nhạc (sample CC0 1.0 của thư viện Lemo-Opuscar, không dùng CC-BY; chi tiết out/instruments.txt): bass điện ngón/jazz bass, vibraphone, guitar nylon, kalimba, glockenspiel.
+Âm thanh khác: foley máy in, shaker, clave tổng hợp bằng code (core/audio/sfx.py + video/mix.py).
+Giọng đọc: VieNeu-TTS, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: research/code/ → video/tools/make_onscreen.py (assert) → onscreen.json.
+Phong cách: Lemo-Opuscar, style risograph; riso.js (shader in 3 bản) chép nguyên từ demo của style, film.js viết mới.

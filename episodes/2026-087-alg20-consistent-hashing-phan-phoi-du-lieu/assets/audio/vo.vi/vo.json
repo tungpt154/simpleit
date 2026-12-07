@@ -1,0 +1,151 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 76.94,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–9s",
+      "text": "Cụm cache 4 nút, thêm nút thứ 5. Chia dư theo N thì khoảng 80% khoá phải đổi nút. Vòng băm chỉ khoảng 20%. Đây là mô phỏng, dữ liệu giả định.",
+      "tts_text": "Cụm cache bốn nút, thêm nút thứ năm. Chia dư theo N thì khoảng tám mươi phần trăm khoá phải đổi nút. Vòng băm chỉ khoảng hai mươi phần trăm. Đây là mô phỏng, dữ liệu giả định.",
+      "start": 0.0,
+      "duration": 9.36,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "n",
+          "nờ"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "9–19s",
+      "text": "Cách quen thuộc: băm khoá rồi chia dư cho N. Đổi N từ 4 sang 5, phần dư đổi gần hết. Azure cũng nêu: thêm hoặc bớt shard sẽ gán lại hầu hết khoá.",
+      "tts_text": "Cách quen thuộc: băm khoá rồi chia dư cho N. Đổi N từ bốn sang năm, phần dư đổi gần hết. a-giua cũng nêu: thêm hoặc bớt sác sẽ gán lại hầu hết khoá.",
+      "start": 9.66,
+      "duration": 8.16,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "n",
+          "nở"
+        ],
+        [
+          "n",
+          "nơ"
+        ],
+        [
+          "a giua",
+          "azure"
+        ],
+        [
+          "sác",
+          "sắc"
+        ],
+        [
+          "gán",
+          "gắn"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "19–26s",
+      "text": "Còn phí hơn: 5980 khoá chỉ xáo giữa các nút cũ, không sang nút mới. Với cache, bản sao đó nằm ở nút không còn được tra tới.",
+      "tts_text": "Còn phí hơn: năm nghìn chín trăm tám mươi khoá chỉ xáo giữa các nút cũ, không sang nút mới. Với cache, bản sao đó nằm ở nút không còn được tra tới.",
+      "start": 18.12,
+      "duration": 8.0,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 4,
+      "planned": "26–37s",
+      "text": "Vòng băm: coi không gian băm là một vòng tròn. Mỗi nút có vị trí trên vòng. Khoá băm ra một vị trí, rồi đi theo chiều kim đồng hồ tới nút đầu tiên.",
+      "tts_text": "Vòng băm: coi không gian băm là một vòng tròn. Mỗi nút có vị trí trên vòng. Khoá băm ra một vị trí, rồi đi theo chiều kim đồng hồ tới nút đầu tiên.",
+      "start": 26.42,
+      "duration": 8.08,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "37–48s",
+      "text": "Thêm nút E: chỉ khoá mà đi theo chiều kim đồng hồ gặp điểm của E đầu tiên mới đổi chủ, và đều sang E. Mô phỏng: 2049 khoá chuyển, 0 khoá chuyển giữa các nút cũ.",
+      "tts_text": "Thêm nút E: chỉ khoá mà đi theo chiều kim đồng hồ gặp điểm của E đầu tiên mới đổi chủ, và đều sang E. Mô phỏng: hai nghìn không trăm bốn mươi chín khoá chuyển, không khoá chuyển giữa các nút cũ.",
+      "start": 34.8,
+      "duration": 9.68,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 6,
+      "planned": "48–58s",
+      "text": "Tỉ lệ này khoảng 1/(N+1), với N là số nút cũ. Đó là kỳ vọng chứ không đảm bảo. Từ 99 lên 100 nút: chia dư đổi 99,0% khoá, vòng chỉ 0,9%.",
+      "tts_text": "Tỉ lệ này khoảng một phần ên cộng một, với N là số nút cũ. Đó là kỳ vọng chứ không đảm bảo. từ chín mươi chín lên một trăm nút: chia dư đổi chín mươi chín phần trăm khoá, vòng chỉ không phẩy chín phần trăm.",
+      "start": 44.78,
+      "duration": 9.68,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "tỉ",
+          "tỷ"
+        ],
+        [
+          "ên",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "58–72s",
+      "text": "Nhưng nếu mỗi nút chỉ một điểm, tải bị lệch: nút nặng nhất gấp 1,81 lần trung bình. Giải pháp là virtual node: mỗi nút có nhiều điểm trên vòng. Với 100 điểm, còn 1,10. Đổi lại, phải lưu nhiều điểm hơn.",
+      "tts_text": "Nhưng nếu mỗi nút chỉ một điểm, tải bị lệch: nút nặng nhất gấp một phẩy tám mươi mốt lần trung bình. Giải pháp là vơ-chu-ồ nốt: mỗi nút có nhiều điểm trên vòng. Với một trăm điểm, còn một phẩy mười. Đổi lại, phải lưu nhiều điểm hơn.",
+      "start": 54.76,
+      "duration": 11.52,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "tải",
+          "tài"
+        ],
+        [
+          "vơ chu ồ nốt",
+          "virtue or not"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "72–80s",
+      "text": "Tóm lại: chia dư xáo gần hết khoá khi đổi N. Vòng băm kèm virtual node chỉ chuyển khoảng 1/(N+1) khoá, và chỉ sang nút mới.",
+      "tts_text": "Tóm lại: chia dư xáo gần hết khoá khi đổi N. Vòng băm kèm vơ-chu-ồ nốt chỉ chuyển khoảng một phần ên cộng một khoá, và chỉ sang nút mới.",
+      "start": 66.58,
+      "duration": 6.96,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "vơ chu ồ nốt",
+          "virtual note"
+        ],
+        [
+          "ên",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 74.14,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

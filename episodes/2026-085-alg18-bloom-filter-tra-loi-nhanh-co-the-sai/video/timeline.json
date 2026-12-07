@@ -1,0 +1,348 @@
+{
+ "dur": 78.76,
+ "K": {
+  "b1_kt": 2.44,
+  "b1_sai": 4.88,
+  "b1_huong": 6.3,
+  "b1_them": 7.3,
+  "b1_ten": 8.2,
+  "b2_chac": 11.74,
+  "b2_hoac": 12.58,
+  "b2_co": 12.78,
+  "b3_mang": 13.98,
+  "b3_bam": 15.68,
+  "b3_dat": 16.66,
+  "b3_vd": 17.96,
+  "b3_k3": 19.26,
+  "b3_an": 19.84,
+  "b3_binh": 20.1,
+  "b3_chi": 20.36,
+  "b4_kt": 21.14,
+  "b4_mot": 21.98,
+  "b4_0": 22.6,
+  "b4_chac": 23.02,
+  "b4_dung": 24.4,
+  "b4_ca": 25.08,
+  "b4_1": 25.7,
+  "b4_co": 26.24,
+  "b4_an": 27.34,
+  "b5_sai": 28.08,
+  "b5_bit": 29.18,
+  "b5_chuoi": 31.56,
+  "b5_deu": 32.38,
+  "b5_ta": 33.24,
+  "b5_co": 33.52,
+  "b5_fp": 34.76,
+  "b5_phan": 35.94,
+  "b5_du": 37.04,
+  "b5_bo": 38.88,
+  "b5_mien": 39.6,
+  "b6_doi": 41.34,
+  "b6_1000": 43.26,
+  "b6_4": 44.78,
+  "b6_15": 46.12,
+  "b6_8": 47.02,
+  "b6_23": 47.94,
+  "b6_16": 49.04,
+  "b6_005": 50.08,
+  "b6_so": 51.4,
+  "b6_cong": 52.36,
+  "b6_xap": 53.56,
+  "b7_big": 54.64,
+  "b7_dung": 55.36,
+  "b7_sst": 56.4,
+  "b7_giam": 59.26,
+  "b8_luu": 61.42,
+  "b8_dat": 63.4,
+  "b8_xoa": 64.4,
+  "b8_hong": 64.98,
+  "b8_vi": 65.84,
+  "b8_can": 66.94,
+  "b8_count": 67.2,
+  "b9_tom": 68.8,
+  "b9_chac": 69.64,
+  "b9_bo": 70.64,
+  "b9_co": 72.12,
+  "b9_van": 72.76,
+  "b9_nguon": 73.66,
+  "b10_follow": 74.76,
+  "b10_kenh": 75.14,
+  "beat1": 0.0,
+  "beat1_end": 9.68,
+  "beat2": 9.98,
+  "beat2_end": 13.42,
+  "beat3": 13.72,
+  "beat3_end": 20.84,
+  "beat4": 21.14,
+  "beat4_end": 27.78,
+  "beat5": 28.08,
+  "beat5_end": 40.72,
+  "beat6": 41.02,
+  "beat6_end": 54.14,
+  "beat7": 54.44,
+  "beat7_end": 60.28,
+  "beat8": 60.58,
+  "beat8_end": 68.5,
+  "beat9": 68.8,
+  "beat9_end": 74.16,
+  "beat10": 74.76,
+  "beat10_end": 77.56,
+  "sil1_a": 32.86,
+  "sil1_b": 33.16,
+  "sil2_a": 51.04,
+  "sil2_b": 51.48,
+  "sil3_a": 71.62,
+  "sil3_b": 72.04,
+  "dur": 78.76,
+  "end": 78.76,
+  "tts0": 75.52
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 1.86,
+   "text": "Tên đăng nhập này có\nngười dùng chưa?",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 1.9,
+   "t1": 3.96,
+   "text": "Bloom filter kiểm tra bằng\nmột mảng bit nhỏ,",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 4.0,
+   "t1": 6.7,
+   "text": "nhưng đôi khi trả lời sai,\nvà chỉ sai theo một hướng,",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 6.74,
+   "t1": 8.16,
+   "text": "khi ta chỉ thêm phần tử.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 8.2,
+   "t1": 9.94,
+   "text": "Tên trong video là\nví dụ giả định.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 9.98,
+   "t1": 11.7,
+   "text": "Nó chỉ có hai câu trả lời:",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 11.74,
+   "t1": 13.68,
+   "text": "chắc chắn không có,\nhoặc có thể có.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 13.72,
+   "t1": 15.26,
+   "text": "Một mảng m bit toàn 0.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 15.3,
+   "t1": 17.92,
+   "text": "Thêm phần tử: băm k lần,\nđặt k bit thành 1.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 17.96,
+   "t1": 19.54,
+   "text": "Ví dụ 16 bit, k bằng 3,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 19.58,
+   "t1": 21.1,
+   "text": "thêm an, binh, chi.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 21.14,
+   "t1": 22.98,
+   "text": "Kiểm tra: chỉ cần một bit\nbằng 0 là",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 23.02,
+   "t1": 25.04,
+   "text": "chắc chắn không có,\nnhư chữ dung.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 25.08,
+   "t1": 28.04,
+   "text": "Cả k bit bằng 1 là\ncó thể có, như chữ an.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 28.08,
+   "t1": 30.92,
+   "text": "Sai ở đâu? Bit có thể do\nphần tử khác đặt.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 30.96,
+   "t1": 33.2,
+   "text": "Nếu k bit của chuỗi lạ\ntình cờ đều là 1,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 33.24,
+   "t1": 35.9,
+   "text": "ta nhận \"có thể có\" sai:\nfalse positive.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 35.94,
+   "t1": 38.1,
+   "text": "Phần tử đã thêm thì luôn\nđủ k bit bằng 1,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 38.14,
+   "t1": 40.98,
+   "text": "nên không bị bỏ sót,\nmiễn là không xoá bit.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 41.02,
+   "t1": 43.0,
+   "text": "Đổi bộ nhớ lấy độ chính xác.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 43.04,
+   "t1": 44.74,
+   "text": "Thử với 1000 phần tử giả định:",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 44.78,
+   "t1": 46.98,
+   "text": "4 bit mỗi phần tử sai\nkhoảng 15%,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 47.02,
+   "t1": 49.0,
+   "text": "8 bit khoảng 2.3%,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 49.04,
+   "t1": 51.36,
+   "text": "16 bit khoảng 0.05%.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 51.4,
+   "t1": 54.4,
+   "text": "Số đo khớp gần công thức,\nvốn chỉ là xấp xỉ.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 54.44,
+   "t1": 57.26,
+   "text": "Bigtable có thể dùng nó\nđể biết một SSTable",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 57.3,
+   "t1": 60.54,
+   "text": "có thể chứa dữ liệu hay không,\ngiảm số lần đọc đĩa.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 60.58,
+   "t1": 63.36,
+   "text": "Bloom filter không lưu phần tử\nnên không liệt kê được.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 63.4,
+   "t1": 65.8,
+   "text": "Đặt bit về 0 để xoá sẽ\nlàm hỏng bộ lọc,",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 65.84,
+   "t1": 68.76,
+   "text": "vì bit dùng chung;\ncần counting Bloom filter.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 68.8,
+   "t1": 72.08,
+   "text": "Tóm lại: chắc chắn không có\nthì bỏ qua việc tốn kém.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 72.12,
+   "t1": 74.72,
+   "text": "Có thể có thì vẫn phải\nkiểm tra ở nguồn thật.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 74.76,
+   "t1": 78.16,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   32.86,
+   33.16
+  ],
+  [
+   51.04,
+   51.48
+  ],
+  [
+   71.62,
+   72.04
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

@@ -1,0 +1,11 @@
+1 Một bình luận chỉ là chữ, nhưng ghép thẳng vào html thì bị hiểu là thẻ html. Đây là demo INZA Terminal và lỗi này có tên xss.
+2 XSS xảy ra khi ứng dụng đưa dữ liệu không tin cậy vào trang theo cách khiến browser coi nó là code.
+3 Hàm render comment này ghép chuỗi bằng F -string, gửi vào chữ Hi trong thẻ bi, kết quả giữ nguyên thẻ bi. Dữ liệu đã thành một phần của HTML.
+4 Với thẻ Script, kết quả cũng dự nguyên. Đây là chuỗi sách giáo khoa vô hại mình chỉ in ra không chạy.
+5 Cách sửa escape trước khi ghép bằng HTML .escape. Các ký tự của thẻ được đổi thành mã thay thế nên browser chỉ hiển thị chúng như văn bản.
+6 Nhưng escape phải đúng ngữ cảnh. Thần hát tml thuộc tính JavaScript hay UDL cần cách encoding khác nhau. Theo MITRE, Output encoding đúng ngữ cảnh là giải pháp hiệu quả nhất.
+7 Trong template Junior 2 có Auto Escape nhưng cần bật, còn trong JavaScript, nếu nội dung chỉ là text, dùng text content thay vì innerHTML.
+8 Lọc input chưa đủ, OWASP nói input filtering là phòng thủ không đầy đủ, đừng chỉ tìm chữ script rồi chạm.
+9 Content Security Policy, gọi tắt CSP chỉ là lớp giữ phòng khi lớp đầu thất bại. Cookie HTTP Only chỉ hạn chế việc JavaScript đọc cookie, không ngăn ếc SS xảy ra.
+10 Tóm lại, coi chuỗi từ người dùng là text và escape đúng chỗ trước khi đưa vào trang. Theo mình, hãy để template hoặc thư viện làm việc đó.
+11 Follow kênh và ấn thích để không bỏ lỡ video mới.

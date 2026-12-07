@@ -1,0 +1,142 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 84.65,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–7s",
+      "text": "Cùng một chữ hello. Hash và encryption đều biến nó thành chuỗi khó đọc, nhưng chỉ một trong hai cho bạn lấy lại hello.",
+      "tts_text": "Cùng một chữ hello. Hash và encryption đều biến nó thành chuỗi khó đọc, nhưng chỉ một trong hai cho bạn lấy lại hello.",
+      "start": 0.0,
+      "duration": 5.76,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "7–19s",
+      "text": "Bắt đầu với hash. SHA-256 nhận đầu vào 5 byte hay 1 triệu byte đều ra 64 ký tự hex. Cùng input thì cùng output. Đổi hello thành hellp, ở ví dụ này 63 trên 64 ký tự khác đi.",
+      "tts_text": "Bắt đầu với hash. S H A hai trăm năm mươi sáu nhận đầu vào năm byte hay một triệu byte đều ra sáu mươi bốn ký tự hex. Cùng input thì cùng output. Đổi hello thành H E L L P, ở ví dụ này sáu mươi ba trên sáu mươi bốn ký tự khác đi.",
+      "start": 6.06,
+      "duration": 12.32,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "hash s",
+          ""
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "19–36s",
+      "text": "Hash không có phép giải ngược. Theo NIST, tìm ngược ra đầu vào là không khả thi về mặt tính toán. Cách thường gặp là đoán thử: hash từng ứng viên rồi so khớp. Hash thuần phát hiện được dữ liệu bị đổi, nhưng không chống giả mạo: ai sửa được cả file lẫn hash thì qua mặt được.",
+      "tts_text": "Hash không có phép giải ngược. Theo NIST, tìm ngược ra đầu vào là không khả thi về mặt tính toán. Cách thường gặp là đoán thử: hash từng ứng viên rồi so khớp. Hash thuần phát hiện được dữ liệu bị đổi, nhưng không chống giả mạo: ai sửa được cả file lẫn hash thì qua mặt được.",
+      "start": 18.68,
+      "duration": 14.25,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "thuần",
+          "phần"
+        ],
+        [
+          "file",
+          "phai"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "36–45s",
+      "text": "Lưu ý: SHA-256 ở đây chỉ để minh hoạ. Python docs nói nó không phù hợp để hash mật khẩu. Mật khẩu cần hàm chậm có salt, như trong tập về lưu mật khẩu.",
+      "tts_text": "Lưu ý: S H A hai trăm năm mươi sáu ở đây chỉ để minh hoạ. Python docs nói nó không phù hợp để hash mật khẩu. Mật khẩu cần hàm chậm có sault, như trong tập về lưu mật khẩu.",
+      "start": 33.23,
+      "duration": 9.36,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "hàm",
+          "ham"
+        ],
+        [
+          "sault",
+          "soft"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "45–59s",
+      "text": "Fernet nằm trong cryptography, thư viện bên thứ ba, cài bằng pip. Tạo key, encrypt hello ra ciphertext. Đúng key thì decrypt lấy lại hello. Sai key thì báo InvalidToken. Cùng plaintext, encrypt hai lần ra hai token khác nhau.",
+      "tts_text": "fur net nằm trong cryptography, thư viện bên thứ ba, cài bằng pip. Tạo key, encrypt hello ra cipher text. Đúng key thì decrypt lấy lại hello. Sai key thì báo InvalidToken. Cùng plain text, encrypt hai lần ra hai token khác nhau.",
+      "start": 42.89,
+      "duration": 13.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "fur net",
+          "furnet"
+        ],
+        [
+          "cipher text",
+          "ciphertext"
+        ],
+        [
+          "invalidtoken",
+          "invalid token"
+        ],
+        [
+          "plain text",
+          "plaintext"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "59–68s",
+      "text": "Còn Base64? Nhìn cũng khó đọc. Nhưng RFC 4648 nói Base64 không cho bí mật về mặt tính toán. Giải lại không cần key. Nó là encoding, không phải encryption.",
+      "tts_text": "Còn Base64? Nhìn cũng khó đọc. Nhưng RFC bốn sáu bốn tám nói Base64 không cho bí mật về mặt tính toán. Giải lại không cần key. Nó là encoding, không phải encryption.",
+      "start": 56.55,
+      "duration": 10.56,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "tính",
+          "tình"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "68–83s",
+      "text": "Cần lấy lại dữ liệu, như địa chỉ cần hiển thị, thì encryption, và nên cất key tách khỏi dữ liệu. Chỉ cần kiểm tra khớp thì hash. Còn mật khẩu thì OWASP nói không lưu bằng encryption đảo ngược được. Theo mình, hãy hỏi trước: có cần lấy lại bản gốc không?",
+      "tts_text": "Cần lấy lại dữ liệu, như địa chỉ cần hiển thị, thì encryption, và nên cất key tách khỏi dữ liệu. Chỉ cần kiểm tra khớp thì hash. Còn mật khẩu thì oh wasp nói không lưu bằng encryption đảo ngược được. Theo mình, hãy hỏi trước: có cần lấy lại bản gốc không?",
+      "start": 67.41,
+      "duration": 13.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "key",
+          "ký"
+        ],
+        [
+          "oh wasp",
+          "owasp"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 81.85,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

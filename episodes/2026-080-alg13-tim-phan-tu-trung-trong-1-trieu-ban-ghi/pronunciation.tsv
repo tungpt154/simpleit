@@ -1,0 +1,21 @@
+# Từ điển riêng ALG-13: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ. Ghi đè từ điển chung. Chưa nghe thử. Khớp theo cụm dài trước (1.0 trước 1; O(n²) trước O(n)).
+term	tts	status	note
+1 triệu	một triệu	ear?	nhịp 1, 2, 4
+500 tỉ	năm trăm tỉ	ear?	nhịp 2
+15 cặp	mười lăm cặp	ear?	nhịp 2
+6 id	sáu ai đi	ear?	nhịp 2
+O(n²)	ô của n bình phương	ear?	nhịp 3, 6; có thể "ô n bình"
+O(n)	ô của n	ear?	nhịp 4, 6, 9
+O(1)	ô của một	ear?	nhịp 4, 9
+1.0	một phẩy không	ear?	nhịp 8
+1,	một,	ear?	nhịp 8 ("1, 1.0 và True")
+id	ai đi	ear?	nhịp 1, 2, 4, 5, 7
+set	xét	ear?	nhịp 4–9; có thể giữ nguyên chữ "set"
+list	list	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: li-xt; nhịp 6, 7
+tuple	tắp-pồ	ear?	nhịp 7; có thể giữ nguyên chữ
+hashable	hát-sờ-bồ	ear?	nhịp 7, 9
+TypeError	Type Error	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 7
+True	tru	ear?	nhịp 8
+hash	hát	ear?	hình nhịp 9
+if x in list	if x in list	ear?	nhịp 6; đọc "if ích in list"? nghe thử
+Python	Python	ear?	giữ nguyên chữ

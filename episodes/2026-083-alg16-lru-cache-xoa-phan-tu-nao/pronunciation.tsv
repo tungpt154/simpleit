@@ -1,0 +1,26 @@
+# Từ điển riêng ALG-16: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ. Ghi đè từ điển chung. Chưa nghe thử. Khớp theo cụm dài trước.
+term	tts	status	note
+allkeys-lru	all keys lru	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 7; có thể đọc "ôn-ki-lờ-rờ-diu", nghe thử
+functools.lru_cache	lru cache	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 6
+least recently used	least recently used	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 2
+maxsize 2	mác xai hai	ear?	nhịp 6
+O(1)	ô một	ear?	nhịp 4, 8, 9; có thể đọc "ô của một"
+LRU	eo a diu	ear?	nhịp 2, 7, 9; đọc theo chữ cái
+1, 2, 1, 3, 2, 1	một, hai, một, ba, hai, một	ear?	nhịp 6
+5 miss	năm mít	ear?	nhịp 6
+1 hit	một hít	ear?	nhịp 6
+3 phần tử	ba phần tử	ear?	nhịp 1
+hit	hít	ear?	nhịp 6
+miss	mít	ear?	nhịp 6
+Cache	cache	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 1, 3
+cache	cache	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 1
+key	ki	ear?	nhịp 1, 4, 5, 7
+node	nốt	ear?	nhịp 4, 5
+map	mép	ear?	nhịp 4, 5
+Hash	hát	ear?	nhịp 4, 9
+get	ghét	ear?	nhịp 3, 5, 9
+put	pút	ear?	nhịp 9
+dict	đích	ear?	nhịp 6, 8
+thread	thờ-rét	ear?	nhịp 8
+Redis	rê-đít	ear?	nhịp 7
+Python	Python	ear?	giữ nguyên chữ

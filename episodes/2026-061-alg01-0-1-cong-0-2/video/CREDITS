@@ -1,0 +1,10 @@
+ALG-01 · Vì sao 0.1 + 0.2 != 0.3? — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tải bằng tools/fonts.sh, không commit):
+  Inter — Rasmus Andersson et al. — https://github.com/google/fonts/tree/main/ofl/inter
+  Inter Tight — Rasmus Andersson et al. — https://fonts.google.com/specimen/Inter+Tight
+  JetBrains Mono — JetBrains, Philipp Nurullin, Konstantin Bulenkov — https://github.com/JetBrains/JetBrainsMono
+Sample nhạc: VCSL — Versilian Community Sample Library, Versilian Studios (CC0 1.0) — https://github.com/sgossner/VCSL : marimba, vibraphone, vibraphone_bowed, glockenspiel
+Âm thanh khác (foley, nền): tổng hợp bằng code (numpy), không dùng file bên ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (người dùng xác nhận được phép dùng, 2026-11-27).
+Engine vẽ: chép và chỉnh từ thư viện Lemo-Opuscar, style dark-keynote (engine.js).

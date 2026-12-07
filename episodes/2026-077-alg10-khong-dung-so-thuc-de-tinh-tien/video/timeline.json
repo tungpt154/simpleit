@@ -1,0 +1,341 @@
+{
+ "dur": 83.88,
+ "K": {
+  "b1_kq": 2.34,
+  "b1_so": 4.28,
+  "b1_false": 5.18,
+  "b1_sotien": 5.96,
+  "b1_vi": 7.44,
+  "b2_float": 9.0,
+  "b2_thuc": 9.66,
+  "b2_luu": 11.02,
+  "b2_nhiphan": 11.68,
+  "b2_da": 12.66,
+  "b2_nhu": 13.8,
+  "b2_gan": 15.14,
+  "b2_bug": 15.96,
+  "b3_kpl": 17.88,
+  "b3_nhung": 20.02,
+  "b3_dam": 20.7,
+  "b4_luu": 22.58,
+  "b4_19": 24.38,
+  "b4_1999": 25.54,
+  "b4_cong": 27.74,
+  "b4_chia": 29.54,
+  "b4_quy": 31.32,
+  "b5_tao": 33.68,
+  "b5_ba": 34.82,
+  "b5_bang": 36.08,
+  "b5_nhung": 37.44,
+  "b5_truyen": 37.6,
+  "b5_chep": 40.6,
+  "b6_dec": 42.56,
+  "b6_chia": 44.92,
+  "b6_nhieu": 46.36,
+  "b6_can": 47.38,
+  "b7_lam": 49.04,
+  "b7_7": 50.68,
+  "b7_hop": 52.7,
+  "b7_dao": 54.54,
+  "b7_lam2": 56.2,
+  "b7_lech": 58.32,
+  "b8_dung": 60.24,
+  "b8_theo": 61.66,
+  "b8_iso": 62.2,
+  "b8_usd": 63.88,
+  "b8_vnd": 66.6,
+  "b8_kwd": 68.44,
+  "b8_hay": 69.76,
+  "b9_sn": 74.64,
+  "b9_hoac": 75.82,
+  "b9_coi": 77.66,
+  "b9_qd": 78.48,
+  "b10_k": 80.26,
+  "b10_va": 80.56,
+  "b10_de": 81.08,
+  "beat1": 0.0,
+  "beat1_end": 8.16,
+  "beat2": 8.46,
+  "beat2_end": 17.58,
+  "beat3": 17.88,
+  "beat3_end": 21.48,
+  "beat4": 21.78,
+  "beat4_end": 32.34,
+  "beat5": 32.64,
+  "beat5_end": 42.0,
+  "beat6": 42.3,
+  "beat6_end": 48.7,
+  "beat7": 49.0,
+  "beat7_end": 59.16,
+  "beat8": 59.46,
+  "beat8_end": 71.94,
+  "beat9": 72.24,
+  "beat9_end": 79.28,
+  "beat10": 79.88,
+  "beat10_end": 82.68,
+  "sil1_a": 37.1,
+  "sil1_b": 37.38,
+  "sil2_a": 46.98,
+  "sil2_b": 47.31,
+  "sil3_a": 55.7,
+  "sil3_b": 56.08,
+  "dur": 83.88,
+  "end": 83.88,
+  "tts0": 81.0
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.3,
+   "text": "Cộng 0.1 ba lần trong Python.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.34,
+   "t1": 5.92,
+   "text": "Kết quả không phải 0.3,\nvà so với 0.3 ra False.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 5.96,
+   "t1": 8.42,
+   "text": "Số tiền trong video này\nđều là ví dụ giả định.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 8.46,
+   "t1": 10.98,
+   "text": "Nguyên nhân: float, tức số\nthực dấu phẩy động,",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 11.02,
+   "t1": 13.76,
+   "text": "lưu số ở hệ nhị phân,\nnên đa số số thập phân,",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 13.8,
+   "t1": 15.92,
+   "text": "như 0.1, chỉ được lưu\ngần đúng.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 15.96,
+   "t1": 17.84,
+   "text": "Đây không phải bug của\nPython.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 17.88,
+   "t1": 19.98,
+   "text": "Không phải lúc nào sai\nlệch cũng lộ ra,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 20.02,
+   "t1": 21.74,
+   "text": "nhưng float không đảm bảo\nchính xác.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 21.78,
+   "t1": 24.34,
+   "text": "Cách thứ nhất: lưu số nguyên\ntheo đơn vị nhỏ nhất.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 24.38,
+   "t1": 27.7,
+   "text": "19.99 thành 1999 cent.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 27.74,
+   "t1": 29.5,
+   "text": "Cộng trừ số nguyên thì\nchính xác.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 29.54,
+   "t1": 32.6,
+   "text": "Chia và nhân phần trăm thì\nvẫn cần quy tắc làm tròn.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 32.64,
+   "t1": 34.78,
+   "text": "Cách thứ hai: Decimal,\ntạo từ chuỗi.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 34.82,
+   "t1": 37.4,
+   "text": "Ba lần 0.1 cộng lại bằng\nđúng 0.3.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 37.44,
+   "t1": 40.56,
+   "text": "Nhưng truyền thẳng float\n0.1 vào thì Decimal",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 40.6,
+   "t1": 42.26,
+   "text": "chép nguyên phần lệch\ncủa float.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 42.3,
+   "t1": 44.88,
+   "text": "Và Decimal không tự làm\ntròn về 2 chữ số:",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 44.92,
+   "t1": 47.34,
+   "text": "chia hoặc nhân phần trăm\nsẽ ra nhiều chữ số,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 47.38,
+   "t1": 48.96,
+   "text": "cần quantize về 2 chữ số.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 49.0,
+   "t1": 50.64,
+   "text": "Làm tròn là quyết định\nnghiệp vụ.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 50.68,
+   "t1": 52.66,
+   "text": "7.325 về 2 chữ số:",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 52.7,
+   "t1": 54.5,
+   "text": "HALF_UP ra 7.33,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 54.54,
+   "t1": 56.16,
+   "text": "DOWN ra 7.32.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 56.2,
+   "t1": 59.42,
+   "text": "Làm tròn từng dòng hay trên\ntổng cũng có thể lệch 1 cent.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 59.46,
+   "t1": 61.62,
+   "text": "Cuối cùng, đừng mặc định\nnhân 100.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 61.66,
+   "t1": 63.84,
+   "text": "Theo danh sách ISO 4217,",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 63.88,
+   "t1": 66.56,
+   "text": "USD và EUR có 2 chữ số\nthập phân,",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 66.6,
+   "t1": 69.72,
+   "text": "VND và JPY có 0,\nKWD có 3.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 69.76,
+   "t1": 72.2,
+   "text": "Hãy tra đơn vị nhỏ nhất\ntheo từng tiền tệ.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 72.24,
+   "t1": 74.24,
+   "text": "Tóm lại: cần chính xác\nvới tiền,",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 74.28,
+   "t1": 76.68,
+   "text": "hãy dùng số nguyên đơn vị\nnhỏ nhất hoặc Decimal",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 76.72,
+   "t1": 79.84,
+   "text": "từ chuỗi, và coi làm tròn\nlà quyết định nghiệp vụ.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 79.88,
+   "t1": 83.28,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   37.1,
+   37.38
+  ],
+  [
+   46.98,
+   47.31
+  ],
+  [
+   55.7,
+   56.08
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

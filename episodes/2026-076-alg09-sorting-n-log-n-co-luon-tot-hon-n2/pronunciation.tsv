@@ -1,0 +1,21 @@
+# Từ điển riêng ALG-09: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ (TTS đọc tiếng Anh tốt hơn phiên âm). Ghi đè từ điển chung. Chưa nghe thử.
+term	tts	status	note
+O(n²)	ô của en bình phương	ear?	nhịp 1
+O(n log n)	ô của en lốc en	ear?	nhịp 1, 4, 9; 'log' đọc 'lốc'
+n²	en bình phương	ear?	nhịp 5
+n	en	ear?	biến n đứng riêng
+a	a	ear?	nhịp 2, biến a
+b	bê	ear?	nhịp 2, biến b
+Big O	Big ô	ear?	nhịp 6
+insertion sort	insertion sort	ear?	giữ nguyên chữ
+merge sort	merge sort	ear?	giữ nguyên chữ
+binary insertion sort	binary insertion sort	ear?	giữ nguyên chữ, nhịp 8
+Timsort	Timsort	ear?	giữ nguyên chữ, nhịp 8
+Python	Python	ear?	giữ nguyên chữ
+Java	Java	ear?	giữ nguyên chữ
+1.000	một nghìn	ok	nhịp 1, 2, 5
+4.933	bốn nghìn chín trăm ba mươi ba	ok	nhịp 1
+250.099	hai trăm năm mươi nghìn không trăm chín mươi chín	ok	nhịp 5
+8.705	tám nghìn bảy trăm linh năm	ok	nhịp 5
+n trừ 1	en trừ một	ok	nhịp 3, 8
+chia 4	chia bốn	ok	nhịp 5

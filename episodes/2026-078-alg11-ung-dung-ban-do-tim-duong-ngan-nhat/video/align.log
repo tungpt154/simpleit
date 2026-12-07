@@ -1,0 +1,10 @@
+1 Từ A sang B, đi thẳng mắt 4, vòng qua C chỉ mắt 3. Vậy máy tìm đường ngắn nhất thế nào? Mọi số trong video là ví dụ giả định.
+2 Bản đồ được coi là đồ thị có trọng số, giao lộ là nút, đoạn đường là cạnh, trọng số là chi phí, như độ dài hay thời gian.
+3 Đây sở trang, công bố năm 1959, mở lần lượt nút có tổng chi phí từ điểm xuất phát nhỏ nhất, ở đây thứ tự là A, C, B, D, E đường tới E tuốn bày.
+4 Trong Payton, HipQ giữ nút nhỏ nhất ở đầu. Nó không đổi mục tại chỗ, nên ta đẩy mục mới vào và bỏ mục cũ khi lấy ra.
+5 Đây sờ cha giả định trọng số không âm, nhưng nó mở theo mọi hướng, lưới 10 nhân 10 không tường, đích cách 9 bước. Nó mở 55 nút trên lưới này.
+6 A thêm hát, ước lượng phần đường còn lại, trên lưới này hát là khoảng cách Manhattan. Nó mở nút có gởi cộng hát nhỏ nhất. Nếu hát không đánh ra quá cao, đường vẫn tối ưu. Cùng lưới đó A mở 10 nút.
+7 Có tường thì lợi giảm, đây sờ tra m92 nút, a m82, con số phụ thuộc cách phá hòa, còn hát đánh giá quá cao thì a có thể trả đường tốn 10 thay vì 2.
+8 Engine mãng nguồn mở như OS AM còn thêm tiền xử lý, còn Vanthala dựa trên A, gồm cả A2 chiều.
+9 Tóm lại, bản đồ là đồ thị, đây sờ cha mở theo chi phí tăng dần, a thêm ước lượng không quá cao để đi cỏ hướng.
+10 Follow kênh và ấn thích để không bỏ lỡ video mới.

@@ -1,0 +1,29 @@
+# Từ điển riêng IT-01: cột VO của script viết chữ số/viết tắt, TTS đọc theo cột tts. Ghi đè từ điển chung. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+DNS	đi-en-ét	ear?	tái dùng từ series/dinh-sinh/pronunciation.tsv (untested ở đó)
+TCP	ti-xi-pi	ear?	đọc từng chữ cái
+TLS	ti-eo-ét	ear?	đọc từng chữ cái, L = eo như SLI/SLO
+HTTPS	hát-ti-ti-pi-ét	ear?	đọc từng chữ cái; xử lý trước HTTP; cũng áp dụng cho "https" chữ thường ở bước 1 (khớp không phân biệt hoa thường, từ dài xếp trước theo apply_lexicon)
+HTTP	hát-ti-ti-pi	ear?	đọc từng chữ cái
+URL	yu-a-eo	ear?	chọn U7_1 (2026-12-01); đọc 3 chữ, ngắn khoảng chờ
+IP	ai-pi	ear?
+HTML	hát-ti-em-eo	ear?
+DOM	đom	ear?	đọc như một từ
+CSS	xi-ét-ét	ear?
+OK	ô-kê	ear?
+200	hai trăm	ear?
+Enter	en-tơ	ear?
+example.com	ích-xam-pồ chấm com	ear?	domain ví dụ RFC 2606
+cache		ok	từ điển Đình Sinh đã có, giữ nguyên
+3 bước	ba bước	ear?
+6 bước	sáu bước	ear?
+1 điểm	một điểm	ear?
+bước 1	bước một	ear?	tương tự bước 2 đến bước 6: hai, ba, bốn, năm, sáu
+bước 2	bước hai	ear?
+bước 3	bước ba	ear?
+bước 4	bước bốn	ear?
+bước 5	bước năm	ear?
+bước 6	bước sáu	ear?
+1 lần	một lần	ear?
+1 bước	một bước	ear?
+1 cú	một cú	ear?

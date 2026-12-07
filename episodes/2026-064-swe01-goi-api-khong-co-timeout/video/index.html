@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>SWE-01 · Gọi API không có timeout nguy hiểm thế nào?</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+html,body{margin:0;background:#06080f;overflow:hidden}
+#mbw{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#world,#spr{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#spr{pointer-events:none}
+#hud{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+.px{position:absolute;image-rendering:pixelated;transform-origin:50% 100%}
+.pxd{position:absolute}
+.ring{position:absolute;border:3px solid rgba(255,255,255,.85);border-radius:50%;box-sizing:border-box}
+.cap{position:absolute;left:540px;bottom:480px;transform:translateX(-50%);width:max-content;max-width:720px;box-sizing:border-box;padding:14px 30px;border-radius:30px;
+ background:rgba(20,24,36,.58);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18);
+ font:500 40px/50px Inter,sans-serif;color:#F4F6FC;text-align:center;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.spot{position:absolute;left:0;top:0;width:1080px;height:1920px}
+</style></head><body>
+<div id="mbw"><div id="cam"><div id="world"></div><div id="spr"></div></div></div><div id="hud"></div>
+<svg width="0" height="0" style="position:absolute"><defs><filter id="mb" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur id="mbg" stdDeviation="0 0"/></filter></defs></svg>
+<script type="module" src="main.js"></script></body></html>

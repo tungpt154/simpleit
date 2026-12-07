@@ -1,0 +1,17 @@
+Python 3.9.6
+scores top3 = [95, 91, 88]
+them 52 -> heap[0] = 52 | giu [52]
+them 91 -> heap[0] = 52 | giu [91, 52]
+them 17 -> heap[0] = 17 | giu [91, 52, 17]
+them 88 -> heap[0] = 52 | giu [91, 88, 52]
+them 64 -> heap[0] = 64 | giu [91, 88, 64]
+them 95 -> heap[0] = 88 | giu [95, 91, 88]
+them 30 -> heap[0] = 88 | giu [95, 91, 88]
+them 77 -> heap[0] = 88 | giu [95, 91, 88]
+2000 bo ngau nhien: top_k == nlargest == sorted()[:k]  OK
+bien OK: rong, trung lap, k>n
+n = 100000 k = 10 so lan push/replace = 131 (0.131% so phan tu)
+du lieu tang dan: so lan push/replace = 100000 = n (xau nhat)
+heapify: [1, 4, 2, 9, 8, 7] heap[0] = 1
+nlargest key: [('binh', 91), ('dung', 88)]
+ALL ASSERTS PASSED

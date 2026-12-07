@@ -1,0 +1,5 @@
+trung: 7
+trung: 3
+trung: 3
+trung: 7
+so cap: 15 | so lan tra set: 6

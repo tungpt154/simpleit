@@ -1,0 +1,193 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 85.38,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Một bình luận chỉ là chữ, nhưng ghép thẳng vào HTML thì bị hiểu là thẻ HTML. Đây là demo in ra terminal, và lỗi này có tên: XSS.",
+      "tts_text": "Một bình luận chỉ là chữ, nhưng ghép thẳng vào H T M L thì bị hiểu là thẻ H T M L. Đây là demo in ra terminal, và lỗi này có tên: XSS.",
+      "start": 0.0,
+      "duration": 8.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "h t m l",
+          "html"
+        ],
+        [
+          "h t m l",
+          "html"
+        ],
+        [
+          "in ra",
+          "inza"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "8–15s",
+      "text": "XSS xảy ra khi ứng dụng đưa dữ liệu không tin cậy vào trang, theo cách khiến browser coi nó là code.",
+      "tts_text": "XSS xảy ra khi ứng dụng đưa dữ liệu không tin cậy vào trang, theo cách khiến browser coi nó là code.",
+      "start": 8.94,
+      "duration": 6.0,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "15–24s",
+      "text": "Hàm render comment này ghép chuỗi bằng f-string. Gửi vào chữ hi trong thẻ b, kết quả giữ nguyên thẻ b. Dữ liệu đã thành một phần của HTML.",
+      "tts_text": "Hàm render com ment này ghép chuỗi bằng f string. Gửi vào chữ hi trong thẻ bee, kết quả giữ nguyên thẻ bee. Dữ liệu đã thành một phần của H T M L.",
+      "start": 15.24,
+      "duration": 7.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "com ment",
+          "comment"
+        ],
+        [
+          "bee",
+          "bi"
+        ],
+        [
+          "bee",
+          "bi"
+        ],
+        [
+          "h t m l",
+          "html"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "24–31s",
+      "text": "Với thẻ script, kết quả cũng giữ nguyên. Đây là chuỗi sách giáo khoa vô hại, mình chỉ in ra, không chạy.",
+      "tts_text": "Với thẻ script, kết quả cũng giữ nguyên. Đây là chuỗi sách giáo khoa vô hại, mình chỉ in ra, không chạy.",
+      "start": 23.38,
+      "duration": 5.28,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "31–40s",
+      "text": "Cách sửa: escape trước khi ghép, bằng html.escape. Các ký tự của thẻ được đổi thành mã thay thế, nên browser chỉ hiển thị chúng như văn bản.",
+      "tts_text": "Cách sửa: escape trước khi ghép, bằng HTML dot escape. Các ký tự của thẻ được đổi thành mã thay thế, nên browser chỉ hiển thị chúng như văn bản.",
+      "start": 28.96,
+      "duration": 8.72,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "html dot escape",
+          "sdmlescape"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "40–50s",
+      "text": "Nhưng escape phải đúng ngữ cảnh. Thân HTML, thuộc tính, JavaScript hay URL cần cách encoding khác nhau. Theo MITRE, output encoding đúng ngữ cảnh là giải pháp hiệu quả nhất.",
+      "tts_text": "Nhưng escape phải đúng ngữ cảnh. Thân H T M L, thuộc tính, JavaScript hay U R L cần cách encoding khác nhau. Theo Miter, output encoding đúng ngữ cảnh là giải pháp hiệu quả nhất.",
+      "start": 37.98,
+      "duration": 10.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "thân h t m l",
+          "thần hát tml"
+        ],
+        [
+          "u r l",
+          "ul"
+        ],
+        [
+          "miter",
+          "mitre"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "50–59s",
+      "text": "Trong template Jinja2 có autoescape, nhưng cần bật. Còn trong JavaScript, nếu nội dung chỉ là text, dùng textContent thay vì innerHTML.",
+      "tts_text": "Trong template Jinja two có autoescape, nhưng cần bật. Còn trong JavaScript, nếu nội dung chỉ là text, dùng textContent thay vì inner H T M L.",
+      "start": 48.36,
+      "duration": 8.48,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "autoescape",
+          "auto escape"
+        ],
+        [
+          "textcontent",
+          "text content"
+        ],
+        [
+          "inner h t m l",
+          "innerhtml"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "59–66s",
+      "text": "Lọc input chưa đủ: OWASP nói input filtering là phòng thủ không đầy đủ. Đừng chỉ tìm chữ script rồi chặn.",
+      "tts_text": "Lọc input chưa đủ: Oh wasp nói input filtering là phòng thủ không đầy đủ. Đừng chỉ tìm chữ script rồi chặn.",
+      "start": 57.14,
+      "duration": 6.08,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "oh wasp",
+          "owasp"
+        ],
+        [
+          "chặn",
+          "chạm"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "66–76s",
+      "text": "Content Security Policy, gọi tắt CSP, chỉ là lớp dự phòng khi lớp đầu thất bại. Cookie HttpOnly chỉ hạn chế việc JavaScript đọc cookie, không ngăn XSS xảy ra.",
+      "tts_text": "Content Security Policy, gọi tắt CSP, chỉ là lớp dự phòng khi lớp đầu thất bại. Cookie HTTP only chỉ hạn chế việc JavaScript đọc cookie, không ngăn XSS xảy ra.",
+      "start": 63.52,
+      "duration": 10.64,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "dự",
+          "giữ"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "76–85s",
+      "text": "Tóm lại: coi chuỗi từ người dùng là text, và escape đúng chỗ trước khi đưa vào trang. Theo mình, hãy để template hoặc thư viện làm việc đó.",
+      "tts_text": "Tóm lại: coi chuỗi từ người dùng là text, và escape đúng chỗ trước khi đưa vào trang. Theo mình, hãy để template hoặc thư viện làm việc đó.",
+      "start": 74.46,
+      "duration": 7.52,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 11,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 82.58,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

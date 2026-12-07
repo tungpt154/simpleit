@@ -1,0 +1,17 @@
+# Từ điển riêng ALG-03: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ (TTS đọc tiếng Anh tốt hơn phiên âm). Ghi đè từ điển chung. Chưa nghe thử.
+term	tts	status	note
+O(log n)	ô của lốc en	ear?	nhịp 6; 'log' đọc 'lốc'
+O(n)	ô của en	ear?	nhịp 6
+n	en	ear?	biến n đứng riêng
+low	low	ear?	tên biến, nhịp 5; giữ nguyên chữ, TTS đọc tiếng Anh
+high	high	ear?	tên biến, nhịp 5; giữ nguyên chữ, TTS đọc tiếng Anh
+bisect	bisect	ear?	nhịp 8, giữ nguyên chữ
+Python	Python	ear?	giữ nguyên chữ
+list	list	ear?	nhịp 7, giữ nguyên chữ
+module	mô-đun	ear?	nhịp 8
+1.000.000	một triệu	ok	
+20	hai mươi	ok	
+16	mười sáu	ok	
+38	ba mươi tám	ok	
+13	mười ba	ok	
+từ 1	từ một	ok	nhịp 6

@@ -1,0 +1,13 @@
+python 3.9.6
+words: 8 total chars: 27 trie nodes (incl root): 13
+autocomplete('car') -> ['car', 'card', 'care', 'cart']
+prefix 'c' -> steps: 1
+prefix 'ca' -> steps: 2
+prefix 'car' -> steps: 3
+prefix 'care' -> steps: 4
+prefix 'cx' (miss) -> steps before stop: 1
+random check: trie == linear scan == bisect for 9 prefixes; words: 973 nodes: 1548 chars: 6133
+shared-prefix set: words 26 chars 104 nodes 30
+random 10-letter words: words 1000 chars 10000 nodes 8509
+sys.getsizeof(empty Node.children dict) = 64 bytes; getsizeof('car') = 52 bytes
+ALL ASSERTS PASSED

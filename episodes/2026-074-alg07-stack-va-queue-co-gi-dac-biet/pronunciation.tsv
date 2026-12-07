@@ -1,0 +1,24 @@
+# Từ điển riêng ALG-07: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ (TTS đọc tiếng Anh tốt hơn phiên âm). Ghi đè từ điển chung. Chưa nghe thử.
+term	tts	status	note
+1, 2, 3	một, hai, ba	ok	nhịp 1
+3, 2, 1	ba, hai, một	ok	nhịp 1
+LIFO	lai-phô	ear?	nhịp 2
+FIFO	phai-phô	ear?	nhịp 3
+BFS	bê ép ét	ear?	nhịp 6
+DFS	đê ép ét	ear?	nhịp 6
+A B C D E	a bê xê đê e	ear?	nhịp 6
+A B D C E	a bê đê xê e	ear?	nhịp 6
+collections.deque	collections đéc	ear?	nhịp 3
+deque	đéc	ear?	nhịp 3-5; có thể đọc "đi-kiu", cần nghe
+popleft	pop left	ear?	nhịp 3
+pop(0)	pop không	ear?	nhịp 4
+pop	pop	ear?	nhịp 2
+append	append	ear?	nhịp 2; giữ nguyên chữ
+stack	stack	ear?	giữ nguyên chữ
+queue	queue	ear?	cần nghe; có thể đọc "kiu"
+list	list	ear?	giữ nguyên chữ
+Python	Python	ear?	giữ nguyên chữ
+undo	an-đu	ear?	nhịp 6
+1.000	một nghìn	ok	nhịp 4
+100.000	một trăm nghìn	ok	nhịp 5
+5 tỷ	năm tỷ	ok	nhịp 5

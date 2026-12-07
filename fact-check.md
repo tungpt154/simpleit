@@ -1,0 +1,1 @@
+- 2026-12-06 lead áp m1,m2,m4 của fact-check (VO nhịp 5, 7; deque→đéc).

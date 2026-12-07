@@ -1,0 +1,10 @@
+# Từ điển riêng SEC-10: TTS đọc theo cột tts; từ tiếng Anh giữ chữ Latin trừ khi Whisper-en FAIL (kiểm 2026-12-07). Khớp cụm dài trước.
+term	tts	status	note
+API key	ay pee eye key	ear?	2026-12-07 người nghe yêu cầu API đọc kiểu Anh "ây-pi-ai". ASR-en (carrier): "ay pee eye" PASS, "a p i" PASS, "A P I"/"A, P, I"/"ay pee ai" FAIL; cụm "ay pee eye key" nghe ra "IPI key" (key đúng, FAIL cụm), "ay pee eye, key" và "a p i key" FAIL; chọn "ay pee eye key" theo yêu cầu; NGHE (key không thành kê)
+OWASP	oh wasp	ear?	ASR-en: mọi biến thể FAIL (OWASP, O W A S P, owasp, oh-wasp, oh wosp); "oh wasp" nghe ra OWASD (gần nhất, giống SEC-06); ƯU TIÊN NGHE
+ASVS	ASVS	ear?	ASR-en: "ASVS" PASS; "A S V S" và "ay ess vee ess" FAIL; NGHE (có đánh vần chữ cái không)
+JavaScript	JavaScript	ear?	ASR-en PASS
+server	server	ear?	ASR-en PASS
+build	build	ear?	ASR-en PASS
+file	file	ear?	ASR-en nghe ra "files" (coi PASS); "a file" FAIL; NGHE
+key	key	ear?	ASR-en nghe ra "keys" (coi PASS); NGHE không thành kê

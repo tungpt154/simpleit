@@ -1,0 +1,313 @@
+{
+ "dur": 76.54,
+ "K": {
+  "b1_sap": 3.38,
+  "b1_khong": 4.86,
+  "b1_du": 5.88,
+  "b2_8": 8.36,
+  "b2_sap": 10.58,
+  "b2_khi": 12.68,
+  "b2_giu": 13.5,
+  "b2_so": 15.0,
+  "b2_yeu": 16.3,
+  "b3_nho": 18.48,
+  "b3_tuc": 19.44,
+  "b3_heapq": 20.34,
+  "b3_giu": 22.32,
+  "b3_co": 23.84,
+  "b4_3": 25.14,
+  "b4_88": 26.74,
+  "b4_lon": 27.1,
+  "b4_thay": 28.4,
+  "b4_64": 29.2,
+  "b4_95": 29.78,
+  "b4_30": 31.16,
+  "b4_77": 31.68,
+  "b4_nho": 32.08,
+  "b4_bo": 33.08,
+  "b4_ket": 34.04,
+  "b4_r95": 34.4,
+  "b4_r91": 35.14,
+  "b4_r88": 35.64,
+  "b5_voi": 39.9,
+  "b5_lo": 38.98,
+  "b5_suy": 40.72,
+  "b5_toida": 41.36,
+  "b5_so": 42.78,
+  "b5_mot": 45.34,
+  "b5_100": 46.1,
+  "b5_ca": 47.6,
+  "b5_chi": 48.26,
+  "b5_131": 48.5,
+  "b5_du": 50.34,
+  "b5_cao": 51.46,
+  "b6_hip": 53.86,
+  "b6_khong": 55.86,
+  "b6_muon": 57.56,
+  "b6_diem": 59.82,
+  "b6_co": 61.14,
+  "b7_theo": 64.62,
+  "b7_khi": 65.24,
+  "b7_ca": 65.88,
+  "b7_sot": 66.76,
+  "b7_tom": 68.24,
+  "b7_hay": 70.72,
+  "beat1": 0.0,
+  "beat1_end": 7.36,
+  "beat2": 7.66,
+  "beat2_end": 17.18,
+  "beat3": 17.48,
+  "beat3_end": 24.36,
+  "beat4": 24.66,
+  "beat4_end": 36.1,
+  "beat5": 36.4,
+  "beat5_end": 52.62,
+  "beat6": 52.92,
+  "beat6_end": 62.6,
+  "beat7": 62.9,
+  "beat7_end": 71.94,
+  "beat8": 72.54,
+  "beat8_end": 75.34,
+  "sil1_a": 35.99,
+  "sil1_b": 36.46,
+  "sil2_a": 47.2,
+  "sil2_b": 47.57,
+  "sil3_a": 67.62,
+  "sil3_b": 68.24,
+  "dur": 76.54
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 3.04,
+   "text": "Có 1 triệu điểm số, bạn chỉ\ncần 10 điểm cao nhất.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 3.08,
+   "t1": 5.84,
+   "text": "Có phải sắp xếp cả 1 triệu\nđiểm không? Không nhất thiết.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 5.88,
+   "t1": 7.62,
+   "text": "Dữ liệu đều là ví dụ\ngiả định.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 7.66,
+   "t1": 10.54,
+   "text": "Ví dụ nhỏ: 8 điểm,\nlấy 3 điểm cao nhất,",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 10.58,
+   "t1": 12.64,
+   "text": "sắp xếp cả danh sách tốn\nkhoảng n log n.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 12.68,
+   "t1": 14.96,
+   "text": "Khi k nhỏ, giữ nhóm k điểm\ncao nhất đang thấy,",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 15.0,
+   "t1": 17.44,
+   "text": "so mỗi điểm mới với người\nyếu nhất trong nhóm.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 17.48,
+   "t1": 19.4,
+   "text": "Min-heap luôn để phần tử nhỏ\nnhất ở gốc,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 19.44,
+   "t1": 22.28,
+   "text": "tức heap[0]. heapq của Python\nlà min-heap.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 22.32,
+   "t1": 24.62,
+   "text": "Giữ 3 điểm cao nhất thì dùng\nmin-heap cỡ 3.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 24.66,
+   "t1": 26.5,
+   "text": "Chạy thử. Ba điểm\nđầu vào thẳng.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 26.54,
+   "t1": 29.16,
+   "text": "Điểm 88 lớn hơn heap[0],\nnên thay vào.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 29.2,
+   "t1": 31.0,
+   "text": "64 và 95 cũng thay,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 31.04,
+   "t1": 34.0,
+   "text": "còn 30 và 77 nhỏ hơn heap[0],\nbị bỏ ngay.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 34.04,
+   "t1": 36.36,
+   "text": "Kết quả: 95, 91, 88.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 36.4,
+   "t1": 39.86,
+   "text": "Heap chỉ có k phần tử, nên mỗi\nlần chỉnh tốn khoảng log k,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 39.9,
+   "t1": 42.74,
+   "text": "Với n phần tử, suy ra tổng\ntối đa khoảng n log k,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 42.78,
+   "t1": 45.3,
+   "text": "so với n log n\nkhi sắp xếp hết.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 45.34,
+   "t1": 47.56,
+   "text": "Một lần chạy thử với 100000\nđiểm ngẫu nhiên,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 47.6,
+   "t1": 50.3,
+   "text": "k bằng 10: chỉ 131 điểm\nvào heap.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 50.34,
+   "t1": 52.88,
+   "text": "Dữ liệu tăng dần thì cả n\nđiểm đều vào.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 52.92,
+   "t1": 55.82,
+   "text": "Hai lưu ý. heap[0] chỉ là điểm\nthấp nhất trong nhóm,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 55.86,
+   "t1": 57.52,
+   "text": "không phải danh sách\nđã sắp xếp,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 57.56,
+   "t1": 59.78,
+   "text": "muốn có thứ tự, sort k phần tử\ncuối.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 59.82,
+   "t1": 62.86,
+   "text": "Điểm trùng trong tuple\nthì có thể cần bộ đếm phá hoà.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 62.9,
+   "t1": 64.58,
+   "text": "Heap không phải lúc nào\ncũng thắng.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 64.62,
+   "t1": 66.72,
+   "text": "Theo mình, khi n nhỏ hoặc\nk gần n,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 66.76,
+   "t1": 68.2,
+   "text": "sorted() thường đủ dùng.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 68.24,
+   "t1": 70.68,
+   "text": "Tóm lại: cần k phần tử\nlớn nhất mà k nhỏ,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 70.72,
+   "t1": 72.5,
+   "text": "hãy giữ min-heap cỡ k.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 72.54,
+   "t1": 75.94,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 8,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   35.99,
+   36.46
+  ],
+  [
+   47.2,
+   47.57
+  ],
+  [
+   67.62,
+   68.24
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

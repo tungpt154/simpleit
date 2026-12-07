@@ -1,0 +1,106 @@
+{
+ "code": [
+  "M = 8",
+  "T = [[] for _ in range(M)]",
+  "",
+  "def h(k):",
+  "  s = sum(map(ord, k))",
+  "  return s % M",
+  "",
+  "def put(k, v):",
+  "  T[h(k)].append((k, v))",
+  "",
+  "def get(k):",
+  "  for a, v in T[h(k)]:",
+  "    if a == k:",
+  "      return v"
+ ],
+ "keys": [
+  {
+   "k": "cat",
+   "sum": 312,
+   "b": 0
+  },
+  {
+   "k": "dog",
+   "sum": 314,
+   "b": 2
+  },
+  {
+   "k": "ant",
+   "sum": 323,
+   "b": 3
+  },
+  {
+   "k": "bee",
+   "sum": 300,
+   "b": 4
+  },
+  {
+   "k": "fox",
+   "sum": 333,
+   "b": 5
+  },
+  {
+   "k": "owl",
+   "sum": 338,
+   "b": 2
+  }
+ ],
+ "cmp": {
+  "cat": 1,
+  "dog": 1,
+  "ant": 1,
+  "bee": 1,
+  "fox": 1,
+  "owl": 2
+ },
+ "tot": 7,
+ "avg117": "1,17",
+ "table": [
+  {
+   "m": "8",
+   "avg": "63,00",
+   "mx": "127"
+  },
+  {
+   "m": "64",
+   "avg": "15,13",
+   "mx": "40"
+  },
+  {
+   "m": "512",
+   "avg": "2,60",
+   "mx": "7"
+  },
+  {
+   "m": "1.024",
+   "avg": "2,18",
+   "mx": "6"
+  },
+  {
+   "m": "4.096",
+   "avg": "1,07",
+   "mx": "2"
+  }
+ ],
+ "hook_seq": "500,5",
+ "hook_tab": "1,07",
+ "bad_avg": "500,5",
+ "bad_max": "1.000",
+ "err": "TypeError: unhashable type: 'list'",
+ "outro_words": [
+  "Follow",
+  "kênh",
+  "và",
+  "ấn",
+  "thích",
+  "để",
+  "không",
+  "bỏ",
+  "lỡ",
+  "video",
+  "mới!"
+ ],
+ "N": "1.000"
+}

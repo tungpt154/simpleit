@@ -1,0 +1,213 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 66.44,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–9s",
+      "text": "Hai đoạn code, mỗi đoạn hai vòng lặp lồng nhau. Với n bằng 1000, đoạn A chạy 1.000.000 lần, đoạn B chỉ chạy 1.000 lần. Vì sao khác nhau đến vậy?",
+      "tts_text": "Hai đoạn code, mỗi đoạn hai vòng lặp lồng nhau. Với en bằng một nghìn, đoạn a chạy một triệu lần, đoạn bê chỉ chạy một nghìn lần. Vì sao khác nhau đến vậy?",
+      "start": 0.0,
+      "duration": 8.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "code",
+          "cốt"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "bê",
+          "b"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "9–18s",
+      "text": "Cả hai là code ví dụ mình viết, đã chạy thật. Một phép toán là một lần chạy dòng ops cộng một. Mình đếm số lần, không đo giây.",
+      "tts_text": "Cả hai là code ví dụ mình viết, đã chạy thật. Một phép toán là một lần chạy dòng óp cộng một. Mình đếm số lần, không đo giây.",
+      "start": 8.38,
+      "duration": 6.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "code",
+          "cốt"
+        ],
+        [
+          "óp",
+          "op"
+        ],
+        [
+          "giây",
+          "dây"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "18–26s",
+      "text": "Đoạn A: vòng ngoài n lần, mỗi lần vòng trong lại n lần. Nhân lại ra n bình phương. Gấp đôi n thì số lần gấp 4.",
+      "tts_text": "đoạn a: vòng ngoài en lần, mỗi lần vòng trong lại en lần. Nhân lại ra en bình phương. Gấp đôi en thì số lần gấp bốn.",
+      "start": 15.32,
+      "duration": 6.32,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "en",
+          "n"
+        ],
+        [
+          "lại en",
+          "lọai n"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "26–42s",
+      "text": "Đoạn B cũng có vòng ngoài chạy n lần. Nhưng j chỉ tăng, không bao giờ quay về 0, nên vòng trong tiếp tục từ chỗ đang dừng. Tính tổng, vòng trong chỉ chạy n lần.",
+      "tts_text": "đoạn bê cũng có vòng ngoài chạy en lần. Nhưng gi chỉ tăng, không bao giờ quay về không, nên vòng trong tiếp tục từ chỗ đang dừng. Tính tổng, vòng trong chỉ chạy en lần.",
+      "start": 21.94,
+      "duration": 7.92,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "bê",
+          "b"
+        ],
+        [
+          "gi chỉ",
+          "sỉ"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "42–50s",
+      "text": "Điều quyết định là j không bị đặt lại. Đặt j bằng 0 ngay trong vòng ngoài thì j quay về đầu mỗi vòng, và đoạn này lại là n bình phương.",
+      "tts_text": "Điều quyết định là gi không bị đặt lại. Đặt gi bằng không ngay trong vòng ngoài thì gi quay về đầu mỗi vòng, và đoạn này lại là en bình phương.",
+      "start": 30.16,
+      "duration": 6.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "gi",
+          ""
+        ],
+        [
+          "gi",
+          ""
+        ],
+        [
+          "gi quay",
+          "xquay"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "50–60s",
+      "text": "Giờ vòng trong chạy i lần ở vòng thứ i, tức là dài dần. Tổng là n nhân n trừ 1 chia 2. Bỏ hằng số một nửa, vẫn là n bình phương.",
+      "tts_text": "Giờ vòng trong chạy ai lần ở vòng thứ ai, tức là dài dần. Tổng là en nhân en trừ một chia hai. Bỏ hằng số một nửa, vẫn là en bình phương.",
+      "start": 36.54,
+      "duration": 6.88,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chạy ai lần ở",
+          "trại allen là"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "hằng",
+          "hăng"
+        ],
+        [
+          "en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "60–65s",
+      "text": "Vòng trong chạy cố định 3 lần thì tổng 3n, vẫn là O(n).",
+      "tts_text": "Vòng trong chạy cố định ba lần thì tổng ba en, vẫn là ô của en.",
+      "start": 43.72,
+      "duration": 3.28,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ô",
+          "o"
+        ],
+        [
+          "en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "65–79s",
+      "text": "Cách làm: viết số lần vòng trong chạy ở từng vòng ngoài, cộng lại, bỏ hằng số và số hạng nhỏ. Kiểm nhanh: đếm bằng code rồi gấp đôi n. Gần gấp 4 gợi ý n bình phương, gần gấp 2 gợi ý n. Đó là mẹo, không phải chứng minh.",
+      "tts_text": "Cách làm: viết số lần vòng trong chạy ở từng vòng ngoài, cộng lại, bỏ hằng số và số hạng nhỏ. Kiểm nhanh: đếm bằng code rồi gấp đôi en. Gần gấp bốn gợi ý en bình phương, gần gấp hai gợi ý en. Đó là mẹo, không phải chứng minh.",
+      "start": 47.3,
+      "duration": 12.32,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "hằng",
+          "hàng"
+        ],
+        [
+          "đếm bằng code",
+          "đến băng cốt"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "79–84s",
+      "text": "Tóm lại: đừng đếm số vòng lặp. Hãy cộng số lần chạy.",
+      "tts_text": "Tóm lại: đừng đếm số vòng lặp. Hãy cộng số lần chạy.",
+      "start": 59.92,
+      "duration": 3.12,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lặp",
+          "lập"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 63.64,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

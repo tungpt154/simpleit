@@ -1,0 +1,16 @@
+id: 2026-063-sec01-sql-injection-xay-ra-the-nao
+title: "SQL Injection xảy ra như thế nào?"
+pillar: SEC            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: code-in-60s            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi]
+stage: production
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-11-30
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

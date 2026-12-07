@@ -1,0 +1,8 @@
+ALG-05 · Hash Map tìm dữ liệu O(1) bằng cách nào? — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; tools/fonts.sh tải từ google/fonts, ghim một commit; không commit font): Inter (Rasmus Andersson), Patrick Hand (Patrick Wagesreiter), IBM Plex Mono (IBM Corp., RFN "Plex"), Noto Sans Math (Google).
+Nhạc (CC0 1.0): VCSL — Versilian Community Sample Library; VS Chamber Orchestra: Community Edition (harpsichord, kalimba, glockenspiel, harp, cellos pizz, bassoon; theo core/audio/instruments của thư viện Lemo-Opuscar).
+Âm thanh khác: tổng hợp bằng code (foley), không dùng file ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: research/code/onscreen_alg05.py (assert) qua video/tools/make_onscreen.py → onscreen.json.
+Vỏ bản vẽ (giấy cyanotype, viền, khối tiêu đề, dấu) vẽ bằng code, chung chung, không chép bản vẽ hay chữ ký thật.
+Phong cách: Lemo-Opuscar, style blueprint (STYLE.md của thư viện). Engine: video/engine.js + film.js viết riêng cho khổ dọc, Canvas 2D (demo gốc dùng WebGL2, không có trong bản cục bộ).

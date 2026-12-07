@@ -1,0 +1,7 @@
+N | binary(F=2) | F=100 | F=500
+1000 | 10 | 2 | 2
+1000000 | 20 | 3 | 3
+1000000000 | 30 | 5 | 4
+assumed fan-out from 8192-byte page / 16-byte entry: 512
+levels for 1e9 keys at that fan-out: 4
+OK

@@ -1,0 +1,28 @@
+Python 3.9.6
+A1 0.1+0.1+0.1 = 0.30000000000000004 | == 0.3: False
+A2 ten x 0.1 (loop) = 0.9999999999999999 | == 1.0: False
+B float  = 25.64
+B decimal= 25.64
+B cents  = 2564
+B2 float 1e6 x 0.10 = 100000.00000133288 | exact = 100000.00
+B2 int cents        = 10000000 -> 100000
+C Decimal(0.1)   = 0.1000000000000000055511151231257827021181583404541015625
+C Decimal('0.1') = 0.1
+D round(2.675, 2) = 2.67 | Decimal(2.675) = 2.67499999999999982236431605997495353221893310546875
+E ROUND_HALF_EVEN 7.32
+E ROUND_HALF_UP 7.33
+E ROUND_DOWN 7.32
+E ROUND_UP 7.33
+E2 round per line = 0.09 | round on total = 0.08
+F split 10000 cents in 3 = [3334, 3333, 3333] sum = 10000
+F naive float split = [33.33, 33.33, 33.33] sum = 99.99
+G prec/rounding: 28 ROUND_HALF_EVEN
+G Decimal(1)/Decimal(3) = 0.3333333333333333333333333333
+H 1999 cents * 8% = 159.92 -> int round half up: 160
+I (0.1).as_integer_ratio() = (3602879701896397, 36028797018963968)
+J USD 10**-minor = 0.01
+J EUR 10**-minor = 0.01
+J VND 10**-minor = 1
+J JPY 10**-minor = 1
+J KWD 10**-minor = 0.001
+ALL ASSERTS PASSED

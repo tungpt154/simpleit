@@ -1,0 +1,163 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 75.57,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–5s",
+      "text": "Giả sử bạn hỏi chatbot: công ty cho nghỉ phép mấy ngày? Nó chưa thấy tài liệu nội bộ, nên có thể đoán.",
+      "tts_text": "Giả sử bạn hỏi chat bốt: công ty cho nghỉ phép mấy ngày? Nó chưa thấy tài liệu nội bộ, nên có thể đoán.",
+      "start": 0.0,
+      "duration": 5.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chat bốt",
+          "chatbot"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "5–9s",
+      "text": "Có một cách xử lý là R A G: tra tài liệu trước, rồi mới trả lời.",
+      "tts_text": "Có một cách xử lý là R A G: tra tài liệu trước, rồi mới trả lời.",
+      "start": 5.98,
+      "duration": 3.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "r a g",
+          "giờ ag"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "9–15s",
+      "text": "RAG làm 3 bước. Bước 1: truy xuất đoạn liên quan tới câu hỏi. Vì thường không nhét vừa cả kho tài liệu vào prompt.",
+      "tts_text": "R A G làm ba bước. bước một: truy xuất đoạn liên quan tới câu hỏi. Vì thường không nhét vừa cả kho tài liệu vào prom.",
+      "start": 10.04,
+      "duration": 6.24,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "r a g",
+          "giờ ag"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "15–21s",
+      "text": "Bước 2: ghép đoạn đó và câu hỏi vào prompt, tức đoạn chữ gửi cho mô hình. Bước 3: mô hình trả lời dựa trên đó.",
+      "tts_text": "bước hai: ghép đoạn đó và câu hỏi vào prom, tức đoạn chữ gửi cho mô hình. bước ba: mô hình trả lời dựa trên đó.",
+      "start": 16.58,
+      "duration": 5.92,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "21–27s",
+      "text": "Bản mô phỏng đơn giản này đếm từ trùng: đoạn nghỉ phép được 6 điểm, nên được chọn. Hệ thật có thể truy xuất bằng cách khác.",
+      "tts_text": "Bản mô phỏng đơn giản này đếm từ trùng: đoạn nghỉ phép được sáu điểm, nên được chọn. Hệ thật có thể truy xuất bằng cách khác.",
+      "start": 22.8,
+      "duration": 6.48,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "phỏng",
+          "phòng"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "27–34s",
+      "text": "Giả sử mô hình trả lời theo đoạn đó: 12 ngày phép mỗi năm. Thêm tài liệu mới chỉ cần cập nhật kho tài liệu, mà không phải huấn luyện lại mô hình.",
+      "tts_text": "Giả sử mô hình trả lời theo đoạn đó: mười hai ngày phép mỗi năm. Thêm tài liệu mới chỉ cần cập nhật kho tài liệu, mà không phải huấn luyện lại mô hình.",
+      "start": 29.58,
+      "duration": 7.28,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 7,
+      "planned": "34–46s",
+      "text": "Thuật ngữ RAG đến từ một bài báo năm 2020. Ý tưởng là kết hợp bộ nhớ mô hình đã học sẵn với bộ nhớ ngoài tra cứu được. Ngày nay, RAG thường hiểu rộng hơn: đưa đoạn tìm được vào prompt của mô hình có sẵn.",
+      "tts_text": "Thuật ngữ R A G đến từ một bài báo năm hai nghìn không trăm hai mươi. Ý tưởng là kết hợp bộ nhớ mô hình đã học sẵn với bộ nhớ ngoài tra cứu được. Ngày nay, R A G thường hiểu rộng hơn: đưa đoạn tìm được vào prom của mô hình có sẵn.",
+      "start": 37.16,
+      "duration": 11.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "thuật",
+          "phật"
+        ],
+        [
+          "r a g",
+          "zag"
+        ],
+        [
+          "r a g",
+          "zag"
+        ],
+        [
+          "prom",
+          "prompt"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "46–60s",
+      "text": "Nhưng RAG giúp giảm bịa chứ không triệt tiêu được. Một nghiên cứu năm 2023 thấy, với sáu mô hình được thử, RAG vẫn yếu khi tài liệu không có đáp án, hoặc gặp thông tin sai. Theo mình, đoạn tìm được mà sai thì câu trả lời khó mà đúng.",
+      "tts_text": "Nhưng R A G giúp giảm bịa chứ không triệt tiêu được. Một nghiên cứu năm hai nghìn không trăm hai mươi ba thấy, với sáu mô hình được thử, R A G vẫn yếu khi tài liệu không có đáp án, hoặc gặp thông tin sai. Theo mình, đoạn tìm được mà sai thì câu trả lời khó mà đúng.",
+      "start": 49.98,
+      "duration": 14.25,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "r a g",
+          "zag"
+        ],
+        [
+          "bịa chứ",
+          "biễn chỉ"
+        ],
+        [
+          "r a g",
+          "zag"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "60–67s",
+      "text": "Tóm lại, R A G là đưa tài liệu liên quan vào prompt trước khi mô hình trả lời. Phần truy xuất làm thế nào, mình sẽ nói ở các tập sau.",
+      "tts_text": "Tóm lại, R A G là đưa tài liệu liên quan vào prom trước khi mô hình trả lời. Phần truy xuất làm thế nào, mình sẽ nói ở các tập sau.",
+      "start": 64.53,
+      "duration": 7.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "r a g",
+          "zag"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 72.77,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+ "outroWords": [
+  70.28,
+  70.56,
+  70.86,
+  70.98,
+  71.12,
+  71.38,
+  71.68,
+  71.92,
+  72.08,
+  72.26,
+  72.56
+ ],
+ "dur": 74.12,
+ "K": {
+  "b1_arr": 2.82,
+  "b1_one": 3.24,
+  "b1_ll0": 4.3,
+  "b1_end": 5.38,
+  "b2_doc": 6.8,
+  "b2_dich": 7.44,
+  "b2_nhay": 7.72,
+  "b2_gan": 9.54,
+  "b2_do": 10.66,
+  "b3_array": 13.28,
+  "b3_thang": 15.3,
+  "b3_ll": 16.54,
+  "b3_tung": 19.5,
+  "b3_nut": 19.82,
+  "b4_dich": 21.78,
+  "b4_vi": 23.84,
+  "b4_dich2": 24.8,
+  "b5_hai": 27.26,
+  "b5_gan": 27.6,
+  "b5_neu": 28.0,
+  "b5_o1": 30.26,
+  "b5_khong": 30.8,
+  "b6_tim": 33.22,
+  "b6_buoc": 35.48,
+  "b6_noi": 36.7,
+  "b6_re": 37.38,
+  "b7_nhung": 41.2,
+  "b7_giay": 42.5,
+  "b7_mot": 43.12,
+  "b8_array": 47.58,
+  "b8_999": 48.46,
+  "b8_ll": 50.74,
+  "b8_bu": 51.26,
+  "b8_con": 52.1,
+  "b8_O": 53.26,
+  "b8_tb": 53.94,
+  "b9_can": 57.6,
+  "b9_deque": 58.98,
+  "b9_bin": 60.08,
+  "b10_lay": 65.16,
+  "b10_xoa": 66.42,
+  "b10_da": 67.44,
+  "b10_moi": 68.38,
+  "beat1": 0.0,
+  "beat1_end": 5.76,
+  "beat2": 6.06,
+  "beat2_end": 12.94,
+  "beat3": 13.24,
+  "beat3_end": 20.28,
+  "beat4": 20.58,
+  "beat4_end": 26.02,
+  "beat5": 26.32,
+  "beat5_end": 31.84,
+  "beat6": 32.14,
+  "beat6_end": 39.1,
+  "beat7": 39.4,
+  "beat7_end": 45.64,
+  "beat8": 45.94,
+  "beat8_end": 54.58,
+  "beat9": 54.88,
+  "beat9_end": 62.88,
+  "beat10": 63.18,
+  "beat10_end": 69.58,
+  "beat11": 70.18,
+  "beat11_end": 72.98,
+  "H1_0": 5.88,
+  "H2_0": 13.06,
+  "H3_0": 20.4,
+  "H4_0": 26.14,
+  "H5_0": 32.14,
+  "H6_0": 39.22,
+  "H7_0": 45.94,
+  "H8_0": 54.7,
+  "H9_0": 63.0,
+  "H10_0": 70.0,
+  "pull0": 71.6,
+  "pull1": 73.4,
+  "b2_lbl": 6.5,
+  "b3_tung2": 19.92,
+  "b4_sh0": 21.9,
+  "b4_new": 23.84,
+  "b4_src": 25.0,
+  "b6_a0": 32.7,
+  "b6_a1": 33.15,
+  "b7_hai": 39.4,
+  "b9_py": 54.88,
+  "trio0": 70.36,
+  "tts0": 72.0,
+  "sil1_a": 31.84,
+  "sil1_b": 32.14,
+  "sil2_a": 45.64,
+  "sil2_b": 45.94,
+  "H1_1": 6.34,
+  "H2_1": 13.52,
+  "H3_1": 20.86,
+  "H4_1": 26.6,
+  "H5_1": 32.6,
+  "H6_1": 39.68,
+  "H7_1": 46.4,
+  "H8_1": 55.16,
+  "H9_1": 63.46,
+  "H10_1": 70.46,
+  "dur": 74.12,
+  "end": 74.12
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.78,
+   "text": "1.000.000 phần tử, lấy\nphần tử thứ 900.000.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.82,
+   "t1": 6.02,
+   "text": "Array mất 1 bước. Linked list\nmất 900.000 bước.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 6.06,
+   "t1": 9.04,
+   "text": "1 bước là đọc, dịch hay nhảy\nqua một phần tử,",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 9.08,
+   "t1": 10.62,
+   "text": "hoặc một phép gán con trỏ.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 10.66,
+   "t1": 13.2,
+   "text": "Đó là số thao tác do code\nđếm, không phải giây.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 13.24,
+   "t1": 14.76,
+   "text": "Array là dãy ô đánh chỉ số,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 14.8,
+   "t1": 16.5,
+   "text": "nên đi thẳng tới ô thứ i.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 16.54,
+   "t1": 18.82,
+   "text": "Linked list chỉ có con trỏ\nnext, nên code này phải",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 18.86,
+   "t1": 20.54,
+   "text": "đi từ đầu, từng nút một.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 20.58,
+   "t1": 23.48,
+   "text": "Chèn vào giữa array thì phải\ndịch các phần tử phía sau.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 23.52,
+   "t1": 26.28,
+   "text": "Chèn tại vị trí 500.000\nlà dịch 500.000 phần tử.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 26.32,
+   "t1": 27.96,
+   "text": "Linked list chỉ cần 2\nphép gán,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 28.0,
+   "t1": 29.54,
+   "text": "nếu đã có sẵn nút đứng trước.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 29.58,
+   "t1": 32.1,
+   "text": "Khi đó là O(1),\nkhông phụ thuộc n.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 32.14,
+   "t1": 36.3,
+   "text": "Chưa có nút thì phải đi tìm:\n499.999 bước nhảy,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 36.34,
+   "t1": 39.36,
+   "text": "rồi mới nối. Rẻ ở chỗ nối,\nđắt ở chỗ tìm.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 39.4,
+   "t1": 41.16,
+   "text": "Hai bên gần bằng nhau\nvề số bước,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 41.2,
+   "t1": 43.08,
+   "text": "nhưng đừng suy ra bằng nhau\nvề giây.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 43.12,
+   "t1": 45.9,
+   "text": "Một bước dịch và một bước\nnhảy con trỏ không cùng giá.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 45.94,
+   "t1": 47.54,
+   "text": "Xoá phần tử đầu thì khác:",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 47.58,
+   "t1": 52.06,
+   "text": "array dịch 999.999 phần tử,\nlinked list chỉ 1 bước.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 52.1,
+   "t1": 54.84,
+   "text": "Còn thêm vào cuối array\nlà O(1) tính trung bình.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 54.88,
+   "t1": 57.56,
+   "text": "Python list là array,\nkhông phải linked list.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 57.6,
+   "t1": 60.56,
+   "text": "Cần thêm bớt ở 2 đầu thì\nnên dùng deque. Binary search",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 60.6,
+   "t1": 63.14,
+   "text": "ở tập trước cũng cần truy cập\ntheo chỉ số nhanh.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 63.18,
+   "t1": 65.12,
+   "text": "Vậy hãy chọn theo thao tác\nchính của bạn:",
+   "beat": 10,
+   "burn": true
+  },
+  {
+   "t0": 65.16,
+   "t1": 68.34,
+   "text": "lấy theo chỉ số, hay xoá\nở đầu, hay đã có nút.",
+   "beat": 10,
+   "burn": true
+  },
+  {
+   "t0": 68.38,
+   "t1": 70.14,
+   "text": "Mỗi cái hợp với một\nkiểu việc.",
+   "beat": 10,
+   "burn": true
+  },
+  {
+   "t0": 70.18,
+   "t1": 73.58,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 11,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   31.84,
+   32.14
+  ],
+  [
+   45.64,
+   45.94
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

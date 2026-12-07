@@ -1,0 +1,8 @@
+1 Cùng một chữ Hello, Hash và Encryption đều biến nó thành chuỗi khó đọc nhưng chỉ một trong hai cho bạn lấy lại Hello.
+2 Bắt đầu với H, SH -A256 nhận đầu vào num byte hay 1 triệu byte đều ra 64 ký tự hex. Cùng input thì cũng output, đổi Hello thành H -ELLF ở ví dụ này 63 trên 64 ký tự khác đi.
+3 Hash không có phép giải ngược. Theo NIST, tìm ngược ra đầu vào là không khả thi về mặt tính toán. Cách thường gặp là đoán thử hash từng ứng viên rồi so khớp. Hash phần phát hiện được dữ liệu bị đổi, nhưng không chống giả mạo ai sửa được cả phai lẫn hash thì qua mặt được.
+4 Lưu ý SH -A256 ở đây chỉ để minh họa. Python Docs nói nó không phù hợp để hash mật khẩu. Mật khẩu cần ham chậm có shock như trong tập về lưu mật khẩu.
+5 Furnet nằm trong cryptography thư viện bên thứ 3, cải bằng pip, tạo key encrypt hello ra ciphertext, đúng key thì decrypt lấy lại hello, sai key thì báo invalid token, cùng plaintext encrypt 2 lần ra 2 token khác nhau.
+6 Còn Base64, nhìn cũng khó đọc, nhưng giờ FC4648 nói Base64 không cho bí mật về mặt tình toán, giải lại không cần key. Nó là encoding, không phải encryption.
+7 Cần lấy lại dữ liệu, như địa chỉ cần hiển thị thì encryption và nên cất ký tách khỏi dữ liệu, chỉ cần kiểm tra khớp thì hash, còn mật khẩu thì OWASP nói không lưu bằng encryption đảo ngược được. Theo mình, hãy hỏi trước, có cần lấy lại bản gốc không?
+8 Follow kênh và ấn thích để không bỏ lỡ video mới.

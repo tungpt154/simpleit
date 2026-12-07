@@ -1,0 +1,9 @@
+SEC-01 · SQL Injection xảy ra như thế nào? — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tải bằng tools/fonts.sh, không commit):
+  JetBrains Mono — JetBrains, Philipp Nurullin, Konstantin Bulenkov — https://github.com/JetBrains/JetBrainsMono (OFL-jetbrainsmono.txt)
+Nhạc: bản gốc, tổng hợp bằng numpy/numba trong mix.py (PolyBLEP saw/square, ladder filter, reverb) — không dùng sample.
+Âm thanh khác (foley, nền phòng): tổng hợp bằng code, không dùng file bên ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (người dùng xác nhận được phép dùng, 2026-11-27).
+Nhận dạng giọng (căn từ, kiểm): faster-whisper (MIT).
+Engine vẽ: viết riêng cho phim này theo ngữ pháp style ascii-crt của thư viện Lemo-Opuscar; crt.js chép và chỉnh từ bộ hậu kỳ CRT đơn sắc của thư viện (MIT/theo LICENSE của thư viện).

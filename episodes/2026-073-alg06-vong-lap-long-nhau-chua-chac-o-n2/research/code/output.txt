@@ -1,0 +1,18 @@
+Python 3.9.6 macOS-27.2.1-arm64-arm-64bit
+A: for i / for j in range(n)          -> ops = n*n
+B: for i / while j<n and j<=i (j only grows) -> ops = n
+       n            A        B
+      10          100       10
+     100        10000      100
+    1000      1000000     1000
+
+Bien the khac (ops):
+       n    inner=3        tri     doubling n*ceil(lg n)  2ptr(k=5)    ctr flips
+      10         30         45           40           40         10           18
+     100        300       4950          700          700        100          197
+    1000       3000     499500        10000        10000       1000         1994
+
+tri_inner(n) == n*(n-1)/2 voi moi n < 300: OK
+a(200)/a(100) = 4 ; b(200)/b(100) = 2
+counter n=1024: flips = 2047 = 2n-1; n*bit_length = 11264
+ALL ASSERTS PASSED

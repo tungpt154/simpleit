@@ -1,0 +1,217 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 80.86,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–6,0s",
+      "text": "Dòng code này chạy đã 8 giây mà vẫn chưa xong. Không lỗi, chỉ có vòng quay xoay mãi. Chuyện gì đang xảy ra?",
+      "tts_text": "Dòng code này chạy đã tám giây mà vẫn chưa xong. Không lỗi, chỉ có vòng quay xoay mãi. Chuyện gì đang xảy ra?",
+      "start": 0.0,
+      "duration": 5.6,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "dòng code",
+          "gióng cốt"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "6,3–14,6s",
+      "text": "Mình gọi tới một server nhận kết nối nhưng không trả lời. Còn requests cứ ngồi chờ, vì mặc định không có timeout, tức là không giới hạn thời gian chờ.",
+      "tts_text": "Mình gọi tới một xơ-vờ nhận kết nối nhưng không trả lời. Còn requests cứ ngồi chờ, vì mặc định không có tham-ao, tức là không giới hạn thời gian chờ.",
+      "start": 5.9,
+      "duration": 7.28,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "mình",
+          "nguyên"
+        ],
+        [
+          "xơ vờ",
+          "server"
+        ],
+        [
+          "requests",
+          "request"
+        ],
+        [
+          "ao",
+          "mạo"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "14,9–24,2s",
+      "text": "Tài liệu requests nói rõ: gần như mọi request ở production đều nên đặt timeout. Nếu không, chương trình có thể treo rất lâu, thậm chí vô hạn.",
+      "tts_text": "Tài liệu requests nói rõ: gần như mọi ri-quét ở prô-đắc-sần đều nên đặt tham-ao. Nếu không, chương trình có thể treo rất lâu, thậm chí vô hạn.",
+      "start": 13.48,
+      "duration": 8.08,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "requests",
+          "request"
+        ],
+        [
+          "ri quét",
+          "di quép"
+        ],
+        [
+          "prô đắc sần",
+          "perodaction"
+        ],
+        [
+          "tham ao",
+          "thăm ảo"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "24,5–32,1s",
+      "text": "Vì sao nguy hiểm? Request đang chờ vẫn giữ luồng và kết nối. Nhiều request cùng chờ thì tài nguyên cạn dần, và lỗi có thể lan ra cả hệ thống.",
+      "tts_text": "Vì sao nguy hiểm? ri-quét đang chờ vẫn giữ luồng và kết nối. Nhiều ri-quét cùng chờ thì tài nguyên cạn dần, và lỗi có thể lan ra cả hệ thống.",
+      "start": 21.86,
+      "duration": 7.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ri quét",
+          "request"
+        ],
+        [
+          "ri quét",
+          "request"
+        ],
+        [
+          "tài",
+          "tái"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "32,4–44,2s",
+      "text": "Thử với 3 luồng và 6 việc, server vẫn im lặng. Ở giây thứ 2, mới có 3 việc được chạy. 3 luồng đều bị giữ, 3 việc còn lại xếp hàng. Đó là cách một request chờ lâu có thể kéo theo cả những việc khác.",
+      "tts_text": "Thử với ba luồng và sáu việc, xơ-vờ vẫn im lặng. Ở giây thứ hai, mới có ba việc được chạy. ba luồng đều bị giữ, ba việc còn lại xếp hàng. Đó là cách một ri-quét chờ lâu có thể kéo theo cả những việc khác.",
+      "start": 29.68,
+      "duration": 11.12,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "giây",
+          "dây"
+        ],
+        [
+          "ri quét",
+          "zquest"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "44,5–52,7s",
+      "text": "Cách sửa chỉ là một tham số: timeout bằng (3, 5). Số đầu là thời gian chờ kết nối. Số sau là thời gian chờ server gửi dữ liệu, tính giữa các byte.",
+      "tts_text": "Cách sửa chỉ là một tham số: tham-ao bằng ba, năm. Số đầu là thời gian chờ kết nối. Số sau là thời gian chờ xơ-vờ gửi dữ liệu, tính giữa các bai.",
+      "start": 41.7,
+      "duration": 7.92,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "ao",
+          "out"
+        ],
+        [
+          "xơ vờ",
+          "server"
+        ],
+        [
+          "bai",
+          "bài"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "53,0–62,3s",
+      "text": "Chạy lại: sau khoảng 5 giây, requests ném ra ReadTimeout. Chương trình biết có chuyện và xử lý được, thay vì đứng im. Con số này mình đo trên một máy.",
+      "tts_text": "Chạy lại: sau khoảng năm giây, requests ném ra rít tham-ao. Chương trình biết có chuyện và xử lý được, thay vì đứng im. Con số này mình đo trên một máy.",
+      "start": 51.02,
+      "duration": 8.64,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "requests ném ra rít tham ao",
+          "request nemzazit thamau"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "62,6–73,2s",
+      "text": "Nhưng timeout không phải giới hạn tổng thời gian. Thời gian chờ đọc tính giữa các byte. Server nhỏ giọt mỗi 2 giây một byte thì không lỗi, dù cả request chạy tới 10 giây. Truyền None thì cũng chờ mãi.",
+      "tts_text": "Nhưng tham-ao không phải giới hạn tổng thời gian. Thời gian chờ đọc tính giữa các bai. xơ-vờ nhỏ giọt mỗi hai giây một bai thì không lỗi, dù cả ri-quét chạy tới mười giây. Truyền none thì cũng chờ mãi.",
+      "start": 59.96,
+      "duration": 9.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ao",
+          "ảo"
+        ],
+        [
+          "bai xơ vờ",
+          "bài server"
+        ],
+        [
+          "giọt",
+          "dọt"
+        ],
+        [
+          "ri",
+          "li"
+        ],
+        [
+          "none",
+          "năn"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "73,5–81,8s",
+      "text": "Số (3, 5) chỉ là ví dụ, giá trị đúng tuỳ dịch vụ. Còn với mỗi lời gọi mạng, hãy đặt timeout rõ ràng, đừng để code chờ mãi mà không ai hay.",
+      "tts_text": "Số ba, năm chỉ là ví dụ, giá trị đúng tuỳ dịch vụ. Còn với mỗi lời gọi mạng, hãy đặt tham-ao rõ ràng, đừng để code chờ mãi mà không ai hay.",
+      "start": 69.94,
+      "duration": 7.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ao",
+          "áo"
+        ],
+        [
+          "code",
+          "cốt"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 78.06,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

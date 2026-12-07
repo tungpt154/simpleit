@@ -1,0 +1,200 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 76.84,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–7s",
+      "text": "Bạn bật CORS cho API, nhưng một dòng curl vẫn gọi được nó, nếu API không đòi token. Vậy CORS làm gì?",
+      "tts_text": "Bạn bật cors cho ay pee eye, nhưng một dòng cur l vẫn gọi được nó, nếu ay pee eye không đòi token. Vậy cors làm gì?",
+      "start": 0.0,
+      "duration": 6.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cors",
+          "cost"
+        ],
+        [
+          "ay pee eye",
+          "api"
+        ],
+        [
+          "cur l",
+          "color"
+        ],
+        [
+          "ay pee eye",
+          "api"
+        ],
+        [
+          "đòi",
+          "đổi"
+        ],
+        [
+          "cors",
+          "cost"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "7–15s",
+      "text": "Thông thường, trình duyệt không cho JavaScript ở origin này đọc dữ liệu của origin khác. CORS là cách máy chủ cho phép một origin được đọc.",
+      "tts_text": "Thông thường, trình duyệt không cho JavaScript ở origin này đọc dữ liệu của origin khác. cors là cách máy chủ cho phép một origin được đọc.",
+      "start": 6.46,
+      "duration": 8.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cors",
+          "cause"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "15–25s",
+      "text": "Trong demo, máy chủ chỉ cho origin app.example. Chương trình Python gửi origin other.example vẫn đọc được dữ liệu. Nó không phải trình duyệt, nên không có bước kiểm CORS.",
+      "tts_text": "Trong demo, máy chủ chỉ cho origin app example. Chương trình Python gửi origin other example vẫn đọc được dữ liệu. Nó không phải trình duyệt, nên không có bước kiểm cors.",
+      "start": 14.92,
+      "duration": 9.6,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bước",
+          "bức"
+        ],
+        [
+          "cors",
+          "cause"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "25–35s",
+      "text": "Với yêu cầu đơn giản, như GET thường, yêu cầu vẫn tới máy chủ. Trình duyệt chỉ chặn JavaScript đọc phản hồi, nếu máy chủ không cho origin đó.",
+      "tts_text": "Với yêu cầu đơn giản, như get thường, yêu cầu vẫn tới máy chủ. Trình duyệt chỉ chặn JavaScript đọc phản hồi, nếu máy chủ không cho origin đó.",
+      "start": 24.82,
+      "duration": 7.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "get",
+          "ghét"
+        ],
+        [
+          "trình",
+          "chinh"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "35–47s",
+      "text": "Yêu cầu phức tạp hơn, ví dụ kèm header Authorization, thì trình duyệt gửi preflight hỏi trước. Lúc đó chỉ yêu cầu hỏi trước tới máy chủ. Yêu cầu thật chỉ gửi nếu preflight qua.",
+      "tts_text": "Yêu cầu phức tạp hơn, ví dụ kèm header Authorization, thì trình duyệt gửi preflight hỏi trước. Lúc đó chỉ yêu cầu hỏi trước tới máy chủ. Yêu cầu thật chỉ gửi nếu preflight qua.",
+      "start": 32.64,
+      "duration": 9.28,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "trình",
+          "trinh"
+        ],
+        [
+          "preflight",
+          "pre fly"
+        ],
+        [
+          "preflight",
+          "pre fly"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "47–57s",
+      "text": "Đường dẫn riêng, không có token, trả 401, dù origin được phép. Có token thì được dữ liệu. Token và kiểm quyền ở từng đường dẫn mới là phần bảo vệ API.",
+      "tts_text": "Đường dẫn riêng, không có token, trả bốn trăm linh một, dù origin được phép. Có token thì được dữ liệu. Token và kiểm quyền ở từng đường dẫn mới là phần bảo vệ ay pee eye.",
+      "start": 42.22,
+      "duration": 9.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "dữ",
+          "giữ"
+        ],
+        [
+          "ay pee eye",
+          "ipi"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "57–68s",
+      "text": "CORS không vô dụng, nhưng cấu hình quá rộng, như phản chiếu mọi origin kèm đăng nhập, là mở cổng cho JavaScript lạ đọc dữ liệu người dùng. Chỉ cho origin cần thiết.",
+      "tts_text": "cors không vô dụng, nhưng cấu hình quá rộng, như phản chiếu mọi origin kèm đăng nhập, là mở cổng cho JavaScript lạ đọc dữ liệu người dùng. Chỉ cho origin cần thiết.",
+      "start": 52.28,
+      "duration": 8.88,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cors",
+          "cores"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "68–82s",
+      "text": "Tóm lại: CORS quyết định JavaScript ở origin khác có được đọc phản hồi hay không. Bảo vệ API vẫn cần token và kiểm quyền. Theo mình, hãy coi CORS là cài đặt cho trình duyệt, không phải khoá cửa API.",
+      "tts_text": "Tóm lại: cors quyết định JavaScript ở origin khác có được đọc phản hồi hay không. Bảo vệ ay pee eye vẫn cần token và kiểm quyền. Theo mình, hãy coi cors là cài đặt cho trình duyệt, không phải khoá cửa ay pee eye.",
+      "start": 61.46,
+      "duration": 11.68,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "cors",
+          "cores"
+        ],
+        [
+          "ay pee eye",
+          "api"
+        ],
+        [
+          "cors",
+          "cores"
+        ],
+        [
+          "ay pee eye",
+          "api"
+        ]
+      ]
+    },
+    {
+      "beat": 401,
+      "planned": "\"bốn trăm linh một\"",
+      "text": "—",
+      "tts_text": "—",
+      "start": 73.44,
+      "duration": 0.0,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 402,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 74.04,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Python 3.9.6
+
+[1] token: eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJzdWIiOiAiNDIiLCAicm9sZSI6ICJ1c2VyIiwgImV4cCI6IDIwMDAwMDAwMDB9.RasCkh7BeEWQ81L_MBWSl-itBe-1gVbBxuwPRiJQOJE
+[2] header : {'alg': 'HS256', 'typ': 'JWT'}
+[2] payload: {'sub': '42', 'role': 'user', 'exp': 2000000000} <- doc duoc ma khong can khoa
+[3] verify(token goc, chua het han) = True
+[4] verify(payload bi sua)           = False
+[4] verify(doi 1 ky tu payload)      = False
+[5] verify(token goc, da het han)    = False
+[6] verify(khoa khac)                = False
+[7] sig vector jwt.io: KMUFsIDTnFmyG3nMiGM6H9FNFUROf3wh7SmqJp-QV30
+
+ALL ASSERTS PASSED

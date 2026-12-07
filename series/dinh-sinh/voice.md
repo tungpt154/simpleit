@@ -34,10 +34,9 @@ Lời đọc cả tập: **74,9 giây** (nhịp nghỉ 0,3 giây giữa các nh�
 
 Mô hình lấy mẫu ngẫu nhiên. `scripts/tts/lib.py` cố định hạt giống theo nội dung văn bản: cùng văn bản + cùng giọng → cùng âm thanh, nên sửa một câu không làm các câu khác đổi giọng đọc. Muốn thử cách đọc khác cho một câu, đổi văn bản (hoặc từ điển phát âm) hoặc truyền `seed`.
 
-## Giấy phép — việc còn mở
+## Giấy phép — đã chốt (2026-11-27)
 
-- Trang mô hình ghi Apache-2.0 và cho phép dùng giọng có sẵn trong nội dung kiếm tiền; dữ liệu huấn luyện không công bố giấy phép; README của dự án còn dòng "personal use" mâu thuẫn. **Cần hỏi tác giả (pnnbao97/VieNeu-TTS trên GitHub) và lưu câu trả lời vào đây trước khi đăng tập đầu.**
-- Nếu câu trả lời không thuận lợi: dùng giọng khác của VieNeu có giấy phép rõ hơn, hoặc Piper `vais1000` (dữ liệu CC BY 4.0, chất lượng thấp hơn).
+Người dùng xác nhận được phép dùng VieNeu-TTS (mọi giọng có sẵn, gồm Thanh Bình và Hải Đăng) cho các video của dự án. **Không cần hỏi lại tác giả.** Mô tả bài đăng vẫn phải có dòng ghi chú TTS/AI theo `docs/04-platform-specs.md`.
 
 ## Bản tiếng Anh
 

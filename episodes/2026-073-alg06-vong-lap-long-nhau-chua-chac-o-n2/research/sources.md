@@ -1,0 +1,32 @@
+# Sources — 2026-073-alg06-vong-lap-long-nhau-chua-chac-o-n2
+
+Tái dùng từ thư viện: topic `big-o` (định nghĩa O(), cost model; chưa qua gate) chỉ nhắc, không giải thích lại. Nguồn bên dưới **đã mở và đọc ngày 2026-12-06** (HTML bằng curl rồi trích chữ; PDF tải về, đọc bằng `pdftotext`). Chưa có topic `complexity-analysis` trong thư viện trước tập này.
+
+**Phiên bản:** code chạy Python 3.9.6 (xem `code/README.md`); khái niệm không phụ thuộc phiên bản.
+
+| ID | Hạng | Tiêu đề | URL | Truy cập | Hỗ trợ khẳng định |
+|----|------|---------|-----|----------|-------------------|
+| S1 | A | R. Sedgewick, K. Wayne, *Algorithms* 4th ed., booksite 1.4 "Analysis of Algorithms" (Princeton), mục "Mathematical models" và "Order-of-growth classifications" | https://algs4.cs.princeton.edu/14analysis/ | 2026-12-06 | KĐ1: "The total running time of a program is determined by two primary factors: the cost of executing each statement and the frequency of execution of each statement." · "We use just a few structural primitives (statements, conditionals, loops, nesting, and method calls)... so very often the order of growth of the cost is one of just a few functions" ("very often", không phải "luôn luôn") · Cost model: "number of times we access an array entry" cho 3-sum (đếm một phép toán đại diện). · Mục "Creative problems", bài "Sum of three": "Sort B in increasing order; sort C in decreasing order; for each a in A, scan B and C for a pair that sums to -a (when the sum is too small, advance in B, when the sum is too large, advance in C)" (ý tưởng hai con trỏ, KĐ5). · Mục "Contiguous sum": brute force O(N^3), partial sums O(N^2), sort + binary search O(N log N). |
+| S2 | A | Sedgewick & Wayne, lecture slides "1.4 Analysis of Algorithms" (Princeton, Keynote PDF, 2014) | https://algs4.cs.princeton.edu/lectures/keynote/14AnalysisOfAlgorithms.pdf | 2026-12-06 | KĐ2: slide "Example: 2-SUM": `for i in 0..N-1; for j = i+1..N-1` : `0 + 1 + 2 + ... + (N-1) = N(N-1)/2` (nửa hình vuông trừ nửa đường chéo: "half of square, half of diagonal"), tức vòng trong chạy số lần **phụ thuộc i**. · Slide "Diversion: estimating a discrete sum": `1 + 2 + ... + N ~ N^2/2`. · Slide "Common order-of-growth classifications": mã mẫu "typical code framework": `while (N > 1) { N = N / 2; ... }` → log N ("divide in half", ví dụ binary search); một `for` → N ("loop"); **hai `for` lồng** (cả hai chạy tới N) → N^2 ("double loop", "check all pairs", T(2N)/T(N) = 4); ba `for` → N^3. Cột này là **"typical"** (mẫu thường gặp), chính nó là khung dẫn tới hiểu lầm "2 vòng = n²" nếu bỏ chữ "typical". |
+| S3 | A | Jeff Erickson, *Algorithms*, Lecture 9 "Amortized Analysis" [Fa'13] (bản ©2018, CC BY-NC-SA 4.0), mục 9.1–9.2 | https://jeffe.cs.illinois.edu/teaching/algorithms/notes/09-amortize.pdf | 2026-12-06 | KĐ4: bộ đếm nhị phân `Increment`: vòng `while B[i] = 1` có thể chạy Θ(k) khi k bit đầu là 1; "Increment takes Θ(log n) time in the worst case". Gọi n lần: "If we only use the worst-case running time for each Increment, we get an upper bound of O(n log n)... Although this bound is correct, we can do better; in fact, the total running time is only Θ(n)." Lý do: bit B[i] đổi đúng ⌊n/2^i⌋ lần, tổng < 2n; chính xác 2n − #1(n) (số bit 1 của n). "On average, each call to Increment flips just less than two bits"; "amortized time for each Increment is O(1)". Trung bình ở đây là trung bình **trên chuỗi thao tác**, không dính xác suất. |
+| S4 | A | MIT 6.006 (Spring 2020) Lecture 1/Recitation 1 — Efficiency, cost model (đã đọc ở tập ALG-02; xem topic `big-o`, K2, K3) | https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/477c78e0af2df61fa205bcc6cb613ceb_MIT6_006S20_lec1.pdf | 2026-12-06 (đọc tại ALG-02) | KĐ1/KĐ3: đa thức bậc d là O(n^d), bỏ hằng số nhân và số hạng nhỏ; đếm số phép toán thay vì giây. (Chỉ tái dùng, không đọc lại cho tập này.) |
+
+## Code tự chạy (hạng A, tự đếm)
+
+| ID | Hạng | Tiêu đề | URL | Truy cập | Hỗ trợ khẳng định |
+|----|------|---------|-----|----------|-------------------|
+| E1 | A (tự chạy) | `research/code/onscreen_alg06.py` + `output.txt` (Python 3.9.6, macOS arm64) | episodes/2026-073-alg06-vong-lap-long-nhau-chua-chac-o-n2/research/code/onscreen_alg06.py | 2026-12-06 | Đoạn A (`for i`/`for j in range(n)`): ops = n²: n = 10, 100, 1000 → 100, 10.000, 1.000.000. Đoạn B (`for i` + `while j < n and j <= i`, j không reset): ops = n: 10, 100, 1000. Gấp đôi n: A ×4, B ×2. Biến thể: vòng trong hằng số 3 → 3n (30, 300, 3000); `range(i)` → n(n−1)/2 (45, 4950, 499500; đúng với mọi n < 300); nhân đôi `j *= 2` → n·⌈log₂ n⌉ (40, 700, 10000); hai con trỏ (k = 5) ≤ n; bộ đếm nhị phân n lần = 2n − (số bit 1 của n) (18, 197, 1994), n = 1024 → 2047. |
+| E2 | A (tự chạy) | `research/code/check_b_reset.py` + `check_b_reset_output.txt` (Python 3.9.6, macOS arm64; do fact-checker viết 2026-12-06) | episodes/2026-073-alg06-vong-lap-long-nhau-chua-chac-o-n2/research/code/check_b_reset.py | 2026-12-06 | `b_reset` (B chỉ chuyển dòng `j = 0` vào trong `for i`, giữ `j <= i`): ops = n(n+1)/2 với mọi n < 400: n = 10, 100, 1000 → 55, 5.050, 500.500 (bậc n²). Bản bỏ `j <= i` → n². Kiểm lại n·⌈log₂ n⌉ với mọi 2 ≤ n < 600. Tỉ lệ gấp đôi n: n log n ≈ ×2,286 (100→200) và ×2,200 (1000→2000); n(n−1)/2 ≈ ×4,002. `range(i)` cho 0,1,2,… (tăng dần); `range(i+1,n)` của S2 giảm dần. |
+
+## Ghi chú về cách dùng khẳng định
+
+- **Hai đoạn A/B trên màn hình là code ví dụ do ta viết** (giả định, nhưng đã chạy). B cố ý tối giản để thấy con trỏ j không quay lại 0; B tương đương một vòng n bước. Nếu muốn ví dụ "thật" hơn, dùng hai con trỏ (`two_pointer` trong E1) và nêu nguồn ý tưởng S1 (Sum of three).
+- "Tổng số phép toán, không phải số vòng lặp" là cách diễn đạt của ta từ S1 ("cost × frequency of execution"); không trích như nguyên văn.
+- Các hệ quả như "vòng trong hằng số → O(n)", "nhân đôi → n log n" là **tính toán** (E1 + công thức), không có trang nguồn trích nguyên cho từng cái; S2 chỉ cho mẫu `while (N > 1) N = N/2` → log N.
+
+## Không tìm được nguồn (phải bỏ khỏi script)
+- **CLRS / Knuth**: không mở được toàn văn, không trích.
+- **"Hai vòng lồng nhau luôn là O(n²)" như quy tắc trong sách**: không tìm được câu nguồn nói như vậy; S2 chỉ ghi là mã "typical" của N². Không gán câu này cho tác giả nào; nói "nhiều người ngầm quy tắc nhanh".
+- **Thống kê "bao nhiêu % dev nhầm"**, phỏng vấn thực tế: không có nguồn.
+- **Case study công khai về sự cố do nhầm bậc vòng lồng nhau**: chưa tìm/đọc được nguồn A/B; không dùng. Ví dụ mở đầu dùng code giả định đã chạy.
+- **Giây / benchmark**: ngoài phạm vi.

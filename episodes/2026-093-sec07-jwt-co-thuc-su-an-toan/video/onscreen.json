@@ -1,0 +1,73 @@
+{
+ "token": "eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJzdWIiOiAiNDIiLCAicm9sZSI6ICJ1c2VyIiwgImV4cCI6IDIwMDAwMDAwMDB9.RasCkh7BeEWQ81L_MBWSl-itBe-1gVbBxuwPRiJQOJE",
+ "rows": [
+  "eyJhbGciOiAiSFMyNTYiL",
+  "CAidHlwIjogIkpXVCJ9.",
+  "eyJzdWIiOiAiNDIiLCAicm",
+  "9sZSI6ICJ1c2VyIiwgImV4",
+  "cCI6IDIwMDAwMDAwMDB9.",
+  "RasCkh7BeEWQ81L_MBWSl-",
+  "itBe-1gVbBxuwPRiJQOJE"
+ ],
+ "row_kind": [
+  "header",
+  "header",
+  "payload",
+  "payload",
+  "payload",
+  "signature",
+  "signature"
+ ],
+ "json_rows": [
+  "{\"sub\": \"42\",",
+  " \"role\": \"user\",",
+  " \"exp\": 2000000000}"
+ ],
+ "alg_line": "\"alg\": \"HS256\"",
+ "payA": [
+  "eyJzdWIiOiAiNDIiLCAicm",
+  "9sZSI6ICJ1c2VyIiwgImV",
+  "4cCI6IDIwMDAwMDAwMDB9"
+ ],
+ "payB": [
+  "eyJzdAIiOiAiNDIiLCAicm",
+  "9sZSI6ICJ1c2VyIiwgImV",
+  "4cCI6IDIwMDAwMDAwMDB9"
+ ],
+ "mod_pos": [
+  0,
+  5
+ ],
+ "mod_from": "W",
+ "mod_to": "A",
+ "code": [
+  "def verify(tok, now):",
+  "  h, p, s = tok.split(\".\")",
+  "  want = sign(h + \".\" + p)",
+  "  ok = hmac.compare_digest(",
+  "    want, s)",
+  "  if not ok:",
+  "    return False",
+  "  c = json.loads(dec(p))",
+  "  return c[\"exp\"] > now"
+ ],
+ "code_hl": {
+  "recompute": 2,
+  "compare": [
+   3,
+   4
+  ],
+  "read": 7
+ },
+ "verify_orig": true,
+ "verify_mod": false,
+ "row_lens": [
+  21,
+  20,
+  22,
+  22,
+  21,
+  22,
+  21
+ ]
+}

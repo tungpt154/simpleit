@@ -1,0 +1,45 @@
+{
+ "code": {
+  "s3": [
+   "# SAI: chi tin cookie",
+   "s = SESSIONS.get(cookie)",
+   "if s is None: return 401",
+   "balance -= amount",
+   "return 200"
+  ],
+  "s4": [
+   "# DUNG: them CSRF token",
+   "s = SESSIONS.get(cookie)",
+   "if s is None: return 401",
+   "if not token:",
+   "    return 403",
+   "if not hmac.compare_digest(",
+   "    token, s[\"csrf\"]):",
+   "    return 403",
+   "balance -= amount",
+   "return 200"
+  ],
+  "s5": [
+   "# Lop bo sung: Origin",
+   "if req.get(\"origin\") != OK:",
+   "    return 403"
+  ]
+ },
+ "res": {
+  "s3": [
+   "real: 200",
+   "forged: 200",
+   "balance: 100 → 40"
+  ],
+  "s4": [
+   "forged: 403",
+   "wrong: 403",
+   "real: 200"
+  ],
+  "s5": [
+   "forged: 403",
+   "no hdr: 403"
+  ]
+ },
+ "maxlen": 27
+}

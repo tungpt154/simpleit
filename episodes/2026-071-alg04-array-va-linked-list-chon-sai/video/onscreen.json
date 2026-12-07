@@ -1,0 +1,88 @@
+{
+ "get_code": [
+  "class Node:",
+  "  def __init__(s, v, nxt):",
+  "    s.v, s.next = v, nxt",
+  "",
+  "def get_ll(head, i):",
+  "  hops = 0",
+  "  while i > 0:",
+  "    head = head.next",
+  "    hops += 1",
+  "    i -= 1",
+  "  return head.v, hops"
+ ],
+ "ins_code": [
+  "def insert_array(a, k, x):",
+  "  shifts = len(a) - k",
+  "  a.insert(k, x)",
+  "  return shifts",
+  "",
+  "def insert_after(node, x):",
+  "  new = Node(x, node.next)",
+  "  node.next = new",
+  "  return 2  # 2 phep gan"
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+ "outro_words": [
+  "Follow",
+  "kênh",
+  "và",
+  "ấn",
+  "thích",
+  "để",
+  "không",
+  "bỏ",
+  "lỡ",
+  "video",
+  "mới!"
+ ],
+ "N": "1.000.000",
+ "I": "900.000",
+ "K": "500.000",
+ "hook_array": "1 bước",
+ "hook_ll": "900.000 bước",
+ "label_n": "n = 1.000.000 · lấy phần tử thứ i = 900.000",
+ "get_rows": [
+  [
+   "n = 10, i = 7",
+   "1",
+   "7"
+  ],
+  [
+   "n = 1.000, i = 900",
+   "1",
+   "900"
+  ],
+  [
+   "n = 1.000.000, i = 900.000",
+   "1",
+   "900.000"
+  ]
+ ],
+ "ins_big": "n = 1.000.000, k = 500.000 → dịch 500.000 phần tử",
+ "ins_arr_shift": "500.000",
+ "assign_line": "2 phép gán với n = 10, 1.000, 1.000.000",
+ "mid_head": "n = 1.000.000, k = 500.000",
+ "mid_arr": "Array: dịch 500.000",
+ "mid_ll": "Linked list: tìm 499.999 + nối 2 phép gán",
+ "mid_small": "n = 10 (5 · 4 + 2), n = 1.000 (500 · 499 + 2)",
+ "steps_big": "500.000 và 499.999 là số bước, không phải giây",
+ "del_head": "n = 1.000.000",
+ "del_arr": "array: dịch 999.999",
+ "del_ll": "linked list: 1 bước",
+ "alloc_chain": "4, 8, 16, 24, 32, 40, 52 ...",
+ "alloc_list": [
+  "4",
+  "8",
+  "16",
+  "24",
+  "32",
+  "40",
+  "52"
+ ],
+ "alloc_note": "1.000.000 lần append: ~86 lần cấp phát lại (mô phỏng công thức CPython)",
+ "take_small": "số bước ở n = 1.000.000: lấy thứ i 1 vs 900.000",
+ "bar_shift": 500000,
+ "bar_hops": 499999
+}

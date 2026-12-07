@@ -1,0 +1,28 @@
+Python 3.9.6 Darwin arm64
+
+[A] get phan tu thu i
+  n=       10 i=       7: array 1 buoc | linked list 7 buoc
+  n=    1,000 i=     900: array 1 buoc | linked list 900 buoc
+  n=1,000,000 i= 900,000: array 1 buoc | linked list 900,000 buoc
+
+[B] chen vao giua (k = n//2)
+  n=       10: array dich 5 | linked list: tim 4 + noi 2 phep gan
+  n=    1,000: array dich 500 | linked list: tim 499 + noi 2 phep gan
+  n=1,000,000: array dich 500,000 | linked list: tim 499,999 + noi 2 phep gan
+
+[C] chen sau mot nut DA CO san con tro
+  n=       10: 2 phep gan (khong phu thuoc n)
+  n=    1,000: 2 phep gan (khong phu thuoc n)
+  n=1,000,000: 2 phep gan (khong phu thuoc n)
+
+[D] xoa phan tu dau
+  n=       10: array dich 9 | linked list 1
+  n=    1,000: array dich 999 | linked list 1
+  n=1,000,000: array dich 999,999 | linked list 1
+
+[E] append o cuoi list Python: so lan 'allocated' tang khi append 1.000.000 lan (cong thuc listobject.c)
+  chuoi cap phat dau: [4, 8, 16, 24, 32, 40, 52, 64, 76, 92]; 86 lan cap phat lai cho 1.000.000 append
+
+[F] deque.appendleft OK (deque dung de them/bo o hai dau, khong phai de truy cap giua)
+
+Tat ca assert PASS

@@ -1,0 +1,151 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 74.94,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–9s",
+      "text": "Tìm 1 khoá trong cỡ 1 triệu bản ghi. Cây nhị phân cân bằng cần 20 tầng. Cây nhiều nhánh, giả định 100 nhánh mỗi nút, chỉ cần 3 tầng.",
+      "tts_text": "Tìm một khoá trong cỡ một triệu bản ghi. Cây nhị phân cân bằng cần hai mươi tầng. Cây nhiều nhánh, giả định một trăm nhánh mỗi nút, chỉ cần ba tầng.",
+      "start": 0.0,
+      "duration": 7.28,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "9–19s",
+      "text": "Đó là một lý do nhiều database dùng B-tree cho index. PostgreSQL mặc định tạo index B-tree. Index của InnoDB trong MySQL, trừ index không gian, cũng là B-tree. SQLite cũng vậy.",
+      "tts_text": "Đó là một lý do nhiều đa-ta-bê dùng B tree cho in-đếch. Post-gres Q L mặc định tạo in-đếch B tree. in-đếch của In-nô-đi-bi trong mai ét-kiu-eo, trừ in-đếch không gian, cũng là B tree. ét-kiu-eo-lai cũng vậy.",
+      "start": 7.58,
+      "duration": 11.28,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "đa ta",
+          "data"
+        ],
+        [
+          "in đếch post gres q l mặc",
+          "index postgresql ở mặt"
+        ],
+        [
+          "in nô đi bi",
+          "innodb"
+        ],
+        [
+          "mai ét kiu eo trừ in đếch",
+          "mysql chứ index"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "19–30s",
+      "text": "Vì sao cây thấp? Database lưu dữ liệu thành các trang kích thước cố định, ví dụ 8 kB ở PostgreSQL. Có thể hiểu mỗi nút là một trang. Một trang chứa được nhiều khoá, nên mỗi nút có nhiều nhánh.",
+      "tts_text": "Vì sao cây thấp? đa-ta-bê lưu dữ liệu thành các trang kích thước cố định, ví dụ tám ki-lô-bai ở Post-gres Q L. Có thể hiểu mỗi nút là một trang. Một trang chứa được nhiều khoá, nên mỗi nút có nhiều nhánh.",
+      "start": 19.16,
+      "duration": 10.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "sao",
+          "sau"
+        ],
+        [
+          "đa ta",
+          "data"
+        ],
+        [
+          "post gres q l",
+          "postgresql"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "30–43s",
+      "text": "Với 100 nhánh mỗi nút, 100 mũ 3 là 1 triệu, nên 3 tầng. Nhị phân chỉ có 2 nhánh, cần 20 tầng. Trong mô hình này, số tầng là số trang phải đi qua từ gốc đến lá.",
+      "tts_text": "Với một trăm nhánh mỗi nút, một trăm mũ ba là một triệu, nên ba tầng. Nhị phân chỉ có hai nhánh, cần hai mươi tầng. Trong mô hình này, số tầng là số trang phải đi qua từ gốc đến lá.",
+      "start": 30.18,
+      "duration": 9.04,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "43–55s",
+      "text": "Với 1 tỉ khoá và giả định 500 nhánh mỗi nút, B-tree chỉ cần 4 tầng. Cây nhị phân cần 30. Cây còn tự cân bằng, chỉ cao thêm một tầng khi nút gốc đầy.",
+      "tts_text": "Với một tỉ khoá và giả định năm trăm nhánh mỗi nút, B tree chỉ cần bốn tầng. Cây nhị phân cần ba mươi. Cây còn tự cân bằng, chỉ cao thêm một tầng khi nút gốc đầy.",
+      "start": 39.52,
+      "duration": 8.08,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 6,
+      "planned": "55–68s",
+      "text": "Lưu ý: số này tính cho cây đầy và là giả định. Ở clustered index của InnoDB, chèn ngẫu nhiên thì trang đầy từ khoảng một nửa đến 15/16. Khoá dài thì ít nhánh hơn, nên cây thật có thể nhiều tầng hơn.",
+      "tts_text": "Lưu ý: số này tính cho cây đầy và là giả định. Ở clustered in-đếch của In-nô-đi-bi, chèn ngẫu nhiên thì trang đầy từ khoảng một nửa đến mười lăm phần mười sáu. Khoá dài thì ít nhánh hơn, nên cây thật có thể nhiều tầng hơn.",
+      "start": 47.9,
+      "duration": 10.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "clustered in đếch",
+          "clusterindex"
+        ],
+        [
+          "in nô đi bi chèn ngẫu",
+          "innodb chen nỗ"
+        ],
+        [
+          "nhánh",
+          "nhanh"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "68–77s",
+      "text": "B-tree còn giữ khoá theo thứ tự, nên tìm bằng, tìm khoảng và lấy dữ liệu theo thứ tự đều dùng được. Hash index chỉ so sánh bằng.",
+      "tts_text": "B tree còn giữ khoá theo thứ tự, nên tìm bằng, tìm khoảng và lấy dữ liệu theo thứ tự đều dùng được. hát in-đếch chỉ so sánh bằng.",
+      "start": 58.84,
+      "duration": 7.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "hát in đếch",
+          "hat index"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "77–84s",
+      "text": "Tóm lại, trong mô hình này: nhiều nhánh, mỗi nút một trang, nên ít trang phải đi qua và hỗ trợ cả tìm khoảng.",
+      "tts_text": "Tóm lại, trong mô hình này: nhiều nhánh, mỗi nút một trang, nên ít trang phải đi qua và hỗ trợ cả tìm khoảng.",
+      "start": 66.34,
+      "duration": 5.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "tìm",
+          "tin"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 72.14,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

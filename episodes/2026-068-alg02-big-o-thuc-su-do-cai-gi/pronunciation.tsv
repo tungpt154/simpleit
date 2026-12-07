@@ -1,0 +1,23 @@
+# Từ điển riêng ALG-02: cột VO của script viết số/ký hiệu bằng chữ số (phụ đề hiện O(n), n², 100…), TTS đọc theo cột tts. Ghi đè từ điển chung. Cụm dài khớp trước. Chưa nghe thử: mục đọc đặc biệt để ear?.
+term	tts	status	note
+3n² + 5n + 7	ba en bình phương cộng năm en cộng bảy	ear?	nhịp 5
+O(n log n)	ô của en lốc en	ear?	nhịp 7; 'log' đọc 'lốc' (từ điển ds36 ghi 'lóc', ear?); cần nghe
+O(log n)	ô của lốc en	ear?	nhịp 7
+O(n²)	ô của en bình phương	ear?	nhịp 1, 5, 9
+O(n)	ô của en	ear?	nhịp 1, 6, 7, 9
+O(1)	ô của một	ear?	nhịp 7
+100 nhân n	một trăm nhân en	ear?	nhịp 1
+n nhân n	en nhân en	ear?	nhịp 1
+hàm A	hàm a	ear?	chữ A đọc như chữ cái a
+hàm B	hàm bê	ear?	chữ B đọc 'bê'
+Big O	bích ô	ear?	cần nghe; phương án khác: 'biếc ô'
+timeit	time it	ear?	nhịp 8; đọc tiếng Anh "time it" (Whisper nghe đúng TimeIt)
+profiler	profiler	ear?	nhịp 8; giữ nguyên chữ, TTS đọc tiếng Anh (Whisper nghe đúng Profiler)
+n²	en bình phương	ear?	nhịp 5 (n² đứng riêng)
+n	en	ear?	biến n đứng riêng (không khớp bên trong n²)
+1000000	một triệu	ok	
+100000	một trăm nghìn	ok	
+10000	mười nghìn	ok	
+1000	một nghìn	ok	
+100	một trăm	ok	
+10	mười	ok	

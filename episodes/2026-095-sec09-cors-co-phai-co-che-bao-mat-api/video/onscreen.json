@@ -1,0 +1,29 @@
+{
+ "curl_label": "curl 8.7.1, chạy thật trên máy local",
+ "cmd_curl": [
+  "curl -H \\",
+  " \"Origin: http://other.example\" \\",
+  " http://127.0.0.1:PORT/public"
+ ],
+ "code_a": [
+  "A = \"http://app.example\"",
+  "x.send_header(",
+  "  \"Access-Control-\"",
+  "  \"Allow-Origin\", A)"
+ ],
+ "code_b": [
+  "B = \"http://other.example\"",
+  "q = u.Request(",
+  "  \"http://127.0.0.1:%d\"",
+  "  % S.server_port,",
+  "  headers={\"Origin\": B})",
+  "d = u.urlopen(q).read()",
+  "print(d)   # b'{}'"
+ ],
+ "out_body": "b'{}'",
+ "res_body": "{\"data\": \"du lieu gia\"}",
+ "status_401": "401",
+ "origin_a": "http://app.example",
+ "origin_b": "http://other.example",
+ "python_major": 3
+}

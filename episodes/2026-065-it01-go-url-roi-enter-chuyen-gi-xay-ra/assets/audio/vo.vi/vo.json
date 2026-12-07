@@ -1,0 +1,225 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 87.64,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–10s",
+      "text": "Bạn gõ example.com rồi nhấn Enter. Trước khi thấy chữ nào, trình duyệt thường hỏi DNS, bắt tay TCP, bắt tay TLS, rồi mới gửi HTTP. Cùng tìm hiểu 6 bước!",
+      "tts_text": "Bạn gõ ích-xam-pồ chấm com rồi nhấn en-tơ. Trước khi thấy chữ nào, trình duyệt thường hỏi đi-en-ét, bắt tay ti-xi-pi, bắt tay ti-eo-ét, rồi mới gửi hát-ti-ti-pi. Cùng tìm hiểu sáu bước!",
+      "start": 0.0,
+      "duration": 10.32,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ích xam pồ chấm com",
+          "xamppucom"
+        ],
+        [
+          "en tơ",
+          "enter"
+        ],
+        [
+          "đi en ét",
+          "dns"
+        ],
+        [
+          "ti xi pi",
+          "tcp"
+        ],
+        [
+          "ti eo ét",
+          "tls"
+        ],
+        [
+          "hát ti ti pi",
+          "http"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "10–20s",
+      "text": "Bước 1: tách URL. Trình duyệt đọc ra giao thức https, tên máy chủ example.com và đường dẫn tới trang. Riêng https báo hiệu sẽ có thêm bước mã hoá.",
+      "tts_text": "bước một: tách yu-a-eo. Trình duyệt đọc ra giao thức hát-ti-ti-pi-ét, tên máy chủ ích-xam-pồ chấm com và đường dẫn tới trang. Riêng hát-ti-ti-pi-ét báo hiệu sẽ có thêm bước mã hoá.",
+      "start": 10.62,
+      "duration": 10.56,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "hát ti ti pi ét",
+          "https"
+        ],
+        [
+          "ích xam pồ chấm com",
+          "xsamplecom"
+        ],
+        [
+          "riêng hát ti ti pi ét",
+          "dường https"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "20–29s",
+      "text": "Bước 2: DNS. Trình duyệt muốn nối mạng thì cần địa chỉ IP. Nó thường hỏi DNS: example.com ở địa chỉ nào? Máy chủ DNS đáp lại bằng địa chỉ IP. Trúng!",
+      "tts_text": "bước hai: đi-en-ét. Trình duyệt muốn nối mạng thì cần địa chỉ ai-pi. Nó thường hỏi đi-en-ét: ích-xam-pồ chấm com ở địa chỉ nào? Máy chủ đi-en-ét đáp lại bằng địa chỉ ai-pi. Trúng!",
+      "start": 21.48,
+      "duration": 10.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ai pi",
+          "ip"
+        ],
+        [
+          "đi en ét ích xam pồ chấm com",
+          "dnsxsamplecom"
+        ],
+        [
+          "đi en ét",
+          "dns"
+        ],
+        [
+          "ai pi trúng",
+          "ip chúng"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "29–39s",
+      "text": "Bước 3: TCP. Trình duyệt thường mở kết nối TCP tới máy chủ bằng bắt tay 3 bước: chào, đáp lại, rồi xác nhận. Xong, hai bên mới nói chuyện được. Qua bước 3!",
+      "tts_text": "bước ba: ti-xi-pi. Trình duyệt thường mở kết nối ti-xi-pi tới máy chủ bằng bắt tay ba bước: chào, đáp lại, rồi xác nhận. Xong, hai bên mới nói chuyện được. Qua bước ba!",
+      "start": 31.86,
+      "duration": 8.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ti xi pi",
+          "tcp"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "39–46s",
+      "text": "Bước 4: TLS. Vì là https, hai bên bắt tay thêm 1 lần nữa. Lần này để mã hoá đường truyền, và để trình duyệt xác thực đúng máy chủ.",
+      "tts_text": "bước bốn: ti-eo-ét. Vì là hát-ti-ti-pi-ét, hai bên bắt tay thêm một lần nữa. Lần này để mã hoá đường truyền, và để trình duyệt xác thực đúng máy chủ.",
+      "start": 40.88,
+      "duration": 7.28,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "hát ti ti pi ét",
+          "https"
+        ],
+        [
+          "xác",
+          "sát"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "46–55s",
+      "text": "Bước 5: HTTP. Giờ trình duyệt mới gửi yêu cầu: cho tôi trang này. Máy chủ trả lời kèm mã trạng thái, chẳng hạn 200 OK, kèm nội dung HTML của trang.",
+      "tts_text": "bước năm: hát-ti-ti-pi. Giờ trình duyệt mới gửi yêu cầu: cho tôi trang này. Máy chủ trả lời kèm mã trạng thái, chẳng hạn hai trăm ô-kê, kèm nội dung hát-ti-em-eo của trang.",
+      "start": 48.46,
+      "duration": 9.2,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "trình",
+          "trinh"
+        ],
+        [
+          "chẳng",
+          "trang"
+        ],
+        [
+          "hát ti em eo",
+          "html"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "55–65s",
+      "text": "Bước 6: hiển thị. Trình duyệt đọc HTML và dựng thành cây DOM. Rồi ghép với CSS, tính xem mỗi phần nằm ở đâu, và vẽ ra màn hình. Lúc này bạn mới thấy chữ đầu tiên.",
+      "tts_text": "bước sáu: hiển thị. Trình duyệt đọc hát-ti-em-eo và dựng thành cây đom. Rồi ghép với xi-ét-ét, tính xem mỗi phần nằm ở đâu, và vẽ ra màn hình. Lúc này bạn mới thấy chữ đầu tiên.",
+      "start": 57.96,
+      "duration": 10.0,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "hát ti em eo",
+          "html"
+        ],
+        [
+          "xi ét ét",
+          "css"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "65–70s",
+      "text": "Thực tế thường nhanh hơn thế, vì DNS và kết nối hay được dùng lại hoặc lấy từ cache.",
+      "tts_text": "Thực tế thường nhanh hơn thế, vì đi-en-ét và kết nối hay được dùng lại hoặc lấy từ cache.",
+      "start": 68.56,
+      "duration": 4.56,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "đi en ét",
+          "dns"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "70–80s",
+      "text": "Nhớ nhé: Enter không phải 1 cú bấm, mà là cả chuỗi. Tách URL, hỏi DNS, mở kết nối, bắt tay TLS, gửi HTTP, rồi mới vẽ trang. Hết 6 bước, yêu cầu được hoàn thành!",
+      "tts_text": "Nhớ nhé: en-tơ không phải một cú bấm, mà là cả chuỗi. Tách yu-a-eo, hỏi đi-en-ét, mở kết nối, bắt tay ti-eo-ét, gửi hát-ti-ti-pi, rồi mới vẽ trang. Hết sáu bước, yêu cầu được hoàn thành!",
+      "start": 73.92,
+      "duration": 10.32,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "en tơ",
+          "enter"
+        ],
+        [
+          "tách yu a eo",
+          "takk url"
+        ],
+        [
+          "đi en ét",
+          "dns"
+        ],
+        [
+          "ti eo ét",
+          "tls"
+        ],
+        [
+          "hát ti ti pi",
+          "http"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 84.84,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Python 3.9.6 | cryptography 50.0.1
+
+[HASH] sha256('hello') = 2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824
+[HASH] sha256('hellp') = fdd7585e08c4e2afd71dcabdb4636c89d557a3f42db9e2040c8bbd1708aa4ce7
+[HASH] sha256(1 trieu 'x') = 1b977e9f84f1b26b6ed7f68b0498faee2385ea4125bd29adce4a7d9106ba3134
+[HASH] so ky tu hex khac nhau giua hai ket qua: 63/64
+[HASH] kiem tra khop: bam lai input roi so sanh -> OK
+[HASH] sha256('abc') khop vector chuan
+
+[ENC] token (rut gon): gAAAAABrFcmVeo3-2ykUyZpN7NG5X2...
+[ENC] sai khoa -> InvalidToken
+[ENC] dung khoa -> lay lai: hello
+
+[B64] base64('hello') = aGVsbG8=
+[B64] giai ma khong can khoa: hello
+
+ALL ASSERTS PASSED

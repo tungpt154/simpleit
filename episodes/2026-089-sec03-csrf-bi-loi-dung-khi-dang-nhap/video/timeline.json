@@ -1,0 +1,335 @@
+{
+ "dur": 83.0,
+ "K": {
+  "b1_bank": 1.62,
+  "b1_trang": 3.16,
+  "b1_req": 5.06,
+  "b1_tien": 5.72,
+  "b1_nganhang": 6.16,
+  "b1_loi": 7.64,
+  "b1_csrf": 8.52,
+  "b2_trinh": 10.46,
+  "b2_cookie": 11.28,
+  "b2_trang": 14.2,
+  "b2_neu": 15.46,
+  "b2_server": 15.64,
+  "b2_phanbiet": 17.6,
+  "b2_that": 18.76,
+  "b2_gia": 19.56,
+  "b3_mo": 20.54,
+  "b3_server": 22.94,
+  "b3_that": 25.06,
+  "b3_gia": 25.84,
+  "b3_so": 26.52,
+  "b3_100": 27.06,
+  "b4_csrf": 29.72,
+  "b4_moi": 31.12,
+  "b4_session": 31.22,
+  "b4_server": 33.62,
+  "b4_trang": 36.32,
+  "b4_gia": 38.26,
+  "b4_tuchoi": 38.76,
+  "b4_con": 39.54,
+  "b4_that": 40.18,
+  "b5_theo": 41.44,
+  "b5_lop": 43.18,
+  "b5_kiem": 44.02,
+  "b5_origin": 44.2,
+  "b5_referer": 45.22,
+  "b5_khong": 47.14,
+  "b5_tuchoi": 48.1,
+  "b5_hdr": 48.96,
+  "b5_xacnhan": 49.7,
+  "b5_vithieu": 51.62,
+  "b5_chung": 52.48,
+  "b6_same": 54.34,
+  "b6_lop": 55.38,
+  "b6_dung": 57.54,
+  "b6_hay": 59.5,
+  "b6_dung2": 61.12,
+  "b6_get": 61.46,
+  "b6_doi": 62.12,
+  "b6_lax": 62.98,
+  "b7_neu": 66.44,
+  "b7_xss": 67.1,
+  "b7_chong": 68.6,
+  "b7_vuot": 70.14,
+  "b7_do": 71.08,
+  "b8_tom": 72.26,
+  "b8_cookie": 73.44,
+  "b8_duy": 74.28,
+  "b8_theo": 75.12,
+  "b8_request": 75.6,
+  "b8_csrf": 77.28,
+  "b9_follow": 79.26,
+  "beat1": 0.0,
+  "beat1_end": 9.28,
+  "beat2": 9.58,
+  "beat2_end": 19.98,
+  "beat3": 20.28,
+  "beat3_end": 28.28,
+  "beat4": 28.58,
+  "beat4_end": 41.14,
+  "beat5": 41.44,
+  "beat5_end": 54.0,
+  "beat6": 54.3,
+  "beat6_end": 66.14,
+  "beat7": 66.44,
+  "beat7_end": 71.96,
+  "beat8": 72.26,
+  "beat8_end": 78.66,
+  "beat9": 79.26,
+  "beat9_end": 82.06,
+  "sil1_a": 19.96,
+  "sil1_b": 20.27,
+  "sil2_a": 71.95,
+  "sil2_b": 72.25,
+  "dur": 83.0,
+  "end": 83.0,
+  "tts0": 79.26
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.78,
+   "text": "Ví dụ giả định: bạn đang\nđăng nhập bank.example.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.82,
+   "t1": 5.02,
+   "text": "Mở một trang khác, trình\nduyệt có thể bị lừa gửi",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 5.06,
+   "t1": 7.6,
+   "text": "request chuyển tiền tới\nngân hàng.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 7.64,
+   "t1": 9.54,
+   "text": "Lỗi này tên là CSRF.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 9.58,
+   "t1": 12.34,
+   "text": "Vì sao? Trình duyệt tự gửi\ncookie của site đích kèm",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 12.38,
+   "t1": 15.42,
+   "text": "request, kể cả khi request\ndo trang khác kích hoạt.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 15.46,
+   "t1": 18.12,
+   "text": "Nếu server chỉ dựa vào cookie,\nnó không phân biệt được",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 18.16,
+   "t1": 20.24,
+   "text": "request thật với\nrequest giả.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 20.28,
+   "t1": 22.9,
+   "text": "Mình mô phỏng bằng Python,\ndữ liệu giả.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 22.94,
+   "t1": 24.58,
+   "text": "Server chỉ kiểm cookie sẽ\nchấp nhận cả",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 24.62,
+   "t1": 26.48,
+   "text": "request thật lẫn request giả,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 26.52,
+   "t1": 28.54,
+   "text": "số dư từ 100 còn 40.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 28.58,
+   "t1": 31.08,
+   "text": "Cách phòng phổ biến nhất là\nCSRF token:",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 31.12,
+   "t1": 33.58,
+   "text": "mỗi session một token\nbí mật, khó đoán.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 33.62,
+   "t1": 36.28,
+   "text": "Server so token trong request\nvới token đã lưu.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 36.32,
+   "t1": 39.5,
+   "text": "Trang khác không có token,\nnên request giả bị từ chối,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 39.54,
+   "t1": 41.4,
+   "text": "còn request thật vẫn qua.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 41.44,
+   "t1": 43.98,
+   "text": "Theo OWASP, lớp bổ sung:",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 44.02,
+   "t1": 47.1,
+   "text": "kiểm Origin, hoặc Referer\nnếu thiếu Origin.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 47.14,
+   "t1": 48.92,
+   "text": "Không khớp site của mình\nthì từ chối.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 48.96,
+   "t1": 51.58,
+   "text": "Không có header nào xác nhận\nđược nguồn thì cũng từ chối,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 51.62,
+   "t1": 54.26,
+   "text": "vì thiếu header không chứng\nminh là cùng origin.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 54.3,
+   "t1": 57.5,
+   "text": "SameSite cũng chỉ là lớp bổ\nsung, không thay được token.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 57.54,
+   "t1": 59.46,
+   "text": "Đừng giả định trình duyệt\nnào cũng tự bật;",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 59.5,
+   "t1": 61.08,
+   "text": "hãy đặt SameSite rõ ràng.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 61.12,
+   "t1": 62.94,
+   "text": "Đừng dùng GET để đổi\ntrạng thái:",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 62.98,
+   "t1": 66.4,
+   "text": "Lax vẫn gửi cookie khi điều\nhướng từ trang khác bằng GET.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 66.44,
+   "t1": 70.1,
+   "text": "Nếu app có XSS, các biện\npháp chống CSRF có thể bị",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 70.14,
+   "t1": 72.22,
+   "text": "vượt qua. Đó là lỗi khác.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 72.26,
+   "t1": 75.08,
+   "text": "Tóm lại: đừng coi cookie\nlà bằng chứng duy nhất.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 75.12,
+   "t1": 76.7,
+   "text": "Theo mình, request nào đổi\ntrạng thái",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 76.74,
+   "t1": 79.22,
+   "text": "cũng nên có CSRF token.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 79.26,
+   "t1": 82.66,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 9,
+   "burn": true
+  }
+ ],
+ "sil": [
+  [
+   19.96,
+   20.27
+  ],
+  [
+   71.95,
+   72.25
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

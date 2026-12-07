@@ -1,0 +1,7 @@
+ALG-19 · Heap giúp lấy Top K nhanh như thế nào? — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; tools/fonts.sh tải từ google/fonts, không commit): Be Vietnam Pro (chữ, từ lệnh), JetBrains Mono (code).
+Nhạc (sample CC0 1.0 của thư viện Lemo-Opuscar; không dùng CC-BY): marimba, kalimba, glockenspiel, vibraphone, harp, contrabass pizzicato, trumpet staccato.
+Âm thanh khác: foley và kick/hat tổng hợp bằng code.
+Giọng đọc: VieNeu-TTS, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: research/code/ → video/tools/make_onscreen.py (assert) → onscreen.json.
+Phong cách: Lemo-Opuscar, style microgame; mã vẽ viết mới cho khổ dọc (không dùng engine demo). Mọi hình vẽ bằng mã (Canvas 2D).

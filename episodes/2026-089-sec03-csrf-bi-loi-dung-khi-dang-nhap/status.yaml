@@ -1,0 +1,16 @@
+id: 2026-089-sec03-csrf-bi-loi-dung-khi-dang-nhap
+title: "CSRF: bị lợi dụng khi đang đăng nhập"
+pillar: ""            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: ""            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi, en]
+stage: production     # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed  # 2026-12-07 QA delta: M1/m3/m4/m5 đã đóng; còn M2 (người nghe phát âm) và m1/m2 (chủ kênh) ngoài gate, xem qa.md
+tool: lemo-opuscar           # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-12-07
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

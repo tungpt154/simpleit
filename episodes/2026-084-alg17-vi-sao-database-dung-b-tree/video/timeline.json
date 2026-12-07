@@ -1,0 +1,302 @@
+{
+ "dur": 76.14,
+ "K": {
+  "b1_ring": 2.28,
+  "b1_20": 3.18,
+  "b1_cn": 4.16,
+  "b1_100": 5.16,
+  "b1_chi": 6.36,
+  "b1_3": 6.66,
+  "b1_tang": 6.9,
+  "b2_pg": 10.92,
+  "b2_inno": 13.64,
+  "b2_sql": 17.86,
+  "b2_vay": 18.62,
+  "b3_trang": 21.82,
+  "b3_8": 23.16,
+  "b3_co": 25.5,
+  "b3_moi": 25.94,
+  "b3_nhieu": 27.92,
+  "b3_nhanh": 29.42,
+  "b4_100": 30.42,
+  "b4_100b": 31.68,
+  "b4_trieu": 32.52,
+  "b4_3": 33.2,
+  "b4_nhi": 34.1,
+  "b4_20": 35.44,
+  "b4_trong": 36.52,
+  "b5_ti": 39.94,
+  "b5_500": 40.66,
+  "b5_4": 42.46,
+  "b5_nhi": 43.48,
+  "b5_30": 44.04,
+  "b5_cay": 44.88,
+  "b5_them": 46.14,
+  "b5_tang": 46.52,
+  "b6_luu": 47.9,
+  "b6_inno": 51.3,
+  "b6_nua": 53.94,
+  "b6_15": 54.28,
+  "b6_khoa": 55.76,
+  "b6_nhieu": 57.82,
+  "b7_tim": 61.18,
+  "b7_khoang": 62.14,
+  "b7_lay": 62.46,
+  "b7_hash": 64.62,
+  "b7_chi": 65.06,
+  "b8_tom": 66.34,
+  "b8_nhieu": 67.6,
+  "b8_moi": 68.18,
+  "b8_nen": 69.34,
+  "b8_ho": 70.5,
+  "b9_follow": 72.14,
+  "b9_kenh": 72.52,
+  "beat1": 0.0,
+  "beat1_end": 7.28,
+  "beat2": 7.58,
+  "beat2_end": 18.86,
+  "beat3": 19.16,
+  "beat3_end": 29.88,
+  "beat4": 30.18,
+  "beat4_end": 39.22,
+  "beat5": 39.52,
+  "beat5_end": 47.6,
+  "beat6": 47.9,
+  "beat6_end": 58.54,
+  "beat7": 58.84,
+  "beat7_end": 66.04,
+  "beat8": 66.34,
+  "beat8_end": 71.54,
+  "beat9": 72.14,
+  "beat9_end": 74.94,
+  "sil1_a": 10.24,
+  "sil1_b": 10.54,
+  "sil2_a": 44.47,
+  "sil2_b": 44.88,
+  "sil3_a": 55.14,
+  "sil3_b": 55.74,
+  "dur": 76.14,
+  "end": 76.14,
+  "tts0": 73.08
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.24,
+   "text": "Tìm 1 khoá trong cỡ\n1 triệu bản ghi.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.28,
+   "t1": 4.82,
+   "text": "Cây nhị phân cân bằng cần\n20 tầng. Cây nhiều nhánh,",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 4.86,
+   "t1": 7.54,
+   "text": "giả định 100 nhánh mỗi nút,\nchỉ cần 3 tầng.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 7.58,
+   "t1": 10.88,
+   "text": "Đó là một lý do nhiều database\ndùng B-tree cho index.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 10.92,
+   "t1": 13.3,
+   "text": "PostgreSQL mặc định tạo\nindex B-tree.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 13.34,
+   "t1": 16.48,
+   "text": "Index của InnoDB trong MySQL,\ntrừ index không gian,",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 16.52,
+   "t1": 19.12,
+   "text": "cũng là B-tree.\nSQLite cũng vậy.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 19.16,
+   "t1": 21.78,
+   "text": "Vì sao cây thấp?\nDatabase lưu dữ liệu thành các",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 21.82,
+   "t1": 25.46,
+   "text": "trang kích thước cố định,\nví dụ 8 kB ở PostgreSQL.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 25.5,
+   "t1": 27.88,
+   "text": "Có thể hiểu mỗi nút là\nmột trang. Một trang chứa được",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 27.92,
+   "t1": 30.14,
+   "text": "nhiều khoá, nên mỗi nút\ncó nhiều nhánh.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 30.18,
+   "t1": 33.04,
+   "text": "Với 100 nhánh mỗi nút,\n100 mũ 3 là 1 triệu,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 33.08,
+   "t1": 36.48,
+   "text": "nên 3 tầng. Nhị phân chỉ\ncó 2 nhánh, cần 20 tầng.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 36.52,
+   "t1": 38.02,
+   "text": "Trong mô hình này, số tầng\nlà số trang phải",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 38.06,
+   "t1": 39.48,
+   "text": "đi qua từ gốc đến lá.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 39.52,
+   "t1": 41.82,
+   "text": "Với 1 tỉ khoá và giả định\n500 nhánh mỗi nút,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 41.86,
+   "t1": 44.84,
+   "text": "B-tree chỉ cần 4 tầng.\nCây nhị phân cần 30.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 44.88,
+   "t1": 47.86,
+   "text": "Cây còn tự cân bằng, chỉ cao\nthêm một tầng khi nút gốc đầy.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 47.9,
+   "t1": 50.36,
+   "text": "Lưu ý: số này tính cho cây\nđầy và là giả định.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 50.4,
+   "t1": 53.38,
+   "text": "Ở clustered index của InnoDB,\nchèn ngẫu nhiên thì trang đầy",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 53.42,
+   "t1": 57.1,
+   "text": "từ khoảng một nửa đến 15/16.\nKhoá dài thì ít nhánh hơn,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 57.14,
+   "t1": 58.8,
+   "text": "nên cây thật có thể\nnhiều tầng hơn.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 58.84,
+   "t1": 61.86,
+   "text": "B-tree còn giữ khoá\ntheo thứ tự, nên tìm bằng,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 61.9,
+   "t1": 64.58,
+   "text": "tìm khoảng và lấy dữ liệu\ntheo thứ tự đều dùng được.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 64.62,
+   "t1": 66.3,
+   "text": "Hash index chỉ so sánh bằng.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 66.34,
+   "t1": 68.14,
+   "text": "Tóm lại, trong mô hình này:\nnhiều nhánh,",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 68.18,
+   "t1": 70.3,
+   "text": "mỗi nút một trang, nên ít\ntrang phải đi qua",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 70.34,
+   "t1": 72.1,
+   "text": "và hỗ trợ cả tìm khoảng.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 72.14,
+   "t1": 75.54,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 9,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   10.24,
+   10.54
+  ],
+  [
+   44.47,
+   44.88
+  ],
+  [
+   55.14,
+   55.74
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

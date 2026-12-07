@@ -1,0 +1,10 @@
+1 Anh đăng nhập đúng password, rồi vẫn đọc được ghi trú của bình. Đây là demo dữ liệu giả cho thấy authentication khác, authorization.
+2 Authentication trả lời câu hỏi, bạn là ai? Ví dụ password đúng giúp xác minh danh tính, Authorization trả lời câu hỏi khác, bạn được phép làm gì? Thông thường, Authentication đến trước, rồi mới tới Authorization.
+3 Hàm login nhận tên và password, đúng thì trả về user, sai thì trả nâng.
+4 Bản đầu chỉ cần có user là trả về tài liệu bất kỳ, an đăng nhập đúng nên đọc được tài liệu của mình.
+5 Bản xử kiểm tra từng tài liệu chỉ owner hoặc admin mới được đọc, còn lại bị từ chối, đó là deny by default.
+6 Trên HTTP, 401 nghĩa là thiếu hoặc sai thông tin xác thực, 403 nghĩa là server hiểu request nhưng từ chối, thường gặp khi đã đăng nhập mà không đủ quyền. Một số hệ thống trả 404 để giấu sự tồn tại của tài liệu.
+7 Kiểm quyền phải làm ở server, trên mỗi request, Ấn nút trên giao diện chỉ giúp trải nghiệm tốt hơn, nó không được là thứ quyết định ai được truy cập vì phía client dễ bị vượt qua.
+8 Broken Access Control xếp số 1 trong OWASD Top 10 bản 2025.
+9 Tóm lại Authentication là bạn là ai, Authorization là bạn được làm gì. Theo mình, mỗi lần đọc dữ liệu, hãy tự hỏi user này có quyền với tài liệu này không.
+10 Follow kênh và ấn thích để không bỏ lỡ video mới.

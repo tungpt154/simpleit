@@ -1,0 +1,25 @@
+# Từ điển riêng ALG-11: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ. Ghi đè từ điển chung. Chưa nghe thử. Khớp theo cụm dài trước.
+term	tts	status	note
+10x10	mười nhân mười	ear?	nhịp 5
+A*	ây sao	ear?	nhịp 6, 7, 8, 9; có thể "a sao", nghe thử
+Từ A sang B	Từ a sang bê	ear?	nhịp 1
+vòng qua C	vòng qua xê	ear?	nhịp 1
+A, C, B, D, E	a, xê, bê, đê, e	ear?	nhịp 3
+tới E	tới e	ear?	nhịp 3
+1959	một nghìn chín trăm năm mươi chín	ear?	nhịp 3
+Dijkstra	Đây-xờ-tra	ear?	nhịp 3, 5, 9; có thể "Dai-kờ-xtra", nghe thử
+heapq	híp-kiu	ear?	nhịp 4
+Python	Python	ear?	giữ nguyên chữ
+h	hát	ear?	nhịp 6, 7; đọc theo tên chữ cái
+g	gờ	ear?	nhịp 6
+OSRM	ô ét a em	ear?	nhịp 8
+Valhalla	Van-ha-la	ear?	nhịp 8
+2	hai	ear?	số trần, thêm tự động 2026-12-06
+3	ba	ear?	số trần, thêm tự động 2026-12-06
+4	bốn	ear?	số trần, thêm tự động 2026-12-06
+7	bảy	ear?	số trần, thêm tự động 2026-12-06
+9	chín	ear?	số trần, thêm tự động 2026-12-06
+10	mười	ear?	số trần, thêm tự động 2026-12-06
+55	năm mươi lăm	ear?	số trần, thêm tự động 2026-12-06
+82	tám mươi hai	ear?	số trần, thêm tự động 2026-12-06
+92	chín mươi hai	ear?	số trần, thêm tự động 2026-12-06

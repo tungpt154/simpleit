@@ -1,0 +1,15 @@
+# Từ điển riêng SEC-01: cột VO của script giữ thuật ngữ tiếng Anh, TTS đọc theo cột tts. Chưa ai nghe thử; mọi dòng ear? cần nghe và chốt.
+term	tts	status	note
+SQL	ét kiu eo	ear?	đọc từng chữ cái theo tiếng Việt; thay bằng "xi-quồ" nếu nghe lạ
+Injection	in giếc sần	ear?
+f-string	ép string	ear?
+users	diu dờ	ear?	tên bảng
+alice	a lít	ear?	tên tài khoản giả
+True	tru	ear?	kết quả Python
+OR	o	ok	toán tử SQL, đọc như chữ "o"
+it's	its	ok	chuỗi mật khẩu giả
+Python	pai thon	ear?
+escape	ét kếp	ear?
+demo	đe mô	ear?
+
+placeholder	place holder	ok	đã chọn phiên bản D (2026-12-01)

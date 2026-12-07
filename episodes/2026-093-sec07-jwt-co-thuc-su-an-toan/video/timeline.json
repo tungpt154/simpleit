@@ -1,0 +1,305 @@
+{
+ "dur": 70.5,
+ "bpm": 84,
+ "s16": 0.17857142857142858,
+ "K": {
+  "b1_phangiua": 3.46,
+  "b1_doidang": 4.2,
+  "b1_khong": 5.46,
+  "b2_cham": 8.64,
+  "b2_dau": 9.44,
+  "b2_noidung": 10.2,
+  "b2_chuky": 10.84,
+  "b2_voi": 11.7,
+  "b2_jwe": 15.62,
+  "b3_theo": 20.98,
+  "b3_dung": 22.78,
+  "b3_nhay": 23.44,
+  "b4_chuky": 25.0,
+  "b4_cho": 27.5,
+  "b4_doi": 29.44,
+  "b4_baosai": 30.92,
+  "b5_tinh": 34.24,
+  "b5_so": 35.22,
+  "b5_doc": 36.16,
+  "b6_may": 39.28,
+  "b6_chu": 41.56,
+  "b6_token": 42.08,
+  "b7_het": 45.68,
+  "b7_ben": 46.24,
+  "b7_nhan": 46.66,
+  "b7_theo": 47.32,
+  "b7_ungdung": 49.26,
+  "b8_thu": 51.66,
+  "b8_neu": 52.62,
+  "b8_them": 55.94,
+  "b8_khido": 58.86,
+  "b9_chuky": 62.0,
+  "b9_theo": 64.5,
+  "beat1": 0.0,
+  "beat1_end": 6.16,
+  "beat2": 6.46,
+  "beat2_end": 18.22,
+  "beat3": 18.52,
+  "beat3_end": 24.36,
+  "beat4": 24.66,
+  "beat4_end": 31.54,
+  "beat5": 31.84,
+  "beat5_end": 37.36,
+  "beat6": 37.66,
+  "beat6_end": 43.1,
+  "beat7": 43.4,
+  "beat7_end": 51.16,
+  "beat8": 51.46,
+  "beat8_end": 61.14,
+  "beat9": 61.44,
+  "beat9_end": 66.24,
+  "beat10": 66.84,
+  "beat10_end": 69.64
+ },
+ "sweeps": [
+  [
+   6.16,
+   6.5
+  ],
+  [
+   18.22,
+   18.55
+  ],
+  [
+   24.36,
+   24.7
+  ],
+  [
+   31.62,
+   31.96
+  ],
+  [
+   37.36,
+   37.7
+  ],
+  [
+   43.1,
+   43.45
+  ],
+  [
+   51.16,
+   51.5
+  ],
+  [
+   61.14,
+   61.48
+  ],
+  [
+   66.24,
+   66.88
+  ]
+ ],
+ "stamp_false": 30.51,
+ "cues": [
+  {
+   "t0": 0.0,
+   "text": "Đây là một JWT.",
+   "beat": 1,
+   "t1": 1.8,
+   "burn": true
+  },
+  {
+   "t0": 1.8,
+   "text": "Trông như chuỗi ngẫu nhiên,\nnhưng phần giữa chỉ cần",
+   "beat": 1,
+   "t1": 3.98,
+   "burn": true
+  },
+  {
+   "t0": 3.98,
+   "text": "đổi dạng là đọc ra,\nkhông cần khoá.",
+   "beat": 1,
+   "t1": 6.68,
+   "burn": true
+  },
+  {
+   "t0": 6.88,
+   "text": "JWT đã ký gồm 3 phần\ncách nhau bằng dấu chấm:",
+   "beat": 2,
+   "t1": 9.56,
+   "burn": true
+  },
+  {
+   "t0": 9.56,
+   "text": "phần đầu, phần nội\ndung và chữ ký.",
+   "beat": 2,
+   "t1": 11.7,
+   "burn": true
+  },
+  {
+   "t0": 11.7,
+   "text": "Với JWT đã ký, nội dung chỉ",
+   "beat": 2,
+   "t1": 13.31,
+   "burn": true
+  },
+  {
+   "t0": 13.31,
+   "text": "được đổi dạng chứ\nkhông bị giấu.",
+   "beat": 2,
+   "t1": 15.5,
+   "burn": true
+  },
+  {
+   "t0": 15.5,
+   "text": "Có loại mã hoá thật, nhưng\nvideo này nói loại đã ký.",
+   "beat": 2,
+   "t1": 18.52,
+   "burn": true
+  },
+  {
+   "t0": 18.52,
+   "text": "Nên ai cầm token cũng\nđọc được nội dung.",
+   "beat": 3,
+   "t1": 20.642,
+   "burn": true
+  },
+  {
+   "t0": 20.642,
+   "text": "Theo OWASP, cách\nđơn giản nhất là",
+   "beat": 3,
+   "t1": 22.442,
+   "burn": true
+  },
+  {
+   "t0": 22.442,
+   "text": "đừng để thông tin nhạy cảm\ntrong đó.",
+   "beat": 3,
+   "t1": 24.66,
+   "burn": true
+  },
+  {
+   "t0": 24.66,
+   "text": "Vậy chữ ký làm gì? Nó\nkhông giấu nội dung,",
+   "beat": 4,
+   "t1": 26.88,
+   "burn": true
+  },
+  {
+   "t0": 26.88,
+   "text": "mà cho biết nội\ndung chưa bị sửa.",
+   "beat": 4,
+   "t1": 29.34,
+   "burn": true
+  },
+  {
+   "t0": 29.34,
+   "text": "Đổi 1 ký tự thôi là\nbước kiểm tra báo sai.",
+   "beat": 4,
+   "t1": 31.84,
+   "burn": true
+  },
+  {
+   "t0": 31.84,
+   "text": "Đây là bản tối giản bằng\nPython, khoá giả: tính lại",
+   "beat": 5,
+   "t1": 34.54,
+   "burn": true
+  },
+  {
+   "t0": 34.54,
+   "text": "chữ ký, so sánh, rồi mới\nđọc thông tin trong token.",
+   "beat": 5,
+   "t1": 37.66,
+   "burn": true
+  },
+  {
+   "t0": 37.66,
+   "text": "Chữ ký đúng vẫn chưa\nđủ. Máy chủ nên tự quy",
+   "beat": 6,
+   "t1": 40.38,
+   "burn": true
+  },
+  {
+   "t0": 40.38,
+   "text": "định thuật toán được phép,\nchứ không để token tự chọn.",
+   "beat": 6,
+   "t1": 43.44,
+   "burn": true
+  },
+  {
+   "t0": 43.44,
+   "text": "Rồi kiểm các thông\ntin ứng dụng yêu cầu,",
+   "beat": 7,
+   "t1": 45.38,
+   "burn": true
+  },
+  {
+   "t0": 45.38,
+   "text": "như thời điểm hết hạn,\nbên cấp, bên nhận.",
+   "beat": 7,
+   "t1": 47.32,
+   "burn": true
+  },
+  {
+   "t0": 47.32,
+   "text": "Theo chuẩn, chúng là\ntuỳ chọn, vì vậy ứng",
+   "beat": 7,
+   "t1": 49.12,
+   "burn": true
+  },
+  {
+   "t0": 49.12,
+   "text": "dụng nên tự định rõ\ncái nào bắt buộc.",
+   "beat": 7,
+   "t1": 51.46,
+   "burn": true
+  },
+  {
+   "t0": 51.46,
+   "text": "Còn thu hồi sớm? Nếu\nmáy chủ không lưu",
+   "beat": 8,
+   "t1": 53.56,
+   "burn": true
+  },
+  {
+   "t0": 53.56,
+   "text": "thêm gì thì token chưa\nhết hạn vẫn dùng được.",
+   "beat": 8,
+   "t1": 55.94,
+   "burn": true
+  },
+  {
+   "t0": 55.94,
+   "text": "Thêm danh sách thu hồi cũng\nđược, nhưng theo OWASP,",
+   "beat": 8,
+   "t1": 58.7,
+   "burn": true
+  },
+  {
+   "t0": 58.7,
+   "text": "khi đó phiên không còn hoàn\ntoàn không lưu trạng thái.",
+   "beat": 8,
+   "t1": 61.44,
+   "burn": true
+  },
+  {
+   "t0": 61.44,
+   "text": "Tóm lại: chữ ký cho biết\nnội dung chưa bị sửa,",
+   "beat": 9,
+   "t1": 63.7,
+   "burn": true
+  },
+  {
+   "t0": 63.7,
+   "text": "không giấu nó. Theo mình,\nhãy kiểm xong rồi mới tin.",
+   "beat": 9,
+   "t1": 66.7,
+   "burn": true
+  },
+  {
+   "t0": 66.84,
+   "t1": 70.14,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": true
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

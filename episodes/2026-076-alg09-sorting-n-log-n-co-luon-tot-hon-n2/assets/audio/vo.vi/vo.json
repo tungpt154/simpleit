@@ -1,0 +1,200 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 79.33,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–9s",
+      "text": "1.000 số, gần như đã sắp xếp, chỉ một cặp kề nhau đứng sai chỗ. Insertion sort, O(n²), cần 1.000 phép so sánh. Merge sort, O(n log n), cần 4.933.",
+      "tts_text": "một nghìn số, gần như đã sắp xếp, chỉ một cặp kề nhau đứng sai chỗ. Insertion sort, ô của en bình phương, cần một nghìn phép so sánh. Merge sort, ô của en lốc en, cần bốn nghìn chín trăm ba mươi ba.",
+      "start": 0.0,
+      "duration": 10.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "kề",
+          "kể"
+        ],
+        [
+          "ô",
+          "o"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "merge",
+          "mở"
+        ],
+        [
+          "ô",
+          "o"
+        ],
+        [
+          "en lốc en",
+          "n log n"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "9–18s",
+      "text": "Một phép so sánh là một lần hỏi thứ tự giữa hai phần tử: cái nào đứng trước? Dữ liệu trên hình là ví dụ dựng sẵn.",
+      "tts_text": "Một phép so sánh là một lần hỏi thứ tự giữa hai phần tử: cái nào đứng trước? Dữ liệu trên hình là ví dụ dựng sẵn.",
+      "start": 11.1,
+      "duration": 5.92,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "18–26s",
+      "text": "Insertion sort lùi từng phần tử về đúng chỗ, và dừng ngay khi gặp phần tử không lớn hơn nó. Mảng đã đúng thứ tự thì mỗi phần tử chỉ hỏi một lần: n trừ 1 phép so sánh.",
+      "tts_text": "Insertion sort lùi từng phần tử về đúng chỗ, và dừng ngay khi gặp phần tử không lớn hơn nó. Mảng đã đúng thứ tự thì mỗi phần tử chỉ hỏi một lần: en trừ một phép so sánh.",
+      "start": 17.32,
+      "duration": 8.96,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "hỏi",
+          "còn"
+        ],
+        [
+          "en",
+          "end"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "26–34s",
+      "text": "Merge sort thuần túy vẫn tốn khoảng một nửa n log n phép so sánh, kể cả khi mảng đã đúng thứ tự.",
+      "tts_text": "Merge sort thuần túy vẫn tốn khoảng một nửa en log en phép so sánh, kể cả khi mảng đã đúng thứ tự.",
+      "start": 26.58,
+      "duration": 5.12,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "túy",
+          "tùy"
+        ],
+        [
+          "en log en",
+          "nlog n"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "34–43s",
+      "text": "Giờ xáo trộn 1.000 số ngẫu nhiên. Insertion sort cần 250.099 phép so sánh, gần bằng n² chia 4. Merge sort chỉ cần 8.705.",
+      "tts_text": "Giờ xáo trộn một nghìn số ngẫu nhiên. Insertion sort cần hai trăm năm mươi nghìn không trăm chín mươi chín phép so sánh, gần bằng en bình phương chia bốn. Merge sort chỉ cần tám nghìn bảy trăm linh năm.",
+      "start": 32.0,
+      "duration": 10.08,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "43–48s",
+      "text": "Big O chỉ nói về tốc độ tăng khi n lớn, và bỏ qua hằng số.",
+      "tts_text": "Big ô chỉ nói về tốc độ tăng khi en lớn, và bỏ qua hằng số.",
+      "start": 42.38,
+      "duration": 3.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ô",
+          "o"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "hằng",
+          "hàng"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "48–56s",
+      "text": "Với dữ liệu ngẫu nhiên, merge sort trung bình ít phép so sánh hơn ngay từ n nhỏ. Insertion sort thắng nhờ dữ liệu gần đúng thứ tự.",
+      "tts_text": "Với dữ liệu ngẫu nhiên, merge sort trung bình ít phép so sánh hơn ngay từ en nhỏ. Insertion sort thắng nhờ dữ liệu gần đúng thứ tự.",
+      "start": 46.2,
+      "duration": 6.32,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "en",
+          "n"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "56–72s",
+      "text": "Nhưng số so sánh không phải mọi chi phí. Nên thư viện thật dùng lai. Timsort của Python nhận các đoạn đã đúng thứ tự có sẵn, nên mảng đã sắp xếp chỉ cần n trừ 1 phép so sánh, và dùng binary insertion sort cho đoạn ngắn. Java cũng dùng insertion sort cho phần nhỏ, với ngưỡng riêng.",
+      "tts_text": "Nhưng số so sánh không phải mọi chi phí. Nên thư viện thật dùng lai. Timsort của Python nhận các đoạn đã đúng thứ tự có sẵn, nên mảng đã sắp xếp chỉ cần en trừ một phép so sánh, và dùng binary insertion sort cho đoạn ngắn. Java cũng dùng insertion sort cho phần nhỏ, với ngưỡng riêng.",
+      "start": 52.82,
+      "duration": 16.25,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lai timsort",
+          "line team sort"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "72–80s",
+      "text": "Tóm lại: với dữ liệu ngẫu nhiên và n lớn, O(n log n) thắng. Nhưng hằng số và hình dạng dữ liệu vẫn quan trọng.",
+      "tts_text": "Tóm lại: với dữ liệu ngẫu nhiên và en lớn, ô của en lốc en thắng. Nhưng hằng số và hình dạng dữ liệu vẫn quan trọng.",
+      "start": 69.37,
+      "duration": 6.56,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "en",
+          "n"
+        ],
+        [
+          "ô",
+          "o"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "hằng",
+          "hàng"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 76.53,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

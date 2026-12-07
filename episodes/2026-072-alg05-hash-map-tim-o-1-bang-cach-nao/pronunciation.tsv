@@ -1,0 +1,22 @@
+# Từ điển riêng ALG-05: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ khi có thể (TTS đọc tiếng Anh tốt hơn phiên âm). Ghi đè từ điển chung. Chưa nghe thử.
+term	tts	status	note
+O(1)	ô của một	ear?	nhịp 6, 9
+O(n)	ô của en	ear?	nhịp 7
+1.000	một nghìn	ok	nhịp 1
+500,5	năm trăm phẩy năm	ok	nhịp 1
+khoảng 1 lần	khoảng một lần	ok	nhịp 1
+6 khoá	sáu khoá	ok	nhịp 2
+8 ô	tám ô	ok	nhịp 2
+ô 2	ô hai	ok	nhịp 4
+2 lần so sánh	hai lần so sánh	ok	nhịp 4
+collision	collision	ear?	nhịp 4; giữ nguyên chữ, nghe thử, dự phòng 'cô-li-giần'
+dog	dog	ear?	khoá ví dụ, nhịp 3-4
+owl	owl	ear?	khoá ví dụ, nhịp 4; dự phòng 'ao'
+put	put	ear?	tên hàm, nhịp 5
+get	get	ear?	tên hàm, nhịp 5
+Python	Python	ear?	giữ nguyên chữ
+dict	dict	ear?	nhịp 8; dự phòng 'đích'
+CPython	CPython	ear?	nhịp 8; dự phòng 'xi pai-thơn'
+open addressing	open addressing	ear?	nhịp 8
+list	list	ear?	nhịp 8
+# Thử 2026-12-06 (đã hoàn lại, giữ giọng cũ): dog→'đóc', owl→'áu-lơ', get→'gét' không cải thiện Whisper (tra đóc→'cha đốc', đóc và áu→'đắp vào ấu', ô gét→'o đừng s'), tổng 73,0 s. Cần chủ kênh nghe 'owl', 'dog', 'get' ở nhịp 3–5.

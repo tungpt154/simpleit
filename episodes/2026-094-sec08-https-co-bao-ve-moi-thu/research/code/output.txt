@@ -1,0 +1,10 @@
+Python 3.9.6 | LibreSSL 2.8.3 | HAS_TLSv1_3 = False
+1) default context -> SSLCertVerificationError | self signed certificate
+2) wrong hostname  -> SSLCertVerificationError | Hostname mismatch, certificate is not valid for 'example.invalid'.
+3) connected: version = TLSv1.2 | cipher = ECDHE-RSA-CHACHA20-POLY1305
+   raw subject  = ((('commonName', 'localhost'),),)
+   cert subject = {'commonName': 'localhost'} | SAN = (('DNS', 'localhost'),)
+   response body = <p>Hello <b>hi</b></p>
+   server saw    = GET /?name=<b>hi</b> HTTP/1.1
+   fixed (html.escape) = <p>Hello &lt;b&gt;hi&lt;/b&gt;</p>
+ALL ASSERTS PASSED

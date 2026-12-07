@@ -1,0 +1,172 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 73.56,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–9s",
+      "text": "Từ A sang B, đi thẳng mất 4, vòng qua C chỉ mất 3. Vậy máy tìm đường ngắn nhất thế nào? Mọi số trong video là ví dụ giả định.",
+      "tts_text": "Từ a sang bê, đi thẳng mất bốn, vòng qua xê chỉ mất ba. Vậy máy tìm đường ngắn nhất thế nào? Mọi số trong video là ví dụ giả định.",
+      "start": 0.0,
+      "duration": 7.12,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "sang bê",
+          "x b"
+        ],
+        [
+          "xê",
+          "c"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "9–18s",
+      "text": "Bản đồ được coi là đồ thị có trọng số: giao lộ là nút, đoạn đường là cạnh, trọng số là chi phí, như độ dài hay thời gian.",
+      "tts_text": "Bản đồ được coi là đồ thị có trọng số: giao lộ là nút, đoạn đường là cạnh, trọng số là chi phí, như độ dài hay thời gian.",
+      "start": 7.42,
+      "duration": 6.48,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "18–28s",
+      "text": "Dijkstra, công bố năm 1959, mở lần lượt nút có tổng chi phí từ điểm xuất phát nhỏ nhất. Ở đây thứ tự là A, C, B, D, E, đường tới E tốn 7.",
+      "tts_text": "Đây-xờ-tra, công bố năm một nghìn chín trăm năm mươi chín, mở lần lượt nút có tổng chi phí từ điểm xuất phát nhỏ nhất. Ở đây thứ tự là a, xê, bê, đê, e, đường tới e tốn bảy.",
+      "start": 14.2,
+      "duration": 9.44,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "xờ tra",
+          "sở trà"
+        ],
+        [
+          "xê bê đê",
+          "c b d"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "28–36s",
+      "text": "Trong Python, heapq giữ nút nhỏ nhất ở đầu. Nó không đổi mục tại chỗ, nên ta đẩy mục mới vào và bỏ mục cũ khi lấy ra.",
+      "tts_text": "Trong Python, híp-kiu giữ nút nhỏ nhất ở đầu. Nó không đổi mục tại chỗ, nên ta đẩy mục mới vào và bỏ mục cũ khi lấy ra.",
+      "start": 23.94,
+      "duration": 6.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "python híp kiu",
+          "payton hipkill"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "36–44s",
+      "text": "Dijkstra giả định trọng số không âm. Nhưng nó mở theo mọi hướng: lưới 10x10 không tường, đích cách 9 bước, nó mở 55 nút trên lưới này.",
+      "tts_text": "Đây-xờ-tra giả định trọng số không âm. Nhưng nó mở theo mọi hướng: lưới mười nhân mười không tường, đích cách chín bước, nó mở năm mươi lăm nút trên lưới này.",
+      "start": 30.96,
+      "duration": 7.6,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xờ tra",
+          "sờ cha"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "44–56s",
+      "text": "A thêm h, ước lượng phần đường còn lại; trên lưới này h là khoảng cách Manhattan. Nó mở nút có g cộng h nhỏ nhất. Nếu h không đánh giá quá cao, đường vẫn tối ưu. Cùng lưới đó, A mở 10 nút.",
+      "tts_text": "A thêm hát, ước lượng phần đường còn lại; trên lưới này hát là khoảng cách Manhattan. Nó mở nút có gờ cộng hát nhỏ nhất. Nếu hát không đánh giá quá cao, đường vẫn tối ưu. Cùng lưới đó, A mở mười nút.",
+      "start": 38.86,
+      "duration": 10.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "gờ",
+          "gởi"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "56–66s",
+      "text": "Có tường thì lợi giảm: Dijkstra mở 92 nút, A mở 82, con số phụ thuộc cách phá hoà. Còn h đánh giá quá cao thì A có thể trả đường tốn 10 thay vì 2.",
+      "tts_text": "Có tường thì lợi giảm: Đây-xờ-tra mở chín mươi hai nút, A mở tám mươi hai, con số phụ thuộc cách phá hoà. Còn hát đánh giá quá cao thì A có thể trả đường tốn mười thay vì hai.",
+      "start": 49.32,
+      "duration": 9.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xờ tra",
+          "sờ cha"
+        ],
+        [
+          "hát",
+          "h"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "66–73s",
+      "text": "Engine mã nguồn mở như OSRM còn thêm tiền xử lý, còn Valhalla dựa trên A, gồm cả A hai chiều.",
+      "tts_text": "Engine mã nguồn mở như ô ét a em còn thêm tiền xử lý, còn Van-ha-la dựa trên A, gồm cả A hai chiều.",
+      "start": 58.66,
+      "duration": 5.28,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mã",
+          "mãng"
+        ],
+        [
+          "ô ét a em",
+          "os am"
+        ],
+        [
+          "van ha la",
+          "vanhala"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "73–81s",
+      "text": "Tóm lại: bản đồ là đồ thị; Dijkstra mở theo chi phí tăng dần; A thêm ước lượng không quá cao để đi có hướng.",
+      "tts_text": "Tóm lại: bản đồ là đồ thị; Đây-xờ-tra mở theo chi phí tăng dần; A thêm ước lượng không quá cao để đi có hướng.",
+      "start": 64.24,
+      "duration": 5.92,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "xờ tra",
+          "sở cha"
+        ],
+        [
+          "có",
+          "cỏ"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 70.76,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

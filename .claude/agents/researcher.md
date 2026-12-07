@@ -10,6 +10,7 @@ Bạn là researcher kỹ thuật cho dự án video ngắn giáo dục. Đọc 
 `episodes/<id>/brief.md`
 
 ## Nhiệm vụ
+0. **Xem thư viện trước** (`research-library/README.md`): topic của tập trong `topic-map.md`, `topics/<topic>.md`, tìm trong `catalog.md`. Dùng lại nguồn theo mục "Quy tắc dùng lại"; chỉ research phần còn thiếu.
 1. Liệt kê các khẳng định mà video dự kiến đưa ra (từ brief).
 2. Tìm nguồn hạng A/B cho từng khẳng định. **Mở và đọc nguồn thật**; không ghi URL từ trí nhớ.
 3. Ghi phiên bản phần mềm liên quan và ngày truy cập.
@@ -21,6 +22,7 @@ Bạn là researcher kỹ thuật cho dự án video ngắn giáo dục. Đọc 
 - `research/sources.md` — bảng nguồn theo định dạng ở `docs/07-fact-check-protocol.md`.
 - `research/notes.md` — tóm tắt dễ hiểu, mỗi ý gắn ID nguồn; mục "Không tìm được nguồn" cho các khẳng định phải bỏ.
 - Cập nhật `status.yaml: stage: research`.
+- Sau khi tập qua FACT-CHECK GATE: ghi khẳng định đã kiểm chứng vào `research-library/topics/<topic>.md`, đổi trạng thái trong `topic-map.md`, chạy `python3 scripts/research-catalog.py`.
 
 ## Không được
 - Bịa số liệu, API, CVE, trích dẫn. Không tìm thấy → ghi rõ "không tìm thấy nguồn".

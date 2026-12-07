@@ -1,0 +1,24 @@
+# Từ điển riêng EXP-01: cột VO của script viết số bằng chữ số (phụ đề hiện số), TTS đọc theo cột tts. Ghi đè từ điển chung. Số khớp theo từ nguyên.
+term	tts	status	note
+req/s	request mỗi giây	ear?	chọn Q2_1 (2026-12-01)
+23,4	hai mươi ba phẩy bốn	ear?	dấu phẩy thập phân
+100	một trăm	ear?
+335	ba trăm ba mươi lăm	ear?
+330	ba trăm ba mươi	ear?
+112	một trăm mười hai	ear?
+40	bốn mươi	ear?
+44	bốn mươi bốn	ear?	"sau 44 giây" (beat 1)
+150	một trăm năm mươi	ear?	chỉ trên hình (beat 4), không trong VO
+15	mười lăm	ear?	"giây thứ 15"
+10	mười	ear?	"giây thứ 10"
+5	năm	ear?	"5 giây"
+4	bốn	ear?	"tối đa 4 lần"
+3	ba	ear?	"tối đa 3 lần"
+1	một	ear?	"1 request mỗi giây"
+client		ok	giữ nguyên cách đọc tiếng Anh (chọn C2_1, 2026-12-01)
+request	rí-quét	ear?	đã ok với ASR ở dinh-sinh nhưng cần nghe
+retry		ok	giữ nguyên cách đọc tiếng Anh (chọn T1_0, 2026-12-01)
+backoff		ok	theo series/dinh-sinh/pronunciation.tsv
+jitter		ok	theo series/dinh-sinh/pronunciation.tsv
+AWS	ây-đáp-liu-ét	ear?	đọc từng chữ cái
+circuit breaker		ok	theo series/dinh-sinh/pronunciation.tsv

@@ -1,0 +1,26 @@
+login_vulnerable
+- password='s3cret'
+  SQL: SELECT * FROM users WHERE name = 'alice' AND password = 's3cret'
+  -> True
+- password='wrong'
+  SQL: SELECT * FROM users WHERE name = 'alice' AND password = 'wrong'
+  -> False
+- password="' OR '1'='1"
+  SQL: SELECT * FROM users WHERE name = 'alice' AND password = '' OR '1'='1'
+  -> True
+- password="it's"
+  SQL: SELECT * FROM users WHERE name = 'alice' AND password = 'it's'
+  -> OperationalError: near "s": syntax error
+login_safe
+- password='s3cret'
+  SQL: SELECT * FROM users WHERE name = ? AND password = ? | params: ('alice', 's3cret')
+  -> True
+- password='wrong'
+  SQL: SELECT * FROM users WHERE name = ? AND password = ? | params: ('alice', 'wrong')
+  -> False
+- password="' OR '1'='1"
+  SQL: SELECT * FROM users WHERE name = ? AND password = ? | params: ('alice', "' OR '1'='1")
+  -> False
+- password="it's"
+  SQL: SELECT * FROM users WHERE name = ? AND password = ? | params: ('alice', "it's")
+  -> False

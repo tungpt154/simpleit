@@ -1,0 +1,7 @@
+ALG-10 · Vì sao không nên dùng số thực để tính tiền? — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; tools/fonts.sh tải từ google/fonts, không commit; giấy phép ở fonts/OFL-*.txt): Itim (Google Fonts, chữ đậm), Patrick Hand (Patrick Wagesreiter, ghi chú/code). Glyph skeleton (glyphs.json) tạo bằng tools/skeleton.py từ hai font này.
+Nhạc (sample CC0 1.0, đã đối chiếu INSTRUMENTS.md + LICENSE/readme từng thư viện của Lemo-Opuscar; không dùng mẫu CC-BY): kalimba (FreePats), cello pizzicato (VS Chamber Orchestra: Community Edition), marimba, glockenspiel, vibraphone, vibraphone bowed, harp (Versilian Community Sample Library). Ghi công gợi ý: Samples (CC0): FreePats project, VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library.
+Âm thanh khác: foley nét bút, whoosh tổng hợp bằng code (core/audio/sfx.py + video/mix.py), không dùng file ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: research/code/money_demo.py + snippet.py → video/tools/make_onscreen.py (assert) → onscreen.json.
+Phong cách: Lemo-Opuscar, style sketchnote (STYLE.md của thư viện); engine.js/film.js viết lại cho khổ dọc từ cấu trúc demo.

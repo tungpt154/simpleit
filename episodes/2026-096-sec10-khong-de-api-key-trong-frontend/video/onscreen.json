@@ -1,0 +1,32 @@
+{
+ "code_bad": [
+  "const API_KEY =",
+  "  \"demo-key-7f3a9c21\";",
+  "fetch(url, {headers: {",
+  "  Authorization:",
+  "    \"Bearer \" + API_KEY",
+  "}});"
+ ],
+ "code_good": [
+  "key = os.environ[",
+  "  \"DEMO_API_KEY\"]",
+  "up = call(key, question)",
+  "return up[\"answer\"]"
+ ],
+ "code_regex": [
+  "import re",
+  "re.findall(",
+  "  r\"demo-key-[0-9a-f]{8}\",",
+  "  bundle)"
+ ],
+ "res_regex": "['demo-key-7f3a9c21']",
+ "res_good": "[GOOD] key trong bundle: []",
+ "res_codes": "[200, 200, 200, 429]",
+ "codes": [
+  200,
+  200,
+  200,
+  429
+ ],
+ "key": "demo-key-7f3a9c21"
+}

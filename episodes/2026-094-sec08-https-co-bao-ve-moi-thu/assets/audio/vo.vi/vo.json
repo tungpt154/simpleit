@@ -1,0 +1,156 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 66.46,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–9s",
+      "text": "Kết nối này được bảo vệ bằng TLS. Vậy mà ứng dụng vẫn in nguyên đoạn HTML người dùng gửi lên. Ví dụ minh hoạ, chạy trên máy mình.",
+      "tts_text": "Kết nối này được bảo vệ bằng T L S. Vậy mà ứng dụng vẫn in nguyên đoạn H T M L người dùng gửi lên. Ví dụ minh hoạ, chạy trên máy mình.",
+      "start": 0.0,
+      "duration": 7.12,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "t l s",
+          "tls"
+        ],
+        [
+          "h t m l",
+          "html"
+        ],
+        [
+          "minh",
+          "mình"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "9–19s",
+      "text": "HTTPS là HTTP gửi qua kết nối được TLS bảo vệ. Theo RFC 9846, TLS được thiết kế để ngăn nghe lén, sửa đổi và giả mạo thông điệp.",
+      "tts_text": "H T T P S là H T T P gửi qua kết nối được T L S bảo vệ. Theo RFC chín tám bốn sáu, T L S được thiết kế để ngăn nghe lén, sửa đổi và giả mạo thông điệp.",
+      "start": 7.42,
+      "duration": 9.28,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "h t t p",
+          "httf"
+        ],
+        [
+          "h t t p gửi",
+          "httf"
+        ],
+        [
+          "t l s",
+          "tls"
+        ],
+        [
+          "lén",
+          "len"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "19–27s",
+      "text": "Trên web, máy chủ chứng minh danh tính bằng chứng chỉ mà trình duyệt tin. Sai tên miền thì thường bị báo lỗi chứng chỉ.",
+      "tts_text": "Trên web, máy chủ chứng minh danh tính bằng chứng chỉ mà trình duyệt tin. Sai tên miền thì thường bị báo lỗi chứng chỉ.",
+      "start": 17.0,
+      "duration": 5.76,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 4,
+      "planned": "27–39s",
+      "text": "Nhưng chứng chỉ xác thực tên miền chỉ xác nhận khoá công khai thuộc về một tên miền. Let's Encrypt viết rằng nó không nói gì về nội dung trang hay người điều hành.",
+      "tts_text": "Nhưng chứng chỉ xác thực tên miền chỉ xác nhận khoá công khai thuộc về một tên miền. Let's Encrypt viết rằng nó không nói gì về nội dung trang hay người điều hành.",
+      "start": 23.06,
+      "duration": 8.16,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "39–49s",
+      "text": "Dữ liệu chỉ được bảo vệ trên đường đi. Tới hai đầu của kết nối, nó ở dạng rõ: máy chủ nhận đúng chuỗi người dùng gửi.",
+      "tts_text": "Dữ liệu chỉ được bảo vệ trên đường đi. Tới hai đầu của kết nối, nó ở dạng rõ: máy chủ nhận đúng chuỗi người dùng gửi.",
+      "start": 31.52,
+      "duration": 6.08,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "tới",
+          "tơi"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "49–60s",
+      "text": "Vì thế lỗi nằm ở ứng dụng vẫn còn. Từ định nghĩa và ví dụ vừa chạy, có thể suy ra: XSS, thiếu kiểm quyền nằm ngoài phạm vi HTTPS.",
+      "tts_text": "Vì thế lỗi nằm ở ứng dụng vẫn còn. Từ định nghĩa và ví dụ vừa chạy, có thể suy ra: XSS, thiếu kiểm quyền nằm ngoài phạm vi H T T P S.",
+      "start": 37.9,
+      "duration": 7.92,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "h t t p s",
+          "htt fs"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "60–69s",
+      "text": "Cách sửa nằm trong ứng dụng: chuyển ký tự đặc biệt thành văn bản thường trước khi in ra thân trang HTML, như trong tập về XSS.",
+      "tts_text": "Cách sửa nằm trong ứng dụng: chuyển ký tự đặc biệt thành văn bản thường trước khi in ra thân trang H T M L, như trong tập về XSS.",
+      "start": 46.12,
+      "duration": 7.44,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "chuyển",
+          "truyền"
+        ],
+        [
+          "h t m l",
+          "html"
+        ],
+        [
+          "về xss",
+          "vxss"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "69–81s",
+      "text": "Tóm lại, HTTPS bảo vệ đường truyền. Nó không sửa lỗi ứng dụng và không tự cho biết trang web đáng tin. Theo mình, thấy ổ khoá thì chỉ nên hiểu là kết nối được bảo vệ.",
+      "tts_text": "Tóm lại, H T T P S bảo vệ đường truyền. Nó không sửa lỗi ứng dụng và không tự cho biết trang web đáng tin. Theo mình, thấy ổ khoá thì chỉ nên hiểu là kết nối được bảo vệ.",
+      "start": 53.86,
+      "duration": 9.2,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "h t t p s",
+          "htt fiat"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 63.66,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "hook_title_1": "Authentication",
+ "hook_title_2": "Authorization",
+ "hook_tag": "Demo · dữ liệu giả",
+ "a_title": "Authentication", "a_sub": "bạn là ai?", "b_title": "Authorization", "b_sub": "bạn được làm gì?",
+ "step_1": "1", "step_2": "2", "arrow_tag": "thông thường", "src_line": "NIST · OWASP",
+ "demo_note_1": "Dữ liệu giả", "demo_note_2": "password plain text chỉ vì là đồ chơi",
+ "stamp_bad": "thiếu kiểm quyền", "demo_tag": "dữ liệu giả",
+ "code_good_head": "quy tắc của demo", "deny_tag": "deny by default", "src_owasp": "OWASP",
+ "tag_401": "401: chưa xác thực được", "tag_403": "403: đã hiểu, từ chối",
+ "client_box": "Client (giao diện giả)", "server_box": "Server", "req_tag": "request", "btn_tag": "Xem",
+ "rule_1": "Kiểm quyền ở server", "rule_2": "mỗi request",
+ "note_1": "Ẩn nút = chỉ cải thiện UX", "note_2": "không được là thứ quyết định", "note_3": "client dễ bị vượt qua",
+ "owasp_head": "OWASP Top 10:2025", "owasp_item": "A01 Broken Access Control", "owasp_rank": "hạng 1",
+ "verdict_authn": "Authentication: bạn là ai", "verdict_authz": "Authorization: bạn được làm gì",
+ "opinion_1": "Theo mình: mỗi lần đọc dữ liệu,", "opinion_2": "hỏi 'user này có quyền không?'",
+ "outro_1": "Follow kênh và ấn thích", "outro_2": "để không bỏ lỡ video mới!", "tts_label": "Giọng đọc tạo bằng TTS (AI)"
+}

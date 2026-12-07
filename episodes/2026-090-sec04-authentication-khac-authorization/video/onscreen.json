@@ -1,0 +1,47 @@
+{
+ "code_login": [
+  "def login(name, pw):",
+  "  u = USERS.get(name)",
+  "  if u and u[0] == pw:",
+  "    return (name, u[1])",
+  "  return None"
+ ],
+ "code_bad": [
+  "def get_doc_sai(user, i):",
+  "  return DOCS[i][1]"
+ ],
+ "code_good": [
+  "def get_doc(user, i):",
+  "  owner, text = DOCS[i]",
+  "  if user[0] == owner:",
+  "    return text",
+  "  if user[1] == \"admin\":",
+  "    return text",
+  "  raise PermissionError"
+ ],
+ "slip_login_ok": [
+  "login an -> ('an', 'user')"
+ ],
+ "slip_login_bad": [
+  "login an, sai pw -> None"
+ ],
+ "hook_slip": [
+  "login an -> ('an', 'user')",
+  "get_doc_sai(an,2)",
+  "  -> ghi chu Binh"
+ ],
+ "slip_bad": [
+  "get_doc_sai(an,2)",
+  "  -> ghi chu Binh"
+ ],
+ "slip_good": [
+  "get_doc(an,2)",
+  "  -> PermissionError"
+ ],
+ "slip_401": [
+  "handle sai pw -> 401"
+ ],
+ "slip_403": [
+  "handle an, doc 2 -> 403"
+ ]
+}

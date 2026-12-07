@@ -1,0 +1,8 @@
+1 Có 1 triệu điểm số, bạn chỉ cần 10 điểm cao nhất. Có phải sắp xếp cả 1 triệu điểm không? Không nhất thiết. Dữ liệu đều là ví dụ giả định.
+2 Ví dụ nhỏ 8 điểm lấy 3 điểm cao nhất, sắp xếp cả danh sách tốn khoảng n lớp n khi ca nhỏ giữ nhóm ca điểm cao nhất đang thấy so mỗi điểm mới với người yếu nhất trong nhóm.
+3 MINHIP luôn để phần từ nhỏ nhất ở gốc, tức HIP 0, HIP Q của Python là MINHIP, giữ 3 điểm cao nhất thì dùng MINHIP cỡ 3.
+4 Chạy thử 3 điểm đầu vào thẳng. Điểm 88 lớn hơn hiếp 0 nên thay vào, 64 và 95 cũng thay, còn 30 và 77 nhỏ hơn hiếp 0 bị bỏ ngay. Kết quả 95, 91, 88.
+5 Hiếp chỉ có ca phần tử nên mỗi lần chỉnh tốn khoảng lo ca, với nơi phần tử suy ra tổng tối đa khoảng n lo ca so với n loc n khi sắp xếp hết. Một lần chạy thử với 100 .000 điểm ngẫu nhiên, ca bằng 10 chỉ 131 điểm vào hiếp. Dữ liệu tăng dần thì cả nơ điểm đều vào.
+6 Hai lưu ý, HIP không chỉ là điểm thấp nhất trong nhóm, không phải danh sách đã sắp xếp, muốn có thứ tự xót cao phần tử cuối. Điểm trùng trong topo thì có thể cần bộ đếm phá hòa.
+7 Hiếp không phải lúc nào cũng thắng. Theo mình, khi nơi nhỏ hoặc ca gần n, sót tịt cần đủ dùng. Tóm lại, cần ca phần tử lớn nhất mà ca nhỏ, hãy giữ min hiếp cỡ ca.
+8 Follow kênh và ấn thích để không bỏ lỡ video mới.

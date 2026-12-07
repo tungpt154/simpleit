@@ -1,0 +1,16 @@
+id: 2026-065-it01-go-url-roi-enter-chuyen-gi-xay-ra
+title: "Gõ URL rồi Enter: chuyện gì xảy ra?"
+pillar: IT            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: explainer            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi]
+stage: production           # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-11-30
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

@@ -1,0 +1,11 @@
+login('an','pw-an')            -> {'name': 'an', 'role': 'user'}
+login('an','sai')              -> None
+get_doc_no_authz(an, 2)        -> ghi chu cua Binh
+get_doc(an, 2)                 -> PermissionError: forbidden
+get_doc(an, 1)                 -> ghi chu cua An
+get_doc(chi[admin], 2)         -> ghi chu cua Binh
+handle(sai mat khau)           -> 401
+handle(an dung, doc cua binh)  -> 403
+handle(an dung, doc cua an)    -> 200
+handle(an dung, doc khong co)  -> 404
+ALL ASSERTS PASSED

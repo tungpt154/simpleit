@@ -1,0 +1,213 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 85.56,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–7s",
+      "text": "Mật khẩu sai, nhưng vẫn đăng nhập được, chỉ vì một chuỗi gõ vào ô mật khẩu. Đây là demo trên dữ liệu mô phỏng, và lỗi này có tên: SQL Injection.",
+      "tts_text": "Mật khẩu sai, nhưng vẫn đăng nhập được, chỉ vì một chuỗi gõ vào ô mật khẩu. Đây là đe mô trên dữ liệu mô phỏng, và lỗi này có tên: ét kiu eo in giếc sần.",
+      "start": 0.0,
+      "duration": 8.08,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "đăng",
+          "đang"
+        ],
+        [
+          "đe mô",
+          "demo"
+        ],
+        [
+          "ét kiu eo in giếc sần",
+          "sql injection"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "7–15s",
+      "text": "Bảng users mô phỏng chỉ có một tài khoản: alice, với mật khẩu mô phỏng. Hàm đăng nhập ghép tên và mật khẩu thẳng vào câu SQL bằng f-string. Nhập đúng thì True, nhập sai thì False.",
+      "tts_text": "Bảng diu dờ mô phỏng chỉ có một tài khoản: a lít, với mật khẩu mô phỏng. Hàm đăng nhập ghép tên và mật khẩu thẳng vào câu ét kiu eo bằng ép string. Nhập đúng thì tru, nhập sai thì False.",
+      "start": 8.38,
+      "duration": 10.0,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "diu dờ",
+          "user"
+        ],
+        [
+          "a lít",
+          "alit"
+        ],
+        [
+          "đăng",
+          "đang"
+        ],
+        [
+          "ét kiu eo",
+          "sql"
+        ],
+        [
+          "ép string",
+          "fstring"
+        ],
+        [
+          "tru",
+          "true"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "15–21s",
+      "text": "Giờ gõ vào ô mật khẩu chuỗi sách giáo khoa này, trên bảng dữ liệu mô phỏng. Kết quả vẫn là True, dù không biết mật khẩu.",
+      "tts_text": "Giờ gõ vào ô mật khẩu chuỗi sách giáo khoa này, trên bảng dữ liệu mô phỏng. Kết quả vẫn là tru, dù không biết mật khẩu.",
+      "start": 18.68,
+      "duration": 6.24,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "giáo",
+          "giả"
+        ],
+        [
+          "phỏng",
+          "phòng"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "21–28s",
+      "text": "Vì sao? Dấu nháy đóng chuỗi mật khẩu quá sớm, phần còn lại thành một vế OR luôn đúng, nên cả điều kiện đúng. Chuỗi mình gõ không còn là dữ liệu: nó bị hiểu thành câu lệnh.",
+      "tts_text": "Vì sao? Dấu nháy đóng chuỗi mật khẩu quá sớm, phần còn lại thành một vế o luôn đúng, nên cả điều kiện đúng. Chuỗi mình gõ không còn là dữ liệu: nó bị hiểu thành câu lệnh.",
+      "start": 26.22,
+      "duration": 9.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nháy",
+          "nhái"
+        ],
+        [
+          "vế o",
+          "vo"
+        ],
+        [
+          "gõ",
+          "có"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "28–35s",
+      "text": "Chỉ một dấu nháy đơn, như trong chữ it's, cũng làm câu lệnh lỗi cú pháp, vì nó đóng chuỗi sớm. Nghĩa là dữ liệu đang quyết định hình dạng câu lệnh.",
+      "tts_text": "Chỉ một dấu nháy đơn, như trong chữ its, cũng làm câu lệnh lỗi cú pháp, vì nó đóng chuỗi sớm. Nghĩa là dữ liệu đang quyết định hình dạng câu lệnh.",
+      "start": 35.56,
+      "duration": 7.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nháy",
+          "nhái"
+        ],
+        [
+          "its",
+          "ít"
+        ],
+        [
+          "cú",
+          "cứu"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "35–42s",
+      "text": "Trong Python, cách phòng chính là truy vấn có tham số. Sửa lại: viết dấu hỏi chấm thay chỗ giá trị, rồi truyền tên và mật khẩu riêng, ở đối số thứ hai.",
+      "tts_text": "Trong pai thon, cách phòng chính là truy vấn có tham số. Sửa lại: viết dấu hỏi chấm thay chỗ giá trị, rồi truyền tên và mật khẩu riêng, ở đối số thứ hai.",
+      "start": 44.06,
+      "duration": 8.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "pai thon",
+          "python"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "42–51s",
+      "text": "Chạy lại đúng chuỗi đó, kết quả là False. Dấu nháy giờ chỉ là một ký tự trong mật khẩu. Cấu trúc câu lệnh được định nghĩa riêng, giá trị được gắn vào sau, nên chỉ được coi là dữ liệu.",
+      "tts_text": "Chạy lại đúng chuỗi đó, kết quả là False. Dấu nháy giờ chỉ là một ký tự trong mật khẩu. Cấu trúc câu lệnh được định nghĩa riêng, giá trị được gắn vào sau, nên chỉ được coi là dữ liệu.",
+      "start": 52.36,
+      "duration": 9.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "tự",
+          "tư"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "51–59s",
+      "text": "Đừng chỉ dựa vào việc escape ký tự thủ công: theo MITRE, nó có thể giúp nhưng không làm ứng dụng an toàn. Tham số hoá chặn dữ liệu đổi cú pháp, nhưng không quyết định ai được truy cập.",
+      "tts_text": "Đừng chỉ dựa vào việc ét kếp ký tự thủ công: theo MITRE, nó có thể giúp nhưng không làm ứng dụng an toàn. Tham số hoá chặn dữ liệu đổi cú pháp, nhưng không quyết định ai được truy cập.",
+      "start": 62.02,
+      "duration": 9.92,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "ét kếp ký",
+          "escape khí"
+        ],
+        [
+          "mitre",
+          "mitge"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "59–68s",
+      "text": "Tóm lại: đừng nối dữ liệu người dùng vào câu SQL. Tài liệu Python nói rõ: luôn dùng placeholder thay vì định dạng chuỗi. Theo mình, hãy tập thói quen đó từ truy vấn đầu tiên.",
+      "tts_text": "Tóm lại: đừng nối dữ liệu người dùng vào câu ét kiu eo. Tài liệu pai thon nói rõ: luôn dùng place holder thay vì định dạng chuỗi. Theo mình, hãy tập thói quen đó từ truy vấn đầu tiên.",
+      "start": 72.24,
+      "duration": 9.92,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ét kiu eo tài",
+          "sql bài"
+        ],
+        [
+          "pai thon",
+          "python"
+        ],
+        [
+          "place holder",
+          "placeholder"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 82.76,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

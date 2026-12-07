@@ -1,0 +1,6 @@
+# Từ điển riêng SEC-07: TTS đọc theo cột tts; từ tiếng Anh giữ chữ Latin trừ khi Whisper-en FAIL (kiểm 2026-12-07). Khớp cụm dài trước.
+term	tts	status	note
+JWT	jay double-u tee	ear?	ASR-en: "JWT" FAIL (JVCapti), "J W T" FAIL, "jot" FAIL, "jay double-u tee" PASS, "jay dub tee" PASS; chọn "jay double-u tee", dùng nhất quán mọi lần; NGHE
+OWASP	oh wasp	ear?	ASR-en: mọi biến thể FAIL ("OWASP", "O W A S P", "O wasp", "oh wass p"); "oh wasp" nghe ra "OWASD" (gần nhất, không có biến thể PASS); ƯU TIÊN NGHE
+token	token	ear?	ASR-en PASS
+Python	Python	ear?	ASR-en PASS

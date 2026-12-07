@@ -1,0 +1,189 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 75.34,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–9s",
+      "text": "Có 1 triệu điểm số, bạn chỉ cần 10 điểm cao nhất. Có phải sắp xếp cả 1 triệu điểm không? Không nhất thiết. Dữ liệu đều là ví dụ giả định.",
+      "tts_text": "Có một triệu điểm số, bạn chỉ cần mười điểm cao nhất. Có phải sắp xếp cả một triệu điểm không? Không nhất thiết. Dữ liệu đều là ví dụ giả định.",
+      "start": 0.0,
+      "duration": 7.36,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "9–22s",
+      "text": "Ví dụ nhỏ: 8 điểm, lấy 3 điểm cao nhất. Sắp xếp cả danh sách tốn khoảng n log n. Khi k nhỏ, giữ nhóm k điểm cao nhất đang thấy, so mỗi điểm mới với người yếu nhất trong nhóm.",
+      "tts_text": "Ví dụ nhỏ: tám điểm, lấy ba điểm cao nhất. Sắp xếp cả danh sách tốn khoảng en lốc en. Khi k nhỏ, giữ nhóm k điểm cao nhất đang thấy, so mỗi điểm mới với người yếu nhất trong nhóm.",
+      "start": 7.66,
+      "duration": 9.52,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "en lốc en",
+          "n lớp n"
+        ],
+        [
+          "k",
+          "ca"
+        ],
+        [
+          "k",
+          "ca"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "22–30s",
+      "text": "Min-heap luôn để phần tử nhỏ nhất ở gốc, tức heap[0]. heapq của Python là min-heap. Giữ 3 điểm cao nhất thì dùng min-heap cỡ 3.",
+      "tts_text": "min híp luôn để phần tử nhỏ nhất ở gốc, tức híp không. híp kiu của Python là min híp. Giữ ba điểm cao nhất thì dùng min híp cỡ ba.",
+      "start": 17.48,
+      "duration": 6.88,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "min híp",
+          "minhip"
+        ],
+        [
+          "min híp",
+          "minhip"
+        ],
+        [
+          "min híp",
+          "minhip"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "30–41s",
+      "text": "Chạy thử. Ba điểm đầu vào thẳng. Điểm 88 lớn hơn heap[0], nên thay vào. 64 và 95 cũng thay. Còn 30 và 77 nhỏ hơn heap[0], bị bỏ ngay. Kết quả: 95, 91, 88.",
+      "tts_text": "Chạy thử. Ba điểm đầu vào thẳng. Điểm tám mươi tám lớn hơn híp không, nên thay vào. sáu mươi bốn và chín mươi lăm cũng thay. Còn ba mươi và bảy mươi bảy nhỏ hơn híp không, bị bỏ ngay. Kết quả: chín mươi lăm, chín mươi mốt, tám mươi tám.",
+      "start": 24.66,
+      "duration": 11.44,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "41–59s",
+      "text": "Heap chỉ có k phần tử, nên mỗi lần chỉnh tốn khoảng log k. Với n phần tử, suy ra tổng tối đa khoảng n log k, so với n log n khi sắp xếp hết. Một lần chạy thử với 100000 điểm ngẫu nhiên, k bằng 10: chỉ 131 điểm vào heap. Dữ liệu tăng dần thì cả n điểm đều vào.",
+      "tts_text": "híp chỉ có k phần tử, nên mỗi lần chỉnh tốn khoảng log k. Với n phần tử, suy ra tổng tối đa khoảng en lốc ca, so với en lốc en khi sắp xếp hết. Một lần chạy thử với một trăm nghìn điểm ngẫu nhiên, ca bằng mười: chỉ một trăm ba mươi mốt điểm vào híp. Dữ liệu tăng dần thì cả n điểm đều vào.",
+      "start": 36.4,
+      "duration": 16.22,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "híp",
+          "hiếp"
+        ],
+        [
+          "k",
+          "ca"
+        ],
+        [
+          "log k",
+          "lo ca"
+        ],
+        [
+          "n",
+          "nơi"
+        ],
+        [
+          "en lốc",
+          "n lo"
+        ],
+        [
+          "en lốc en",
+          "n loc n"
+        ],
+        [
+          "híp",
+          "hiếp"
+        ],
+        [
+          "n",
+          "nơ"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "59–71s",
+      "text": "Hai lưu ý. heap[0] chỉ là điểm thấp nhất trong nhóm, không phải danh sách đã sắp xếp: muốn có thứ tự, sort k phần tử cuối. Điểm trùng trong tuple thì có thể cần bộ đếm phá hoà.",
+      "tts_text": "Hai lưu ý. híp không chỉ là điểm thấp nhất trong nhóm, không phải danh sách đã sắp xếp: muốn có thứ tự, sót k phần tử cuối. Điểm trùng trong tấp-pồ thì có thể cần bộ đếm phá hoà.",
+      "start": 52.92,
+      "duration": 9.68,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "híp",
+          "hip"
+        ],
+        [
+          "sót k",
+          "xót cao"
+        ],
+        [
+          "tấp pồ",
+          "tuất bồ"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "71–81s",
+      "text": "Heap không phải lúc nào cũng thắng. Theo mình, khi n nhỏ hoặc k gần n, sorted() thường đủ dùng. Tóm lại: cần k phần tử lớn nhất mà k nhỏ, hãy giữ min-heap cỡ k.",
+      "tts_text": "híp không phải lúc nào cũng thắng. Theo mình, khi n nhỏ hoặc ca gần en, sót-tịt thường đủ dùng. Tóm lại: cần k phần tử lớn nhất mà k nhỏ, hãy giữ min híp cỡ ca.",
+      "start": 62.9,
+      "duration": 9.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "híp",
+          "hiếp"
+        ],
+        [
+          "n",
+          "nơi"
+        ],
+        [
+          "en",
+          "n"
+        ],
+        [
+          "thường",
+          "cần"
+        ],
+        [
+          "k",
+          "ca"
+        ],
+        [
+          "k",
+          "ca"
+        ],
+        [
+          "híp",
+          "hiếp"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 72.54,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

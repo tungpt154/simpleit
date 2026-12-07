@@ -1,0 +1,10 @@
+SYS-01 · Khi nào KHÔNG nên dùng Microservices? — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tải bằng tools/fonts.sh, không commit):
+  Baloo 2 — Ek Type (Indian Type Foundry) — https://github.com/google/fonts/tree/main/ofl/baloo2
+  (Fredoka của style gốc không có chữ Việt nên dùng Baloo 2: chữ tròn, nét dày, có đủ dấu tiếng Việt.)
+Sample nhạc: VCSL — Versilian Community Sample Library, Versilian Studios (CC0 1.0) — https://github.com/sgossner/VCSL : marimba, xylophone, glockenspiel, vibraphone
+Âm thanh khác (trống, bass, kèn, foley, nền): tổng hợp bằng code (numpy), không dùng file bên ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (người dùng xác nhận được phép dùng, 2026-11-27).
+Bộ vẽ: viết lại cho canvas 2D theo ngữ pháp của style game-show trong thư viện Lemo-Opuscar (bean, burst, judge, stripes/dots/rays); không chép mã demo.
+Nhân vật "Monolith", "Microservices" và các đồ vật là hình vẽ gốc, không đại diện công ty hay sản phẩm nào.

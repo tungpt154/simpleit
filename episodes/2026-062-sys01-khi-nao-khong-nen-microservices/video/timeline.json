@@ -1,0 +1,369 @@
+{
+ "dur": 88.3,
+ "bpm": 120,
+ "beat": 0.5,
+ "s16": 0.125,
+ "K": {
+  "b1_12": 1.5,
+  "b1_goi": 2.875,
+  "b1_qua": 3.5,
+  "b1_loi": 4.25,
+  "b1_khoan": 5.25,
+  "b2_micro": 6.5,
+  "b2_moi": 9.625,
+  "b2_goi": 11.5,
+  "b2_loiich": 12.875,
+  "b2_trienkhai": 13.75,
+  "b3_gia": 14.875,
+  "b3_goi": 15.5,
+  "b3_dulieu": 17.75,
+  "b3_vanhanh": 19.125,
+  "b3_log": 21.0,
+  "b3_choi": 24.0,
+  "b3_bon": 24.25,
+  "b3_phanquyet": 25.125,
+  "b3_rutra": 26.0,
+  "b4_vong": 27.375,
+  "b4_doi": 28.25,
+  "b4_tailieu": 29.625,
+  "b4_vanhoa": 31.5,
+  "b4_trienkhai": 33.375,
+  "b4_giamsat": 34.0,
+  "b4_neu": 35.25,
+  "b4_theomink": 36.125,
+  "b4_chuanen": 36.75,
+  "b5_vong": 37.5,
+  "b5_chuahieu": 38.125,
+  "b5_ranhgioi": 39.625,
+  "b5_fowler": 41.75,
+  "b5_chuyen": 42.625,
+  "b5_khohon": 43.625,
+  "b5_theomink": 45.5,
+  "b5_chuanen": 45.875,
+  "b6_vong": 46.75,
+  "b6_sanpham": 47.375,
+  "b6_chuachac": 47.875,
+  "b6_ykien": 49.375,
+  "b6_fowler": 51.0,
+  "b6_monolith": 52.125,
+  "b6_chuatn": 53.0,
+  "b7_vong": 54.625,
+  "b7_mien": 55.5,
+  "b7_thaydoi": 56.75,
+  "b7_doidu": 57.375,
+  "b7_theobang": 58.75,
+  "b7_hop": 60.5,
+  "b7_theomink": 62.25,
+  "b7_nencannhac": 62.875,
+  "b8_chuachac": 63.75,
+  "b8_fowler": 64.75,
+  "b8_monolith": 66.0,
+  "b8_module": 66.625,
+  "b8_theomink": 68.25,
+  "b8_khongdb": 68.875,
+  "b8_tachsau": 69.25,
+  "b8_giu": 70.5,
+  "b9_tailieu": 73.125,
+  "b9_moi": 75.25,
+  "b9_cahe": 77.0,
+  "b9_soVoi": 78.0,
+  "b9_theomink": 79.625,
+  "b9_khongte": 81.0,
+  "b9_dungcho": 81.875,
+  "b9_saicho": 83.0,
+  "beat1": 0.0,
+  "beat1_end": 6.16,
+  "beat2": 6.46,
+  "beat2_end": 14.54,
+  "beat3": 14.84,
+  "beat3_end": 27.08,
+  "beat4": 27.38,
+  "beat4_end": 37.22,
+  "beat5": 37.52,
+  "beat5_end": 46.48,
+  "beat6": 46.78,
+  "beat6_end": 54.3,
+  "beat7": 54.6,
+  "beat7_end": 63.48,
+  "beat8": 63.78,
+  "beat8_end": 72.26,
+  "beat9": 73.16,
+  "beat9_end": 83.8,
+  "beat10": 84.4,
+  "beat10_end": 87.2
+ },
+ "scenes": {
+  "s1": 0.0,
+  "s2": 6.5,
+  "s3": 14.5,
+  "s4": 27.25,
+  "s5": 37.5,
+  "s6": 46.5,
+  "s7": 54.5,
+  "s8": 63.5,
+  "s9": 72.5,
+  "s10": 84.5
+ },
+ "cues": [
+  {
+   "t0": 0.05,
+   "text": "Giả sử một app nhỏ bị\ntách thành 12 service.",
+   "beat": 1,
+   "t1": 2.292,
+   "burn": true
+  },
+  {
+   "t0": 2.292,
+   "text": "Gọi hàm giờ thành\ngọi qua mạng, và",
+   "beat": 1,
+   "t1": 4.12,
+   "burn": true
+  },
+  {
+   "t0": 4.12,
+   "text": "lỗi nằm ở đâu, rất khó lần ra.",
+   "beat": 1,
+   "t1": 6.51,
+   "burn": true
+  },
+  {
+   "t0": 6.51,
+   "text": "Microservices là chia ứng\ndụng thành các service nhỏ,",
+   "beat": 2,
+   "t1": 9.64,
+   "burn": true
+  },
+  {
+   "t0": 9.64,
+   "text": "mỗi service chạy tiến trình\nriêng, gọi nhau qua API.",
+   "beat": 2,
+   "t1": 12.285,
+   "burn": true
+  },
+  {
+   "t0": 12.285,
+   "text": "Lợi ích có thật:\ntriển khai độc lập.",
+   "beat": 2,
+   "t1": 14.89,
+   "burn": true
+  },
+  {
+   "t0": 14.89,
+   "text": "Cái giá: gọi qua mạng tốn\nhơn gọi hàm và có thể lỗi,",
+   "beat": 3,
+   "t1": 17.92,
+   "burn": true
+  },
+  {
+   "t0": 17.92,
+   "text": "dữ liệu khó nhất quán, phải\nvận hành nhiều thành phần.",
+   "beat": 3,
+   "t1": 20.544,
+   "burn": true
+  },
+  {
+   "t0": 20.544,
+   "text": "Log một yêu cầu rải ở nhiều\nservice, phải ghép lại.",
+   "beat": 3,
+   "t1": 23.24,
+   "burn": true
+  },
+  {
+   "t0": 23.24,
+   "text": "Mình chơi bốn vòng\nnhé, phán quyết là",
+   "beat": 3,
+   "t1": 25.12,
+   "burn": true
+  },
+  {
+   "t0": 25.12,
+   "text": "cách mình rút ra\ntừ các tài liệu.",
+   "beat": 3,
+   "t1": 27.43,
+   "burn": true
+  },
+  {
+   "t0": 27.43,
+   "text": "Vòng 1: đội chưa\nquen hệ phân tán.",
+   "beat": 4,
+   "t1": 29.6,
+   "burn": true
+  },
+  {
+   "t0": 29.6,
+   "text": "Tài liệu kiến trúc\ncủa hãng cloud nói:",
+   "beat": 4,
+   "t1": 31.48,
+   "burn": true
+  },
+  {
+   "t0": 31.48,
+   "text": "cần văn hoá DevOps\ntrưởng thành, gồm cả",
+   "beat": 4,
+   "t1": 33.38,
+   "burn": true
+  },
+  {
+   "t0": 33.38,
+   "text": "triển khai và giám\nsát hệ thống tốt.",
+   "beat": 4,
+   "t1": 35.24,
+   "burn": true
+  },
+  {
+   "t0": 35.24,
+   "text": "Nếu chưa có,\ntheo mình: chưa nên!",
+   "beat": 4,
+   "t1": 37.57,
+   "burn": true
+  },
+  {
+   "t0": 37.57,
+   "text": "Vòng 2: chưa hiểu\nrõ nghiệp vụ.",
+   "beat": 5,
+   "t1": 39.564,
+   "burn": true
+  },
+  {
+   "t0": 39.564,
+   "text": "Ranh giới service dễ\nlệch, và theo Fowler,",
+   "beat": 5,
+   "t1": 42.5,
+   "burn": true
+  },
+  {
+   "t0": 42.5,
+   "text": "chuyển chức năng\ngiữa service khó hơn",
+   "beat": 5,
+   "t1": 44.3,
+   "burn": true
+  },
+  {
+   "t0": 44.3,
+   "text": "nhiều so với monolith.\nTheo mình: chưa nên!",
+   "beat": 5,
+   "t1": 46.83,
+   "burn": true
+  },
+  {
+   "t0": 46.83,
+   "text": "Vòng 3: sản phẩm mới,\nchưa chắc có người dùng.",
+   "beat": 6,
+   "t1": 49.34,
+   "burn": true
+  },
+  {
+   "t0": 49.34,
+   "text": "Đây là ý kiến, không phải\nđịnh luật: Fowler khuyên bắt",
+   "beat": 6,
+   "t1": 51.74,
+   "burn": true
+  },
+  {
+   "t0": 51.74,
+   "text": "đầu bằng monolith, dù giới\nkiến trúc chưa thống nhất.",
+   "beat": 6,
+   "t1": 54.65,
+   "burn": true
+  },
+  {
+   "t0": 54.65,
+   "text": "Vòng 4: domain\nnghiệp vụ phức tạp,",
+   "beat": 7,
+   "t1": 56.529,
+   "burn": true
+  },
+  {
+   "t0": 56.529,
+   "text": "thay đổi thường xuyên,\nđội đủ năng lực vận hành.",
+   "beat": 7,
+   "t1": 59.36,
+   "burn": true
+  },
+  {
+   "t0": 59.36,
+   "text": "Theo bảng chọn kiến\ntrúc của hãng cloud,",
+   "beat": 7,
+   "t1": 61.4,
+   "burn": true
+  },
+  {
+   "t0": 61.4,
+   "text": "microservices hợp.\nTheo mình: nên cân nhắc!",
+   "beat": 7,
+   "t1": 63.83,
+   "burn": true
+  },
+  {
+   "t0": 63.83,
+   "text": "Chưa chắc? Fowler gợi ý:",
+   "beat": 8,
+   "t1": 65.63,
+   "burn": true
+  },
+  {
+   "t0": 65.63,
+   "text": "vẫn một monolith,\nnhưng chia module rõ ràng.",
+   "beat": 8,
+   "t1": 68.18,
+   "burn": true
+  },
+  {
+   "t0": 68.18,
+   "text": "Theo mình, cách này không\nđảm bảo tách sau sẽ dễ,",
+   "beat": 8,
+   "t1": 70.4,
+   "burn": true
+  },
+  {
+   "t0": 70.4,
+   "text": "nhưng giữ hệ thống đơn\ngiản chừng nào còn được.",
+   "beat": 8,
+   "t1": 72.74,
+   "burn": true
+  },
+  {
+   "t0": 73.21,
+   "text": "Tài liệu kiến trúc\ncủa hãng cloud viết:",
+   "beat": 9,
+   "t1": 75.38,
+   "burn": true
+  },
+  {
+   "t0": 75.38,
+   "text": "mỗi service đơn giản hơn,\nnhưng cả hệ thống",
+   "beat": 9,
+   "t1": 77.9,
+   "burn": true
+  },
+  {
+   "t0": 77.9,
+   "text": "phức tạp hơn\nso với monolith tương đương.",
+   "beat": 9,
+   "t1": 80.068,
+   "burn": true
+  },
+  {
+   "t0": 80.068,
+   "text": "Theo mình,\nmicroservices không tệ:",
+   "beat": 9,
+   "t1": 81.868,
+   "burn": true
+  },
+  {
+   "t0": 81.868,
+   "text": "đúng chỗ thì tốt,\nsai chỗ thì đắt.",
+   "beat": 9,
+   "t1": 84.26,
+   "burn": true
+  },
+  {
+   "t0": 84.4,
+   "t1": 87.8,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

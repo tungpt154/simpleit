@@ -1,0 +1,35 @@
+{
+ "docs": [
+  {
+   "score": 6,
+   "name": "Nghi phep",
+   "text": "nhan vien duoc nghi 12 ngay phep moi nam."
+  },
+  {
+   "score": 0,
+   "name": "VPN",
+   "text": "bat VPN truoc khi truy cap he thong noi bo."
+  },
+  {
+   "score": 2,
+   "name": "Mat khau",
+   "text": "doi mat khau moi 90 ngay."
+  },
+  {
+   "score": 0,
+   "name": "Ho tro",
+   "text": "gui yeu cau qua cong ticket noi bo."
+  }
+ ],
+ "prompt": [
+  "Chi tra loi dua tren tai",
+  "lieu sau. Neu khong co,",
+  "noi khong biet.",
+  "Tai lieu:",
+  "- Nghi phep: nhan vien",
+  "  duoc nghi 12 ngay phep",
+  "  moi nam.",
+  "Cau hoi: Moi nam duoc nghi",
+  "  bao nhieu ngay phep?"
+ ]
+}

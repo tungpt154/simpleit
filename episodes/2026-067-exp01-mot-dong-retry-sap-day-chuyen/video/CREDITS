@@ -1,0 +1,11 @@
+EXP-01 · Một dòng retry khiến hệ thống sập dây chuyền — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tải bằng tools/fonts.sh, không commit):
+  STIX Two Text — The STIX Fonts Project Authors (https://github.com/stipub/stixfonts), qua google/fonts — https://fonts.google.com/specimen/STIX+Two+Text
+  JetBrains Mono — JetBrains, Philipp Nurullin, Konstantin Bulenkov — https://github.com/JetBrains/JetBrainsMono (tắt ligature)
+Sample nhạc: VCSL — Versilian Community Sample Library, Versilian Studios (CC0 1.0) — https://github.com/sgossner/VCSL : glockenspiel, vibraphone, vibraphone_bowed, marimba
+Âm thanh khác (foley, hum, tín hiệu theo giá trị tải): tổng hợp bằng code (numpy), không dùng file bên ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (người dùng xác nhận được phép dùng, 2026-11-27). Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: mô phỏng của chính tập này (research/code/retry_sim.py), không dùng dữ liệu bên ngoài.
+Trích dẫn trên hình: AWS Builders' Library, Google SRE book (chỉ trích ngắn có ghi nguồn, xem script.vi.md / research/sources.md).
+Phong cách: Lemo-Opuscar, style oscilloscope-math (STYLE.md của thư viện); film.js viết riêng cho tập này, không chép hình/cảnh của demo.

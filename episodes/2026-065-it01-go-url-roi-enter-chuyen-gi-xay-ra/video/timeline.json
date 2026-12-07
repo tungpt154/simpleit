@@ -1,0 +1,307 @@
+{
+ "dur": 89.14,
+ "bpm": 108,
+ "s16": 0.1388888888888889,
+ "K": {
+  "b1_ex": 0.4167,
+  "b1_enter": 1.8056,
+  "b1_dns": 4.1667,
+  "b1_tcp": 5.2778,
+  "b1_tls": 6.5278,
+  "b1_http": 7.7778,
+  "b1_six": 9.7222,
+  "b2_tach": 11.5278,
+  "b2_https": 13.75,
+  "b2_host": 15.0,
+  "b2_path": 16.9444,
+  "b2_rieng": 18.3333,
+  "b2_mahoa": 20.5556,
+  "b3_dns": 22.2222,
+  "b3_hoi": 25.6944,
+  "b3_dap": 29.5833,
+  "b3_ip": 30.5556,
+  "b3_trung": 31.25,
+  "b4_tcp": 32.5,
+  "b4_chao": 36.5278,
+  "b4_dap": 36.6667,
+  "b4_xacnhan": 37.5,
+  "b4_xong": 38.4722,
+  "b4_qua": 39.8611,
+  "b5_tls": 41.3889,
+  "b5_https": 42.5,
+  "b5_them": 44.0278,
+  "b5_mahoa": 45.5556,
+  "b5_xacthuc": 47.0833,
+  "b6_http": 49.0278,
+  "b6_gui": 51.1111,
+  "b6_cho": 51.9444,
+  "b6_tra": 52.9167,
+  "b6_ok": 54.8611,
+  "b6_html": 56.3889,
+  "b7_hienthi": 58.6111,
+  "b7_html": 59.8611,
+  "b7_dom": 61.3889,
+  "b7_css": 62.6389,
+  "b7_ve": 65.2778,
+  "b7_chu": 67.2222,
+  "b8_nhanh": 69.1667,
+  "b8_dung": 71.5278,
+  "b8_cache": 72.6389,
+  "b9_nho": 73.8889,
+  "b9_tach": 76.9444,
+  "b9_hoi": 77.9167,
+  "b9_mo": 78.75,
+  "b9_bat": 79.3056,
+  "b9_gui": 80.4167,
+  "b9_ve": 81.5278,
+  "b9_het": 82.3611,
+  "b9_thang": 83.8889,
+  "beat1": 0.0,
+  "beat1_end": 10.32,
+  "beat2": 10.62,
+  "beat2_end": 21.18,
+  "beat3": 21.48,
+  "beat3_end": 31.56,
+  "beat4": 31.86,
+  "beat4_end": 40.58,
+  "beat5": 40.88,
+  "beat5_end": 48.16,
+  "beat6": 48.46,
+  "beat6_end": 57.66,
+  "beat7": 57.96,
+  "beat7_end": 67.96,
+  "beat8": 68.56,
+  "beat8_end": 73.12,
+  "beat9": 73.92,
+  "beat9_end": 84.24,
+  "beat10": 84.84,
+  "beat10_end": 87.64
+ },
+ "cues": [
+  {
+   "t0": 0.109,
+   "text": "Bạn gõ example.com\nrồi nhấn Enter.",
+   "beat": 1,
+   "t1": 2.52,
+   "burn": true
+  },
+  {
+   "t0": 2.52,
+   "text": "Trước khi thấy chữ nào,\ntrình duyệt thường",
+   "beat": 1,
+   "t1": 5.0,
+   "burn": true
+  },
+  {
+   "t0": 5.0,
+   "text": "hỏi DNS, bắt tay\nTCP, bắt tay TLS,",
+   "beat": 1,
+   "t1": 7.4,
+   "burn": true
+  },
+  {
+   "t0": 7.4,
+   "text": "rồi mới gửi HTTP.\nCùng tìm hiểu 6 bước!",
+   "beat": 1,
+   "t1": 10.69,
+   "burn": true
+  },
+  {
+   "t0": 10.69,
+   "text": "Bước 1: tách URL. Trình duyệt\nđọc ra giao thức https,",
+   "beat": 2,
+   "t1": 14.202,
+   "burn": true
+  },
+  {
+   "t0": 14.202,
+   "text": "tên máy chủ example.com\nvà đường dẫn tới trang.",
+   "beat": 2,
+   "t1": 17.784,
+   "burn": true
+  },
+  {
+   "t0": 17.784,
+   "text": "Riêng https báo hiệu\nsẽ có thêm bước mã hoá.",
+   "beat": 2,
+   "t1": 21.582,
+   "burn": true
+  },
+  {
+   "t0": 21.582,
+   "text": "Bước 2: DNS. Trình duyệt muốn\nnối mạng thì cần địa chỉ IP.",
+   "beat": 3,
+   "t1": 25.38,
+   "burn": true
+  },
+  {
+   "t0": 25.38,
+   "text": "Nó thường hỏi DNS:\nexample.com ở địa chỉ nào?",
+   "beat": 3,
+   "t1": 28.468,
+   "burn": true
+  },
+  {
+   "t0": 28.468,
+   "text": "Máy chủ DNS đáp lại\nbằng địa chỉ IP. Trúng!",
+   "beat": 3,
+   "t1": 31.928,
+   "burn": true
+  },
+  {
+   "t0": 31.928,
+   "text": "Bước 3: TCP. Trình duyệt\nthường mở kết nối TCP tới",
+   "beat": 4,
+   "t1": 34.64,
+   "burn": true
+  },
+  {
+   "t0": 34.64,
+   "text": "máy chủ bằng bắt tay 3 bước:\nchào, đáp lại, rồi xác nhận.",
+   "beat": 4,
+   "t1": 37.7,
+   "burn": true
+  },
+  {
+   "t0": 37.7,
+   "text": "Xong, hai bên mới nói\nchuyện được. Qua bước 3!",
+   "beat": 4,
+   "t1": 40.957,
+   "burn": true
+  },
+  {
+   "t0": 40.957,
+   "text": "Bước 4: TLS. Vì là https, hai\nbên bắt tay thêm 1 lần nữa.",
+   "beat": 5,
+   "t1": 44.24,
+   "burn": true
+  },
+  {
+   "t0": 44.24,
+   "text": "Lần này để mã hoá\nđường truyền, và",
+   "beat": 5,
+   "t1": 46.04,
+   "burn": true
+  },
+  {
+   "t0": 46.04,
+   "text": "để trình duyệt xác\nthực đúng máy chủ.",
+   "beat": 5,
+   "t1": 48.559,
+   "burn": true
+  },
+  {
+   "t0": 48.559,
+   "text": "Bước 5: HTTP. Giờ\ntrình duyệt mới",
+   "beat": 6,
+   "t1": 50.46,
+   "burn": true
+  },
+  {
+   "t0": 50.46,
+   "text": "gửi yêu cầu:\ncho tôi trang này.",
+   "beat": 6,
+   "t1": 52.26,
+   "burn": true
+  },
+  {
+   "t0": 52.26,
+   "text": "Máy chủ trả lời\nkèm mã trạng thái,",
+   "beat": 6,
+   "t1": 54.7,
+   "burn": true
+  },
+  {
+   "t0": 54.7,
+   "text": "chẳng hạn 200 OK,\nkèm nội dung HTML của trang.",
+   "beat": 6,
+   "t1": 58.017,
+   "burn": true
+  },
+  {
+   "t0": 58.017,
+   "text": "Bước 6: hiển thị.",
+   "beat": 7,
+   "t1": 59.689,
+   "burn": true
+  },
+  {
+   "t0": 59.689,
+   "text": "Trình duyệt đọc HTML\nvà dựng thành cây DOM.",
+   "beat": 7,
+   "t1": 61.489,
+   "burn": true
+  },
+  {
+   "t0": 61.489,
+   "text": "Rồi ghép với CSS,\ntính xem mỗi phần",
+   "beat": 7,
+   "t1": 63.62,
+   "burn": true
+  },
+  {
+   "t0": 63.62,
+   "text": "nằm ở đâu, và vẽ ra màn hình.",
+   "beat": 7,
+   "t1": 65.66,
+   "burn": true
+  },
+  {
+   "t0": 65.66,
+   "text": "Lúc này bạn mới\nthấy chữ đầu tiên.",
+   "beat": 7,
+   "t1": 68.5,
+   "burn": true
+  },
+  {
+   "t0": 68.628,
+   "text": "Thực tế thường nhanh\nhơn thế, vì DNS và",
+   "beat": 8,
+   "t1": 70.66,
+   "burn": true
+  },
+  {
+   "t0": 70.66,
+   "text": "kết nối hay được dùng\nlại hoặc lấy từ cache.",
+   "beat": 8,
+   "t1": 73.52,
+   "burn": true
+  },
+  {
+   "t0": 74.004,
+   "text": "Nhớ nhé: Enter không phải\n1 cú bấm, mà là cả chuỗi.",
+   "beat": 9,
+   "t1": 77.16,
+   "burn": true
+  },
+  {
+   "t0": 77.16,
+   "text": "Tách URL, hỏi DNS, mở kết nối,",
+   "beat": 9,
+   "t1": 79.32,
+   "burn": true
+  },
+  {
+   "t0": 79.32,
+   "text": "bắt tay TLS, gửi HTTP,\nrồi mới vẽ trang.",
+   "beat": 9,
+   "t1": 81.74,
+   "burn": true
+  },
+  {
+   "t0": 81.74,
+   "text": "Hết 6 bước, yêu cầu\nđược hoàn thành!",
+   "beat": 9,
+   "t1": 84.7,
+   "burn": true
+  },
+  {
+   "t0": 84.934,
+   "t1": 88.24,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

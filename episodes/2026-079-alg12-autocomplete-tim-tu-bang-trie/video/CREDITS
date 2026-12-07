@@ -1,0 +1,7 @@
+ALG-12 "Autocomplete tìm từ nhanh bằng cách nào?" — third-party assets (tất cả dùng được theo giấy phép dưới đây)
+Engine: Lemo-Opuscar library (core/render, core/audio, styles/blueprint/demo/paper.js + draw.js, LICENSE của thư viện). Style: blueprint (STYLE.md); cốt truyện/hình/cảnh của phim là mới.
+Fonts (SIL Open Font License 1.1): Patrick Hand (Patrick Wagesreiter; fonts/OFL-patrickhand.txt), JetBrains Mono (JetBrains; fonts/OFL-jetbrainsmono.txt).
+Sample nhạc: các thư viện sample CC0/miễn phí của core/audio (Versilian Community Sample Library CC0, VS Chamber/VSCO 2 CE CC0, FreePats) — danh sách chi tiết theo nhạc cụ thực dùng ở out/instruments.txt (S.credits).
+Foley: tổng hợp bằng mã (core/audio/sfx), không dùng sample bên thứ ba.
+Giọng đọc: VieNeu-TTS, giọng "Hải Đăng" (xem series/tech-shorts/voice.md); nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Whisper (faster-whisper medium): chỉ dùng để lấy mốc từ khi dựng, không có trong phim.

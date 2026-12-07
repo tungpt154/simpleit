@@ -1,0 +1,6 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+FAIL	API	A-P-I	Let's talk about the A kernel, the C kernel, and the Y kernel in secret.
+FAIL	API	A.P.I.	Let's talk about A.I. Done.
+PASS	API	a p i	Let's talk about API in secret.
+PASS	API	ay pee eye	Let's talk about API in secret.
+FAIL	API	A P I,	Let's talk about RPE in secret.

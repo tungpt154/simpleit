@@ -1,0 +1,379 @@
+{
+ "dur": 77.72,
+ "K": {
+  "b1_car": 0.88,
+  "b1_card": 1.56,
+  "b1_care": 1.9,
+  "b1_cart": 1.98,
+  "b1_8": 2.6,
+  "b1_gia": 3.48,
+  "b1_lam": 4.2,
+  "b1_tung": 5.5,
+  "b2_kiem": 7.28,
+  "b2_tung": 7.52,
+  "b2_danh": 8.16,
+  "b2_trie": 9.12,
+  "b2_nhanh": 9.64,
+  "b3_trie": 11.08,
+  "b3_moi": 13.58,
+  "b3_chung": 14.78,
+  "b3_8": 16.52,
+  "b3_27": 17.3,
+  "b3_13": 18.36,
+  "b3_tinh": 19.12,
+  "b4_tim": 19.98,
+  "b4_car": 20.34,
+  "b4_dung": 21.32,
+  "b4_3": 21.5,
+  "b4_khong": 22.12,
+  "b4_go": 23.74,
+  "b4_dung2": 24.72,
+  "b4_1": 25.04,
+  "b4_khong2": 25.62,
+  "b5_duyet": 28.08,
+  "b5_duoi": 28.78,
+  "b5_car": 29.2,
+  "b5_card": 29.8,
+  "b5_care": 29.9,
+  "b5_cart": 30.44,
+  "b5_chu": 31.1,
+  "b5_chi": 32.08,
+  "b5_tim": 32.3,
+  "b5_ds": 33.2,
+  "b5_buoc2": 34.0,
+  "b5_liet": 34.1,
+  "b5_nen": 36.04,
+  "b5_c": 36.92,
+  "b5_lon": 38.22,
+  "b6_ca": 38.94,
+  "b6_gy": 41.0,
+  "b6_con": 41.82,
+  "b6_car": 41.92,
+  "b6_vua": 43.0,
+  "b6_card": 43.8,
+  "b6_nen": 44.6,
+  "b6_co": 45.1,
+  "b7_gia": 46.52,
+  "b7_demo": 47.58,
+  "b7_moi": 48.14,
+  "b7_26": 49.72,
+  "b7_pre": 50.66,
+  "b7_104": 51.28,
+  "b7_30": 52.58,
+  "b7_1000": 53.74,
+  "b7_10": 54.48,
+  "b7_8509": 55.28,
+  "b7_vi": 56.92,
+  "b8_khong": 58.7,
+  "b8_duynhat": 59.08,
+  "b8_danh": 59.96,
+  "b8_bisect": 61.06,
+  "b8_cho": 61.38,
+  "b8_9": 62.4,
+  "b8_demo": 63.84,
+  "b8_chua": 64.32,
+  "b8_thu": 65.42,
+  "b8_chu": 66.5,
+  "b9_lai": 67.64,
+  "b9_trie": 68.12,
+  "b9_tien": 68.52,
+  "b9_dung": 69.06,
+  "b9_liet": 69.6,
+  "b9_doi": 70.54,
+  "b9_bo": 70.98,
+  "b9_demo": 71.84,
+  "b9_hang": 72.88,
+  "b10_follow": 73.72,
+  "beat1": 0.0,
+  "beat1_end": 6.08,
+  "beat2": 6.38,
+  "beat2_end": 10.54,
+  "beat3": 10.84,
+  "beat3_end": 19.64,
+  "beat4": 19.94,
+  "beat4_end": 27.14,
+  "beat5": 27.44,
+  "beat5_end": 38.64,
+  "beat6": 38.94,
+  "beat6_end": 45.98,
+  "beat7": 46.28,
+  "beat7_end": 58.04,
+  "beat8": 58.34,
+  "beat8_end": 67.14,
+  "beat9": 67.44,
+  "beat9_end": 73.12,
+  "beat10": 73.72,
+  "beat10_end": 76.52,
+  "sil1_a": 23.3,
+  "sil1_b": 23.66,
+  "sil2_a": 63.2,
+  "sil2_b": 63.74,
+  "sil3_a": 71.42,
+  "sil3_b": 71.78,
+  "dur": 77.72,
+  "end": 77.72,
+  "stamp": 71.8
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.56,
+   "text": "Gõ car, ra car,\ncard, care, cart.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.6,
+   "t1": 4.16,
+   "text": "8 từ này là dữ liệu giả định.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 4.2,
+   "t1": 6.34,
+   "text": "Làm sao tìm nhanh mà\nkhông xét từng từ?",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 6.38,
+   "t1": 9.08,
+   "text": "Cách đơn giản là kiểm\ntừng từ trong danh sách.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 9.12,
+   "t1": 10.8,
+   "text": "Trie đi thẳng tới nhánh\ncủa tiền tố.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 10.84,
+   "t1": 13.54,
+   "text": "Trie, từ retrieval,\nđọc là try.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 13.58,
+   "t1": 15.28,
+   "text": "Mỗi cạnh là một ký tự,\ncác từ chung phần đầu",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 15.32,
+   "t1": 17.26,
+   "text": "dùng chung đường đi. 8 từ,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 17.3,
+   "t1": 19.9,
+   "text": "27 ký tự, chỉ 13 node,\ntính cả gốc.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 19.94,
+   "t1": 22.08,
+   "text": "Tìm car: đi theo từng ký tự,\nđúng 3 bước,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 22.12,
+   "t1": 23.7,
+   "text": "không phụ thuộc số từ\ntrong cây.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 23.74,
+   "t1": 25.58,
+   "text": "Gõ cx thì dừng sau 1 bước:",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 25.62,
+   "t1": 27.4,
+   "text": "không có đường,\nkhông có gợi ý.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 27.44,
+   "t1": 29.16,
+   "text": "Từ đó, duyệt cây con\nbên dưới,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 29.2,
+   "t1": 32.04,
+   "text": "ra car, card, care, cart\ntheo thứ tự chữ cái.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 32.08,
+   "t1": 33.96,
+   "text": "Chỉ bước tìm node tăng theo\nđộ dài tiền tố;",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 34.0,
+   "t1": 36.0,
+   "text": "bước liệt kê tăng theo\nsố node phải duyệt,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 36.04,
+   "t1": 38.9,
+   "text": "nên tiền tố ngắn như c\nthường kéo cả cây con lớn.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 38.94,
+   "t1": 41.78,
+   "text": "ca không phải từ trong\ndanh sách, mà vẫn có gợi ý.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 41.82,
+   "t1": 43.76,
+   "text": "Còn car vừa là từ,\nvừa là tiền tố của",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 43.8,
+   "t1": 46.24,
+   "text": "card, care, cart,\nnên cần cờ kết thúc từ.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 46.28,
+   "t1": 48.1,
+   "text": "Cái giá là bộ nhớ:\ntrong demo,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 48.14,
+   "t1": 49.68,
+   "text": "mỗi node là một dict.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 49.72,
+   "t1": 51.24,
+   "text": "26 từ chung tiền tố pre,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 51.28,
+   "t1": 53.7,
+   "text": "104 ký tự, chỉ 30 node.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 53.74,
+   "t1": 58.3,
+   "text": "1000 từ ngẫu nhiên 10 chữ cái,\nra 8509 node, vì ít chia sẻ.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 58.34,
+   "t1": 59.92,
+   "text": "Trie không phải cách\nduy nhất:",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 59.96,
+   "t1": 62.36,
+   "text": "danh sách sắp xếp kèm bisect\ncho cùng kết quả trên",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 62.4,
+   "t1": 63.8,
+   "text": "9 tiền tố thử.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 63.84,
+   "t1": 65.38,
+   "text": "Demo này chưa gồm xếp hạng;",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 65.42,
+   "t1": 67.4,
+   "text": "thứ tự ở đây chỉ là chữ cái.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 67.44,
+   "t1": 69.4,
+   "text": "Tóm lại: trie đi theo\ntiền tố tới đúng nhánh",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 69.44,
+   "t1": 71.8,
+   "text": "rồi liệt kê, đổi lại\nbằng bộ nhớ.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 71.84,
+   "t1": 73.68,
+   "text": "Demo này chưa gồm xếp hạng.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 73.72,
+   "t1": 77.12,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   23.3,
+   23.66
+  ],
+  [
+   63.2,
+   63.74
+  ],
+  [
+   71.42,
+   71.78
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

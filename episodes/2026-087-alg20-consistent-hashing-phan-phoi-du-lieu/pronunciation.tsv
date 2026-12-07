@@ -1,0 +1,24 @@
+# Từ điển riêng ALG-20: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ. Ghi đè từ điển chung. Chưa nghe thử. Khớp theo cụm dài trước (99,0% trước 99; 100 điểm trước 100).
+term	tts	status	note
+99,0%	chín mươi chín phần trăm	ear?	nhịp 6
+0,9%	không phẩy chín phần trăm	ear?	nhịp 6
+1,81	một phẩy tám mươi mốt	ear?	nhịp 7
+1,10	một phẩy mười	ear?	nhịp 7; hoặc "một phẩy một không", nghe thử
+80%	tám mươi phần trăm	ear?	nhịp 1
+20%	hai mươi phần trăm	ear?	nhịp 1
+5980	năm nghìn chín trăm tám mươi	ear?	nhịp 3
+2049	hai nghìn không trăm bốn mươi chín	ear?	nhịp 5
+1/(N+1)	một phần ên cộng một	ear?	nhịp 6, 8; N = số nút cũ
+nút cũ	nút cũ	ear?	nhịp 6
+bản sao	bản sao	ear?	nhịp 3
+từ 99 lên 100	từ chín mươi chín lên một trăm	ear?	nhịp 6
+Với 100 điểm	Với một trăm điểm	ear?	nhịp 7
+Từ 4 sang 5	Từ bốn sang năm	ear?	nhịp 2
+N từ 4 sang 5	N từ bốn sang năm	ear?	nhịp 2
+Cụm cache 4 nút	Cụm cache bốn nút	ear?	nhịp 1
+nút thứ 5	nút thứ năm	ear?	nhịp 1
+0 khoá	không khoá	ear?	nhịp 5
+cache	cache	ear?	người dùng yêu cầu 2026-12-07: đọc đúng tiếng Anh · cũ: nhịp 1, 3; có thể giữ nguyên chữ
+shard	sác	ear?	nhịp 2; có thể giữ nguyên chữ
+Azure	a-giua	ear?	nhịp 2; có thể giữ nguyên chữ
+virtual node	vơ-chu-ồ nốt	ear?	nhịp 7, 8; có thể giữ nguyên chữ

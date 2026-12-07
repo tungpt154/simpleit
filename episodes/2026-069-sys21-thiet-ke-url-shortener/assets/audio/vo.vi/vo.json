@@ -1,0 +1,182 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 81.66,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–7s",
+      "text": "Một link dài thành example.com/aB3dE9x. Ví dụ minh hoạ thôi. Bên trong có hai việc chính: tạo mã, và tra mã để chuyển hướng.",
+      "tts_text": "Một link dài thành ex-am-pồ chấm com gạch chéo a bi ba đi e chín ích. Ví dụ minh hoạ thôi. Bên trong có hai việc chính: tạo mã, và tra mã để chuyển hướng.",
+      "start": 0,
+      "duration": 8.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ex am pồ chấm com",
+          "xsamplecom"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "7–14s",
+      "text": "Giả định link được mở nhiều hơn được tạo. Ta lưu cặp mã và URL gốc, lấy mã làm khoá.",
+      "tts_text": "Giả định link được mở nhiều hơn được tạo. Ta lưu cặp mã và u a eo gốc, lấy mã làm khoá.",
+      "start": 9.02,
+      "duration": 4.8,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "và u a eo gốc",
+          "vào ual góc"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "14–23s",
+      "text": "Mã dùng 62 ký tự: chữ thường, chữ hoa, chữ số, đều dùng thẳng trong URL. Với 7 ký tự có 62 mũ 7, khoảng 3,5 nghìn tỉ mã.",
+      "tts_text": "Mã dùng sáu mươi hai ký tự: chữ thường, chữ hoa, chữ số, đều dùng thẳng trong u a eo. Với bảy ký tự có sáu mươi hai mũ bảy, khoảng ba phẩy năm nghìn tỉ mã.",
+      "start": 14.12,
+      "duration": 8.16,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "u a eo",
+          "ual"
+        ],
+        [
+          "tỉ",
+          "tiền"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "23–32s",
+      "text": "Sinh mã có ba cách. Cách một: lấy ID tăng dần rồi đổi sang base62. Không trùng vì ID duy nhất, nhưng mã kế tiếp có thể đoán được, và nhiều server thì phát ID khó.",
+      "tts_text": "Sinh mã có ba cách. Cách một: lấy ai đi tăng dần rồi đổi sang bây sáu mươi hai. Không trùng vì ai đi duy nhất, nhưng mã kế tiếp có thể đoán được, và nhiều sơ-vơ thì phát ai đi khó.",
+      "start": 22.58,
+      "duration": 9.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ai đi",
+          "id"
+        ],
+        [
+          "ai đi",
+          "id"
+        ],
+        [
+          "sơ vơ",
+          "server"
+        ],
+        [
+          "ai đi",
+          "id"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "32–41s",
+      "text": "Cách hai: băm URL rồi cắt lấy 7 ký tự. Dễ làm, nhưng có thể trùng. Mô phỏng của mình với 10 triệu URL giả ra 15 URL trùng mã.",
+      "tts_text": "Cách hai: băm u a eo rồi cắt lấy bảy ký tự. Dễ làm, nhưng có thể trùng. Mô phỏng của mình với mười triệu u a eo giả ra mười lăm u a eo trùng mã.",
+      "start": 32.72,
+      "duration": 7.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "u a eo",
+          "uil"
+        ],
+        [
+          "u a eo",
+          "uil"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "41–49s",
+      "text": "Cách ba, theo mình: sinh chuỗi ngẫu nhiên rồi kiểm tra trùng. Khó đoán hơn, nhưng mỗi lần tạo phải tra thêm một lần.",
+      "tts_text": "Cách ba, theo mình: sinh chuỗi ngẫu nhiên rồi kiểm tra trùng. Khó đoán hơn, nhưng mỗi lần tạo phải tra thêm một lần.",
+      "start": 40.78,
+      "duration": 5.44,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "ba",
+          "bà"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "49–62s",
+      "text": "Khi mở link, server tra mã rồi trả redirect HTTP. 301 là chuyển vĩnh viễn, 302 là tạm thời. Với 301, cache có thể dùng lại mà không hỏi server, nên lượt bấm có thể bị đếm thiếu. Cần đếm thì chọn 302.",
+      "tts_text": "Khi mở link, sơ-vơ tra mã rồi trả redirect hát tê tê pê. ba trăm linh một là chuyển vĩnh viễn, ba trăm linh hai là tạm thời. Với ba trăm linh một, cache có thể dùng lại mà không hỏi sơ-vơ, nên lượt bấm có thể bị đếm thiếu. Cần đếm thì chọn ba trăm linh hai.",
+      "start": 46.52,
+      "duration": 13.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "link sơ vơ",
+          "linh server"
+        ],
+        [
+          "sơ vơ",
+          "server"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "62–67s",
+      "text": "Mã hay được mở thì để trong cache; sửa hoặc xoá link phải xoá cả cache.",
+      "tts_text": "Mã hay được mở thì để trong cache; sửa hoặc xoá link phải xoá cả cache.",
+      "start": 60.46,
+      "duration": 4.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mã",
+          "má"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "67–77s",
+      "text": "Mặt trái: một nghiên cứu năm 2016 cho thấy token 5 đến 6 ký tự quét được bằng brute-force. Link riêng tư vẫn cần kiểm soát truy cập, và nên kiểm tra đích.",
+      "tts_text": "Mặt trái: một nghiên cứu năm hai nghìn không trăm mười sáu cho thấy token năm đến sáu ký tự quét được bằng brute-force. Link riêng tư vẫn cần kiểm soát truy cập, và nên kiểm tra đích.",
+      "start": 64.92,
+      "duration": 9.84,
+      "seed": 5,
+      "asr_diffs": []
+    },
+    {
+      "beat": 10,
+      "planned": "77–81s",
+      "text": "Tóm lại, rút gọn link là chuyện sinh mã không trùng và tra nhanh.",
+      "tts_text": "Tóm lại, rút gọn link là chuyện sinh mã không trùng và tra nhanh.",
+      "start": 75.06,
+      "duration": 3.2,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 11,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 78.86,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

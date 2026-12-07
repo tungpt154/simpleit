@@ -1,0 +1,192 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 82.68,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Cộng 0.1 ba lần trong Python. Kết quả không phải 0.3, và so với 0.3 ra False. Số tiền trong video này đều là ví dụ giả định.",
+      "tts_text": "Cộng không phẩy một ba lần trong Python. Kết quả không phải không phẩy ba, và so với không phẩy ba ra phôn. Số tiền trong video này đều là ví dụ giả định.",
+      "start": 0.0,
+      "duration": 8.16,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "8–16s",
+      "text": "Nguyên nhân: float, tức số thực dấu phẩy động, lưu số ở hệ nhị phân, nên đa số số thập phân, như 0.1, chỉ được lưu gần đúng. Đây không phải bug của Python.",
+      "tts_text": "Nguyên nhân: phờ-lốt, tức số thực dấu phẩy động, lưu số ở hệ nhị phân, nên đa số số thập phân, như không phẩy một, chỉ được lưu gần đúng. Đây không phải bắc của Python.",
+      "start": 8.46,
+      "duration": 9.12,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "phờ",
+          "phần"
+        ],
+        [
+          "thực dấu phẩy",
+          "thức giấu phải"
+        ],
+        [
+          "thập",
+          "thấp"
+        ],
+        [
+          "phẩy",
+          "phải"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "16–25s",
+      "text": "Không phải lúc nào sai lệch cũng lộ ra, nhưng float không đảm bảo chính xác.",
+      "tts_text": "Không phải lúc nào sai lệch cũng lộ ra, nhưng phờ-lốt không đảm bảo chính xác.",
+      "start": 17.88,
+      "duration": 3.6,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "phờ",
+          "phần"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "25–38s",
+      "text": "Cách thứ nhất: lưu số nguyên theo đơn vị nhỏ nhất. 19.99 thành 1999 cent. Cộng trừ số nguyên thì chính xác. Chia và nhân phần trăm thì vẫn cần quy tắc làm tròn.",
+      "tts_text": "Cách thứ nhất: lưu số nguyên theo đơn vị nhỏ nhất. mười chín phẩy chín mươi chín thành một nghìn chín trăm chín mươi chín xen. Cộng trừ số nguyên thì chính xác. Chia và nhân phần trăm thì vẫn cần quy tắc làm tròn.",
+      "start": 21.78,
+      "duration": 10.56,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "trừ",
+          "chư"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "38–52s",
+      "text": "Cách thứ hai: Decimal, tạo từ chuỗi. Ba lần 0.1 cộng lại bằng đúng 0.3. Nhưng truyền thẳng float 0.1 vào thì Decimal chép nguyên phần lệch của float.",
+      "tts_text": "Cách thứ hai: đê-xi-mồ, tạo từ chuỗi. Ba lần không phẩy một cộng lại bằng đúng không phẩy ba. Nhưng truyền thẳng phờ-lốt không phẩy một vào thì đê-xi-mồ chép nguyên phần lệch của phờ-lốt.",
+      "start": 32.64,
+      "duration": 9.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "phẩy",
+          "phải"
+        ],
+        [
+          "phẩy",
+          "phải"
+        ],
+        [
+          "phờ lốt",
+          "furload"
+        ],
+        [
+          "phẩy",
+          "phải"
+        ],
+        [
+          "đê xi mồ",
+          "decimals"
+        ],
+        [
+          "phờ lốt",
+          "furload"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "52–62s",
+      "text": "Và Decimal không tự làm tròn về 2 chữ số: chia hoặc nhân phần trăm sẽ ra nhiều chữ số, cần quantize về 2 chữ số.",
+      "tts_text": "Và đê-xi-mồ không tự làm tròn về hai chữ số: chia hoặc nhân phần trăm sẽ ra nhiều chữ số, cần quan-tai về hai chữ số.",
+      "start": 42.3,
+      "duration": 6.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "đê xi mồ",
+          "deximo"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "62–73s",
+      "text": "Làm tròn là quyết định nghiệp vụ. 7.325 về 2 chữ số: HALF_UP ra 7.33, DOWN ra 7.32. Làm tròn từng dòng hay trên tổng cũng có thể lệch 1 cent.",
+      "tts_text": "Làm tròn là quyết định nghiệp vụ. bảy phẩy ba trăm hai mươi lăm về hai chữ số: hốp úp ra bảy phẩy ba mươi ba, đao ra bảy phẩy ba mươi hai. Làm tròn từng dòng hay trên tổng cũng có thể lệch một xen.",
+      "start": 49.0,
+      "duration": 10.16,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "tròn",
+          "chọn"
+        ],
+        [
+          "tròn",
+          "chọn"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "73–83s",
+      "text": "Cuối cùng, đừng mặc định nhân 100. Theo danh sách ISO 4217, USD và EUR có 2 chữ số thập phân, VND và JPY có 0, KWD có 3. Hãy tra đơn vị nhỏ nhất theo từng tiền tệ.",
+      "tts_text": "Cuối cùng, đừng mặc định nhân một trăm. Theo danh sách ai ét ô bốn nghìn hai trăm mười bảy, u ét đê và e u a có hai chữ số thập phân, vê en đê và giây pi quai có không, ca đáp-liu đê có ba. Hãy tra đơn vị nhỏ nhất theo từng tiền tệ.",
+      "start": 59.46,
+      "duration": 12.48,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "e u a",
+          "eoa"
+        ],
+        [
+          "vê en đê",
+          "vnd"
+        ],
+        [
+          "giây pi quai",
+          "jpqi"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "83–92s",
+      "text": "Tóm lại: cần chính xác với tiền, hãy dùng số nguyên đơn vị nhỏ nhất hoặc Decimal từ chuỗi, và coi làm tròn là quyết định nghiệp vụ.",
+      "tts_text": "Tóm lại: cần chính xác với tiền, hãy dùng số nguyên đơn vị nhỏ nhất hoặc đê-xi-mồ từ chuỗi, và coi làm tròn là quyết định nghiệp vụ.",
+      "start": 72.24,
+      "duration": 7.04,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "đê xi mồ",
+          "decimals"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 79.88,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

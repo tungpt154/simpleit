@@ -1,0 +1,150 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 72.61,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–11s",
+      "text": "Mảng 100.000 số. Tìm tổng lớn nhất của 50.000 số liền nhau. Tính lại từng đoạn: gần 2,5 tỉ phép cộng. Cộng số mới, trừ số cũ: chưa tới 150 nghìn phép cộng, trừ. Đều là ví dụ giả định.",
+      "tts_text": "Mảng một trăm nghìn số. Tìm tổng lớn nhất của năm mươi nghìn số liền nhau. Tính lại từng đoạn: gần hai phẩy năm tỉ phép cộng. Cộng số mới, trừ số cũ: chưa tới một trăm năm mươi nghìn phép cộng, trừ. Đều là ví dụ giả định.",
+      "start": 0.0,
+      "duration": 10.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "tìm",
+          "tim"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "11–20s",
+      "text": "Ví dụ nhỏ: 6 số, mỗi cửa sổ là 3 số liền nhau. Có 4 cửa sổ, lớn nhất là 9. Cách thẳng: cửa sổ nào cũng cộng lại từ đầu.",
+      "tts_text": "Ví dụ nhỏ: sáu số, mỗi cửa sổ là ba số liền nhau. Có bốn cửa sổ, lớn nhất là chín. Cách thẳng: cửa sổ nào cũng cộng lại từ đầu.",
+      "start": 10.94,
+      "duration": 7.2,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "20–31s",
+      "text": "Nhưng hai cửa sổ kề nhau chung k trừ 1 số. Trượt một bước chỉ thêm một số ở cuối và mất một số ở đầu. Vậy đừng cộng lại: cộng số mới, trừ số vừa rời đi.",
+      "tts_text": "Nhưng hai cửa sổ kề nhau chung k trừ một số. Trượt một bước chỉ thêm một số ở cuối và mất một số ở đầu. Vậy đừng cộng lại: cộng số mới, trừ số vừa rời đi.",
+      "start": 18.44,
+      "duration": 8.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "kề",
+          "kế"
+        ],
+        [
+          "k trừ",
+          "ca chứ"
+        ],
+        [
+          "trừ",
+          "chứ"
+        ],
+        [
+          "rời",
+          "dài"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "31–37s",
+      "text": "Trong code chỉ là một dòng. Tài liệu Python cũng có công thức cùng ý, tên moving_average.",
+      "tts_text": "Trong cốt chỉ là một dòng. Tài liệu Python cũng có công thức cùng ý, tên moving average.",
+      "start": 26.9,
+      "duration": 4.8,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "37–47s",
+      "text": "Tính lại là O(n·k), chỉ thành O(n²) khi k tỉ lệ với n, như k cỡ nửa n ở ví dụ đầu. Cửa sổ trượt: sau cửa sổ đầu, mỗi bước 2 phép, không phụ thuộc k: tổng cỡ n.",
+      "tts_text": "Tính lại là ô n nhân ca, chỉ thành ô n bình phương khi k tỉ lệ với n, như ca cỡ nửa n ở ví dụ đầu. Cửa sổ trượt: sau cửa sổ đầu, mỗi bước hai phép, không phụ thuộc ca: tổng cỡ n.",
+      "start": 32.0,
+      "duration": 10.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ô n",
+          "owner"
+        ],
+        [
+          "ô n",
+          "owner"
+        ],
+        [
+          "k tỉ",
+          "ca tỷ"
+        ],
+        [
+          "sổ",
+          "số"
+        ],
+        [
+          "sổ",
+          "số"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "47–54s",
+      "text": "Mảng nhỏ thì chưa thấy lợi: 6 số ở trên, cả hai cách đều 8 phép. Lợi ích lộ ra khi n và k lớn.",
+      "tts_text": "Mảng nhỏ thì chưa thấy lợi: sáu số ở trên, cả hai cách đều tám phép. Lợi ích lộ ra khi n và ca lớn.",
+      "start": 42.3,
+      "duration": 6.0,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "mảng",
+          "mằng"
+        ],
+        [
+          "n",
+          "nở"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "54–72s",
+      "text": "Cách cộng mới, trừ cũ dùng được khi cửa sổ là đoạn liên tiếp, độ dài cố định, và giá trị cập nhật được bằng thêm rồi bỏ, như tổng hay trung bình. Số âm vẫn ổn. Còn max của cửa sổ thì không trừ được: khi số lớn nhất rời đi, chỉ từ max cũ thì không biết max mới. Bài đó cần cách khác.",
+      "tts_text": "Cách cộng mới, trừ cũ dùng được khi cửa sổ là đoạn liên tiếp, độ dài cố định, và giá trị cập nhật được bằng thêm rồi bỏ, như tổng hay trung bình. Số âm vẫn ổn. Còn max của cửa sổ thì không trừ được: khi số lớn nhất rời đi, chỉ từ max cũ thì không biết max mới. Bài đó cần cách khác.",
+      "start": 48.6,
+      "duration": 15.27,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "planned": "72–80s",
+      "text": "Tóm lại: đừng tính lại phần chung giữa hai cửa sổ. Chỉ cập nhật phần thay đổi, khi bài toán cho phép.",
+      "tts_text": "Tóm lại: đừng tính lại phần chung giữa hai cửa sổ. Chỉ cập nhật phần thay đổi, khi bài toán cho phép.",
+      "start": 64.17,
+      "duration": 5.04,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 9,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 69.81,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

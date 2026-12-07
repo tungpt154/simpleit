@@ -1,0 +1,331 @@
+{
+ "dur": 74.2,
+ "K": {
+  "b1_day": 1.46,
+  "b1_moi": 2.46,
+  "b1_nao": 3.22,
+  "b1_ky": 3.92,
+  "b2_bo": 8.76,
+  "b2_lau": 9.14,
+  "b2_chua": 9.5,
+  "b2_no": 10.52,
+  "b3_A": 13.48,
+  "b3_B": 13.72,
+  "b3_C": 14.58,
+  "b3_doc": 14.8,
+  "b3_them": 15.16,
+  "b3_D": 15.36,
+  "b3_bo": 16.26,
+  "b3_A2": 17.94,
+  "b3_duoc": 18.8,
+  "b3_thu": 20.46,
+  "b3_C2": 21.56,
+  "b4_hash": 23.98,
+  "b4_tb": 25.36,
+  "b4_ds": 26.66,
+  "b4_cu": 28.06,
+  "b4_co": 29.16,
+  "b4_thao": 30.26,
+  "b4_sua": 30.96,
+  "b4_con": 31.38,
+  "b4_khong": 32.04,
+  "b5_get": 33.36,
+  "b5_dua": 33.9,
+  "b5_khi": 35.12,
+  "b5_bo": 35.58,
+  "b5_xoa": 36.7,
+  "b5_them": 37.96,
+  "b5_lam": 38.7,
+  "b5_khong": 39.32,
+  "b6_cung": 41.86,
+  "b6_voi": 44.08,
+  "b6_goi": 44.84,
+  "b6_c1": 45.06,
+  "b6_c2": 45.5,
+  "b6_c3": 45.94,
+  "b6_c4": 46.24,
+  "b6_c5": 46.56,
+  "b6_c6": 46.96,
+  "b6_cho": 47.16,
+  "b6_hit": 47.4,
+  "b6_5": 47.78,
+  "b7_xap": 50.7,
+  "b7_lay": 51.9,
+  "b7_vai": 52.56,
+  "b7_bo": 53.16,
+  "b7_truy": 54.04,
+  "b7_mau": 54.5,
+  "b7_vi": 55.08,
+  "b7_ton": 56.18,
+  "b8_tb": 58.46,
+  "b8_dua": 59.1,
+  "b8_ban": 60.14,
+  "b8_chua": 60.74,
+  "b8_nhieu": 61.46,
+  "b8_cung": 61.98,
+  "b9_lru": 63.76,
+  "b9_bo": 64.3,
+  "b9_hash": 65.94,
+  "b9_giup": 67.5,
+  "b9_tb": 68.92,
+  "b10_follow": 70.2,
+  "b10_kenh": 70.58,
+  "b10_de": 71.4,
+  "beat1": 0.0,
+  "beat1_end": 5.76,
+  "beat2": 6.06,
+  "beat2_end": 12.94,
+  "beat3": 13.24,
+  "beat3_end": 22.68,
+  "beat4": 22.98,
+  "beat4_end": 32.66,
+  "beat5": 32.96,
+  "beat5_end": 40.0,
+  "beat6": 40.3,
+  "beat6_end": 48.3,
+  "beat7": 48.6,
+  "beat7_end": 57.08,
+  "beat8": 57.38,
+  "beat8_end": 62.58,
+  "beat9": 62.88,
+  "beat9_end": 69.6,
+  "beat10": 70.2,
+  "beat10_end": 73.0,
+  "sil1_a": 12.82,
+  "sil1_b": 13.28,
+  "sil2_a": 28.64,
+  "sil2_b": 29.11,
+  "sil3_a": 56.92,
+  "sil3_b": 57.46,
+  "dur": 74.2,
+  "end": 74.2,
+  "tts0": 71.4
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.08,
+   "text": "Cache chỉ chứa được 3 phần tử\nvà đã đầy.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.12,
+   "t1": 3.88,
+   "text": "Phần tử mới đến,\nbỏ cái nào?",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 3.92,
+   "t1": 6.02,
+   "text": "Key A, B, C, D là\nví dụ giả định.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 6.06,
+   "t1": 8.72,
+   "text": "LRU, least recently used,",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 8.76,
+   "t1": 10.48,
+   "text": "bỏ phần tử lâu nhất\nchưa được dùng.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 10.52,
+   "t1": 13.2,
+   "text": "Nó hợp khi lần dùng gần đây\nđoán tốt lần dùng sắp tới.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 13.24,
+   "t1": 15.12,
+   "text": "Thêm A, B, C. Đọc A.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 15.16,
+   "t1": 17.9,
+   "text": "Thêm D. Cache đầy nên\nbỏ B, không phải A.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 17.94,
+   "t1": 20.42,
+   "text": "A vào đầu tiên nhưng vừa\nđược đọc, mà đọc cũng là dùng.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 20.46,
+   "t1": 22.94,
+   "text": "Thứ tự cũ đến mới\ngiờ là C, A, D.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 22.98,
+   "t1": 25.32,
+   "text": "Làm sao nhanh?\nHash map tìm node theo key,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 25.36,
+   "t1": 28.22,
+   "text": "trung bình O(1). Danh sách\nliên kết đôi giữ thứ tự cũ",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 28.26,
+   "t1": 30.22,
+   "text": "đến mới. Có node trong tay,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 30.26,
+   "t1": 32.92,
+   "text": "tháo ra chỉ cần sửa hai\ncon trỏ, không phải duyệt.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 32.96,
+   "t1": 35.08,
+   "text": "Mỗi lần get, đưa node\nvề phía mới nhất.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 35.12,
+   "t1": 37.92,
+   "text": "Khi đầy, bỏ node phía cũ nhất\nvà xóa key khỏi map.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 37.96,
+   "t1": 40.26,
+   "text": "Thêm key đã có chỉ làm mới,\nkhông bỏ ai.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 40.3,
+   "t1": 41.82,
+   "text": "Bản Python thuần của\nfunctools.lru_cache",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 41.86,
+   "t1": 44.04,
+   "text": "cũng dùng dict và danh sách\nliên kết đôi.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 44.08,
+   "t1": 46.92,
+   "text": "Với maxsize 2, gọi\n1, 2, 1, 3, 2,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 46.96,
+   "t1": 48.56,
+   "text": "1 cho 1 hit và 5 miss.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 48.6,
+   "t1": 51.86,
+   "text": "Redis có allkeys-lru,\nnhưng chỉ xấp xỉ LRU:",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 51.9,
+   "t1": 54.0,
+   "text": "lấy mẫu ngẫu nhiên vài key\nrồi bỏ key lâu nhất chưa",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 54.04,
+   "t1": 57.34,
+   "text": "truy cập trong mẫu, vì LRU\nthật tốn thêm bộ nhớ.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 57.38,
+   "t1": 60.1,
+   "text": "Lưu ý: O(1) là trung bình,\nvì dựa vào dict.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 60.14,
+   "t1": 62.84,
+   "text": "Bản tự cài này chưa an toàn\nkhi nhiều thread cùng dùng.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 62.88,
+   "t1": 65.9,
+   "text": "Tóm lại: LRU bỏ phần tử\nlâu chưa dùng nhất.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 65.94,
+   "t1": 68.14,
+   "text": "Hash map cộng danh sách\nliên kết đôi giúp get và put",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 68.18,
+   "t1": 70.16,
+   "text": "nhanh, trung bình O(1).",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 70.2,
+   "t1": 73.6,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   12.82,
+   13.28
+  ],
+  [
+   28.64,
+   29.11
+  ],
+  [
+   56.92,
+   57.46
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}
