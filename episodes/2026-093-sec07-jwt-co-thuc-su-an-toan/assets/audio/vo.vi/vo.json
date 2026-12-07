@@ -1,0 +1,156 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 69.64,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Đây là một JWT. Trông như chuỗi ngẫu nhiên, nhưng phần giữa chỉ cần đổi dạng là đọc ra, không cần khoá.",
+      "tts_text": "Đây là một jay double-u tee. Trông như chuỗi ngẫu nhiên, nhưng phần giữa chỉ cần đổi dạng là đọc ra, không cần khoá.",
+      "start": 0.0,
+      "duration": 6.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "jay double u tee",
+          "jwt"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "8–22s",
+      "text": "JWT đã ký gồm ba phần cách nhau bằng dấu chấm: phần đầu, phần nội dung và chữ ký. Với JWT đã ký, nội dung chỉ được đổi dạng chứ không bị giấu. Có loại mã hoá thật, nhưng video này nói loại đã ký.",
+      "tts_text": "jay double-u tee đã ký gồm ba phần cách nhau bằng dấu chấm: phần đầu, phần nội dung và chữ ký. Với jay double-u tee đã ký, nội dung chỉ được đổi dạng chứ không bị giấu. Có loại mã hoá thật, nhưng video này nói loại đã ký.",
+      "start": 6.46,
+      "duration": 11.76,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "jay double u tee",
+          "jwt"
+        ],
+        [
+          "jay double u tee",
+          "jwt"
+        ],
+        [
+          "giấu",
+          "dấu"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "22–29s",
+      "text": "Nên ai cầm token cũng đọc được nội dung. Theo OWASP, cách đơn giản nhất là đừng để thông tin nhạy cảm trong đó.",
+      "tts_text": "Nên ai cầm token cũng đọc được nội dung. Theo oh wasp, cách đơn giản nhất là đừng để thông tin nhạy cảm trong đó.",
+      "start": 18.52,
+      "duration": 5.84,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "oh wasp",
+          "owasp"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "29–38s",
+      "text": "Vậy chữ ký làm gì? Nó không giấu nội dung, mà cho biết nội dung chưa bị sửa. Đổi một ký tự thôi là bước kiểm tra báo sai.",
+      "tts_text": "Vậy chữ ký làm gì? Nó không giấu nội dung, mà cho biết nội dung chưa bị sửa. Đổi một ký tự thôi là bước kiểm tra báo sai.",
+      "start": 24.66,
+      "duration": 6.88,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "sửa",
+          "xửa"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "38–45s",
+      "text": "Đây là bản tối giản bằng Python, khoá giả: tính lại chữ ký, so sánh, rồi mới đọc thông tin trong token.",
+      "tts_text": "Đây là bản tối giản bằng Python, khoá giả: tính lại chữ ký, so sánh, rồi mới đọc thông tin trong token.",
+      "start": 31.84,
+      "duration": 5.52,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 6,
+      "planned": "45–52s",
+      "text": "Chữ ký đúng vẫn chưa đủ. Máy chủ nên tự quy định thuật toán được phép, chứ không để token tự chọn.",
+      "tts_text": "Chữ ký đúng vẫn chưa đủ. Máy chủ nên tự quy định thuật toán được phép, chứ không để token tự chọn.",
+      "start": 37.66,
+      "duration": 5.44,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chữ ký",
+          "trước khi"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "52–63s",
+      "text": "Rồi kiểm các thông tin ứng dụng yêu cầu, như thời điểm hết hạn, bên cấp, bên nhận. Theo chuẩn, chúng là tuỳ chọn, vì vậy ứng dụng nên tự định rõ cái nào bắt buộc.",
+      "tts_text": "Rồi kiểm các thông tin ứng dụng yêu cầu, như thời điểm hết hạn, bên cấp, bên nhận. Theo chuẩn, chúng là tuỳ chọn, vì vậy ứng dụng nên tự định rõ cái nào bắt buộc.",
+      "start": 43.4,
+      "duration": 7.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "hạn",
+          "hạ"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "63–74s",
+      "text": "Còn thu hồi sớm? Nếu máy chủ không lưu thêm gì thì token chưa hết hạn vẫn dùng được. Thêm danh sách thu hồi cũng được, nhưng theo OWASP, khi đó phiên không còn hoàn toàn không lưu trạng thái.",
+      "tts_text": "Còn thu hồi sớm? Nếu máy chủ không lưu thêm gì thì token chưa hết hạn vẫn dùng được. Thêm danh sách thu hồi cũng được, nhưng theo oh wasp, khi đó phiên không còn hoàn toàn không lưu trạng thái.",
+      "start": 51.46,
+      "duration": 9.68,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "oh wasp",
+          "owasd"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "74–82s",
+      "text": "Tóm lại: chữ ký cho biết nội dung chưa bị sửa, không giấu nó. Theo mình, hãy kiểm xong rồi mới tin.",
+      "tts_text": "Tóm lại: chữ ký cho biết nội dung chưa bị sửa, không giấu nó. Theo mình, hãy kiểm xong rồi mới tin.",
+      "start": 61.44,
+      "duration": 4.8,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "xong",
+          "song"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 66.84,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 62.06,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–7s",
+      "text": "Trang web này gọi dịch vụ ngoài, và API key nằm ngay trong file JavaScript. Ví dụ giả định, key giả, nhưng người dùng của trang có thể đọc được.",
+      "tts_text": "Trang web này gọi dịch vụ ngoài, và ay pee eye key nằm ngay trong file JavaScript. Ví dụ giả định, key giả, nhưng người dùng của trang có thể đọc được.",
+      "start": 0.0,
+      "duration": 7.3,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ay pee eye",
+          "api"
+        ],
+        [
+          "nhưng",
+          "những"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "7–19s",
+      "text": "Vì sao? Mã JavaScript chạy trên máy người dùng, nên trình duyệt phải tải nó về.",
+      "tts_text": "Vì sao? Mã JavaScript chạy trên máy người dùng, nên trình duyệt phải tải nó về.",
+      "start": 7.5,
+      "duration": 4.32,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "19–30s",
+      "text": "Theo tiêu chuẩn OWASP ASVS, key bí mật không được nằm trong mã nguồn hay file build. File JavaScript gửi cho người dùng thuộc nhóm đó, đây là suy luận của mình.",
+      "tts_text": "Theo tiêu chuẩn oh wasp ASVS, key bí mật không được nằm trong mã nguồn hay file build. File JavaScript gửi cho người dùng thuộc nhóm đó, đây là suy luận của mình.",
+      "start": 12.12,
+      "duration": 9.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "oh wasp asvs key",
+          "owasprhts khi"
+        ],
+        [
+          "mã",
+          "mãng"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "30–42s",
+      "text": "Một cách làm là để key ở server, ví dụ biến môi trường hoặc kho quản lý key. Trình duyệt chỉ gọi server của mình, server mới gọi dịch vụ ngoài.",
+      "tts_text": "Một cách làm là để key ở server, ví dụ biến môi trường hoặc kho quản lý key. Trình duyệt chỉ gọi server của mình, server mới gọi dịch vụ ngoài.",
+      "start": 21.78,
+      "duration": 7.2,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "trình",
+          "trinh"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "42–53s",
+      "text": "Nhưng server đó cũng phải kiểm tra quyền và giới hạn số lần gọi. Nếu không, người lạ vẫn có thể gọi server của bạn và dùng hết hạn mức.",
+      "tts_text": "Nhưng server đó cũng phải kiểm tra quyền và giới hạn số lần gọi. Nếu không, người lạ vẫn có thể gọi server của bạn và dùng hết hạn mức.",
+      "start": 29.28,
+      "duration": 6.88,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 6,
+      "planned": "53–63s",
+      "text": "Một số dịch vụ có loại key thiết kế để công khai, quyền rất hẹp. Hãy đọc tài liệu của dịch vụ. Giới hạn phạm vi cũng không phải bảo vệ tuyệt đối.",
+      "tts_text": "Một số dịch vụ có loại key thiết kế để công khai, quyền rất hẹp. Hãy đọc tài liệu của dịch vụ. Giới hạn phạm vi cũng không phải bảo vệ tuyệt đối.",
+      "start": 36.46,
+      "duration": 7.12,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "key",
+          "khi"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "63–72s",
+      "text": "Lỡ lộ rồi thì sao? Xoá key khỏi mã chưa chắc đủ, vì bản cũ có thể đã bị tải về. Nên thu hồi key cũ và tạo key mới.",
+      "tts_text": "Lỡ lộ rồi thì sao? Xoá key khỏi mã chưa chắc đủ, vì bản cũ có thể đã bị tải về. Nên thu hồi key cũ và tạo key mới.",
+      "start": 43.88,
+      "duration": 6.56,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "key",
+          "ký"
+        ],
+        [
+          "key",
+          "ký"
+        ],
+        [
+          "key",
+          "ký"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "72–82s",
+      "text": "Tóm lại: key bí mật ở server, không nằm trong file gửi cho người dùng. Theo mình, trước khi dán key vào mã, hãy hỏi: key này có được phép công khai không?",
+      "tts_text": "Tóm lại: key bí mật ở server, không nằm trong file gửi cho người dùng. Theo mình, trước khi dán key vào mã, hãy hỏi: key này có được phép công khai không?",
+      "start": 50.74,
+      "duration": 7.92,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 9,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 59.26,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

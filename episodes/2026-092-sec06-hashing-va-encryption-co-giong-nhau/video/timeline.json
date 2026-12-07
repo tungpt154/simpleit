@@ -1,0 +1,380 @@
+{
+ "dur": 85.85,
+ "K": {
+  "b1_hash": 1.44,
+  "b1_nhung": 3.82,
+  "b1_chi": 4.02,
+  "b1_lay": 4.88,
+  "b2_sha": 7.38,
+  "b2_5": 9.04,
+  "b2_1tr": 9.88,
+  "b2_64": 10.94,
+  "b2_hex": 11.72,
+  "b2_cung": 12.48,
+  "b2_output": 13.12,
+  "b2_doi": 13.86,
+  "b2_hello2": 14.02,
+  "b2_hellp": 14.44,
+  "b2_vidu": 15.82,
+  "b2_63": 16.34,
+  "b2_kt": 17.4,
+  "b3_hash": 18.68,
+  "b3_nguoc": 19.76,
+  "b3_theo": 20.32,
+  "b3_nist": 20.46,
+  "b3_tim": 21.6,
+  "b3_kkt": 22.74,
+  "b3_cach": 24.46,
+  "b3_doan": 25.08,
+  "b3_hash2": 25.66,
+  "b3_so": 26.78,
+  "b3_thuan": 27.68,
+  "b3_phat": 28.02,
+  "b3_doi": 28.86,
+  "b3_nhung": 29.8,
+  "b3_ai": 30.66,
+  "b3_file": 31.32,
+  "b3_qua": 32.32,
+  "b4_luu": 33.25,
+  "b4_chi": 35.65,
+  "b4_py": 36.77,
+  "b4_noi": 37.37,
+  "b4_mk": 39.47,
+  "b4_ham": 39.97,
+  "b4_salt": 40.67,
+  "b4_nhu": 40.97,
+  "b5_fer": 43.01,
+  "b5_crypto": 43.83,
+  "b5_thu": 44.59,
+  "b5_cai": 45.73,
+  "b5_pip": 45.95,
+  "b5_tao": 46.63,
+  "b5_enc": 47.01,
+  "b5_hello": 47.55,
+  "b5_cipher": 48.05,
+  "b5_dung": 49.11,
+  "b5_decrypt": 49.63,
+  "b5_hello2": 50.27,
+  "b5_sai": 51.13,
+  "b5_invalid": 51.89,
+  "b5_token": 52.29,
+  "b5_cung": 53.17,
+  "b5_enc2": 53.91,
+  "b5_hai1": 55.05,
+  "b5_khac": 55.57,
+  "b6_con": 56.55,
+  "b6_b64": 56.81,
+  "b6_nhin": 57.97,
+  "b6_nhung": 59.13,
+  "b6_rfc": 59.45,
+  "b6_noi": 60.59,
+  "b6_khong": 61.61,
+  "b6_giai": 63.63,
+  "b6_key": 64.23,
+  "b6_no": 64.99,
+  "b6_kp": 66.15,
+  "b7_can": 67.41,
+  "b7_lay": 67.63,
+  "b7_nhu": 68.79,
+  "b7_enc": 70.11,
+  "b7_va": 70.65,
+  "b7_nen": 71.35,
+  "b7_key": 71.73,
+  "b7_chi": 73.17,
+  "b7_hash": 74.23,
+  "b7_con": 74.97,
+  "b7_owasp": 75.57,
+  "b7_dao": 77.19,
+  "b7_theo": 78.31,
+  "b7_hoi": 79.01,
+  "b7_co": 79.83,
+  "beat1": 0.0,
+  "beat1_end": 5.76,
+  "beat2": 6.06,
+  "beat2_end": 18.38,
+  "beat3": 18.68,
+  "beat3_end": 32.93,
+  "beat4": 33.23,
+  "beat4_end": 42.59,
+  "beat5": 42.89,
+  "beat5_end": 56.25,
+  "beat6": 56.55,
+  "beat6_end": 67.11,
+  "beat7": 67.41,
+  "beat7_end": 81.25,
+  "beat8": 81.85,
+  "beat8_end": 84.65,
+  "sil1_a": 19.45,
+  "sil1_b": 20.3,
+  "sil2_a": 48.55,
+  "sil2_b": 49.07,
+  "dur": 85.85,
+  "end": 85.85,
+  "tts0": 81.85
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 1.81,
+   "text": "Cùng một chữ hello. Hash và",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 1.84,
+   "t1": 3.79,
+   "text": "encryption đều biến nó thành\nchuỗi khó đọc,",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 3.82,
+   "t1": 6.03,
+   "text": "nhưng chỉ một trong hai cho\nbạn lấy lại hello.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 6.06,
+   "t1": 9.43,
+   "text": "Bắt đầu với hash.\nSHA-256 nhận đầu vào 5 byte",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 9.46,
+   "t1": 12.45,
+   "text": "hay 1 triệu byte đều ra\n64 ký tự hex.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 12.48,
+   "t1": 15.53,
+   "text": "Cùng input thì cùng output.\nĐổi hello thành hellp,",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 15.56,
+   "t1": 18.65,
+   "text": "ở ví dụ này 63 trên 64\nký tự khác đi.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 18.68,
+   "t1": 20.29,
+   "text": "Hash không có phép giải ngược.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 20.32,
+   "t1": 22.71,
+   "text": "Theo NIST, tìm ngược ra\nđầu vào là",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 22.74,
+   "t1": 24.43,
+   "text": "không khả thi về mặt\ntính toán.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 24.46,
+   "t1": 26.61,
+   "text": "Cách thường gặp là đoán thử:\nhash từng ứng viên",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 26.64,
+   "t1": 29.77,
+   "text": "rồi so khớp. Hash thuần phát\nhiện được dữ liệu bị đổi,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 29.8,
+   "t1": 31.29,
+   "text": "nhưng không chống giả mạo:\nai sửa được",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 31.32,
+   "t1": 33.2,
+   "text": "cả file lẫn hash\nthì qua mặt được.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 33.23,
+   "t1": 36.74,
+   "text": "Lưu ý: SHA-256 ở đây chỉ\nđể minh hoạ.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 36.77,
+   "t1": 39.44,
+   "text": "Python docs nói nó không\nphù hợp để hash mật khẩu.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 39.47,
+   "t1": 40.94,
+   "text": "Mật khẩu cần hàm chậm\ncó salt,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 40.97,
+   "t1": 42.86,
+   "text": "như trong tập về lưu mật khẩu.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 42.89,
+   "t1": 45.7,
+   "text": "Fernet nằm trong cryptography,\nthư viện bên thứ ba,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 45.73,
+   "t1": 49.08,
+   "text": "cài bằng pip. Tạo key,\nencrypt hello ra ciphertext.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 49.11,
+   "t1": 51.1,
+   "text": "Đúng key thì decrypt\nlấy lại hello.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 51.13,
+   "t1": 53.14,
+   "text": "Sai key thì báo\nInvalidToken.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 53.17,
+   "t1": 55.02,
+   "text": "Cùng plaintext, encrypt\nhai lần ra",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 55.05,
+   "t1": 56.52,
+   "text": "hai token khác nhau.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 56.55,
+   "t1": 59.1,
+   "text": "Còn Base64? Nhìn cũng khó đọc.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 59.13,
+   "t1": 61.58,
+   "text": "Nhưng RFC 4648 nói Base64",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 61.61,
+   "t1": 63.6,
+   "text": "không cho bí mật về mặt\ntính toán.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 63.63,
+   "t1": 64.96,
+   "text": "Giải lại không cần key.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 64.99,
+   "t1": 67.38,
+   "text": "Nó là encoding,\nkhông phải encryption.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 67.41,
+   "t1": 69.88,
+   "text": "Cần lấy lại dữ liệu, như\nđịa chỉ cần hiển thị,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 69.91,
+   "t1": 73.14,
+   "text": "thì encryption, và nên cất\nkey tách khỏi dữ liệu.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 73.17,
+   "t1": 74.94,
+   "text": "Chỉ cần kiểm tra khớp\nthì hash.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 74.97,
+   "t1": 77.16,
+   "text": "Còn mật khẩu thì OWASP nói\nkhông lưu bằng encryption",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 77.19,
+   "t1": 78.94,
+   "text": "đảo ngược được. Theo mình,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 78.97,
+   "t1": 81.78,
+   "text": "hãy hỏi trước: có cần lấy\nlại bản gốc không?",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 81.85,
+   "t1": 85.25,
+   "text": "Follow kênh và ấn thích để\nkhông bỏ lỡ video mới!",
+   "beat": 8,
+   "burn": true
+  }
+ ],
+ "sil": [
+  [
+   19.45,
+   20.3
+  ],
+  [
+   48.55,
+   49.07
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

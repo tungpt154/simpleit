@@ -1,0 +1,10 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+PASS	GET	get request	You can turn on the GetRequest API, but it's still available.
+FAIL	GET	GET request	You can turn on the E.T. Request API, but you can still call it.
+FAIL	GET	the GET	You can turn on GAT for IPI, but you can still call it.
+FAIL	GET	gett	You can turn on API, but you can still call.
+FAIL	curl	curl command,	Turn on CodeCommand for API, but it's still working.
+FAIL	curl	a curl,	You can turn on the echo for API, but you can still call it.
+FAIL	curl	curl	You turn on KIL for API, but still can call.
+FAIL	CORS	CORS	You can turn on Sales the S for the API, but you can still call it.
+FAIL	CORS	cors	You enable the API, but you can still call it.

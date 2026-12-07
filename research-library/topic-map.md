@@ -80,15 +80,15 @@
 | Tập | Chủ đề | Topic | Research có sẵn | Trạng thái |
 |---|---|---|---|---|
 | SEC-01 | SQL Injection xảy ra như thế nào? | `sql-injection` |  | — |
-| SEC-02 | XSS: vì sao một đoạn text có thể nguy hiểm? | `xss` |  | — |
-| SEC-03 | CSRF: bị lợi dụng khi đang đăng nhập | `csrf` |  | — |
-| SEC-04 | Authentication khác Authorization thế nào? | `authn-vs-authz` | [ds27][ds27] | ◐ |
-| SEC-05 | Vì sao không được lưu password dạng plain text? | `password-hashing` |  | — |
-| SEC-06 | Hashing và Encryption có giống nhau? | `hashing-vs-encryption` | [ds48~][ds48], [ds50~][ds50] | ◐ |
-| SEC-07 | JWT có thực sự an toàn? | `jwt` | [ds46~][ds46] | ◐ |
-| SEC-08 | HTTPS có bảo vệ mọi thứ? | `tls-https` | [ds33][ds33] | ◐ |
-| SEC-09 | CORS có phải cơ chế bảo mật API? | `cors` |  | — |
-| SEC-10 | Vì sao không nên để API Key trong frontend? | `client-side-secrets` | [ds47~][ds47] | ◐ |
+| SEC-02 | XSS: vì sao một đoạn text có thể nguy hiểm? | `xss` | [sec02](topics/xss.md) | ◐ (đã research, chờ fact-check gate → ●) |
+| SEC-03 | CSRF: bị lợi dụng khi đang đăng nhập | `csrf` | [sec03](../episodes/2026-089-sec03-csrf-bi-loi-dung-khi-dang-nhap/research/sources.md) | ◐ |
+| SEC-04 | Authentication khác Authorization thế nào? | `authn-vs-authz` | [sec04](topics/authn-vs-authz.md) (nháp, chờ fact-check), [ds27][ds27] | ◐ |
+| SEC-05 | Vì sao không được lưu password dạng plain text? | `password-hashing` | [sec05](topics/password-hashing.md) | ● |
+| SEC-06 | Hashing và Encryption có giống nhau? | `hashing-vs-encryption` | [sec06 (chờ fact-check)](topics/hashing-vs-encryption.md), [ds48~][ds48], [ds50~][ds50] | ◐ |
+| SEC-07 | JWT có thực sự an toàn? | `jwt` | [sec07 (chờ fact-check)](topics/jwt.md), [ds46~][ds46] | ◐ |
+| SEC-08 | HTTPS có bảo vệ mọi thứ? | `tls-https` | [sec08 (chờ fact-check)](topics/tls-https.md), [ds33][ds33] | ◐ (đã research, chờ chủ kênh/fact-check gate → ●) |
+| SEC-09 | CORS có phải cơ chế bảo mật API? | `cors` | [sec09 (chờ fact-check)](topics/cors.md) | ◐ (đã research, chờ fact-check gate → ●) |
+| SEC-10 | Vì sao không nên để API Key trong frontend? | `api-key-frontend` | [sec10 (chờ fact-check)](topics/api-key-frontend.md), [ds47~][ds47] | ◐ |
 | SEC-11 | IDOR: đổi ID là xem được dữ liệu người khác? | `idor` | [ds27~][ds27] | ◐ |
 | SEC-12 | SSRF nguy hiểm như thế nào? | `ssrf` |  | — |
 | SEC-13 | Path Traversal là gì? | `path-traversal` |  | — |
@@ -153,7 +153,7 @@
 | IT-02 | DNS là gì và vì sao cần nó? | `dns` | [ds31][ds31] | ◐ |
 | IT-03 | TCP 3-Way Handshake trong 60 giây | `tcp-handshake` |  | — |
 | IT-04 | TCP và UDP khác nhau thế nào? | `tcp-vs-udp` |  | — |
-| IT-05 | HTTP và HTTPS khác gì nhau? | `tls-https` | [ds33][ds33] | ◐ |
+| IT-05 | HTTP và HTTPS khác gì nhau? | `tls-https` | [sec08 (chờ fact-check)](topics/tls-https.md), [ds33][ds33] | ◐ |
 | IT-06 | HTTP Status Code 200, 301, 404, 500 | `http-status` |  | — |
 | IT-07 | REST API có phải chỉ là JSON? | `rest` |  | — |
 | IT-08 | Cookie, Session và Local Storage | `browser-storage` |  | — |

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>XSS: vì sao một đoạn text có thể nguy hiểm?</title>
+<style>
+@font-face{font-family:BVP;src:url(fonts/bevietnampro_BeVietnamPro-Bold.ttf);font-weight:700;font-display:block}
+@font-face{font-family:BVP;src:url(fonts/bevietnampro_BeVietnamPro-ExtraBold.ttf);font-weight:800;font-display:block}
+@font-face{font-family:BVP;src:url(fonts/bevietnampro_BeVietnamPro-Black.ttf);font-weight:900;font-display:block}
+@font-face{font-family:NSerif;src:url(fonts/NotoSerif.ttf);font-weight:100 900;font-display:block}
+@font-face{font-family:JBM;src:url(fonts/JetBrainsMono.ttf);font-weight:100 800;font-display:block}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#F2E8D0}
+svg,canvas{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#paper{mix-blend-mode:multiply;pointer-events:none}#fx{pointer-events:none}.mul{mix-blend-mode:multiply}
+text{white-space:pre}
+</style></head>
+<body>
+<svg id="stage" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="boil" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence id="boilT" type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="1" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="4" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -22 15.2" result="gm"/>
+      <feComposite in="d" in2="gm" operator="in"/>
+    </filter>
+    <filter id="stampInk" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="11" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="7" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="3" seed="21" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -9 5.9" result="gm"/>
+      <feComposite in="d" in2="gm" operator="in"/>
+    </filter>
+    <clipPath id="frameClip"><rect width="1080" height="1920"/></clipPath>
+  </defs>
+  <g clip-path="url(#frameClip)">
+    <g id="cam"><g id="world"></g></g>
+    <g id="subs"></g>
+    <g id="wipe"></g>
+    <rect id="flash" width="1080" height="1920" fill="#FFFFFF" opacity="0"/>
+    <rect id="fade" width="1080" height="1920" fill="#1B2A4A" opacity="0"/>
+  </g>
+</svg>
+<canvas id="paper" width="1080" height="1920"></canvas>
+<canvas id="fx" width="1080" height="1920"></canvas>
+<script type="module" src="film.js"></script>
+</body></html>

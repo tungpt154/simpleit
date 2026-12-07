@@ -1,0 +1,27 @@
+# Từ điển riêng SEC-05: TTS đọc theo cột tts; từ tiếng Anh giữ chữ Latin hoặc biến thể tiếng Anh đã kiểm bằng en_check.py (Whisper-en, carrier "Today I'm going to talk about {} in security.", 2026-12-07). ASR chỉ kiểm sơ bộ; người nghe là phán quyết cuối.
+term	tts	status	note
+SHA-256	S H A hai trăm năm mươi sáu	ear?	nhịp 5; số chuyển chữ Việt; ASR-en PASS (nghe ra SH-A256); các biến thể 'S H A two five six', 'S H A 2 5 6' FAIL
+Argon2id	Argon two ID	ear?	nhịp 7; ASR-en PASS ('Argon 2 ID'); 'Argon2id', 'Argon 2 I D' ở carrier khác FAIL; ưu tiên nghe
+PBKDF2	P, B, K, D, F, 2	ear?	nhịp 7; ASR-en PASS chỉ với biến thể này (dấu phẩy + chữ số 2, VieNeu tự đọc số); 'P, B, K, D, F, hai' nghe ra 'high-end' FAIL, 'two' FAIL; có một chữ số trong tts_text; ưu tiên nghe
+OWASP	oh wasp	ear?	nhịp 2, 7; ASR-en PASS ('OWASP') ở carrier 'in security'; ở carrier khác nghe ra 'OWASD'; ưu tiên nghe
+bcrypt	be crypt	ear?	nhịp 7; ASR-en PASS ('b-crypt'); 'bee crypt', 'bcrypt' FAIL
+scrypt	ess crypt	ear?	nhịp 7; ASR-en PASS ('sCrypt'); 'scrypt' nghe ra 'script' FAIL
+FIPS	fipps	ear?	nhịp 7; ASR-en PASS; 'FIPS', 'F I P S' FAIL
+NIST	NIST	ear?	nhịp 2, 3; ASR-en PASS để nguyên
+salted	salted	ear?	nhịp 2; chưa có biến thể PASS (ASR nghe 'Saotid'); ưu tiên nghe
+salt	sawlt	ear?	nhịp 6, 9...; 'salt' FAIL (nghe 'sort/software'), 'salty'/'sawlt' PASS (nghe 'salty', có thể thừa âm cuối); ưu tiên nghe, nếu sai thử 'sorlt'
+hashed	hashed	ear?	ASR-en PASS
+hash	hash	ear?	ASR-en PASS
+plain text	plain text	ear?	ASR-en PASS
+password	password	ear?	ASR-en PASS
+database	database	ear?	ASR-en PASS
+legacy	legacy	ear?	ASR-en PASS
+framework	framework	ear?	ASR-en PASS
+Python	Python	ear?	ASR-en PASS
+alice	alice	ear?	ASR-en PASS
+bob	bob	ear?	ASR-en PASS
+user	user	ear?	từ thông dụng, nghe thử
+site	site	ear?	từ thông dụng, nghe thử
+demo	demo	ear?	từ thông dụng, nghe thử
+Follow	Follow	ear?	outro cố định; ASR-en chưa kiểm riêng, ưu tiên nghe
+video	video	ear?	outro cố định; từ thông dụng, nghe thử

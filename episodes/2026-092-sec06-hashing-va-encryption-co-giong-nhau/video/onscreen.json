@@ -1,0 +1,50 @@
+{
+ "digest_short": "2cf24dba5fb0...",
+ "digest_short_hellp": "fdd7585e08c4...",
+ "hex_hello": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+ "hex_hellp": "fdd7585e08c4e2afd71dcabdb4636c89d557a3f42db9e2040c8bbd1708aa4ce7",
+ "hex_long": "1b977e9f84f1b26b6ed7f68b0498faee2385ea4125bd29adce4a7d9106ba3134",
+ "diff_count": 63,
+ "same_index": 45,
+ "same_row": 6,
+ "same_col": 6,
+ "same_char": "2",
+ "diff_label": "63/64 ký tự khác",
+ "size_rows": [
+  "5 byte → 64 hex",
+  "1.000.000 byte → 64 hex"
+ ],
+ "fernet_run": [
+  "b'hello'",
+  "InvalidToken"
+ ],
+ "versions": {
+  "python": "3.9.6",
+  "cryptography": "50.0.1"
+ },
+ "code_hash": [
+  "import hashlib",
+  "h = hashlib.sha256",
+  "h(b\"hello\").hexdigest()",
+  "# 2cf24dba5fb0...",
+  "h(b\"hellp\").hexdigest()",
+  "# fdd7585e08c4..."
+ ],
+ "code_fernet": [
+  "from cryptography import (",
+  "    fernet)",
+  "k = (fernet.Fernet",
+  "     .generate_key())",
+  "f = fernet.Fernet(k)",
+  "t = f.encrypt(b\"hello\")",
+  "f.decrypt(t)  # b'hello'"
+ ],
+ "code_pip": "pip install cryptography",
+ "tok_a": "gAAAAABrFdKo4Ya6hLSk...",
+ "tok_b": "gAAAAABrFdKoNdqbEFbj...",
+ "tok_diff_from": 13,
+ "token_short": "gAAAA...",
+ "b64": "aGVsbG8=",
+ "hash_no_back": "✗ không có phép giải ngược",
+ "res_bad": "✗ không khớp"
+}

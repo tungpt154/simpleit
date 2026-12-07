@@ -1,0 +1,21 @@
+   seed 0, còn lệch: [('cors', 'cos'), ('a p i nhưng', 'afi như'), ('curl', 'curve'), ('a p i', 'afi'), ('đòi', 'đổi'), ('cors', 'cos')]
+beat  1    6.2s  (kế hoạch 0–7s)
+   seed 0, còn lệch: [('cors', 'cause')]
+beat  2    8.2s  (kế hoạch 7–15s)
+   seed 0, còn lệch: [('bước', 'bức'), ('cors', 'cause')]
+beat  3    9.6s  (kế hoạch 15–25s)
+   seed 0, còn lệch: [('get', 'ghét'), ('trình', 'chinh')]
+beat  4    7.5s  (kế hoạch 25–35s)
+   seed 0, còn lệch: [('trình', 'trinh'), ('preflight', 'pre fly'), ('preflight', 'pre fly')]
+beat  5    9.3s  (kế hoạch 35–47s)
+   seed 0, còn lệch: [('a p i', 'afi')]
+beat  6    9.6s  (kế hoạch 47–57s)
+   seed 0, còn lệch: [('cors', 'cores')]
+beat  7    8.9s  (kế hoạch 57–68s)
+   seed 2, còn lệch: [('lại cors', 'lạn cos'), ('a p i', 'api'), ('cors là', 'cos ở'), ('a p i', 'api')]
+beat  8   11.4s  (kế hoạch 68–82s)
+   seed 0, còn lệch: []
+beat 401    0.0s  (kế hoạch "bốn trăm linh một")
+outro     2.8s  bắt đầu 73.72s
+
+Tổng 76.5s → episodes/2026-095-sec09-cors-co-phai-co-che-bao-mat-api/assets/audio/vo.vi

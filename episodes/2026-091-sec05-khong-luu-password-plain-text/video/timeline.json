@@ -1,0 +1,360 @@
+{
+ "dur": 85.2,
+ "K": {
+  "b1_pw": 2.84,
+  "b1_ai": 5.42,
+  "b1_ban": 6.66,
+  "b1_ring": 7.0,
+  "b2_never": 10.72,
+  "b2_plain": 11.86,
+  "b2_noi": 12.82,
+  "b2_salted": 13.92,
+  "b2_hashed": 14.84,
+  "b3_lo": 17.58,
+  "b3_thu": 18.72,
+  "b3_nen": 20.2,
+  "b4_hash": 23.6,
+  "b4_giai": 25.66,
+  "b4_x": 26.24,
+  "b4_dn": 27.18,
+  "b4_hash2": 28.32,
+  "b4_so": 29.84,
+  "b4_dalu": 30.44,
+  "b5_nhanh": 32.06,
+  "b5_khong": 34.26,
+  "b5_cham": 39.54,
+  "b6_salt": 41.4,
+  "b6_cung": 45.06,
+  "b6_saltk": 46.68,
+  "b6_hashk": 47.6,
+  "b6_luu": 50.4,
+  "b6_dn": 51.62,
+  "b7_argon": 56.76,
+  "b7_scrypt": 58.02,
+  "b7_bcrypt": 59.4,
+  "b7_pbkdf2": 60.58,
+  "b7_demo": 63.64,
+  "b7_argon2": 68.52,
+  "b8_theo": 73.35,
+  "b9_khong": 77.35,
+  "b9_luu": 78.61,
+  "b9_salt": 79.59,
+  "beat1": 0.0,
+  "beat1_end": 8.88,
+  "beat2": 9.18,
+  "beat2_end": 15.34,
+  "beat3": 15.64,
+  "beat3_end": 22.68,
+  "beat4": 22.98,
+  "beat4_end": 31.14,
+  "beat5": 31.44,
+  "beat5_end": 40.4,
+  "beat6": 40.7,
+  "beat6_end": 54.38,
+  "beat7": 54.68,
+  "beat7_end": 72.87,
+  "beat8": 73.17,
+  "beat8_end": 76.21,
+  "beat9": 76.51,
+  "beat9_end": 81.23,
+  "beat10": 81.83,
+  "beat10_end": 84.63,
+  "cut2": 9.03,
+  "cut3": 15.49,
+  "cut4": 22.83,
+  "cut5": 31.29,
+  "cut6": 40.55,
+  "cut7": 54.53,
+  "cut8": 73.02,
+  "cut9": 76.36,
+  "cut1": 0.0,
+  "cut10": 81.53,
+  "cut2b": 12.1,
+  "cut3b": 19.3,
+  "cut5c": 37.9,
+  "cut6b": 44.4,
+  "cut6c": 48.8,
+  "cut7c": 63.49,
+  "b4_r2": 29.5,
+  "b4_note": 28.5,
+  "sil1_a": 54.1,
+  "sil1_b": 54.65,
+  "sil2_a": 72.75,
+  "sil2_b": 73.2,
+  "dur": 85.2,
+  "end": 85.2,
+  "tts0": 81.83
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.36,
+   "text": "Hai user giả định,\nalice và bob,",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.4,
+   "t1": 5.38,
+   "text": "dùng chung một password.\nNếu database lưu plain text,",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 5.42,
+   "t1": 7.26,
+   "text": "ai đọc được database hay\nbản sao của nó",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 7.3,
+   "t1": 9.13,
+   "text": "là thấy password dùng\nđược ngay.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 9.18,
+   "t1": 11.36,
+   "text": "OWASP viết rõ: password\nkhông bao giờ nên",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 11.4,
+   "t1": 12.96,
+   "text": "lưu dạng plain text.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 13.0,
+   "t1": 15.59,
+   "text": "NIST thì yêu cầu lưu dạng\nsalted và hashed.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 15.64,
+   "t1": 18.38,
+   "text": "NIST còn nhắc: password\nlộ ở một site",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 18.42,
+   "t1": 21.28,
+   "text": "có thể bị thử ở site khác,\nnên dùng password khác nhau",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 21.32,
+   "t1": 22.93,
+   "text": "cho từng dịch vụ\nrất quan trọng.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 22.98,
+   "t1": 24.6,
+   "text": "Cách đúng là lưu hash.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 24.64,
+   "t1": 27.14,
+   "text": "Hash đi một chiều, không giải\nngược ra password.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 27.18,
+   "t1": 29.52,
+   "text": "Lúc đăng nhập, hệ thống hash\npassword vừa nhập",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 29.56,
+   "t1": 31.39,
+   "text": "rồi so với hash đã lưu.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 31.44,
+   "t1": 34.98,
+   "text": "Nhưng hash nhanh như SHA-256\nthuần không hợp,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 35.02,
+   "t1": 36.86,
+   "text": "vì cho phép kẻ tấn công\nđoán thật nhiều lần",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 36.9,
+   "t1": 38.24,
+   "text": "trong thời gian ngắn.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 38.28,
+   "t1": 40.65,
+   "text": "Cần hàm hash password\nchậm có chủ đích.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 40.7,
+   "t1": 42.2,
+   "text": "Thứ hai là salt:",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 42.24,
+   "t1": 44.52,
+   "text": "giá trị ngẫu nhiên, riêng\ncho từng password.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 44.56,
+   "t1": 46.4,
+   "text": "Trong demo, alice và bob\ncùng password",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 46.44,
+   "t1": 48.74,
+   "text": "nhưng salt khác nên hash khác.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 48.78,
+   "t1": 51.28,
+   "text": "Salt không phải bí mật, nó\nđược lưu cùng hash,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 51.32,
+   "t1": 54.63,
+   "text": "và lúc đăng nhập hệ thống\nlấy salt đã lưu để hash lại.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 54.68,
+   "t1": 56.36,
+   "text": "Theo trang OWASP hiện hành,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 56.4,
+   "t1": 57.98,
+   "text": "ưu tiên Argon2id.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 58.02,
+   "t1": 60.54,
+   "text": "Không có thì scrypt.\nbcrypt cho hệ thống cũ,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 60.58,
+   "t1": 63.6,
+   "text": "PBKDF2 khi cần FIPS.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 63.64,
+   "t1": 65.98,
+   "text": "Demo dùng PBKDF2",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 66.02,
+   "t1": 68.28,
+   "text": "vì nó có sẵn trong thư viện\nchuẩn của Python,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 68.32,
+   "t1": 70.1,
+   "text": "còn Argon2id thì không.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 70.14,
+   "t1": 73.12,
+   "text": "Không phải vì PBKDF2\ntốt nhất.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 73.17,
+   "t1": 74.51,
+   "text": "Theo mình, đừng tự chế:",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 74.55,
+   "t1": 76.46,
+   "text": "dùng thư viện hay\nframework có sẵn.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 76.51,
+   "t1": 78.57,
+   "text": "Tóm lại: không lưu\nplain text.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 78.61,
+   "t1": 81.48,
+   "text": "Lưu hash chậm, có salt riêng\ncho từng password.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 81.83,
+   "t1": 85.23,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": true
+  }
+ ],
+ "sil": [
+  [
+   54.1,
+   54.65
+  ],
+  [
+   72.75,
+   73.2
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

@@ -1,0 +1,5 @@
+SEC-08 · HTTPS có bảo vệ mọi thứ? — tài sản bên thứ ba trong phim
+Font: Be Vietnam Pro (SIL OFL 1.1, google/fonts) chỉ cho phụ đề; chữ trên bo là font silkscreen vẽ bằng code (video/font.js: bộ nét gốc từ demo circuit-board của thư viện Lemo-Opuscar, phần mở rộng tiếng Việt viết cho tập này).
+Âm thanh: tổng hợp bằng code (core/audio/sfx.py + video/mix.py); không dùng sample bên thứ ba.
+Giọng đọc: VieNeu-TTS, giọng Hải Đăng, chạy local; nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Phong cách: Lemo-Opuscar, style circuit-board; film.js viết mới (không chép world/city/house/charger/loss, timeline, camera, nhạc của demo).

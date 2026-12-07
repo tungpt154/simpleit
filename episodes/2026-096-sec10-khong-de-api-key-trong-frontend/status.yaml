@@ -1,0 +1,16 @@
+id: 2026-096-sec10-khong-de-api-key-trong-frontend
+title: "Vì sao không nên để API Key trong frontend?"
+pillar: ""            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: ""            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi, en]
+stage: production
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar    # remotion|hyperframes|lemo-opuscar (style: instruction-manual)
+owner: ""
+updated: 2026-12-07
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

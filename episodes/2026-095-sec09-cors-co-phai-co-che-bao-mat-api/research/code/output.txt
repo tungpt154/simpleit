@@ -1,0 +1,12 @@
+Python 3.9.6 | server local, cong ngau nhien (khac moi lan chay)
+
+[1] urllib voi Origin=http://other.example: status=200, doc duoc body={'data': 'du lieu gia'}
+    server tra Access-Control-Allow-Origin = http://app.example
+[2] mo phong trinh duyet: JS tu http://other.example doc duoc? False | tu http://app.example? True
+[3] POST text/plain tu http://other.example: server da nhan va xu ly (status=200, +1 request ghi nhan)
+[3] needs_preflight (mo phong theo MDN/Fetch): POST text/plain=False, POST application/json=True, PUT=True, GET+Authorization=True, GET+Accept=False
+[4] /private khong token, dung Origin duoc phep: status=401, body={'error': 'can dang nhap'}
+[4] /private co token, KHONG gui Origin: status=200, body={'data': 'du lieu rieng (gia)'}
+[5] '*' + credentials -> trinh duyet khong cho JS doc (mo phong); origin cu the + credentials -> duoc
+
+ALL ASSERTS PASSED

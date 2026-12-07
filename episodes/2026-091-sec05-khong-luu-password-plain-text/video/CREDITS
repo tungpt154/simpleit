@@ -1,0 +1,7 @@
+SEC-05 · Vì sao không được lưu password dạng plain text? — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; tools/fonts.sh tải từ google/fonts, không commit): Noto Sans, IBM Plex Mono, Source Serif 4 Italic; giấy phép ở fonts/.
+Nhạc (sample CC0 1.0 của thư viện Lemo-Opuscar; chi tiết out/instruments.txt): contrabass, cello, pizzicato, vibraphone.
+Âm thanh khác: foley tổng hợp bằng code (core/audio/sfx.py + video/mix.py).
+Giọng đọc: VieNeu-TTS, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: research/code/onscreen_sec05.py (assert) → video/onscreen.json. Trích dẫn OWASP/NIST nguyên văn (hằng).
+Phong cách: Lemo-Opuscar, style visual-investigation; engine.js và film.js viết mới cho khổ dọc, không dùng footage/ảnh.

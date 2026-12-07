@@ -1,0 +1,11 @@
+Python 3.9.6
+
+[BAD] key trong bundle: ['demo-key-7f3a9c21']
+
+[GOOD] key trong bundle: []
+[GOOD] phan hoi cho client: {'status': 200, 'answer': 'tra loi cho: xin chao'}
+[GOOD] ma trang thai 4 lan goi lien tiep: [200, 200, 200, 429]
+
+[SCREEN] so dong: 14 | dong dai nhat: 26 ky tu
+
+ALL ASSERTS PASSED

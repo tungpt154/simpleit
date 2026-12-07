@@ -1,0 +1,514 @@
+{
+ "dur": 68.0,
+ "K": {
+  "sweep0": 0.0,
+  "sweep1": 0.6,
+  "tls_rim0": 0.9,
+  "tls_rim1": 2.4,
+  "http_stream0": 2.9,
+  "http_stream1": 5.0,
+  "tag_ul": 5.4,
+  "h2": 7.62,
+  "lbl_ends": 7.7,
+  "lbl_http": 8.4,
+  "tls_on0": 9.3,
+  "tls_on1": 10.5,
+  "lbl_tls": 9.5,
+  "thr1": 11.3,
+  "thr2": 12.8,
+  "thr3": 14.3,
+  "threats": 11.3,
+  "hedge2": 12.4,
+  "src2": 12.8,
+  "cert_lit": 17.2,
+  "lbl_cert": 17.2,
+  "cert_bind": 17.8,
+  "code_B": 18.0,
+  "cert_run0": 17.4,
+  "break": 20.3,
+  "err_box": 20.35,
+  "err_cap": 21.0,
+  "src3": 17.4,
+  "h4": 23.3,
+  "bind4": 24.6,
+  "row1": 25.4,
+  "row23": 26.5,
+  "not4": 27.6,
+  "src4": 27.4,
+  "lbl_pipe": 32.0,
+  "pipe_on": 31.7,
+  "pipe_off": 33.8,
+  "end_str": 34.0,
+  "code_C": 33.9,
+  "src5": 34.3,
+  "h6": 38.1,
+  "outline": 38.8,
+  "infer": 40.0,
+  "demo_toy": 38.9,
+  "tag_https": 40.7,
+  "card_xss": 42.4,
+  "card_authz": 42.9,
+  "fence": 43.2,
+  "out_scope": 43.0,
+  "err_fade0": 26.6,
+  "h7": 46.3,
+  "in7": 47.0,
+  "filter_on": 48.4,
+  "code_D": 48.0,
+  "out_pad": 49.4,
+  "ctx7": 50.0,
+  "s1": 54.0,
+  "s2": 57.0,
+  "s3": 58.3,
+  "src8": 57.8,
+  "trace8": 59.7,
+  "op8": 60.0,
+  "fade0": 63.3,
+  "fade1": 64.4,
+  "tts_label": 64.5,
+  "light_off0": 65.0,
+  "light_off1": 67.5,
+  "tts0": 63.66
+ },
+ "whips": [
+  [
+   7.12,
+   7.42
+  ],
+  [
+   16.7,
+   17.0
+  ],
+  [
+   22.76,
+   23.06
+  ],
+  [
+   31.22,
+   31.52
+  ],
+  [
+   37.6,
+   37.9
+  ],
+  [
+   45.82,
+   46.12
+  ],
+  [
+   53.56,
+   53.86
+  ]
+ ],
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.24,
+   "text": "Kết nối này được bảo vệ\nbằng TLS.",
+   "beat": 1
+  },
+  {
+   "t0": 2.28,
+   "t1": 5.36,
+   "text": "Vậy mà ứng dụng vẫn in nguyên\nđoạn HTML người dùng gửi lên.",
+   "beat": 1
+  },
+  {
+   "t0": 5.4,
+   "t1": 7.38,
+   "text": "Ví dụ minh hoạ,\nchạy trên máy mình.",
+   "beat": 1
+  },
+  {
+   "t0": 7.42,
+   "t1": 9.32,
+   "text": "HTTPS là HTTP gửi qua",
+   "beat": 2
+  },
+  {
+   "t0": 9.36,
+   "t1": 11.36,
+   "text": "kết nối được TLS bảo vệ.",
+   "beat": 2
+  },
+  {
+   "t0": 11.4,
+   "t1": 13.1,
+   "text": "Theo RFC 9846,",
+   "beat": 2
+  },
+  {
+   "t0": 13.14,
+   "t1": 14.66,
+   "text": "TLS được thiết kế để ngăn",
+   "beat": 2
+  },
+  {
+   "t0": 14.7,
+   "t1": 16.96,
+   "text": "nghe lén, sửa đổi và\ngiả mạo thông điệp.",
+   "beat": 2
+  },
+  {
+   "t0": 17.0,
+   "t1": 18.9,
+   "text": "Trên web, máy chủ chứng minh\ndanh tính",
+   "beat": 3
+  },
+  {
+   "t0": 18.94,
+   "t1": 20.84,
+   "text": "bằng chứng chỉ mà trình\nduyệt tin.",
+   "beat": 3
+  },
+  {
+   "t0": 20.88,
+   "t1": 23.02,
+   "text": "Sai tên miền thì thường\nbị báo lỗi chứng chỉ.",
+   "beat": 3
+  },
+  {
+   "t0": 23.06,
+   "t1": 25.06,
+   "text": "Nhưng chứng chỉ xác thực\ntên miền chỉ xác nhận",
+   "beat": 4
+  },
+  {
+   "t0": 25.1,
+   "t1": 27.54,
+   "text": "khoá công khai thuộc về\nmột tên miền.",
+   "beat": 4
+  },
+  {
+   "t0": 27.58,
+   "t1": 29.58,
+   "text": "Let's Encrypt viết rằng\nnó không nói gì về",
+   "beat": 4
+  },
+  {
+   "t0": 29.62,
+   "t1": 31.48,
+   "text": "nội dung trang hay\nngười điều hành.",
+   "beat": 4
+  },
+  {
+   "t0": 31.52,
+   "t1": 33.74,
+   "text": "Dữ liệu chỉ được bảo vệ\ntrên đường đi.",
+   "beat": 5
+  },
+  {
+   "t0": 33.78,
+   "t1": 35.9,
+   "text": "Tới hai đầu của kết nối,\nnó ở dạng rõ:",
+   "beat": 5
+  },
+  {
+   "t0": 35.94,
+   "t1": 37.86,
+   "text": "máy chủ nhận đúng chuỗi\nngười dùng gửi.",
+   "beat": 5
+  },
+  {
+   "t0": 37.9,
+   "t1": 39.88,
+   "text": "Vì thế lỗi nằm ở ứng dụng\nvẫn còn.",
+   "beat": 6
+  },
+  {
+   "t0": 39.92,
+   "t1": 41.62,
+   "text": "Từ định nghĩa và ví dụ\nvừa chạy,",
+   "beat": 6
+  },
+  {
+   "t0": 41.66,
+   "t1": 43.18,
+   "text": "có thể suy ra: XSS,",
+   "beat": 6
+  },
+  {
+   "t0": 43.22,
+   "t1": 46.08,
+   "text": "thiếu kiểm quyền nằm ngoài\nphạm vi HTTPS.",
+   "beat": 6
+  },
+  {
+   "t0": 46.12,
+   "t1": 48.54,
+   "text": "Cách sửa nằm trong ứng dụng:\nchuyển ký tự đặc biệt",
+   "beat": 7
+  },
+  {
+   "t0": 48.58,
+   "t1": 51.5,
+   "text": "thành văn bản thường trước\nkhi in ra thân trang HTML,",
+   "beat": 7
+  },
+  {
+   "t0": 51.54,
+   "t1": 53.82,
+   "text": "như trong tập về XSS.",
+   "beat": 7
+  },
+  {
+   "t0": 53.86,
+   "t1": 57.38,
+   "text": "Tóm lại, HTTPS bảo vệ\nđường truyền. Nó không",
+   "beat": 8
+  },
+  {
+   "t0": 57.42,
+   "t1": 59.2,
+   "text": "sửa lỗi ứng dụng và không\ntự cho biết trang web",
+   "beat": 8
+  },
+  {
+   "t0": 59.24,
+   "t1": 60.84,
+   "text": "đáng tin. Theo mình,",
+   "beat": 8
+  },
+  {
+   "t0": 60.88,
+   "t1": 63.62,
+   "text": "thấy ổ khoá thì chỉ nên hiểu\nlà kết nối được bảo vệ.",
+   "beat": 8
+  },
+  {
+   "t0": 63.66,
+   "t1": 67.06,
+   "text": "Follow kênh và ấn thích để\nkhông bỏ lỡ video mới!",
+   "beat": 9
+  }
+ ],
+ "ev": [
+  {
+   "t": 0.0,
+   "type": "bell",
+   "p": 79
+  },
+  {
+   "t": 1.0,
+   "type": "relay"
+  },
+  {
+   "t": 2.2,
+   "type": "relay"
+  },
+  {
+   "t": 5.5,
+   "type": "tick"
+  },
+  {
+   "t": 7.14,
+   "type": "whip"
+  },
+  {
+   "t": 7.62,
+   "type": "tick"
+  },
+  {
+   "t": 8.4,
+   "type": "tick"
+  },
+  {
+   "t": 9.5,
+   "type": "tick"
+  },
+  {
+   "t": 11.3,
+   "type": "tick"
+  },
+  {
+   "t": 11.42,
+   "type": "relay",
+   "low": 1
+  },
+  {
+   "t": 12.4,
+   "type": "tick"
+  },
+  {
+   "t": 12.8,
+   "type": "tick"
+  },
+  {
+   "t": 12.92,
+   "type": "relay",
+   "low": 1
+  },
+  {
+   "t": 14.42,
+   "type": "relay",
+   "low": 1
+  },
+  {
+   "t": 16.72,
+   "type": "whip"
+  },
+  {
+   "t": 17.2,
+   "type": "relay"
+  },
+  {
+   "t": 17.8,
+   "type": "tick"
+  },
+  {
+   "t": 18.0,
+   "type": "tick"
+  },
+  {
+   "t": 20.3,
+   "type": "miss"
+  },
+  {
+   "t": 20.35,
+   "type": "tick"
+  },
+  {
+   "t": 22.78,
+   "type": "whip"
+  },
+  {
+   "t": 23.3,
+   "type": "tick"
+  },
+  {
+   "t": 24.6,
+   "type": "tick"
+  },
+  {
+   "t": 25.4,
+   "type": "relay"
+  },
+  {
+   "t": 27.4,
+   "type": "tick"
+  },
+  {
+   "t": 27.6,
+   "type": "bell",
+   "p": 67
+  },
+  {
+   "t": 31.24,
+   "type": "whip"
+  },
+  {
+   "t": 32.0,
+   "type": "tick"
+  },
+  {
+   "t": 33.8,
+   "type": "relay"
+  },
+  {
+   "t": 33.9,
+   "type": "tick"
+  },
+  {
+   "t": 34.15,
+   "type": "relay"
+  },
+  {
+   "t": 34.3,
+   "type": "tick"
+  },
+  {
+   "t": 37.62,
+   "type": "whip"
+  },
+  {
+   "t": 38.1,
+   "type": "tick"
+  },
+  {
+   "t": 40.0,
+   "type": "tick"
+  },
+  {
+   "t": 42.4,
+   "type": "bell",
+   "p": 60
+  },
+  {
+   "t": 43.0,
+   "type": "tick"
+  },
+  {
+   "t": 43.2,
+   "type": "tick"
+  },
+  {
+   "t": 45.84,
+   "type": "whip"
+  },
+  {
+   "t": 46.3,
+   "type": "tick"
+  },
+  {
+   "t": 48.0,
+   "type": "tick"
+  },
+  {
+   "t": 48.4,
+   "type": "relay"
+  },
+  {
+   "t": 49.4,
+   "type": "relay"
+  },
+  {
+   "t": 50.0,
+   "type": "tick"
+  },
+  {
+   "t": 53.58,
+   "type": "whip"
+  },
+  {
+   "t": 54.0,
+   "type": "bell",
+   "p": 74
+  },
+  {
+   "t": 57.0,
+   "type": "tick"
+  },
+  {
+   "t": 57.8,
+   "type": "tick"
+  },
+  {
+   "t": 58.3,
+   "type": "tick"
+  },
+  {
+   "t": 59.7,
+   "type": "bell",
+   "p": 67
+  },
+  {
+   "t": 60.0,
+   "type": "tick"
+  }
+ ],
+ "tones": [
+  [
+   9.3,
+   16.9
+  ],
+  [
+   31.7,
+   33.8
+  ],
+  [
+   54.0,
+   60.6
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

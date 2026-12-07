@@ -1,0 +1,31 @@
+# Từ điển riêng SEC-06: TTS đọc theo cột tts; từ tiếng Anh giữ nguyên chữ Latin trừ khi Whisper-en FAIL (kiểm 2026-12-07). Khớp cụm dài trước.
+term	tts	status	note
+RFC 4648	RFC bốn sáu bốn tám	ear?	nhịp 6; số đọc từng chữ số
+SHA-256	S H A hai trăm năm mươi sáu	ear?	ASR-en: "S H A 256" và "shaw 256" PASS, "SHA-256" nguyên chữ nghe ra "SH-A256"; số 256 đọc chữ Việt (chưa kiểm ASR riêng); NGHE
+hellp	H E L L P	ear?	chuỗi giả; ASR-en: "hellp" đọc thành "help" FAIL, "hell p" FAIL, "H E L L P" PASS (đánh vần); NGHE KỸ
+OWASP	oh wasp	ear?	ASR-en: mọi biến thể FAIL, "oh wasp" nghe ra "OWASD" (gần nhất); không có biến thể PASS; ƯU TIÊN NGHE
+salt	sault	ear?	"salt" bị đọc kiểu "solve"/"that later" (FAIL); "sault" PASS (nghe ra "salt")
+Fernet	fur net	ear?	ASR-en nghe "Furnet" (không PASS theo chuỗi Fernet, nhưng đúng âm fur-net); "Fernet" nguyên chữ bị đọc thành "Furnace"; ƯU TIÊN NGHE
+InvalidToken	InvalidToken	ear?	ASR-en PASS ("Invalid Token")
+plaintext	plain text	ear?	"plaintext" FAIL ("Plentex"), "plain text" PASS
+ciphertext	cipher text	ear?	"ciphertext" FAIL, "cipher text" PASS
+NIST	NIST	ear?	ASR-en PASS
+hashing	hashing	ear?	ASR-en: PASS khi đặt trong câu dài; FAIL ở carrier ngắn ("hacking"); NGHE
+hash	hash	ear?	ASR-en PASS
+encryption	encryption	ear?	ASR-en PASS
+decrypt	decrypt	ear?	ASR-en PASS
+encrypt	encrypt	ear?	ASR-en PASS
+Base64	Base64	ear?	ASR-en PASS; không có chữ số riêng trong TTS (lexicon số bỏ qua khi nằm trong từ)
+encoding	encoding	ear?	ASR-en PASS
+cryptography	cryptography	ear?	ASR-en PASS
+pip	pip	ear?	ASR-en PASS (nghe ra PIP)
+RFC	RFC	ear?	ASR-en PASS
+digest	digest	ear?	ASR-en PASS
+byte	byte	ear?	"byte" số ít FAIL ở ASR ("flight"), "bytes" PASS; NGHE
+key	key	ear?	ASR-en PASS
+token	token	ear?	ASR-en PASS
+hello	hello	ear?	ASR-en PASS
+5 byte	năm byte	ear?	nhịp 2
+1 triệu byte	một triệu byte	ear?	nhịp 2
+64 ký tự	sáu mươi bốn ký tự	ear?	nhịp 2
+63 trên 64	sáu mươi ba trên sáu mươi bốn	ear?	nhịp 2

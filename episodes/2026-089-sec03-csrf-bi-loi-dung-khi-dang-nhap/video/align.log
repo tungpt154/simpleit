@@ -1,0 +1,9 @@
+1 Ví dụ giả định, bạn đang đăng nhập bank example, mở một trang khác, trình duyệt có thể bị lừa gửi request chuyển tiền tới ngân hàng. Lỗi này tên là CSRF.
+2 Vì sao? Trình duyệt tự gửi cookie của site -dick kèm request kể cả khi request do trang khác kích hoạt. Nếu server chỉ dựa vào cookie, nó không phân biệt được request thật với request giả.
+3 Mình mô phỏng bằng Python, dữ liệu giả. Server chỉ kiểm cookie sẽ chấp nhận cả request thật lẫn request giả, số dư từ 140.
+4 Tách phòng phổ biến nhất là CSRF Token, mỗi session một token bí mật, khó đoán, server show token trong request với token đã lưu. Trang khác không có token, nên request giả bị từ chối, còn request thật vẫn qua.
+5 Theo OV cap ISV, lớp bổ sung, kiểm origin hoặc referer nếu thiếu origin, không khớp sai của mình thì từ chối. Không có header nào xác nhận được nguồn thì cũng từ chối, vì thiếu header không chứng minh là cùng origin.
+6 Same size cũng chỉ là lớp bổ sung, không thấy được token. Đừng giả định trình duyệt nào cũng tự bật, hãy đặt same size rõ ràng. Đừng dùng GST để đổi trạng thái, lax vẫn gửi cookie khi điều hướng từ trang khác bằng GST.
+7 Nếu app có XSS, các biện pháp chống CSRF có thể bị vượt qua, đó là lỗi khác.
+8 Tóm lại, đừng coi cookie là bằng chứng duy nhất. Theo mình, request nào đổi trạng thái cũng nên có CSG app token.
+9 Follow kênh và ấn thích để không bỏ lỡ video mới.

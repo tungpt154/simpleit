@@ -1,0 +1,21 @@
+### 3.9.6 LibreSSL 2.8.3 (2026-12-07)
+DB plain text:
+  alice  | Summer2026!
+  bob    | Summer2026!
+DB salt + hash (pbkdf2-sha256, 600000 lan lap):
+  alice  | salt=98fa271c... | hash=0a41e789cb3fc389...
+  bob    | salt=33fedfdf... | hash=7907787ca0561653...
+OK: dung/sai mat khau, 2 user cung mat khau -> salt va hash khac nhau
+hashlib.scrypt KHONG co tren build Python nay (LibreSSL/khong co OpenSSL 1.1+)
+
+### 3.12.12 OpenSSL 3.5.5 27 Jan 2026 (2026-12-07)
+DB plain text:
+  alice  | Summer2026!
+  bob    | Summer2026!
+DB salt + hash (pbkdf2-sha256, 600000 lan lap):
+  alice  | salt=92d347a9... | hash=c1c72cc3b84198f9...
+  bob    | salt=0ea784fc... | hash=cbd487e47f528b0b...
+OK: dung/sai mat khau, 2 user cung mat khau -> salt va hash khac nhau
+scrypt N=2^17 voi maxmem mac dinh -> ValueError: [digital envelope routines] memory limit exceeded
+scrypt OK (N=2^17, r=8, p=1, maxmem=256MiB): 41bef1e9cddd4838...
+

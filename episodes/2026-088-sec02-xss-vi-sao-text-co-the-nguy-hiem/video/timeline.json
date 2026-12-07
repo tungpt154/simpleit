@@ -1,0 +1,488 @@
+{
+ "dur": 85.98,
+ "K": {
+  "b1_the": 3.76,
+  "b1_xss": 7.78,
+  "b1_demo": 5.34,
+  "b2_kd": 11.26,
+  "b2_coi": 13.94,
+  "b2_code": 14.54,
+  "b2_src": 13.46,
+  "b3_fstr": 17.04,
+  "b3_hi": 18.32,
+  "b3_the": 18.72,
+  "b3_ng": 19.76,
+  "b3_du": 21.06,
+  "b4_the": 23.66,
+  "b4_khong": 28.16,
+  "b5_esc": 29.7,
+  "b5_html": 31.24,
+  "b5_ky": 33.28,
+  "b5_the": 33.9,
+  "b5_ma": 34.6,
+  "b5_nen": 35.36,
+  "b6_than": 39.92,
+  "b6_tt": 40.88,
+  "b6_js": 41.68,
+  "b6_url": 42.8,
+  "b6_mitre": 45.08,
+  "b6_hq": 47.46,
+  "b7_jinja": 48.98,
+  "b7_auto": 49.68,
+  "b7_bat": 50.88,
+  "b7_js": 51.82,
+  "b7_text": 53.66,
+  "b7_tc": 54.32,
+  "b7_ih": 55.72,
+  "b8_in": 57.48,
+  "b8_owasp": 58.78,
+  "b8_kdd": 60.6,
+  "b8_sc": 62.14,
+  "b9_csp": 65.82,
+  "b9_dp": 66.84,
+  "b9_tb": 67.9,
+  "b9_ck": 69.02,
+  "b9_kn": 72.68,
+  "b10_text": 76.26,
+  "b10_esc": 77.04,
+  "b10_theo": 79.44,
+  "b10_tpl": 80.28,
+  "beat1": 0.0,
+  "beat1_end": 8.64,
+  "beat2": 8.94,
+  "beat2_end": 14.94,
+  "beat3": 15.24,
+  "beat3_end": 23.08,
+  "beat4": 23.38,
+  "beat4_end": 28.66,
+  "beat5": 28.96,
+  "beat5_end": 37.68,
+  "beat6": 37.98,
+  "beat6_end": 48.06,
+  "beat7": 48.36,
+  "beat7_end": 56.84,
+  "beat8": 57.14,
+  "beat8_end": 63.22,
+  "beat9": 63.52,
+  "beat9_end": 74.16,
+  "beat10": 74.46,
+  "beat10_end": 81.98,
+  "beat11": 82.58,
+  "beat11_end": 85.38,
+  "flip": 23.38,
+  "dur": 85.98,
+  "end": 85.98,
+  "tts0": 82.58,
+  "sil1_a": 7.44,
+  "sil1_b": 7.76,
+  "sil2_a": 75.96,
+  "sil2_b": 76.26,
+  "stamp1": 7.78,
+  "stamp2": 76.28
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.92,
+   "text": "Một bình luận chỉ là chữ,\nnhưng ghép thẳng vào HTML",
+   "kw": [
+    "chữ",
+    "HTML"
+   ],
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.96,
+   "t1": 5.0,
+   "text": "thì bị hiểu là thẻ HTML.",
+   "kw": [
+    "thẻ HTML"
+   ],
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 5.04,
+   "t1": 6.54,
+   "text": "Đây là demo in ra terminal,",
+   "kw": [
+    "in ra"
+   ],
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 6.58,
+   "t1": 8.9,
+   "text": "và lỗi này có tên: XSS.",
+   "kw": [
+    "XSS"
+   ],
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 8.94,
+   "t1": 11.08,
+   "text": "XSS xảy ra khi ứng dụng",
+   "kw": [
+    "XSS"
+   ],
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 11.12,
+   "t1": 12.8,
+   "text": "đưa dữ liệu không tin cậy\nvào trang,",
+   "kw": [
+    "không tin cậy"
+   ],
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 12.84,
+   "t1": 15.2,
+   "text": "theo cách khiến browser\ncoi nó là code.",
+   "kw": [
+    "code"
+   ],
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 15.24,
+   "t1": 17.92,
+   "text": "Hàm render comment này\nghép chuỗi bằng f-string.",
+   "kw": [
+    "f-string"
+   ],
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 17.96,
+   "t1": 21.02,
+   "text": "Gửi vào chữ hi trong thẻ b,\nkết quả giữ nguyên thẻ b.",
+   "kw": [
+    "thẻ b"
+   ],
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 21.06,
+   "t1": 23.34,
+   "text": "Dữ liệu đã thành một phần\ncủa HTML.",
+   "kw": [
+    "HTML"
+   ],
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 23.38,
+   "t1": 25.82,
+   "text": "Với thẻ script, kết quả\ncũng giữ nguyên.",
+   "kw": [
+    "script"
+   ],
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 25.86,
+   "t1": 27.3,
+   "text": "Đây là chuỗi sách giáo khoa\nvô hại,",
+   "kw": [
+    "vô hại"
+   ],
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 27.34,
+   "t1": 28.92,
+   "text": "mình chỉ in ra, không chạy.",
+   "kw": [
+    "không chạy"
+   ],
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 28.96,
+   "t1": 30.9,
+   "text": "Cách sửa: escape\ntrước khi ghép,",
+   "kw": [
+    "escape"
+   ],
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 30.94,
+   "t1": 33.24,
+   "text": "bằng html.escape.",
+   "kw": [
+    "html.escape"
+   ],
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 33.28,
+   "t1": 35.32,
+   "text": "Các ký tự của thẻ được đổi\nthành mã thay thế,",
+   "kw": [
+    "mã thay thế"
+   ],
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 35.36,
+   "t1": 37.94,
+   "text": "nên browser chỉ hiển thị\nchúng như văn bản.",
+   "kw": [
+    "văn bản"
+   ],
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 37.98,
+   "t1": 39.88,
+   "text": "Nhưng escape phải đúng\nngữ cảnh.",
+   "kw": [
+    "ngữ cảnh"
+   ],
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 39.92,
+   "t1": 41.64,
+   "text": "Thân HTML, thuộc tính,",
+   "kw": [
+    "thuộc tính"
+   ],
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 41.68,
+   "t1": 43.32,
+   "text": "JavaScript hay URL",
+   "kw": [
+    "URL"
+   ],
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 43.36,
+   "t1": 44.88,
+   "text": "cần cách encoding khác nhau.",
+   "kw": [
+    "encoding"
+   ],
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 44.92,
+   "t1": 46.28,
+   "text": "Theo MITRE, output encoding",
+   "kw": [
+    "MITRE"
+   ],
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 46.32,
+   "t1": 48.32,
+   "text": "đúng ngữ cảnh là giải pháp\nhiệu quả nhất.",
+   "kw": [
+    "hiệu quả nhất"
+   ],
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 48.36,
+   "t1": 51.4,
+   "text": "Trong template Jinja2\ncó autoescape, nhưng cần bật.",
+   "kw": [
+    "autoescape"
+   ],
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 51.44,
+   "t1": 54.14,
+   "text": "Còn trong JavaScript,\nnếu nội dung chỉ là text,",
+   "kw": [
+    "text"
+   ],
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 54.18,
+   "t1": 57.1,
+   "text": "dùng textContent\nthay vì innerHTML.",
+   "kw": [
+    "textContent"
+   ],
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 57.14,
+   "t1": 58.74,
+   "text": "Lọc input chưa đủ:",
+   "kw": [
+    "chưa đủ"
+   ],
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 58.78,
+   "t1": 61.62,
+   "text": "OWASP nói input filtering\nlà phòng thủ không đầy đủ.",
+   "kw": [
+    "OWASP"
+   ],
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 61.66,
+   "t1": 63.48,
+   "text": "Đừng chỉ tìm chữ script\nrồi chặn.",
+   "kw": [
+    "chặn"
+   ],
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 63.52,
+   "t1": 66.42,
+   "text": "Content Security Policy,\ngọi tắt CSP,",
+   "kw": [
+    "CSP"
+   ],
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 66.46,
+   "t1": 68.98,
+   "text": "chỉ là lớp dự phòng\nkhi lớp đầu thất bại.",
+   "kw": [
+    "dự phòng"
+   ],
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 69.02,
+   "t1": 70.84,
+   "text": "Cookie HttpOnly chỉ hạn chế",
+   "kw": [
+    "HttpOnly"
+   ],
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 70.88,
+   "t1": 72.64,
+   "text": "việc JavaScript đọc cookie,",
+   "kw": [
+    "cookie"
+   ],
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 72.68,
+   "t1": 74.42,
+   "text": "không ngăn XSS xảy ra.",
+   "kw": [
+    "không ngăn XSS"
+   ],
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 74.46,
+   "t1": 76.64,
+   "text": "Tóm lại: coi chuỗi từ\nngười dùng là text,",
+   "kw": [
+    "text"
+   ],
+   "beat": 10,
+   "burn": true
+  },
+  {
+   "t0": 76.68,
+   "t1": 79.4,
+   "text": "và escape đúng chỗ trước khi\nđưa vào trang.",
+   "kw": [
+    "escape"
+   ],
+   "beat": 10,
+   "burn": true
+  },
+  {
+   "t0": 79.44,
+   "t1": 82.54,
+   "text": "Theo mình, hãy để template\nhoặc thư viện làm việc đó.",
+   "kw": [
+    "Theo mình"
+   ],
+   "beat": 10,
+   "burn": true
+  },
+  {
+   "t0": 82.58,
+   "t1": 85.98,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "kw": [
+    "Follow"
+   ],
+   "beat": 11,
+   "burn": true
+  }
+ ],
+ "sil": [
+  [
+   7.44,
+   7.76
+  ],
+  [
+   75.96,
+   76.26
+  ]
+ ],
+ "cuts": [
+  8.79,
+  15.09,
+  28.81,
+  37.83,
+  48.21,
+  56.99,
+  63.37,
+  74.31,
+  82.28
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

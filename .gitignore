@@ -1,6 +1,7 @@
 # Renders & media nặng
 episodes/*/exports/
 episodes/*/video/out/
+episodes/*/video/fonts/
 episodes/*/video/node_modules/
 **/*.mp4
 **/*.mov

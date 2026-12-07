@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-07",
+ "plain": [
+  "alice | Summer2026!",
+  "bob   | Summer2026!"
+ ],
+ "salthash": [
+  {
+   "user": "alice",
+   "salt": "salt=98fa271c...",
+   "hash": "hash=0a41e789cb3fc389..."
+  },
+  {
+   "user": "bob",
+   "salt": "salt=33fedfdf...",
+   "hash": "hash=7907787ca0561653..."
+  }
+ ],
+ "code": [
+  "dk = hashlib.pbkdf2_hmac(",
+  "    \"sha256\", pw_bytes,",
+  "    salt, 600_000)"
+ ],
+ "iterLine": "600,000 lần lặp · OWASP, đọc 2026-12-07",
+ "dateLine": "Theo OWASP, đọc 2026-12-07"
+}

@@ -1,0 +1,8 @@
+SEC-04 · Authentication khác Authorization thế nào? — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; video/tools/fonts.sh tải từ google/fonts, không commit): Be Vietnam Pro (chữ), JetBrains Mono (code), Mali Bold (bút dạ).
+Nhạc (sample CC0 1.0 của thư viện Lemo-Opuscar; chi tiết video/out/instruments.txt): bass jazz, marimba, woodblock, tuba/trombone staccato, guitar nylon.
+Âm thanh khác: foley bảng trắng, tiếng phòng, hi-hat tổng hợp bằng code (core/audio/sfx.py + video/mix.py).
+Hình: không có ảnh bên thứ ba; thẻ nhân viên và tủ hồ sơ vẽ bằng code.
+Giọng đọc: VieNeu-TTS, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: research/code/snippet.py → research/code/onscreen_authz.py (assert) → video/onscreen.json.
+Phong cách: Lemo-Opuscar, style briefing-board; engine.js rút từ demo/kit/board.js của style, film.js viết mới.

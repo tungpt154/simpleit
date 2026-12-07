@@ -20,6 +20,15 @@
 - **Mỗi con số trong VO tốn khoảng 2–3 giây.** Con số có thể ở lại trên hình mà lời đọc không nói. Scriptwriter nên viết VO khoảng **250–270 từ viết** cho tập nhiều số hoặc nhiều từ viết tắt, khoảng 300 từ cho tập ít.
 - Cắt sau khi gate đã qua chỉ được **xoá hoặc rút ngắn**, không thêm khẳng định; ghi lại từng cụm bị cắt vào `fact-check.md` để kiểm không mất hedge hay cờ giả định.
 
+### Phát âm tiếng Anh của thuật ngữ (người dùng yêu cầu 2026-12-07, áp dụng cho mọi tập từ SEC-02)
+
+Từ tiếng Anh chuyên ngành phải **đọc đúng tiếng Anh**, không phiên âm kiểu Việt ("cúc ki", "tâu cần", "ét kiu eo").
+
+- Cột VO của script và phụ đề giữ **nguyên chữ Latin** (cookie, token, session, hash, password, XSS, CSRF…). Cột `tts` trong `pronunciation.tsv` mặc định cũng giữ nguyên chữ; VieNeu đọc chữ Latin theo âm tiếng Anh cho phần lớn từ (kiểm 2026-12-07 bằng Whisper-en: cookie, token, session, hash, password, authentication, authorization, encryption, XSS, CSRF, SQL, AES, MD5 đều nghe ra đúng).
+- **Không tự tin vào chữ gốc → thử biến thể.** Một số từ phải ghi lại: tách chữ cái (`C S R F`, `H T T P`), tách từ ghép (`bee crypt`, `same site`, `fur net`), hoặc cách khác. Dùng `scripts/tts/tts.sh scripts/tts/en_check.py "CSRF=CSRF|C S R F" ...` (đọc từng biến thể, nhận dạng bằng Whisper **tiếng Anh**), chọn biến thể PASS. Không dùng phiên âm tiếng Việt cho từ tiếng Anh, trừ khi mọi biến thể tiếng Anh đều FAIL; khi đó ghi rõ vào `pronunciation.tsv` (status `ear?`, note nêu lý do) và đưa lên đầu danh sách nghe của `publish.md`.
+- Mẫu đã đo (2026-12-07, Hải Đăng): `XSS`, `CSRF`, `SQL`, `AES`, `MD5`, `Base64`, `cookie`, `token`, `session`, `hash` đạt khi để nguyên; `JWT`, `OWASP`, `HTTP` (viết liền), `API` (tách chữ), `SHA-256`, `PBKDF2`, `Argon2id`, `salt` **không ổn định** → cần thử biến thể từng tập.
+- Mọi thuật ngữ tiếng Anh xuất hiện trong lời đọc phải có dòng trong `pronunciation.tsv` của tập và nằm trong danh sách nghe của `publish.md`. ASR chỉ là kiểm sơ bộ; người nghe là phán quyết cuối.
+
 ### Quy tắc kỹ thuật
 
 - **Phụ đề viết số bằng chữ số** (`0.3`, `64 bit`, `1/3`). Cột VO của script viết số, `pronunciation.tsv` của tập chuyển sang chữ đọc cho TTS. `render.py` đã hỗ trợ từ điển riêng của tập.

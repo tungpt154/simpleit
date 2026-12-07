@@ -1,0 +1,7 @@
+login an        -> ('an', 'user')
+login an, sai pw -> None
+get_doc_sai(an,2) -> ghi chu Binh
+get_doc(an,2)   -> PermissionError
+handle sai pw   -> 401
+handle an, doc 2-> 403
+ALL ASSERTS PASSED

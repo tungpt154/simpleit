@@ -1,0 +1,26 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+FAIL	CORS	CORS	Let's talk about C-U-R-S in secret.
+FAIL	CORS	cors	We'll talk about Cores in the secret.
+FAIL	CORS	C O R S	Let's talk about COGS in the beginning.
+FAIL	CORS	course	Let's talk about COS in secret.
+PASS	API	API	Let's talk about the API in secret.
+FAIL	API	A P I	Let's talk about APE in secret.
+FAIL	curl	curl	Let's talk about CLEAR in secret.
+FAIL	curl	kerl	Let's talk about security.
+FAIL	curl	C U R L	Let's talk about C-U-G-L in secret.
+FAIL	curl	curl command	Let's talk about CodeCommand in secret.
+PASS	token	token	Let's talk about token security.
+PASS	origin	origin	Let's talk about Origin in secret.
+FAIL	origin	or i gin	Let's talk about Aizin in secret.
+PASS	JavaScript	JavaScript	Let's talk about JavaScript in secret.
+PASS	JavaScript	Java Script	Let's talk about JavaScript in secret.
+PASS	preflight	preflight	Let's talk about preflight in secret.
+PASS	preflight	pre flight	Let's talk about pre-flight in secret.
+PASS	Authorization	Authorization	We talk about authorization in the password.
+PASS	header	header	We're talking about headers in the password.
+FAIL	GET	GET	We're talking about GIT in the password.
+FAIL	GET	get	We'll talk about GAT in the secret.
+PASS	Python	Python	We're talking about Python in a secret.
+PASS	demo	demo	Let's talk about the demo in secret.
+FAIL	example	example	Let's talk about Xsample in secret.
+PASS	example	app example	Let's talk about the Example app in secret.

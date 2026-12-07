@@ -1,0 +1,7 @@
+SEC-02 · XSS: vì sao một đoạn text có thể nguy hiểm? — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; tools/fonts.sh tải từ google/fonts, không commit): Be Vietnam Pro (nhãn, phụ đề), Noto Serif (tiêu đề, có glyph tiếng Việt), JetBrains Mono (code); giấy phép ở fonts/.
+Nhạc (sample CC0 1.0 của thư viện Lemo-Opuscar, không dùng CC-BY; chi tiết out/instruments.txt): bass ngón/jazz bass, marimba, vibraphone, kalimba, glockenspiel, tubular bells.
+Âm thanh khác: foley phím/giấy/con dấu/ngăn kéo, shaker tổng hợp bằng code (core/audio/sfx.py + video/mix.py).
+Giọng đọc: VieNeu-TTS, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: research/code/demo.py + onscreen_xss.py (assert) -> video/onscreen.json.
+Phong cách: Lemo-Opuscar, style halftone-dossier; engine.js viết lại cho khổ dọc từ engine của demo; film.js viết mới.

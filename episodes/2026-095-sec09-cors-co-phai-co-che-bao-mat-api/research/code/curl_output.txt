@@ -1,0 +1,31 @@
+curl version: curl 8.7.1 (x86_64-apple-darwin26.0) libcurl/8.7.1 (SecureTransport) LibreSSL/3.3.6 zlib/1.2.12 nghttp2/1.69.0
+== [1] curl /public, Origin: http://other.example (khong token) ==
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.9.6
+Date: Mon, 07 Dec 2026 04:23:01 GMT
+Content-Type: application/json
+Access-Control-Allow-Origin: http://app.example
+Vary: Origin
+Content-Length: 23
+
+{"data": "du lieu gia"}
+== [2] curl /private khong token, Origin duoc phep ==
+HTTP/1.0 401 Unauthorized
+Server: BaseHTTP/0.6 Python/3.9.6
+Date: Mon, 07 Dec 2026 04:23:01 GMT
+Content-Type: application/json
+Access-Control-Allow-Origin: http://app.example
+Vary: Origin
+Content-Length: 26
+
+{"error": "can dang nhap"}
+== [3] curl /private co token ==
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.9.6
+Date: Mon, 07 Dec 2026 04:23:01 GMT
+Content-Type: application/json
+Access-Control-Allow-Origin: http://app.example
+Vary: Origin
+Content-Length: 31
+
+{"data": "du lieu rieng (gia)"}

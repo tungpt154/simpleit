@@ -1,0 +1,24 @@
+# Từ điển riêng SEC-04: TTS đọc theo cột tts; thuật ngữ tiếng Anh giữ chữ Latin hoặc biến thể tiếng Anh đã kiểm bằng Whisper-en (en_check.py 2026-12-07). Khớp cụm dài trước.
+term	tts	status	note
+Broken Access Control	Broken Access Control	ear?	ASR-en PASS; nhịp 8
+deny by default	deny-by-default	ear?	ASR-en: "deny by default" FAIL (nghe "Deny Default"), "deny-by-default" PASS; nhịp 5
+OWASP Top 10	Owe wasp Top ten	ear?	ASR-en: OWASP/O W A S P/Oh wasp FAIL; "Owe wasp" PASS; nhịp 8; người nghe ưu tiên
+OWASP	Owe wasp	ear?	ASR-en PASS với "Owe wasp"; nhịp 8; người nghe ưu tiên
+authentication	authentication	ear?	ASR-en PASS; nhịp 1, 2, 9
+authorization	authorization	ear?	ASR-en PASS; nhịp 1, 2, 9
+HTTP	HTTP	ear?	ASR-en PASS (viết liền và "H T T P" đều PASS); nhịp 6
+None	Nunn	ear?	ASR-en: "None" nghe "man"/"non" FAIL; "Nunn" nghe ra NUN (âm /nʌn/ đúng, chỉ khác chính tả); nhịp 3; người nghe ưu tiên
+password	password	ear?	ASR-en PASS; nhịp 1, 3
+login	login	ear?	ASR-en PASS; nhịp 3
+user	user	ear?	ASR-en PASS; nhịp 3, 4, 9
+owner	owner	ear?	ASR-en PASS; nhịp 5
+admin	admin	ear?	ASR-en PASS; nhịp 5
+server	server	ear?	ASR-en PASS; nhịp 7
+request	request	ear?	ASR-en PASS; nhịp 6, 7
+2025	hai nghìn không trăm hai mươi lăm	ear?	nhịp 8
+401	bốn trăm linh một	ear?	nhịp 6
+403	bốn trăm linh ba	ear?	nhịp 6
+404	bốn trăm linh bốn	ear?	nhịp 6
+10	mười	ear?	nhịp 8 (đã gộp trong OWASP Top 10)
+1	một	ear?	số trần, nhịp 8 "số 1"
+client	client	ear?	chưa kiểm ASR-en, đọc nguyên chữ; nhịp 7; người nghe ưu tiên

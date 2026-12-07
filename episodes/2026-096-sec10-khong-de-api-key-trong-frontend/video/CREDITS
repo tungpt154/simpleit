@@ -1,0 +1,6 @@
+SEC-10 — Lemo-Opuscar, style instruction-manual
+Fonts: Inter (SIL OFL 1.1, Rasmus Andersson), JetBrains Mono (SIL OFL 1.1, JetBrains) — via Google Fonts repository.
+Samples (CC0 1.0): marimba, glockenspiel, hand_chimes (VCSL); cellos_pizz, upright (VSCO 2 Community Edition) — via ~/lemo-opuscar core/audio/sampler.py.
+Foley: synthesised in code (core/audio/sfx.py, video/mix.py).
+Voice: VieNeu-TTS v3 Turbo (local), voice "Hải Đăng"; usage confirmed by the channel owner (2026-10-26, 2026-11-27). AI-generated voice.
+Picture: drawn in code (canvas 2D); no third-party images, logos or footage.

@@ -1,0 +1,15 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+FAIL	CORS	Cors	Let's talk about Cores in secret.
+FAIL	CORS	cores	Let's talk about Cores in secret.
+FAIL	CORS	C ORS	Let's talk about COGS in secret.
+FAIL	CORS	sea oars	Let's talk about COS in secret.
+FAIL	CORS	C.O.R.S.	Let's talk about C.O.G.S in the password.
+PASS	curl	curl,	Let's talk about CURL in secret.
+FAIL	curl	Curl	Let's talk about the code in the secret.
+FAIL	curl	kurl	Let's talk about the code in the password.
+FAIL	curl	curls	Let's talk about CURS in secret.
+FAIL	curl	C URL	Let's talk about C.U.Z.La in the beginning.
+FAIL	curl	girl	Let's talk about Go in secret.
+FAIL	GET	G E T	Let's talk about GAT in the secret.
+FAIL	GET	gets	Let's talk about GATS in secret.
+FAIL	GET	GET,	Let's talk about GAT in secret.

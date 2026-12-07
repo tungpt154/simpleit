@@ -1,0 +1,183 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 84.63,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–9s",
+      "text": "Hai user giả định, alice và bob, dùng chung một password. Nếu database lưu plain text, ai đọc được database hay bản sao của nó là thấy password dùng được ngay.",
+      "tts_text": "Hai user giả định, alice và bob, dùng chung một password. Nếu database lưu plain text, ai đọc được database hay bản sao của nó là thấy password dùng được ngay.",
+      "start": 0.0,
+      "duration": 8.88,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "lưu plain",
+          "upland"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "9–17s",
+      "text": "OWASP viết rõ: password không bao giờ nên lưu dạng plain text. NIST thì yêu cầu lưu dạng salted và hashed.",
+      "tts_text": "oh wasp viết rõ: password không bao giờ nên lưu dạng plain text. NIST thì yêu cầu lưu dạng salted và hashed.",
+      "start": 9.18,
+      "duration": 6.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "oh wasp",
+          "owasp"
+        ],
+        [
+          "plain text nist",
+          "plaintext nơi ist"
+        ],
+        [
+          "salted",
+          "sorted"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "17–25s",
+      "text": "NIST còn nhắc: password lộ ở một site có thể bị thử ở site khác, nên dùng password khác nhau cho từng dịch vụ rất quan trọng.",
+      "tts_text": "NIST còn nhắc: password lộ ở một site có thể bị thử ở site khác, nên dùng password khác nhau cho từng dịch vụ rất quan trọng.",
+      "start": 15.64,
+      "duration": 7.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nist",
+          "nối ist"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "25–34s",
+      "text": "Cách đúng là lưu hash. Hash đi một chiều, không giải ngược ra password. Lúc đăng nhập, hệ thống hash password vừa nhập rồi so với hash đã lưu.",
+      "tts_text": "Cách đúng là lưu hash. Hash đi một chiều, không giải ngược ra password. Lúc đăng nhập, hệ thống hash password vừa nhập rồi so với hash đã lưu.",
+      "start": 22.98,
+      "duration": 8.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lưu",
+          "liu"
+        ],
+        [
+          "lưu",
+          "liu"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "34–43s",
+      "text": "Nhưng hash nhanh như SHA-256 thuần không hợp, vì cho phép kẻ tấn công đoán thật nhiều lần trong thời gian ngắn. Cần hàm hash password chậm có chủ đích.",
+      "tts_text": "Nhưng hash nhanh như S H A hai trăm năm mươi sáu thuần không hợp, vì cho phép kẻ tấn công đoán thật nhiều lần trong thời gian ngắn. Cần hàm hash password chậm có chủ đích.",
+      "start": 31.44,
+      "duration": 8.96,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 6,
+      "planned": "43–55s",
+      "text": "Thứ hai là salt: giá trị ngẫu nhiên, riêng cho từng password. Trong demo, alice và bob cùng password nhưng salt khác nên hash khác. Salt không phải bí mật, nó được lưu cùng hash, và lúc đăng nhập hệ thống lấy salt đã lưu để hash lại.",
+      "tts_text": "Thứ hai là sawlt: giá trị ngẫu nhiên, riêng cho từng password. Trong demo, alice và bob cùng password nhưng sawlt khác nên hash khác. sawlt không phải bí mật, nó được lưu cùng hash, và lúc đăng nhập hệ thống lấy sawlt đã lưu để hash lại.",
+      "start": 40.7,
+      "duration": 13.68,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "sawlt",
+          "salty"
+        ],
+        [
+          "sawlt",
+          "salty"
+        ],
+        [
+          "sawlt",
+          "salty"
+        ],
+        [
+          "sawlt",
+          "salty"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "55–68s",
+      "text": "Theo trang OWASP hiện hành, ưu tiên Argon2id. Không có thì scrypt. bcrypt cho hệ thống cũ, PBKDF2 khi cần FIPS. Demo dùng PBKDF2 vì nó có sẵn trong thư viện chuẩn của Python, còn Argon2id thì không. Không phải vì PBKDF2 tốt nhất.",
+      "tts_text": "Theo trang oh wasp hiện hành, ưu tiên Argon two ID. Không có thì ess crypt. be crypt cho hệ thống cũ, P, B, K, D, F, 2 khi cần fipps. Demo dùng P, B, K, D, F, 2 vì nó có sẵn trong thư viện chuẩn của Python, còn Argon two ID thì không. Không phải vì P, B, K, D, F, 2 tốt nhất.",
+      "start": 54.68,
+      "duration": 18.19,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "theo",
+          "thao"
+        ],
+        [
+          "oh wasp",
+          "owasp"
+        ],
+        [
+          "ess crypt be crypt",
+          "sgrip bgrip"
+        ],
+        [
+          "fipps",
+          "fx"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "68–77s",
+      "text": "Theo mình, đừng tự chế: dùng thư viện hay framework có sẵn.",
+      "tts_text": "Theo mình, đừng tự chế: dùng thư viện hay framework có sẵn.",
+      "start": 73.17,
+      "duration": 3.04,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 9,
+      "planned": "77–82s",
+      "text": "Tóm lại: không lưu plain text. Lưu hash chậm, có salt riêng cho từng password.",
+      "tts_text": "Tóm lại: không lưu plain text. Lưu hash chậm, có sawlt riêng cho từng password.",
+      "start": 76.51,
+      "duration": 4.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "plain text",
+          "plaintext"
+        ],
+        [
+          "sawlt",
+          "so thi"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 81.83,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

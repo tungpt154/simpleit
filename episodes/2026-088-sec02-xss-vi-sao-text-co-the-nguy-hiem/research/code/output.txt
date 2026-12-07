@@ -1,0 +1,17 @@
+Python 3.9.6
+
+[1] input: <b>hi</b>
+SAI  : <p><b>hi</b></p>
+DUNG : <p>&lt;b&gt;hi&lt;/b&gt;</p>
+
+[2] input: <script>alert(1)</script>
+SAI  : <p><script>alert(1)</script></p>
+DUNG : <p>&lt;script&gt;alert(1)&lt;/script&gt;</p>
+
+[3] html.escape('&<>"\'') = &amp;&lt;&gt;&quot;&#x27;
+
+[4] gia tri: x data-extra=1
+thuoc tinh KHONG nhay: <a title=x data-extra=1>link</a>
+thuoc tinh co nhay   : <a title="x data-extra=1">link</a>
+
+Tat ca assert OK

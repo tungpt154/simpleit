@@ -1,0 +1,7 @@
+# BUILD-NOTES — SEC-02 XSS (halftone-dossier, 1080×1920, 30 fps, 85,97 s)
+Dựng lại: `sh video/build.sh` (render PNG 3 worker ~4 phút; lời đọc không render lại; Whisper chỉ khi ALIGN=1). Ra exports/sec02-xss-vi-sao-text-co-the-nguy-hiem.vi.mp4 (crf 22, ~57 MB), subtitles_vi.srt (38 cụm, có outro), poster.jpg (t = 8,4 s).
+- Loudness (đo ebur128 trên AAC của mp4 xuất ra): −14,0 LUFS, LRA 1,9, true peak −2,5 dBFS (sau scripts/loudnorm.py, LOUDNORM_TP=−2,5). Hai lặng thật (nhạc+foley = 0): 7,44–7,76 s và 75,96–76,26 s.
+- check_layout (mặc định): 0 chồng, 0 sát, 0 ngoài vùng (bỏ 678/1720 khung đang chuyển động). `--strict` (chỉ bỏ khung wipe): còn các khung chuyển động có chủ ý: con dấu đóng 2,6× (chồng dòng "Chuỗi từ người dùng =" 1 khung), rung ở hai con dấu, snap zoom 34,0–35,4 s.
+- check_ink.py trên mp4: mọi khối chữ/thẻ/con dấu/giấy ghi chú tâm 539,5–540 (gốc 0,5 px do chỉ số cột). Con dấu đỏ XSS đo 538,5 (xoay −8°, viền mực lem).
+- Mở: nhãn nhỏ 30–34 px, code 36 px, phụ đề 40 px (dưới docs/04, khung 720 px); `pronunciation.tsv` còn `ear?`; 30 fps chưa thử trên nền tảng; cụm phụ đề ngắn nhất 1,36 s (<1,5 s).
+- Sửa sau QA (2026-12-07): snap zoom 35,6–36,95 s (×1,3); hộp html.escape vào bằng scale tại chỗ; con dấu đóng từ ×1,5; lưới 2×2 vào cùng lúc; bỏ gạch ngang qua chữ; ngắt dòng HttpOnly. check_layout --strict: 0 chồng, 1 khung sát 1 px (76,25 s). Đo tâm lại trên mp4: mọi khối 539,5–540 (con dấu XSS 538,5 do viền lem; ô 542 ở thẻ hook/ngăn kéo là bóng cobalt +8 px, không tính).

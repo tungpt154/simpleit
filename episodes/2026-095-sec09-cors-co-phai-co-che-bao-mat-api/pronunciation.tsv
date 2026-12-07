@@ -1,0 +1,17 @@
+# Từ điển riêng SEC-09: TTS đọc theo cột tts; thuật ngữ Anh giữ chữ Latin (kiểm Whisper-en 2026-12-07, log research/en_check*.log). ASR rất nhiễu với CORS/curl/GET: người nghe là phán quyết cuối.
+term	tts	status	note
+401	bốn trăm linh một	ear?	nhịp 6, theo tập SEC-04
+CORS	cors	ear?	ASR-en: "CORS" nguyên chữ nghe ra C-U-R-S/Cores; "cors" nghe ra "Cores" (đúng âm vần doors, chỉ sai chính tả) nên dùng chữ thường; "C O R S" FAIL (COGS), "course" FAIL (COS); KHÔNG biến thể PASS theo chuỗi; ƯU TIÊN NGHE
+API	ay pee eye	ear?	Sửa 2026-12-07 theo người nghe: phải đọc kiểu Anh "ây-pi-ai". Whisper-en: "ay pee eye" PASS, "a p i" PASS (nhưng TTS đọc chưa đúng ý người nghe); "A P I", "A, P, I", "ay pee ai" FAIL. Trong video Whisper-vi nghe ra "API". NGHE
+curl	cur l	ear?	Sửa 2026-12-07: "curl" trơn bị TTS đánh vần (Whisper-vi nghe "cơ"). Whisper-en: "cur l" PASS, "curr l" PASS; "cur-l", "ker l", "cur el", "kurl command", "kerl", "kurl" FAIL. Trong câu nhịp 1, "cur l" dài 6,16 s (+0,08 s so với "curl" 6,08 s: không có âm đánh vần thêm), Whisper-vi nghe ra một từ "color"; "curr l" +0,32 s nên bỏ. ASR chỉ là gợi ý; NGHE
+token	token	ear?	ASR-en PASS
+origin	origin	ear?	ASR-en PASS; "or i gin" FAIL
+JavaScript	JavaScript	ear?	ASR-en PASS
+preflight	preflight	ear?	ASR-en PASS
+Authorization	Authorization	ear?	ASR-en PASS
+header	header	ear?	ASR-en PASS
+GET	get	ear?	ASR-en: "GET" nghe ra GIT/GAT, "get" nghe ra GAT, mọi biến thể FAIL ("get request" PASS trong ngữ cảnh); dùng "get"; ƯU TIÊN NGHE
+Python	Python	ear?	ASR-en PASS
+demo	demo	ear?	ASR-en PASS
+app.example	app example	ear?	"example" đơn FAIL (Xsample), "app example" PASS; chấm đọc thành khoảng trắng
+other.example	other example	ear?	như app.example

@@ -1,0 +1,6 @@
+SEC-06 "Hashing và Encryption có giống nhau?" — glass-product (Lemo-Opuscar)
+Hình: toàn bộ vật 3D, vật liệu, ánh sáng, chữ: dựng bằng code (three.js r170, MIT). Vật hư cấu, không logo/thương hiệu.
+Engine: shader xung sao-chổi, vật liệu kính, studio dải đèn: theo styles/glass-product/demo (library Lemo-Opuscar, MIT).
+Nhạc và foley: tổng hợp bằng numpy (video/mix.py), không sample ngoài.
+Font: Inter Tight (SIL OFL 1.1, https://fonts.google.com/specimen/Inter+Tight), JetBrains Mono (SIL OFL 1.1, https://fonts.google.com/specimen/JetBrains+Mono) — tải về video/fonts bằng tools/fonts.sh, không commit.
+Giọng đọc: VieNeu v3 Turbo, giọng Hải Đăng (tạo bằng scripts/tts, xem assets/LICENSES.md); faster-whisper chỉ để căn mốc (MIT).

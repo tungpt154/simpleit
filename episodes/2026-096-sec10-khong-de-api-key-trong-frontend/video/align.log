@@ -1,0 +1,9 @@
+1 Trang web này gọi dịch vụ ngoài và a phía iKey nằm ngay trong file JavaScript. Ví dụ giả định, key giả nhưng người dùng của trang có thể đọc được.
+2 Vì sao? Mã Java Script chạy trên máy người dùng, nên trình duyệt phải tải nó về.
+3 Theo tiêu chuẩn OWASP ASTS, khi bí mật không được nằm trong mãn nguồn hay file build, file JavaScript gửi cho người dùng thuộc nhóm đó. Đây là suy luận của mình.
+4 Một cách làm là để key ở server, ví dụ biến môi trường hoặc kho quản lý key, trinh duyệt chỉ gọi server của mình, server mới gọi dịch vụ ngoài.
+5 Nhưng server đó cũng phải kiểm tra quyền và giới hạn số lần gọi, nếu không, người lạ vẫn có thể gọi server của bạn và dùng hết hạn mức.
+6 Một số dịch vụ có loại khi thiết kế để công khai, quyền rất hẹp. Hãy đọc tài liệu của dịch vụ, giới hạn phạm vi cũng không phải bảo vệ tuyệt đối.
+7 Lỡ lộ rồi thì sao? Xóa ký khỏi mã chưa chắc đủ vì bản cũ có thể đã bị tải về nên thu hồi ký cũ và tạo ký mới.
+8 Tóm lại, key bí mật ở server không nằm trong file gửi cho người dùng. Theo mình, trước khi dán key vào mã hãy hỏi key này có được phép công khai không?
+9 Follow kênh và ấn thích để không bỏ lỡ video mới.

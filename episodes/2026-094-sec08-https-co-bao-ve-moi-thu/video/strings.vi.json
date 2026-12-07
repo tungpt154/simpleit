@@ -1,0 +1,129 @@
+{
+ "title": [
+  "HTTPS có bảo vệ",
+  "mọi thứ?"
+ ],
+ "tag_example": [
+  "Ví dụ minh hoạ ·",
+  "máy local · Python 3"
+ ],
+ "conn_card": "TLSv1.2 · kết nối OK",
+ "lbl_response": "response",
+ "resp_card": "<p>Hello <b>hi</b></p>",
+ "code_A": [
+  "tls.version()",
+  "# 'TLSv1.2'"
+ ],
+ "h2": "HTTPS = HTTP + TLS",
+ "lbl_browser": "Trình duyệt",
+ "lbl_server": "Máy chủ",
+ "lbl_http": "HTTP",
+ "lbl_tls": "TLS",
+ "threats": [
+  "Chống nghe lén ·",
+  "sửa đổi · giả mạo"
+ ],
+ "hedge2": [
+  "thiết kế để ngăn,",
+  "không phải đảm bảo tuyệt đối"
+ ],
+ "src2": [
+  "Nguồn: RFC 9112 §9.7;",
+  "RFC 9846 (thay RFC 8446)"
+ ],
+ "lbl_cert": "chứng chỉ",
+ "cert_bind": [
+  "chứng chỉ ràng buộc",
+  "khoá công khai với tên"
+ ],
+ "code_B": [
+  "peer = tls.getpeercert()",
+  "peer[\"subject\"]",
+  "# commonName: localhost"
+ ],
+ "rutgon": "rút gọn",
+ "err_box": [
+  "Hostname mismatch,",
+  "certificate is not valid",
+  "for 'example.invalid'."
+ ],
+ "err_cap": [
+  "Sai tên miền thì thường",
+  "bị báo lỗi chứng chỉ"
+ ],
+ "src3": [
+  "Nguồn: RFC 9110 §4.3.3–4.3.4;",
+  "RFC 5280"
+ ],
+ "h4": [
+  "Chứng chỉ xác thực",
+  "tên miền (DV)"
+ ],
+ "bind4": "khoá công khai ↔ tên miền",
+ "rows4": [
+  "tên miền ✓",
+  "nội dung ?",
+  "người điều hành ?"
+ ],
+ "not4": [
+  "Không nói về:",
+  "nội dung · người điều hành"
+ ],
+ "src4": "Nguồn: Let's Encrypt (2015)",
+ "lbl_pipe": "đường truyền: được bảo vệ",
+ "end_str": "<b>hi</b>",
+ "code_C": [
+  "# server nhận được:",
+  "# GET /?name=<b>hi</b>",
+  "# (đã giải mã, dạng rõ)"
+ ],
+ "src5": "Nguồn: RFC 9846 §1; OWASP",
+ "h6": "Lỗi ứng dụng",
+ "infer_note": [
+  "Suy ra từ định nghĩa + demo,",
+  "không phải câu trong RFC"
+ ],
+ "tag_https": "HTTPS",
+ "card_xss": "XSS",
+ "card_authz": [
+  "thiếu kiểm",
+  "quyền"
+ ],
+ "out_scope": [
+  "✗ không thuộc phạm vi",
+  "bảo vệ của HTTPS"
+ ],
+ "demo_toy": "Demo: chỉ ứng dụng toy",
+ "h7": [
+  "sửa ở ứng dụng,",
+  "không phải ở TLS"
+ ],
+ "in7": "<b>hi</b>",
+ "code_D": [
+  "html.escape(payload)",
+  "# &lt;b&gt;hi&lt;/b&gt;"
+ ],
+ "ctx7": [
+  "đúng ngữ cảnh:",
+  "trong thân trang HTML"
+ ],
+ "s1": [
+  "HTTPS = bảo vệ",
+  "đường truyền"
+ ],
+ "s2": "Không sửa lỗi ứng dụng",
+ "s3": [
+  "Không tự cho biết",
+  "trang đáng tin"
+ ],
+ "src8": [
+  "Nguồn: RFC 9110 §4.2.2;",
+  "Let's Encrypt (DV)"
+ ],
+ "op8": [
+  "Theo mình:",
+  "ổ khoá = kết nối",
+  "được bảo vệ"
+ ],
+ "tts_label": "Giọng đọc tạo bằng TTS (AI)"
+}
