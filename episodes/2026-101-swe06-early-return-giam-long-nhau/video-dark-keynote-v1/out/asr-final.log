@@ -1,0 +1,8 @@
+1 'Lớp còn chỗ nhưng đã đóng đăng ký, ham trả lời gì, thử đọc ví dụ giả định này nhé!' [('hàm', 'ham')]
+2 'Ở bản đầu, điều kiện còn chỗ nằm bên trong điều kiện đang mở, muốn đọc tờ nhánh có thể đăng ký, bạn đi qua hai tầng kiểm tra' [('tới', 'tờ')]
+3 'Đổi cách viết. Nếu đăng ký đã đóng, trả kết quả ngay lần gọi hàm kết thúc ở đó, nên nó bỏ qua bước kiểm tra số chỗ.' []
+4 'Nếu vẫn mở mà hết chỗ, chả kết quả hết chỗ, qua cả hai bước dòng cuối báo có thể đăng ký, dòng này bớt thụt vào.' [('trả', 'chả')]
+5 'Chạy thử bản trước và sau. Với lớp đang mở, hết chỗ vân báo hết chỗ, còn chỗ vân báo có thể đăng ký.' [('vẫn', 'vân'), ('vẫn', 'vân')]
+6 'Quay lại câu đầu, đã đóng thì báo đã đóng, ngay cả khi lớp cũng hết chỗ, kết quả vẫn vậy vì điều kiện đóng được kiểm tra trước.' []
+7 'Theo mình, kiểu trả về sớm hợp khi lý do dừng rõ ràng Lúc đổi cách viết, nhớ kiểm tra cả ca có nhiều lý do dừng cùng lúc' []
+8 'Follow kênh và ấn thích để không bỏ lỡ video mới.' []

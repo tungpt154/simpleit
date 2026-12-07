@@ -1,0 +1,8 @@
+[
+ ["Giảm độ lồng nhau", "Trong ví dụ này, hai điều kiện nằm cùng cấp. | Mỗi điều kiện dừng đi kèm kết quả, | còn dòng cuối dành cho ca hợp lệ. | Nhìn từ trên xuống dễ hiểu hơn."],
+ ["Dễ bảo trì và mở rộng", "Ít tầng lồng giúp luồng xử lý bớt phức tạp. | Khi sửa hay thêm điều kiện dừng, | theo mình, để chúng cùng một chỗ sẽ dễ bảo trì hơn. | Nhớ kiểm lại thứ tự ưu tiên."],
+ ["Bỏ qua phần không cần chạy", "Trả về sớm còn giúp bỏ qua phần xử lý phía sau. | Ví dụ, khi lớp đã đóng, | hàm bỏ qua phép kiểm tra số chỗ."],
+ ["Khi nào nên dùng?", "Theo mình, nên trả về sớm khi đầu vào sai, | người dùng thiếu quyền, | hoặc trạng thái chưa cho phép làm tiếp. | Ví dụ, lớp đã đóng đăng ký."],
+ ["Những ca cần dừng", "Cách này cũng hợp với trường hợp biên có kết quả riêng, | hoặc hàm có nhiều điều kiện buộc phải dừng. | Hãy kiểm cả ca có nhiều lý do cùng đúng."],
+ ["Khi nào cần cân nhắc?", "Quá nhiều điểm trả về rải rác có thể làm luồng khó theo dõi. | Nếu đã mở tệp hay giữ khóa, | hãy bảo đảm tài nguyên được giải phóng | trên mọi đường thoát."]
+]

@@ -115,11 +115,11 @@
 | Tập | Chủ đề | Topic | Research có sẵn | Trạng thái |
 |---|---|---|---|---|
 | SWE-01 | Gọi API không có timeout nguy hiểm thế nào? | `timeout` | [ds05][ds05] | ◐ |
-| SWE-02 | Vì sao không nên `except` rồi bỏ qua exception? | `error-handling` |  | — |
-| SWE-03 | `None`, chuỗi rỗng và giá trị falsy | `none-empty-falsy` |  | — |
+| SWE-02 | Vì sao không nên `except` rồi bỏ qua exception? | `error-handling` | [2026-097](../episodes/2026-097-swe02-dung-nuot-exception/research/sources.md) | ● |
+| SWE-03 | `None`, chuỗi rỗng và giá trị falsy | `none-empty-falsy` | [2026-098](../episodes/2026-098-swe03-none-chuoi-rong-va-falsy/research/sources.md) | ● |
 | SWE-04 | Magic Number khiến code khó bảo trì ra sao? | `magic-number` |  | — |
-| SWE-05 | Vì sao function 200 dòng khó bảo trì? | `function-size` |  | — |
-| SWE-06 | Early Return giúp code dễ đọc thế nào? | `guard-clause` |  | — |
+| SWE-05 | Vì sao function 200 dòng khó bảo trì? | `function-size` | [2026-100](../episodes/2026-100-swe05-function-200-dong-kho-bao-tri/research/sources.md) | ● |
+| SWE-06 | Early Return giúp code dễ đọc thế nào? | `guard-clause` | [2026-101](../episodes/2026-101-swe06-early-return-giam-long-nhau/research/sources.md) | ● |
 | SWE-07 | DRY có phải lúc nào cũng đúng? | `dry` |  | — |
 | SWE-08 | Vì sao không nên lạm dụng `try-except`? | `error-handling` |  | — |
 | SWE-09 | Hardcode Configuration gây vấn đề gì? | `configuration` | [ds47~][ds47] | ◐ |

@@ -1,0 +1,22 @@
+CREDITS — SWE-02 "Vì sao không nên except rồi bỏ qua exception?" (telestrator)
+
+Engine và khung dựng
+- Mã dựng phim (core/render, core/audio) từ thư viện Lemo Opuscar (~/lemo-opuscar), theo style `telestrator` (Sports Telestrator), chuyển sang khung dọc. Treatment, cảnh, bản ghi mã giả lập và gói truyền hình (tên "Soi lại lần chạy") là của tập này.
+- Chưa có xác nhận chính thức từ LemoLab; không ghi là sản phẩm hay được LemoLab duyệt.
+
+Font (SIL Open Font License 1.1; bản OFL ở video/fonts/OFL-*.txt; tải bằng video/tools/fonts.sh, không commit)
+- Inter (The Inter Project Authors, https://github.com/rsms/inter): nhãn, phụ đề, bảng.
+- JetBrains Mono (JetBrains, https://github.com/JetBrains/JetBrainsMono): code, đầu ra, đồng hồ khung; tắt ligature.
+- Barlow Condensed (The Barlow Project Authors, https://github.com/jpt/barlow): gói truyền hình, thanh tỉ số, số lớn.
+
+Nhạc và âm thanh (lấy qua core/audio/sampler.py)
+- FreePats project (https://freepats.zenvoid.org), CC0: bass điện.
+- Versilian Community Sample Library, VSCO 2 CE: CC0 — trumpet, timpani, glockenspiel, vibraphone, crash, trống lớn.
+- Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Có chỉnh sửa: mẫu đã được chuyển cao độ và chỉnh âm lượng khi phối.
+- Foley (rít bút dạ, màn trập, quét, rít băng, nốt lỗi): tổng hợp bằng numpy trong video/mix.py.
+
+Giọng đọc
+- VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy cục bộ; người dùng xác nhận được phép dùng. Nhãn "Giọng đọc tạo bằng TTS (AI)" hiện ở cảnh cuối. Lời đọc giữ nguyên bản đã render, không render lại.
+
+Hình
+- Bản ghi mã, con trỏ, đầu ra, bảng, biểu tượng: vẽ bằng code cho tập này. Không có ảnh, footage, logo hay UI của sản phẩm thật. Ví dụ Python là ví dụ giả định, chạy thật bằng research/code/verify.py.

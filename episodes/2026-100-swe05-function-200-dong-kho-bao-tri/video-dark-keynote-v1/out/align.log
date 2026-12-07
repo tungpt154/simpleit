@@ -1,0 +1,8 @@
+1 Sếp nhờ đổi cách trinh bay báo cáo, bạn mở ra thấy một hàm 200 dòng làm đủ việc, nên sửa ở đâu, ví dụ giả định nghe.
+2 Đây là bản rút gọn, cùng một hàm vừa làm sạch tên, vừa tính tổng số món vừa ghép thành dòng báo cáo.
+3 Muốn đổi câu chữ, bạn phải tìm đoạn trình bày giữa các bức kia. Theo mình, số dòng là dấu hiệu để xem lại. Hãy nhìn vào các việc đang bị trộn với nhau.
+4 Thử tách mỗi phần có việc riêng thành một hàm có tên rõ. Hàm xuất chỉ còn gọi các bước theo thử tự cũ.
+5 Giờ muốn xửa cách hiển thị thì tìm hàm trình bày, muốn kiểm tra cách tính tổng, gọi riêng hàm tính khỏi tạo dòng báo cáo.
+6 Mình chạy bản trước và sau với cùng dữ liệu, trong những ca đã thử, đầu ra khớp. Đây là bước kiểm xem việc tách có đổi hành vi không.
+7 Theo mình, khi sửa một hàm dài, thử hỏi phần nào có lý do thay đổi riêng. Tách phần đó, đặt tên theo việc nó làm, rồi chạy lại các ca kiểm tra.
+8 Follow kênh và ấn thích để không bỏ lỡ video mới.

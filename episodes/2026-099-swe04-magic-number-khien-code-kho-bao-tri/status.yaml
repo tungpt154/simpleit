@@ -1,0 +1,16 @@
+id: 2026-099-swe04-magic-number-khien-code-kho-bao-tri
+title: "Magic Number khiến code khó bảo trì ra sao?"
+pillar: SWE
+format: code-in-60s
+languages: [vi]
+stage: qa # publish.md đã soạn (2026-12-07); chờ người nghe xong danh sách trong publish.md rồi mới chuyển publish-ready
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar
+owner: ""
+updated: 2026-12-07
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

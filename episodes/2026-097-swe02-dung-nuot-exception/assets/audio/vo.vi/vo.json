@@ -1,0 +1,93 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 51.04,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "Theo VO",
+      "text": "Màn hình báo đã xuất báo cáo. Nhưng tệp đâu rồi? Xem thử một tình huống giả định trong Python.",
+      "tts_text": "Màn hình báo đã xuất báo cáo. Nhưng tệp đâu rồi? Xem thử một tình huống giả định trong Python.",
+      "start": 0.0,
+      "duration": 4.88,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "Theo VO",
+      "text": "Tác vụ cần ghi một tệp báo cáo. Lần này, mình mô phỏng việc thiếu quyền ghi. Hàm ghi phát sinh lỗi ngay trước khi tạo tệp.",
+      "tts_text": "Tác vụ cần ghi một tệp báo cáo. Lần này, mình mô phỏng việc thiếu quyền ghi. Hàm ghi phát sinh lỗi ngay trước khi tạo tệp.",
+      "start": 5.18,
+      "duration": 6.48,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "Theo VO",
+      "text": "Chương trình bắt lỗi ở đây. Bên trong khối xử lý chỉ có một dòng, và dòng đó chẳng làm gì. Thế là chương trình chạy tiếp đến lệnh in thông báo thành công.",
+      "tts_text": "Chương trình bắt lỗi ở đây. Bên trong khối xử lý chỉ có một dòng, và dòng đó chẳng làm gì. Thế là chương trình chạy tiếp đến lệnh in thông báo thành công.",
+      "start": 11.96,
+      "duration": 7.6,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 4,
+      "planned": "Theo VO",
+      "text": "Người chạy thấy báo thành công dù báo cáo chưa được tạo. Từ thông báo đó, họ cũng chẳng biết rằng sự cố nằm ở quyền ghi.",
+      "tts_text": "Người chạy thấy báo thành công dù báo cáo chưa được tạo. Từ thông báo đó, họ cũng chẳng biết rằng sự cố nằm ở quyền ghi.",
+      "start": 19.86,
+      "duration": 6.4,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "Theo VO",
+      "text": "Ở đây, hàm xuất không thể tự sửa quyền ghi. Bỏ khối bắt lỗi đi để lỗi truyền lên. Khi hàm ghi thất bại, dòng báo thành công bên dưới sẽ không chạy.",
+      "tts_text": "Ở đây, hàm xuất không thể tự sửa quyền ghi. Bỏ khối bắt lỗi đi để lỗi truyền lên. Khi hàm ghi thất bại, dòng báo thành công bên dưới sẽ không chạy.",
+      "start": 26.56,
+      "duration": 7.76,
+      "seed": 4,
+      "asr_diffs": []
+    },
+    {
+      "beat": 6,
+      "planned": "Theo VO",
+      "text": "Chạy lại khi ghi được tệp thì thông báo thành công mới xuất hiện. Nếu tầng gọi có thể báo lỗi cho người dùng hoặc chọn một cách xử lý phù hợp, đó là nơi để bắt lỗi.",
+      "tts_text": "Chạy lại khi ghi được tệp thì thông báo thành công mới xuất hiện. Nếu tầng gọi có thể báo lỗi cho người dùng hoặc chọn một cách xử lý phù hợp, đó là nơi để bắt lỗi.",
+      "start": 34.62,
+      "duration": 8.4,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "tệp",
+          "tẹp"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "Theo VO",
+      "text": "Với việc bắt buộc như ghi báo cáo, hãy chỉ báo xong sau khi việc đó thực sự hoàn tất.",
+      "tts_text": "Với việc bắt buộc như ghi báo cáo, hãy chỉ báo xong sau khi việc đó thực sự hoàn tất.",
+      "start": 43.32,
+      "duration": 4.32,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 48.24,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[0.0, 4.708333333333333, 11.083333333333334, 17.791666666666668, 24.25, 29.916666666666668, 36.833333333333336, 44.25] {'nestedCheck': 6.0, 'nestedOK': 8.208333333333334, 'closedExit': 13.041666666666666, 'fullExit': 19.0, 'normalExit': 20.333333333333332, 'both': 32.708333333333336}
+48.04 s · 21 cues · 6 action hits
+00.00–02.02 Lớp còn chỗ, nhưng / đã đóng đăng ký.
+02.02–04.65 Hàm trả lời gì? Thử đọc / ví dụ giả định này nhé.
+04.70–07.43 Ở bản đầu, điều kiện còn chỗ / nằm bên trong điều kiện đang mở.
+07.43–09.23 Muốn đọc tới nhánh / có thể đăng ký,
+09.23–11.03 bạn đi qua hai tầng kiểm tra.
+11.08–14.02 Đổi cách viết. Nếu đăng ký / đã đóng, trả kết quả ngay.
+14.02–15.82 Lần gọi hàm kết thúc ở đó,
+15.82–17.73 nên nó bỏ qua bước / kiểm tra số chỗ.
+17.78–20.34 Nếu vẫn mở mà hết chỗ, / trả kết quả hết chỗ.
+20.34–22.39 Qua cả hai bước, dòng / cuối báo có thể đăng ký.
+22.39–24.19 Dòng này bớt thụt vào.
+24.24–26.25 Chạy thử bản trước và / sau. Với lớp đang mở,
+26.25–28.05 hết chỗ vẫn báo hết chỗ,
+28.05–29.85 còn chỗ vẫn báo có thể đăng ký.
+29.90–32.70 Quay lại câu đầu. / Đã đóng thì báo đã đóng.
+32.70–34.74 Ngay cả khi lớp cũng / hết chỗ, kết quả vẫn vậy,
+34.74–36.79 vì điều kiện đóng / được kiểm tra trước.
+36.84–40.29 Theo mình, kiểu trả về sớm / hợp khi lý do dừng rõ ràng.
+40.29–42.09 Lúc đổi cách viết, nhớ kiểm tra
+42.09–43.89 cả ca có nhiều lý / do dừng cùng lúc.
+44.24–47.29 Follow kênh và ấn thích / để không bỏ lỡ video mới!

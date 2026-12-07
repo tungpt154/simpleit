@@ -1,0 +1,40 @@
+[0.0, 4.708333333333333, 11.083333333333334, 17.791666666666668, 24.25, 29.916666666666668, 36.833333333333336, 44.583333333333336, 52.958333333333336, 59.25, 66.29166666666667, 73.29166666666667, 81.16666666666667] {'nestedCheck': 6.0, 'nestedOK': 8.208333333333334, 'closedExit': 13.041666666666666, 'fullExit': 19.0, 'normalExit': 20.333333333333332, 'both': 32.708333333333336, 'benefitOutcome': 39.416666666666664, 'benefitMain': 41.0, 'maintain': 46.833333333333336, 'priority': 51.291666666666664, 'permission': 61.791666666666664, 'state': 62.75, 'manyGuards': 68.875, 'overlapCheck': 71.125, 'resources': 76.58333333333333, 'cleanup': 78.41666666666667}
+85.00 s · 38 cues · 16 action hits
+00.00–01.84 Lớp còn chỗ, nhưng / đã đóng đăng ký.
+01.84–04.65 Hàm trả lời gì? Thử đọc / ví dụ giả định này nhé.
+04.70–07.43 Ở bản đầu, điều kiện còn chỗ / nằm bên trong điều kiện đang mở.
+07.43–09.23 Muốn đọc tới nhánh / có thể đăng ký,
+09.23–11.03 bạn đi qua hai tầng kiểm tra.
+11.08–14.02 Đổi cách viết. Nếu đăng ký / đã đóng, trả kết quả ngay.
+14.02–15.82 Lần gọi hàm kết thúc ở đó,
+15.82–17.73 nên nó bỏ qua bước / kiểm tra số chỗ.
+17.78–20.34 Nếu vẫn mở mà hết chỗ, / trả kết quả hết chỗ.
+20.34–22.39 Qua cả hai bước, / dòng cuối báo có thể đăng ký.
+22.39–24.19 Dòng này bớt thụt vào.
+24.24–26.25 Chạy thử bản trước và / sau. Với lớp đang mở,
+26.25–28.05 hết chỗ vẫn báo hết chỗ,
+28.05–29.85 còn chỗ vẫn báo có thể đăng ký.
+29.90–32.70 Quay lại câu đầu. / Đã đóng thì báo đã đóng.
+32.70–34.74 Ngay cả khi lớp cũng / hết chỗ, kết quả vẫn vậy,
+34.74–36.79 vì điều kiện đóng / được kiểm tra trước.
+36.84–39.13 Trong ví dụ này, hai / điều kiện nằm cùng cấp.
+39.13–40.93 Mỗi điều kiện dừng / đi kèm kết quả,
+40.93–42.73 còn dòng cuối dành cho ca hợp lệ.
+42.73–44.53 Nhìn từ trên xuống dễ hiểu hơn.
+44.58–46.82 Ít tầng lồng giúp luồng / xử lý bớt phức tạp.
+46.82–48.62 Khi sửa hay thêm điều kiện dừng,
+48.62–51.11 theo mình, để chúng cùng / một chỗ sẽ dễ bảo trì hơn.
+51.11–52.91 Nhớ kiểm lại thứ tự ưu tiên.
+52.96–55.61 Trả về sớm còn giúp bỏ / qua phần xử lý phía sau.
+55.61–57.41 Ví dụ, khi lớp đã đóng,
+57.41–59.21 hàm bỏ qua phép kiểm tra số chỗ.
+59.26–61.78 Theo mình, nên trả về / sớm khi đầu vào sai,
+61.78–64.43 người dùng thiếu quyền, hoặc / trạng thái chưa cho phép làm tiếp.
+64.43–66.23 Ví dụ, lớp đã đóng đăng ký.
+66.28–68.88 Cách này cũng hợp với trường / hợp biên có kết quả riêng,
+68.88–71.12 hoặc hàm có nhiều / điều kiện buộc phải dừng.
+71.12–73.25 Hãy kiểm cả ca có / nhiều lý do cùng đúng.
+73.30–76.60 Quá nhiều điểm trả về rải rác / có thể làm luồng khó theo dõi.
+76.60–78.42 Nếu đã mở tệp hay giữ khóa,
+78.42–80.83 hãy bảo đảm tài nguyên được / giải phóng trên mọi đường thoát.
+81.18–84.23 Follow kênh và ấn thích / để không bỏ lỡ video mới!

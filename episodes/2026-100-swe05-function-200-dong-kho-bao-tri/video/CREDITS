@@ -1,0 +1,17 @@
+CREDITS - SWE-05 "Vì sao function 200 dòng khó bảo trì?" (assembly-line-diagram)
+
+Engine
+- Mã dựng (core/render, core/audio) từ thư viện Lemo Opuscar (~/lemo-opuscar), style assembly-line-diagram. Treatment, cảnh, máy, biển và khung code là của tập này. Chưa có xác nhận chính thức từ LemoLab; không ghi là được LemoLab duyệt.
+
+Font (SIL OFL 1.1; bản OFL ở video/fonts/; tải bằng video/tools/fonts.sh)
+- Big Shoulders Display, Archivo, JetBrains Mono (tắt ligature).
+
+Nhạc và âm thanh
+- VSCO 2 Community Edition (Versilian Studios), CC0 1.0; Versilian Community Sample Library, CC0 1.0 (qua core/audio/sampler.py).
+- Foley, nền xưởng, khoảng lặng: tổng hợp bằng numpy trong video/mix.py.
+
+Giọng đọc
+- VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy cục bộ; người dùng xác nhận được dùng (2026-11-27). Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+
+Hình
+- Toàn bộ vẽ bằng code. Không có ảnh, logo hay UI của sản phẩm thật.

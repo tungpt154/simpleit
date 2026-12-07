@@ -1,0 +1,48 @@
+{
+ "before": [
+  "def before(rows):",
+  "    names = []",
+  "    for n, _ in rows:",
+  "        names.append(n.strip())",
+  "    t = sum(q for _, q in rows)",
+  "    suffix = f\" | Tổng: {t}\"",
+  "    joined = ', '.join(names)",
+  "    return joined + suffix"
+ ],
+ "after": [
+  "def after(orders):",
+  "    names = clean_names(orders)",
+  "    total = count_items(orders)",
+  "    return format_report(",
+  "        names, total",
+  "    )"
+ ],
+ "zones": {
+  "names": [
+   1,
+   2,
+   3
+  ],
+  "count": [
+   4
+  ],
+  "format": [
+   5,
+   6,
+   7
+  ]
+ },
+ "afterCall": {
+  "names": 1,
+  "count": 2,
+  "format": 3
+ },
+ "result": "An, Bình | Tổng: 5",
+ "call": "count_items(orders)",
+ "value": "5",
+ "names": [
+  "clean_names",
+  "count_items",
+  "format_report"
+ ]
+}

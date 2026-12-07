@@ -1,0 +1,7 @@
+Python 3.9.6
+bool(None) -> False
+bool('') -> False
+bool(0) -> False
+None: 'Xin chào' -> 'Xin chào'
+'': 'Xin chào' -> ''
+'Chào bạn': 'Chào bạn' -> 'Chào bạn'

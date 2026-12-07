@@ -1,0 +1,63 @@
+Python 3.9.6
+opened=False, seats=1: CLOSED -> CLOSED
+opened=True, seats=0: FULL -> FULL
+opened=True, seats=1: OK -> OK
+opened=False, seats=0: CLOSED -> CLOSED
+opened=False, seats=2: CLOSED -> CLOSED
+opened=True, seats=2: OK -> OK
+[0.0, 4.708333333333333, 11.083333333333334, 17.791666666666668, 24.25, 29.916666666666668, 36.833333333333336, 44.25] {'nestedCheck': 6.0, 'nestedOK': 8.208333333333334, 'closedExit': 13.041666666666666, 'fullExit': 19.0, 'normalExit': 20.333333333333332, 'both': 32.708333333333336}
+48.04 s · 21 cues · 6 action hits
+00.00–01.84 Lớp còn chỗ, nhưng / đã đóng đăng ký.
+01.84–04.65 Hàm trả lời gì? Thử đọc / ví dụ giả định này nhé.
+04.70–07.43 Ở bản đầu, điều kiện còn chỗ / nằm bên trong điều kiện đang mở.
+07.43–09.23 Muốn đọc tới nhánh / có thể đăng ký,
+09.23–11.03 bạn đi qua hai tầng kiểm tra.
+11.08–14.02 Đổi cách viết. Nếu đăng ký / đã đóng, trả kết quả ngay.
+14.02–15.82 Lần gọi hàm kết thúc ở đó,
+15.82–17.73 nên nó bỏ qua bước / kiểm tra số chỗ.
+17.78–20.34 Nếu vẫn mở mà hết chỗ, / trả kết quả hết chỗ.
+20.34–22.39 Qua cả hai bước, / dòng cuối báo có thể đăng ký.
+22.39–24.19 Dòng này bớt thụt vào.
+24.24–26.25 Chạy thử bản trước và / sau. Với lớp đang mở,
+26.25–28.05 hết chỗ vẫn báo hết chỗ,
+28.05–29.85 còn chỗ vẫn báo có thể đăng ký.
+29.90–32.70 Quay lại câu đầu. / Đã đóng thì báo đã đóng.
+32.70–34.74 Ngay cả khi lớp cũng / hết chỗ, kết quả vẫn vậy,
+34.74–36.79 vì điều kiện đóng / được kiểm tra trước.
+36.84–40.29 Theo mình, kiểu trả về sớm / hợp khi lý do dừng rõ ràng.
+40.29–42.09 Lúc đổi cách viết, nhớ kiểm tra
+42.09–43.89 cả ca có nhiều / lý do dừng cùng lúc.
+44.24–47.29 Follow kênh và ấn thích / để không bỏ lỡ video mới!
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-101-swe06-early-return-giam-long-nhau/captions/subtitles_vi.srt 21 cues
+{
+  "frames": 1153,
+  "maximumCenterError": 0,
+  "problems": []
+}
+w0 0/385  1s
+w1 0/385  1s
+w2 0/383  2s
+w0 60/385  3s
+w1 60/385  3s
+w2 60/383  3s
+w0 120/385  5s
+w1 120/385  5s
+w2 120/383  5s
+w0 180/385  7s
+w1 180/385  7s
+w2 180/383  7s
+w0 240/385  9s
+w1 240/385  9s
+w2 240/383  9s
+w0 300/385  11s
+w1 300/385  11s
+w2 300/383  11s
+w0 360/385  13s
+w1 360/385  13s
+w2 360/383  13s
+done /Users/tungpt/Workspace/simple-it/anthon/episodes/2026-101-swe06-early-return-giam-long-nhau/video/out/animation.mp4 1153 frames 14s
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-101-swe06-early-return-giam-long-nhau/exports/2026-101-swe06-early-return-giam-long-nhau.vi.all.mp4
+    I:         -14.2 LUFS
+    LRA:         2.6 LU
+    Peak:       -1.5 dBFS
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-101-swe06-early-return-giam-long-nhau/video/out/t_0.jpg 40ms

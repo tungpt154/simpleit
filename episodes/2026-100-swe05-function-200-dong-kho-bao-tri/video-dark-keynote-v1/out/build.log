@@ -1,0 +1,63 @@
+Python 3.9.6
+Trước: An, Bình | Tổng: 5
+Sau: An, Bình | Tổng: 5
+count_items(orders) → 5
+Khớp đầu ra với danh sách trống, một đơn và nhiều đơn.
+[0.0, 7.083333333333333, 12.666666666666666, 21.0, 26.541666666666668, 33.0, 40.208333333333336, 48.25] {'count': 10.041666666666666, 'format': 11.25, 'orchestrate': 24.166666666666668, 'isolated': 30.583333333333332}
+52.04 s · 23 cues · 4 action hits
+00.00–02.04 Sếp nhờ đổi cách / trình bày báo cáo.
+02.04–04.94 Bạn mở ra, thấy một hàm / 200 dòng làm đủ việc.
+04.94–07.05 Nên sửa ở đâu? / Ví dụ giả định nhé.
+07.10–10.06 Đây là bản rút gọn. Cùng / một hàm vừa làm sạch tên,
+10.06–12.63 vừa tính tổng số món, / vừa ghép thành dòng báo cáo.
+12.68–15.00 Muốn đổi câu chữ, bạn / phải tìm đoạn trình bày
+15.00–17.06 giữa các bước kia. Theo mình,
+17.06–18.90 số dòng là dấu hiệu để xem lại.
+18.90–20.93 Hãy nhìn vào các việc / đang bị trộn với nhau.
+20.98–22.78 Thử tách mỗi phần có việc riêng
+22.78–24.58 thành một hàm có tên rõ.
+24.58–26.51 Hàm xuất chỉ còn gọi / các bước theo thứ tự cũ.
+26.56–29.28 Giờ muốn sửa cách hiển thị / thì tìm hàm trình bày.
+29.28–31.17 Muốn kiểm tra cách tính tổng, / gọi riêng hàm tính,
+31.17–32.97 khỏi tạo dòng báo cáo.
+33.02–35.52 Mình chạy bản trước và / sau với cùng dữ liệu.
+35.52–37.68 Trong những ca đã thử, / đầu ra khớp.
+37.68–40.15 Đây là bước kiểm xem việc / tách có đổi hành vi không.
+40.20–42.00 Theo mình, khi sửa một hàm dài,
+42.00–43.88 thử hỏi phần nào có / lý do thay đổi riêng.
+43.88–46.09 Tách phần đó, đặt / tên theo việc nó làm,
+46.09–47.89 rồi chạy lại các ca kiểm tra.
+48.24–51.29 Follow kênh và ấn thích / để không bỏ lỡ video mới!
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-100-swe05-function-200-dong-kho-bao-tri/captions/subtitles_vi.srt 23 cues
+{
+  "frames": 1249,
+  "maximumCenterError": 0,
+  "problems": []
+}
+w0 0/417  1s
+w2 0/415  1s
+w1 0/417  2s
+w0 60/417  3s
+w1 60/417  3s
+w2 60/415  3s
+w0 120/417  5s
+w1 120/417  5s
+w2 120/415  5s
+w0 180/417  7s
+w1 180/417  7s
+w2 180/415  7s
+w0 240/417  9s
+w1 240/417  9s
+w2 240/415  9s
+w0 300/417  11s
+w1 300/417  11s
+w2 300/415  11s
+w0 360/417  13s
+w1 360/417  13s
+w2 360/415  13s
+done /Users/tungpt/Workspace/simple-it/anthon/episodes/2026-100-swe05-function-200-dong-kho-bao-tri/video/out/animation.mp4 1249 frames 15s
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-100-swe05-function-200-dong-kho-bao-tri/exports/2026-100-swe05-function-200-dong-kho-bao-tri.vi.all.mp4
+    I:         -14.2 LUFS
+    LRA:         2.1 LU
+    Peak:       -1.5 dBFS
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-100-swe05-function-200-dong-kho-bao-tri/video/out/t_0.jpg 42ms

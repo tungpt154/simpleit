@@ -1,0 +1,7 @@
+7 'Trong ý dụ này, hai điều kiện nằm cùng cấp, mỗi điều kiện dừng đi kèm kết quả còn dòng cuối dành cho ca hợp lệ, nhìn từ trên xuống dễ hiểu hơn.' [('ví', 'ý')]
+8 'Ít tăng lông giúp luôn xử lý bớt phức tạp, khi xửa hay thêm điều kiện rừng theo mình để chúng cùng một chỗ sẽ dễ bảo trì hơn, nhớ kiểm lại thứ tự ưu tiên.' [('tầng lồng', 'tăng lông'), ('luồng', 'luôn'), ('sửa', 'xửa'), ('dừng', 'rừng')]
+9 'Trả về sớm còn giúp bỏ qua phần xử lý phía sau. Ví dụ khi lớp đã đóng, ham bỏ qua phép kiểm tra số chỗ.' [('hàm', 'ham')]
+10 'Theo mình nên trả về sớm khi đầu vào sai, người dùng thiếu quyền hoặc trạng thái chưa cho phép làm tiếp, ví dụ lớp đã đóng đăng ký.' []
+11 'Cách này cũng hợp với trường hợp biên có kết quả riêng, hoặc hàm có nhiều điều kiện buộc phải dừng. Hãy kiểm cả ca có nhiều lý do cùng đúng.' []
+12 'Qua nhiều điểm trả về giải giác có thể làm luồng khó theo dõi, nếu đã mở tệp hay giữ khóa, hãy bảo đảm tay nguyên được giải phóng trên mọi đường thoát.' [('quá', 'qua'), ('rải rác', 'giải giác'), ('tài', 'tay')]
+13 'Follow kênh và ấn thích để không bỏ lỡ video mới.' []

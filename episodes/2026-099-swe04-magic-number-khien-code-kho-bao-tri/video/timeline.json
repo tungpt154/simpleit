@@ -1,0 +1,327 @@
+{
+ "dur": 77.78,
+ "bpm": 100,
+ "s16": 0.15,
+ "K": {
+  "b1_14": 1.5,
+  "b1_30": 1.8,
+  "b1_sua": 3.0,
+  "b1_hai": 3.3,
+  "b1_sot": 4.35,
+  "b1_vidu": 5.7,
+  "b2_con": 7.05,
+  "b2_ba": 8.25,
+  "b2_dk": 9.15,
+  "b2_tb": 10.2,
+  "b2_han": 11.25,
+  "b2_sotran": 12.45,
+  "b2_magic": 13.5,
+  "b2_khongbiet": 15.0,
+  "b2_phaitim": 17.1,
+  "b3_chay": 18.3,
+  "b3_19": 19.35,
+  "b3_phep": 21.3,
+  "b3_tb": 22.35,
+  "b3_30": 22.8,
+  "b3_han": 24.0,
+  "b3_15": 25.05,
+  "b3_daqua": 25.8,
+  "b3_mot": 27.0,
+  "b3_hai": 27.6,
+  "b4_dat": 29.4,
+  "b4_ten": 30.6,
+  "b4_30": 31.65,
+  "b4_ba": 32.7,
+  "b4_doc": 33.15,
+  "b4_chay": 34.05,
+  "b4_het": 34.5,
+  "b5_py": 35.4,
+  "b5_const": 36.75,
+  "b5_hoa0": 37.65,
+  "b5_hoa": 37.95,
+  "b5_final": 39.75,
+  "b5_chay": 42.45,
+  "b5_thu": 43.35,
+  "b5_gan": 43.95,
+  "b6_minh": 45.0,
+  "b6_ten": 45.6,
+  "b6_lydo": 46.05,
+  "b6_return": 47.25,
+  "b6_tot": 48.15,
+  "b6_vi": 49.5,
+  "b6_14": 50.55,
+  "b6_noi": 51.0,
+  "b7_dat": 52.05,
+  "b7_go": 53.85,
+  "b7_code": 54.75,
+  "b7_van": 54.9,
+  "b7_ten": 55.95,
+  "b7_nghia": 56.55,
+  "b7_noi": 57.0,
+  "b8_khong": 58.2,
+  "b8_so": 58.95,
+  "b8_ruff": 60.15,
+  "b8_bo": 60.75,
+  "b8_0": 61.05,
+  "b8_am1": 62.25,
+  "b8_phep": 62.7,
+  "b8_quyuoc": 63.9,
+  "b8_no": 64.95,
+  "b8_bat": 65.25,
+  "b8_khongbat": 66.75,
+  "b8_td": 67.2,
+  "b8_14": 67.8,
+  "b9_so": 69.0,
+  "b9_doan": 69.6,
+  "b9_dat": 70.35,
+  "b9_khi": 71.25,
+  "b9_sua": 72.15,
+  "beat1": 0.0,
+  "beat1_end": 6.48,
+  "beat2": 6.78,
+  "beat2_end": 17.74,
+  "beat3": 18.04,
+  "beat3_end": 28.44,
+  "beat4": 28.74,
+  "beat4_end": 35.14,
+  "beat5": 35.44,
+  "beat5_end": 44.56,
+  "beat6": 44.86,
+  "beat6_end": 51.5,
+  "beat7": 51.8,
+  "beat7_end": 57.64,
+  "beat8": 57.94,
+  "beat8_end": 68.34,
+  "beat9": 68.64,
+  "beat9_end": 72.88,
+  "beat10": 73.48,
+  "beat10_end": 76.28
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "text": "Cửa hàng đổi chính sách\nđổi trả từ 14 lên 30 ngày.",
+   "beat": 1,
+   "t1": 2.96,
+   "burn": true
+  },
+  {
+   "t0": 2.96,
+   "text": "Bạn sửa hai chỗ\ntrong code, nhưng sót",
+   "beat": 1,
+   "t1": 4.76,
+   "burn": true
+  },
+  {
+   "t0": 4.76,
+   "text": "một chỗ. Đây là\nví dụ giả định.",
+   "beat": 1,
+   "t1": 6.78,
+   "burn": true
+  },
+  {
+   "t0": 6.78,
+   "text": "Con số 14 nằm trực\ntiếp ở ba nơi:",
+   "beat": 2,
+   "t1": 9.14,
+   "burn": true
+  },
+  {
+   "t0": 9.14,
+   "text": "điều kiện cho đổi trả, thông\nbáo cho khách, và hạn đổi trả.",
+   "beat": 2,
+   "t1": 12.38,
+   "burn": true
+  },
+  {
+   "t0": 12.38,
+   "text": "Số trần như vậy gọi\nlà magic number.",
+   "beat": 2,
+   "t1": 14.24,
+   "burn": true
+  },
+  {
+   "t0": 14.24,
+   "text": "Nhìn vào, bạn không\nbiết nó nghĩa là gì.",
+   "beat": 2,
+   "t1": 16.4,
+   "burn": true
+  },
+  {
+   "t0": 16.4,
+   "text": "Muốn đổi, phải tìm cho hết.",
+   "beat": 2,
+   "t1": 18.04,
+   "burn": true
+  },
+  {
+   "t0": 18.04,
+   "text": "Chạy thử với đơn mua\ncách đây 19 ngày.",
+   "beat": 3,
+   "t1": 20.23,
+   "burn": true
+  },
+  {
+   "t0": 20.23,
+   "text": "Hàm kiểm tra cho phép đổi trả,\nthông báo ghi 30 ngày.",
+   "beat": 3,
+   "t1": 23.06,
+   "burn": true
+  },
+  {
+   "t0": 23.06,
+   "text": "Nhưng hạn đổi trả lại\nhiện ngày 15 tháng 12,",
+   "beat": 3,
+   "t1": 26.04,
+   "burn": true
+  },
+  {
+   "t0": 26.04,
+   "text": "đã qua. Một hệ thống,\nhai câu trả lời.",
+   "beat": 3,
+   "t1": 28.74,
+   "burn": true
+  },
+  {
+   "t0": 28.74,
+   "text": "Cách sửa: đặt tên một lần.",
+   "beat": 4,
+   "t1": 30.6,
+   "burn": true
+  },
+  {
+   "t0": 30.6,
+   "text": "RETURN_WINDOW_DAYS bằng 30,\nvà cả ba chỗ cùng đọc",
+   "beat": 4,
+   "t1": 33.04,
+   "burn": true
+  },
+  {
+   "t0": 33.04,
+   "text": "tên đó. Chạy lại,\nhết mâu thuẫn.",
+   "beat": 4,
+   "t1": 35.44,
+   "burn": true
+  },
+  {
+   "t0": 35.44,
+   "text": "Python không có từ\nkhoá const. Tên viết",
+   "beat": 5,
+   "t1": 37.68,
+   "burn": true
+  },
+  {
+   "t0": 37.68,
+   "text": "hoa chỉ là quy ước,\ntheo PEP 8.",
+   "beat": 5,
+   "t1": 39.48,
+   "burn": true
+  },
+  {
+   "t0": 39.48,
+   "text": "Final của typing chỉ để\ntrình kiểm tra kiểu báo lỗi;",
+   "beat": 5,
+   "t1": 42.12,
+   "burn": true
+  },
+  {
+   "t0": 42.12,
+   "text": "lúc chạy, mình đã thử,\nvẫn gán lại được.",
+   "beat": 5,
+   "t1": 44.86,
+   "burn": true
+  },
+  {
+   "t0": 44.86,
+   "text": "Theo mình, tên nên\nnói lý do nghiệp vụ.",
+   "beat": 6,
+   "t1": 47.18,
+   "burn": true
+  },
+  {
+   "t0": 47.18,
+   "text": "RETURN_WINDOW_DAYS\ntốt hơn FOURTEEN, vì",
+   "beat": 6,
+   "t1": 49.44,
+   "burn": true
+  },
+  {
+   "t0": 49.44,
+   "text": "khi chính sách đổi,\nFOURTEEN sẽ nói dối.",
+   "beat": 6,
+   "t1": 51.8,
+   "burn": true
+  },
+  {
+   "t0": 51.8,
+   "text": "Nhưng đặt tên không\nlàm giá trị đúng.",
+   "beat": 7,
+   "t1": 53.578,
+   "burn": true
+  },
+  {
+   "t0": 53.578,
+   "text": "Gõ nhầm một giá trị,\ncode vẫn chạy.",
+   "beat": 7,
+   "t1": 55.378,
+   "burn": true
+  },
+  {
+   "t0": 55.378,
+   "text": "Tên chỉ cho ý nghĩa\nvà một nơi để sửa.",
+   "beat": 7,
+   "t1": 57.94,
+   "burn": true
+  },
+  {
+   "t0": 57.94,
+   "text": "Cũng không cần đặt tên mọi\nsố. Ruff mặc định bỏ qua",
+   "beat": 8,
+   "t1": 60.94,
+   "burn": true
+  },
+  {
+   "t0": 60.94,
+   "text": "0, 1 và -1 trong phép so sánh,\nđó là quy ước công cụ.",
+   "beat": 8,
+   "t1": 64.94,
+   "burn": true
+  },
+  {
+   "t0": 64.94,
+   "text": "Nó chỉ bắt số\ntrong phép so sánh,",
+   "beat": 8,
+   "t1": 66.86,
+   "burn": true
+  },
+  {
+   "t0": 66.86,
+   "text": "không bắt timedelta days 14.",
+   "beat": 8,
+   "t1": 68.64,
+   "burn": true
+  },
+  {
+   "t0": 68.64,
+   "text": "Số nào người đọc phải\nđoán nghĩa, hãy đặt",
+   "beat": 9,
+   "t1": 70.54,
+   "burn": true
+  },
+  {
+   "t0": 70.54,
+   "text": "tên. Khi giá trị đổi,\nchỉ sửa một chỗ.",
+   "beat": 9,
+   "t1": 73.28,
+   "burn": true
+  },
+  {
+   "t0": 73.48,
+   "t1": 76.88,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

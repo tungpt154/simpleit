@@ -1,0 +1,18 @@
+2026-12-07 19:46:28.565 python[70995:7394462] 2026-12-07 19:46:28.565586 [W:onnxruntime:Default, telemetry_1ds.cc:600 operator()] Failed to persist telemetry device ID; using an in-memory identifier
+   seed 1, còn lệch: [('đóng', 'đóan'), ('thử', 'cứ'), ('nhé', 'nha')]
+beat  1    4.4s  (kế hoạch Theo VO)
+   seed 0, còn lệch: [('tới', 'tờ')]
+beat  2    6.1s  (kế hoạch Theo VO)
+   seed 1, còn lệch: []
+beat  3    6.4s  (kế hoạch Theo VO)
+   seed 0, còn lệch: [('trả', 'chả')]
+beat  4    6.2s  (kế hoạch Theo VO)
+   seed 2, còn lệch: [('vẫn', 'vận'), ('vẫn', 'vận')]
+beat  5    5.4s  (kế hoạch Theo VO)
+   seed 2, còn lệch: []
+beat  6    6.6s  (kế hoạch Theo VO)
+   seed 0, còn lệch: []
+beat  7    6.8s  (kế hoạch Theo VO)
+outro     2.8s  bắt đầu 44.24s
+
+Tổng 47.0s → episodes/2026-101-swe06-early-return-giam-long-nhau/assets/audio/vo.vi

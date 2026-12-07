@@ -1,0 +1,7 @@
+3.9.6
+bad, denied=True · exit=0 · file=False
+Đã xuất báo cáo
+fixed, denied=True · exit=1 · file=False
+PermissionError: Không có quyền ghi
+fixed, denied=False · exit=0 · file=True
+Đã xuất báo cáo

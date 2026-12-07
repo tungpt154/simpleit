@@ -1,0 +1,16 @@
+id: 2026-100-swe05-function-200-dong-kho-bao-tri
+title: "Vì sao function 200 dòng khó bảo trì?"
+pillar: SWE
+format: code-in-60s
+languages: [vi]
+stage: qa # QA lượt 2 (assembly-line) đạt 2026-12-08; chờ người nghe VO/foley + xem preview app (xem qa.md) trước publish-ready
+gates:
+  fact_check: passed
+  qa: passed   # lượt 2 2026-12-08: M1, M2 đóng; còn minor n1–n6
+tool: lemo-opuscar
+owner: ""
+updated: 2026-12-08
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

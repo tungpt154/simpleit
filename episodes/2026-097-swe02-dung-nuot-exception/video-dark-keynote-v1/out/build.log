@@ -1,0 +1,70 @@
+1 Màn hình báo đã xuất báo cáo, nhưng tệp đâu rồi? xem thử một tình huống giả định trong Python.
+2 Tác vụ cần ghi một tệp báo cáo. Lần này mình mô phòng việc thiếu quyền ghi. Hàm ghi phát sinh lỗi ngay trước khi tạo tệp.
+3 Chương trình bắt lỗi ở đây, bên trong khối xử lý chỉ có một dòng, và dòng đó chẳng làm gì. Thế là chương trình chạy tiếp đến lệnh in thông báo thành công.
+4 Người chạy thấy báo thành công dù báo cáo chưa được tạo, từ thông báo đó họ cũng chẳng biết rằng sự cố nằm ở quyền ghi.
+5 Ở đây hàm xuất không thể tự sửa quyền ghi, bỏ khối bắt lỗi đi để lỗi truyền lên. Khi hàm ghi thất bại, dòng báo thành công bên dưới sẽ không chạy.
+6 Chạy lại khi ghi được tẹp thì thông báo thành công mới xuất hiện. Nếu tầng gọi có thể báo lỗi cho người dùng hoặc chọn một cách xử lý phù hợp, đó là nơi để bắt lỗi.
+7 Với việc bắt buộc như ghi báo cáo, hãy chỉ báo xong sau khi việc đó thực sự hoàn tất.
+8 Follow kênh và ấn thích để không bỏ lỡ video mới.
+3.9.6
+bad, denied=True · exit=0 · file=False
+Đã xuất báo cáo
+fixed, denied=True · exit=1 · file=False
+PermissionError: Không có quyền ghi
+fixed, denied=False · exit=0 · file=True
+Đã xuất báo cáo
+52.04 s · 21 cues · 5 action hits
+00.00–01.80 Màn hình báo đã xuất báo cáo.
+01.80–05.13 Nhưng tệp đâu rồi? Xem thử một / tình huống giả định trong Python.
+05.18–07.10 Tác vụ cần ghi một tệp báo cáo.
+07.10–09.64 Lần này, mình mô phỏng / việc thiếu quyền ghi.
+09.64–11.91 Hàm ghi phát sinh lỗi / ngay trước khi tạo tệp.
+11.96–13.76 Chương trình bắt lỗi ở đây.
+13.76–15.56 Bên trong khối xử lý / chỉ có một dòng,
+15.56–17.36 và dòng đó chẳng làm gì.
+17.36–19.81 Thế là chương trình chạy tiếp / đến lệnh in thông báo thành công.
+19.86–22.52 Người chạy thấy báo thành công / dù báo cáo chưa được tạo.
+22.52–24.32 Từ thông báo đó, / họ cũng chẳng biết
+24.32–26.51 rằng sự cố nằm ở quyền ghi.
+26.56–29.08 Ở đây, hàm xuất không thể / tự sửa quyền ghi.
+29.08–31.34 Bỏ khối bắt lỗi đi / để lỗi truyền lên.
+31.34–34.57 Khi hàm ghi thất bại, dòng báo / thành công bên dưới sẽ không chạy.
+34.62–37.80 Chạy lại khi ghi được tệp thì / thông báo thành công mới xuất hiện.
+37.80–39.76 Nếu tầng gọi có thể / báo lỗi cho người dùng
+39.76–43.27 hoặc chọn một cách xử lý phù hợp, / đó là nơi để bắt lỗi.
+43.32–45.22 Với việc bắt buộc / như ghi báo cáo,
+45.22–47.89 hãy chỉ báo xong sau khi / việc đó thực sự hoàn tất.
+48.24–51.29 Follow kênh và ấn thích / để không bỏ lỡ video mới!
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-097-swe02-dung-nuot-exception/captions/subtitles_vi.srt 21 cues
+{
+  "frames": 1249,
+  "maximumCenterError": 0,
+  "problems": []
+}
+w2 0/415  1s
+w0 0/417  1s
+w1 0/417  2s
+w2 60/415  3s
+w0 60/417  3s
+w1 60/417  4s
+w2 120/415  5s
+w0 120/417  5s
+w1 120/417  6s
+w2 180/415  7s
+w0 180/417  7s
+w1 180/417  8s
+w2 240/415  9s
+w0 240/417  9s
+w1 240/417  10s
+w2 300/415  11s
+w0 300/417  11s
+w1 300/417  12s
+w2 360/415  13s
+w0 360/417  14s
+w1 360/417  14s
+done /Users/tungpt/Workspace/simple-it/anthon/episodes/2026-097-swe02-dung-nuot-exception/video/out/animation.mp4 1249 frames 16s
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-097-swe02-dung-nuot-exception/exports/2026-097-swe02-dung-nuot-exception.vi.all.mp4
+    I:         -14.1 LUFS
+    LRA:         2.4 LU
+    Peak:       -1.5 dBFS
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-097-swe02-dung-nuot-exception/video/out/t_0.jpg 40ms

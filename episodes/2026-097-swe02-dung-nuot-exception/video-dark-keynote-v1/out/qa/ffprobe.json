@@ -1,0 +1,28 @@
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "width": 1080,
+            "height": 1920,
+            "color_space": "bt709",
+            "r_frame_rate": "24/1",
+            "duration": "52.000000",
+            "nb_frames": "1248"
+        },
+        {
+            "codec_name": "aac",
+            "r_frame_rate": "0/0",
+            "duration": "52.000000",
+            "nb_frames": "2439"
+        }
+    ],
+    "format": {
+        "duration": "52.000000"
+    }
+}

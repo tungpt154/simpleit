@@ -1,0 +1,18 @@
+2026-12-07 19:28:53.449 python[63694:7329920] 2026-12-07 19:28:53.449090 [W:onnxruntime:Default, telemetry_1ds.cc:600 operator()] Failed to persist telemetry device ID; using an in-memory identifier
+   seed 1, còn lệch: [('nhé', 'nghe')]
+beat  1    6.8s  (kế hoạch Theo VO)
+   seed 2, còn lệch: []
+beat  2    5.3s  (kế hoạch Theo VO)
+   seed 0, còn lệch: [('bước', 'bức')]
+beat  3    8.0s  (kế hoạch Theo VO)
+   seed 0, còn lệch: []
+beat  4    5.3s  (kế hoạch Theo VO)
+   seed 1, còn lệch: []
+beat  5    6.2s  (kế hoạch Theo VO)
+   seed 0, còn lệch: []
+beat  6    6.9s  (kế hoạch Theo VO)
+   seed 0, còn lệch: []
+beat  7    7.4s  (kế hoạch Theo VO)
+outro     2.8s  bắt đầu 48.24s
+
+Tổng 51.0s → episodes/2026-100-swe05-function-200-dong-kho-bao-tri/assets/audio/vo.vi

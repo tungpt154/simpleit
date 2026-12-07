@@ -1,0 +1,4 @@
+python 3.9.6
+trước: 14
+sau  : 30
+không có ngoại lệ nào được ném ra khi gán lại

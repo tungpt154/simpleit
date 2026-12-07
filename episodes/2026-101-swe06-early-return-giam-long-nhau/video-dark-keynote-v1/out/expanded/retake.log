@@ -1,0 +1,5 @@
+2026-12-07 23:52:13.564 python[18107:7813079] 2026-12-07 23:52:13.564828 [W:onnxruntime:Default, telemetry_1ds.cc:600 operator()] Failed to persist telemetry device ID; using an in-memory identifier
+3 ít tầng lòng giúp luôn xử lý bất phức tạp, khi xửa hay thêm điều kiện rừng theo mình để chúng cùng một chỗ sẽ dễ bảo trì hơn, nhớ kiểm lại thứ tự ưu tiên. [('lồng', 'lòng'), ('luồng', 'luôn'), ('bớt', 'bất'), ('sửa', 'xửa'), ('dừng', 'rừng')]
+4 ít tầng lòng giúp luôn xử lý bớt phức tạp, khí sửa hay thêm điều kiện rừng theo mình để chúng cùng một chỗ sẽ dễ bảo trì hơn, nhớ kiểm lại thứ tự ưu tiên. [('lồng', 'lòng'), ('luồng', 'luôn'), ('khi', 'khí'), ('dừng', 'rừng')]
+5 ít tầng lòng giúp luồng xử lý bất phức tạp, khi sửa hay thêm điều kiện rừng, theo mình, để chúng cùng một chỗ sẽ dễ bảo trì hơn, nhớ kiểm lại thứ tự ưu tiên. [('lồng', 'lòng'), ('bớt', 'bất'), ('dừng', 'rừng')]
+6 ít tầng lòng giúp luồng xử lý bất phức tạp, khi xửa hay thêm điều kiện rừng theo mình để chúng cùng một chỗ sẽ dễ bảo trì hơn, nhớ kiểm lại thứ tự ưu tiên. [('lồng', 'lòng'), ('bớt', 'bất'), ('sửa', 'xửa'), ('dừng', 'rừng')]

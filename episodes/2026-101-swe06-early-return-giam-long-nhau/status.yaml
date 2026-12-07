@@ -1,0 +1,16 @@
+id: 2026-101-swe06-early-return-giam-long-nhau
+title: "Early Return giúp code dễ đọc thế nào?"
+pillar: SWE
+format: code-in-60s
+languages: [vi]
+stage: localize  # circuit-board: chờ người nghe VO + xem điện thoại; chưa publish-ready
+gates:
+  fact_check: passed
+  qa: passed
+tool: lemo-opuscar
+owner: ""
+updated: 2026-12-08
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""
