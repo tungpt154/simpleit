@@ -1,0 +1,121 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 71.86,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–11s",
+      "text": "Máy có 4 lõi, mà bạn cho chạy 40 luồng tính toán. Có nhanh hơn 4 luồng không? Không tự động. Vì mỗi lần CPU đổi luồng đều có chi phí. Đây là ví dụ giả định.",
+      "tts_text": "Máy có bốn lõi, mà bạn cho chạy bốn mươi luồng tính toán. Có nhanh hơn bốn luồng không? Không tự động. Vì mỗi lần CPU đổi luồng đều có chi phí. Đây là ví dụ giả định.",
+      "start": 0.0,
+      "duration": 8.96,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "11–18s",
+      "text": "Khi số luồng chạy được nhiều hơn số lõi, CPU phải đổi qua đổi lại giữa các luồng. Mỗi lần đổi gọi là context switch.",
+      "tts_text": "Khi số luồng chạy được nhiều hơn số lõi, CPU phải đổi qua đổi lại giữa các luồng. Mỗi lần đổi gọi là context switch.",
+      "start": 9.26,
+      "duration": 6.32,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "18–26s",
+      "text": "Lúc đó, hệ điều hành lưu thanh ghi của luồng cũ, trong đó có vị trí lệnh đang chạy dở. Rồi nạp thanh ghi của luồng mới.",
+      "tts_text": "Lúc đó, hệ điều hành lưu thanh ghi của luồng cũ, trong đó có vị trí lệnh đang chạy dở. Rồi nạp thanh ghi của luồng mới.",
+      "start": 15.88,
+      "duration": 6.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "dở",
+          "rở"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "26–33s",
+      "text": "Chi phí đầu tiên là trực tiếp. Đó là công việc của hệ điều hành, nên trong lúc ấy CPU không chạy code của bạn.",
+      "tts_text": "Chi phí đầu tiên là trực tiếp. Đó là công việc của hệ điều hành, nên trong lúc ấy CPU không chạy code của bạn.",
+      "start": 22.18,
+      "duration": 6.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "code",
+          "cốt"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "33–52s",
+      "text": "Chi phí thứ hai khó thấy hơn: cache. Cache còn dữ liệu của luồng cũ, nên luồng mới có thể phải nạp lại từ bộ nhớ. Đó là cache miss. Bài đo lmbench nêu: nếu tổng vùng dữ liệu của các tiến trình đang đổi qua lại, gọi là working set, lớn hơn cache, thì mỗi lần chuyển đều kèm cache miss. Nếu vừa cache thì gần như không.",
+      "tts_text": "Chi phí thứ hai khó thấy hơn: cache. Cache còn dữ liệu của luồng cũ, nên luồng mới có thể phải nạp lại từ bộ nhớ. Đó là cache miss. Bài đo el em bench nêu: nếu tổng vùng dữ liệu của các tiến trình đang đổi qua lại, gọi là working set, lớn hơn cache, thì mỗi lần chuyển đều kèm cache miss. Nếu vừa cache thì gần như không.",
+      "start": 28.56,
+      "duration": 16.59,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "el",
+          ""
+        ],
+        [
+          "bench nêu",
+          "ben nail"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "52–69s",
+      "text": "Chuyển giữa các luồng cùng một tiến trình thường nhẹ hơn: chúng dùng chung không gian địa chỉ, nên không cần đổi page table. Còn đổi sang tiến trình khác thì TLB, nơi lưu bản dịch địa chỉ, không còn đúng. Một cách xử lý là xoá TLB, nhưng một số phần cứng giữ lại được.",
+      "tts_text": "Chuyển giữa các luồng cùng một tiến trình thường nhẹ hơn: chúng dùng chung không gian địa chỉ, nên không cần đổi page table. Còn đổi sang tiến trình khác thì TLB, nơi lưu bản dịch địa chỉ, không còn đúng. Một cách xử lý là xoá TLB, nhưng một số phần cứng giữ lại được.",
+      "start": 45.45,
+      "duration": 13.43,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "page",
+          "patch"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "69–80s",
+      "text": "Nên 40 luồng chưa chắc nhanh hơn 4. Chi phí tuỳ phần cứng và khối lượng công việc. Bộ lập lịch CFS của Linux cũng chủ ý tránh đổi quá dày, để khỏi làm hỏng cache.",
+      "tts_text": "Nên bốn mươi luồng chưa chắc nhanh hơn bốn. Chi phí tuỳ phần cứng và khối lượng công việc. Bộ lập lịch C F S của Linux cũng chủ ý tránh đổi quá dày, để khỏi làm hỏng cache.",
+      "start": 59.18,
+      "duration": 9.28,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "c f s",
+          "cfs"
+        ],
+        [
+          "cache",
+          "cash"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 69.06,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

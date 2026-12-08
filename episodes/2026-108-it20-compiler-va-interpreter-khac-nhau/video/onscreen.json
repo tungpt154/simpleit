@@ -1,0 +1,38 @@
+{
+ "py": "3.9.6",
+ "dis_py": "Python 3.13.12 cpython",
+ "hook": {
+  "lines": [
+   "print('dong 1')",
+   "print('dong 2')",
+   "while True print('x')"
+  ],
+  "out": "không in gì",
+  "err": "SyntaxError: invalid syntax"
+ },
+ "rt": {
+  "lines": [
+   "print('dong 1')",
+   "print(1/0)"
+  ],
+  "out": "dong 1",
+  "err": "ZeroDivisionError"
+ },
+ "dis": {
+  "call": "dis.dis(code)",
+  "rows": [
+   [
+    "LOAD_CONST",
+    "0",
+    "(3)"
+   ],
+   [
+    "STORE_NAME",
+    "0",
+    "(x)"
+   ]
+  ],
+  "label1": "Python 3.13, minh hoạ,",
+  "label2": "đổi giữa các bản"
+ }
+}

@@ -1,0 +1,15 @@
+# Từ điển riêng IT-19: cột VO viết chữ số/thuật ngữ, TTS đọc theo cột tts. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+garbage collection	garbage, collection	ear?	như trên
+GC	G C	ear?	en_check PASS
+gc.disable()	G C dot disable	ear?	en_check PASS; VO nói tắt GC tự động, phụ đề/hình ghi rõ
+gc.collect()	G C dot collect	ear?	en_check PASS
+del	delete	ear?	en_check: 'del' FAIL (ASR nghe 'wearing'); 'delete' PASS; từ khoá Python, đọc là delete
+stack	stack	ear?	en_check PASS
+mark-and-sweep	mark and sweep	ear?	en_check: mọi biến thể FAIL (Mac and Swift/Markner Suite); giữ 'mark and sweep', cần nghe
+McCarthy	McCarthy	ear?	en_check: mọi biến thể FAIL (Makati/MaxKathy); giữ nguyên, cần nghe
+CPython	C Python	ear?	en_check PASS
+list	list	ear?	en_check: 'list' FAIL (ASR nghe 'Lisp'), 'a list' FAIL, 'lists'/'list,' PASS; giữ nguyên 'list', cần nghe
+Python	Python	ear?	en_check PASS
+1960	một nghìn chín trăm sáu mươi	ear?	
+0	không	ear?	

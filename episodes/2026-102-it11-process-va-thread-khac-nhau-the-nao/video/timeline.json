@@ -1,0 +1,304 @@
+{
+  "duration": 77.54166666666667,
+  "fps": 24,
+  "cuts": [
+    0.0,
+    8.291666666666666,
+    13.416666666666666,
+    22.083333333333332,
+    31.291666666666668,
+    40.375,
+    52.291666666666664,
+    62.25,
+    73.75
+  ],
+  "hits": {
+    "h_plus": 0.4583333333333333,
+    "h_50": 1.5833333333333333,
+    "h_exp": 2.625,
+    "h_52": 3.1666666666666665,
+    "h_may": 4.0,
+    "h_51": 4.458333333333333,
+    "h_why": 5.5,
+    "h_cmp": 6.291666666666667,
+    "h_proc": 6.791666666666667,
+    "h_thr": 7.208333333333333,
+    "p_proc": 8.416666666666666,
+    "p_prog": 9.041666666666666,
+    "p_run": 9.291666666666666,
+    "p_addr": 10.083333333333334,
+    "p_mem": 11.541666666666666,
+    "f_linux": 13.416666666666666,
+    "f_fork": 14.041666666666666,
+    "f_two": 15.541666666666666,
+    "f_write": 17.083333333333332,
+    "f_other": 17.916666666666668,
+    "f_share": 19.416666666666668,
+    "f_shm": 21.0,
+    "t_thread": 22.083333333333332,
+    "t_same": 24.75,
+    "t_common": 26.041666666666668,
+    "t_data": 27.875,
+    "t_heap": 28.333333333333332,
+    "t_own": 29.041666666666668,
+    "t_stack": 29.791666666666668,
+    "t_reg": 30.333333333333332,
+    "c_py": 31.291666666666668,
+    "c_thr": 32.5,
+    "c_see": 33.75,
+    "c_child": 35.958333333333336,
+    "c_own": 37.166666666666664,
+    "c_old": 38.25,
+    "r_easy": 41.5,
+    "r_clash": 43.0,
+    "r_two": 44.291666666666664,
+    "r_time": 46.041666666666664,
+    "r_vary": 47.75,
+    "r_race": 49.416666666666664,
+    "r_51": 50.458333333333336,
+    "s_linux": 52.291666666666664,
+    "s_bad": 53.583333333333336,
+    "s_sig": 54.791666666666664,
+    "s_term": 56.875,
+    "s_iso": 58.25,
+    "s_other": 59.958333333333336,
+    "e_but": 62.25,
+    "e_sep": 64.58333333333333,
+    "e_less": 65.83333333333333,
+    "e_proc": 66.70833333333333,
+    "e_sum": 68.0,
+    "e_p": 68.79166666666667,
+    "e_t": 70.16666666666667,
+    "e_easy": 71.54166666666667
+  },
+  "cues": [
+    {
+      "t0": 0.0,
+      "t1": 2.62,
+      "text": "Hai thread cùng cộng 1\nvào biến đếm đang là 50.",
+      "burn": true
+    },
+    {
+      "t0": 2.62,
+      "t1": 5.48,
+      "text": "Kỳ vọng là 52,\nnhưng có thể ra 51.",
+      "burn": true
+    },
+    {
+      "t0": 5.48,
+      "t1": 8.25,
+      "text": "Vì sao? Hãy so sánh\nprocess và thread.",
+      "burn": true
+    },
+    {
+      "t0": 8.4,
+      "t1": 10.05,
+      "text": "Process là một\nchương trình đang chạy,",
+      "burn": true
+    },
+    {
+      "t0": 10.05,
+      "t1": 11.7,
+      "text": "với không gian địa chỉ riêng:",
+      "burn": true
+    },
+    {
+      "t0": 11.7,
+      "t1": 13.35,
+      "text": "vùng bộ nhớ mà\nnó truy cập được.",
+      "burn": true
+    },
+    {
+      "t0": 13.4,
+      "t1": 15.56,
+      "text": "Trên Linux, sau fork,\nprocess cha và con",
+      "burn": true
+    },
+    {
+      "t0": 15.56,
+      "t1": 17.36,
+      "text": "chạy trong hai vùng nhớ riêng:",
+      "burn": true
+    },
+    {
+      "t0": 17.36,
+      "t1": 19.4,
+      "text": "bên này ghi, bên kia\nkhông bị ảnh hưởng.",
+      "burn": true
+    },
+    {
+      "t0": 19.4,
+      "t1": 22.05,
+      "text": "Muốn chia sẻ, process có\nthể dùng shared memory.",
+      "burn": true
+    },
+    {
+      "t0": 22.1,
+      "t1": 24.76,
+      "text": "Thread là một luồng\nthực thi bên trong process.",
+      "burn": true
+    },
+    {
+      "t0": 24.76,
+      "t1": 26.56,
+      "text": "Các thread của cùng\nprocess dùng chung",
+      "burn": true
+    },
+    {
+      "t0": 26.56,
+      "t1": 29.04,
+      "text": "bộ nhớ toàn cục,\ngồm data và heap.",
+      "burn": true
+    },
+    {
+      "t0": 29.04,
+      "t1": 31.23,
+      "text": "Nhưng mỗi thread có\nstack và thanh ghi riêng.",
+      "burn": true
+    },
+    {
+      "t0": 31.28,
+      "t1": 33.74,
+      "text": "Thử bằng Python:\nthread sửa biến toàn cục",
+      "burn": true
+    },
+    {
+      "t0": 33.74,
+      "t1": 35.94,
+      "text": "thì process chính\nthấy giá trị mới.",
+      "burn": true
+    },
+    {
+      "t0": 35.94,
+      "t1": 38.26,
+      "text": "Process con sửa biến đó\ntrong vùng nhớ riêng,",
+      "burn": true
+    },
+    {
+      "t0": 38.26,
+      "t1": 40.33,
+      "text": "nên process cha vẫn\nthấy giá trị cũ.",
+      "burn": true
+    },
+    {
+      "t0": 40.38,
+      "t1": 42.88,
+      "text": "Thread chung bộ nhớ\nnên chia sẻ dữ liệu dễ,",
+      "burn": true
+    },
+    {
+      "t0": 42.88,
+      "t1": 44.3,
+      "text": "nhưng cũng dễ đụng nhau.",
+      "burn": true
+    },
+    {
+      "t0": 44.3,
+      "t1": 45.78,
+      "text": "Hai thread cùng\nghi một biến chung",
+      "burn": true
+    },
+    {
+      "t0": 45.78,
+      "t1": 47.76,
+      "text": "thì kết quả phụ\nthuộc thời điểm chạy,",
+      "burn": true
+    },
+    {
+      "t0": 47.76,
+      "t1": 49.18,
+      "text": "có thể khác mỗi lần.",
+      "burn": true
+    },
+    {
+      "t0": 49.18,
+      "t1": 52.23,
+      "text": "Đó là race condition,\nnhư số 51 lúc đầu.",
+      "burn": true
+    },
+    {
+      "t0": 52.28,
+      "t1": 54.56,
+      "text": "Trên Linux, thread\ntruy cập bộ nhớ sai",
+      "burn": true
+    },
+    {
+      "t0": 54.56,
+      "t1": 56.36,
+      "text": "sẽ sinh tín hiệu\nlỗi, mà hành động",
+      "burn": true
+    },
+    {
+      "t0": 56.36,
+      "t1": 58.24,
+      "text": "mặc định là\nkết thúc cả process.",
+      "burn": true
+    },
+    {
+      "t0": 58.24,
+      "t1": 60.14,
+      "text": "Còn process bị cách ly nên lỗi",
+      "burn": true
+    },
+    {
+      "t0": 60.14,
+      "t1": 62.21,
+      "text": "ở một bên thường\nkhông kéo bên kia.",
+      "burn": true
+    },
+    {
+      "t0": 62.26,
+      "t1": 64.58,
+      "text": "Nhưng thread không phải\nlúc nào cũng tốt hơn:",
+      "burn": true
+    },
+    {
+      "t0": 64.58,
+      "t1": 68.02,
+      "text": "với tác vụ tách biệt, ít chia\nsẻ dữ liệu, process hợp hơn.",
+      "burn": true
+    },
+    {
+      "t0": 68.02,
+      "t1": 70.16,
+      "text": "Tóm lại, process\nlà bộ nhớ riêng;",
+      "burn": true
+    },
+    {
+      "t0": 70.16,
+      "t1": 73.39,
+      "text": "thread là chung bộ nhớ,\ndễ chia sẻ nhưng dễ đụng nhau.",
+      "burn": true
+    },
+    {
+      "t0": 73.74,
+      "t1": 76.79,
+      "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+      "burn": false
+    }
+  ],
+  "code": [
+    "import multiprocessing as mp",
+    "from threading import Thread",
+    "counter = {\"value\": 0}",
+    "def bump():",
+    "    counter[\"value\"] += 1",
+    "if __name__ == \"__main__\":",
+    "    t = Thread(target=bump)",
+    "    t.start(); t.join()",
+    "    print(\"sau thread :\",",
+    "          counter[\"value\"])",
+    "    ms = mp.get_all_start_methods()",
+    "    ctx = mp.get_context(",
+    "        \"fork\" if \"fork\" in ms",
+    "        else \"spawn\")",
+    "    p = ctx.Process(target=bump)",
+    "    p.start(); p.join()",
+    "    print(\"sau process:\",",
+    "          counter[\"value\"])"
+  ],
+  "output": [
+    "sau thread : 1",
+    "sau process: 1"
+  ]
+}

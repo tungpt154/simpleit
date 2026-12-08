@@ -1,0 +1,132 @@
+1
+00:00:00,000 --> 00:00:02,340
+Một gói tin đến
+port 3306 của máy chủ,
+
+2
+00:00:02,340 --> 00:00:04,140
+mà không rule nào nhắc tới.
+
+3
+00:00:04,140 --> 00:00:06,820
+Firewall cho qua hay
+chặn? Ví dụ giả định.
+
+4
+00:00:06,820 --> 00:00:08,620
+Firewall là bộ lọc
+lưu lượng mạng.
+
+5
+00:00:08,620 --> 00:00:10,840
+Nó áp một bộ rule để
+cho phép hoặc chặn.
+
+6
+00:00:10,840 --> 00:00:13,940
+Mỗi rule có thể xét IP
+nguồn, IP đích, giao thức
+
+7
+00:00:13,940 --> 00:00:18,020
+như TCP hay UDP, port,
+và chiều đi, vào hay ra.
+
+8
+00:00:18,020 --> 00:00:20,140
+Trong mô hình này,
+rule xét theo thứ tự:
+
+9
+00:00:20,140 --> 00:00:23,260
+gói đầu khớp rule cho phép,
+gói hai khớp rule chặn.
+
+10
+00:00:23,260 --> 00:00:24,820
+Trong mô hình này,
+thêm rule lên
+
+11
+00:00:24,820 --> 00:00:26,480
+đầu bảng, kết quả có thể đổi.
+
+12
+00:00:26,480 --> 00:00:28,260
+Gói thứ ba không
+khớp rule nào, nên
+
+13
+00:00:28,260 --> 00:00:31,080
+theo mặc định:
+default deny, tức là chặn.
+
+14
+00:00:31,080 --> 00:00:33,500
+Hướng dẫn của NIST
+khuyến nghị, nói chung,
+
+15
+00:00:33,500 --> 00:00:35,000
+chặn mọi lưu lượng
+chưa được cho phép
+
+16
+00:00:35,000 --> 00:00:37,260
+rõ ràng, vì giảm
+rủi ro tấn công.
+
+17
+00:00:37,260 --> 00:00:40,920
+Có hai kiểu. Stateless không
+theo dõi trạng thái của luồng.
+
+18
+00:00:40,920 --> 00:00:43,460
+Stateful thì theo dõi kết nối,
+và chặn gói lệch khỏi
+
+19
+00:00:43,460 --> 00:00:46,800
+trạng thái mong đợi. Mô hình
+này chỉ là stateless.
+
+20
+00:00:46,820 --> 00:00:49,480
+Firewall còn chạy được
+ngay trên máy cần bảo vệ,
+
+21
+00:00:49,480 --> 00:00:52,500
+gọi là host-based firewall,
+thêm một lớp bảo vệ.
+
+22
+00:00:52,500 --> 00:00:54,160
+Nhưng firewall chỉ
+hiệu quả với lưu lượng
+
+23
+00:00:54,160 --> 00:00:55,960
+nó kiểm tra được,
+và thường không đọc
+
+24
+00:00:55,960 --> 00:00:58,000
+được dữ liệu
+ứng dụng đã mã hoá.
+
+25
+00:00:58,000 --> 00:01:00,480
+Nhớ nhé: firewall xét
+lưu lượng theo rule,
+
+26
+00:01:00,480 --> 00:01:03,860
+không khớp thì theo mặc định,
+và nó chỉ là một lớp bảo vệ.
+
+27
+00:01:04,120 --> 00:01:07,520
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

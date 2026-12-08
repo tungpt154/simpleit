@@ -1,0 +1,15 @@
+# Từ điển riêng IT-22: cột VO viết chữ số/thuật ngữ, TTS đọc theo cột tts. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+Kubernetes	Kubernetes	ear?	en_check PASS (nguyên chữ)
+Pod	pod ,	ear?	en_check: Pod/pod/Pods/Pahd FAIL (ASR nghe 'post/POTS/POT'); 'pod ,' PASS ('PODs'), 'P O D' PASS nhưng đọc đánh vần nên không dùng. Có thể kèm dấu ngắt lạ: cần NGHE
+Scheduler	Scheduler	ear?	en_check PASS
+Deployment	Deployment	ear?	en_check PASS
+controller	controller	ear?	en_check PASS
+node	node	ear?	en_check PASS
+desired state	desired state	ear?	en_check: mọi biến thể FAIL (ASR nghe 'design state'/'desire state'); giữ nguyên chữ, ưu tiên nghe
+replicas	replicas	ear?	en_check PASS
+Service	Service	ear?	en_check PASS
+container runtime	container runtime	ear?	en_check PASS
+container	container	ear?	en_check PASS
+YAML	yam all	ear?	chỉ trên hình, không có trong VO; en_check: nguyên chữ FAIL, 'yam all' PASS (dự phòng)
+3	ba	ear?	số trong VO

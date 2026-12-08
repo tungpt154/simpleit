@@ -1,0 +1,8 @@
+IT-22 · Kubernetes giải quyết bài toán gì? — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tools/fonts.sh tải, không commit):
+  Archivo — Omnibus-Type — https://github.com/google/fonts/tree/main/ofl/archivo
+Sample nhạc (CC0 1.0): Versilian Community Sample Library, Versilian Studios — https://github.com/sgossner/VCSL : vibraphone, marimba, glockenspiel
+Âm thanh khác (kick, hat, bass pizz, foley letterpress/giấy/nhát cắt/thunk, tiếng phòng, nốt sine): tổng hợp bằng code (numpy).
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (chủ kênh xác nhận được phép dùng, 2026-11-27). Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Engine vẽ: tự viết cho phim này (engine/engine.js), theo ngữ pháp style swiss-motion của thư viện Lemo-Opuscar.

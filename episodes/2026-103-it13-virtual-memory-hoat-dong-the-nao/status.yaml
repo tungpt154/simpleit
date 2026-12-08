@@ -1,0 +1,16 @@
+id: 2026-103-it13-virtual-memory-hoat-dong-the-nao
+title: "Virtual Memory hoạt động thế nào?"
+pillar: IT
+format: explainer
+languages: [vi]
+stage: production
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed # QA delta 2026-12-08 sau đổi VO; CHƯA NGHE audio, cần người nghe trước publish-ready
+tool: "lemo-opuscar"   # blueprint
+owner: ""
+updated: 2026-12-08
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

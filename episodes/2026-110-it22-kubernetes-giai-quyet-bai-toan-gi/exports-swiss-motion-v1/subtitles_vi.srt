@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:02,681
+Ví dụ giả định: ứng dụng
+chạy 3 bản sao trên 3 máy,
+
+2
+00:00:02,681 --> 00:00:04,780
+rồi một bản biến mất.
+Ai tạo bản thay thế?
+
+3
+00:00:04,780 --> 00:00:07,200
+Đó là việc của Kubernetes.
+
+4
+00:00:07,400 --> 00:00:09,320
+Kubernetes là hệ
+thống mã nguồn mở,
+
+5
+00:00:09,320 --> 00:00:11,860
+tự động triển khai,
+mở rộng và quản lý ứng dụng
+
+6
+00:00:11,860 --> 00:00:14,600
+container. Mỗi máy trong
+cụm gọi là một node.
+
+7
+00:00:14,600 --> 00:00:16,860
+Bạn không ra lệnh từng
+bước. Bạn khai báo
+
+8
+00:00:16,860 --> 00:00:18,580
+desired state,
+ví dụ 3 bản sao.
+
+9
+00:00:18,580 --> 00:00:20,880
+Trong tài liệu chính
+thức, đó là dòng
+
+10
+00:00:20,880 --> 00:00:22,820
+replicas của một Deployment.
+
+11
+00:00:22,820 --> 00:00:24,940
+Bản sao chạy trong Pod,
+đơn vị triển khai nhỏ nhất.
+
+12
+00:00:24,940 --> 00:00:27,520
+Thường bạn không tạo
+Pod trực tiếp, mà để
+
+13
+00:00:27,520 --> 00:00:29,580
+Deployment giữ
+đúng số bản sao.
+
+14
+00:00:29,600 --> 00:00:31,800
+Controller là một
+vòng lặp không kết thúc.
+
+15
+00:00:31,800 --> 00:00:33,800
+Nó so sánh trạng thái hiện
+tại với desired state,
+
+16
+00:00:33,800 --> 00:00:36,280
+rồi điều chỉnh cho gần
+hơn, như bộ điều nhiệt.
+
+17
+00:00:36,280 --> 00:00:38,620
+Thiếu một Pod thì tạo Pod mới.
+
+18
+00:00:38,620 --> 00:00:41,620
+Pod mới cần chỗ chạy:
+Scheduler chọn node phù hợp.
+
+19
+00:00:41,620 --> 00:00:43,880
+Không có node phù hợp
+thì Pod phải chờ.
+
+20
+00:00:43,880 --> 00:00:45,820
+Pod là tạm thời,
+có thể bị thay.
+
+21
+00:00:45,820 --> 00:00:48,020
+Service giúp nơi
+khác tìm được ứng
+
+22
+00:00:48,020 --> 00:00:50,260
+dụng, dù các Pod
+phía sau thay đổi.
+
+23
+00:00:50,260 --> 00:00:52,560
+Kubernetes không
+tự chạy container.
+
+24
+00:00:52,560 --> 00:00:54,360
+Nó điều phối container chạy
+
+25
+00:00:54,360 --> 00:00:56,160
+trên container runtime
+ở mỗi node.
+
+26
+00:00:56,160 --> 00:00:58,480
+Nhớ nhé: bạn khai báo
+trạng thái mong muốn,
+
+27
+00:00:58,480 --> 00:01:01,040
+Kubernetes liên tục
+kéo thực tế về gần đó.
+
+28
+00:01:01,240 --> 00:01:04,640
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

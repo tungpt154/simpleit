@@ -1,0 +1,268 @@
+{
+ "dur": 63.24,
+ "bpm": 92,
+ "s16": 0.16304347826086957,
+ "K": {
+  "b1_hai": 2.52,
+  "b1_ba": 3.46,
+  "b1_chay": 4.78,
+  "b1_khong": 5.22,
+  "b1_vi": 6.76,
+  "b2_hai": 8.56,
+  "b2_comp": 9.78,
+  "b2_src": 10.38,
+  "b2_dang": 11.22,
+  "b2_thuong": 11.9,
+  "b2_khong": 13.0,
+  "b2_go": 14.22,
+  "b2_machine": 15.24,
+  "b2_dung": 15.88,
+  "b3_int": 17.12,
+  "b3_src": 17.96,
+  "b3_thuc": 18.64,
+  "b4_thuc": 19.78,
+  "b4_cp": 21.7,
+  "b4_comp": 22.3,
+  "b4_src": 22.96,
+  "b4_byte": 23.56,
+  "b4_vm": 24.84,
+  "b4_chay": 25.56,
+  "b5_quay": 26.8,
+  "b5_thu": 27.9,
+  "b5_loi": 29.1,
+  "b5_chay": 30.16,
+  "b5_lk": 31.2,
+  "b5_chia": 32.48,
+  "b5_d2": 33.12,
+  "b5_d1": 33.98,
+  "b5_van": 34.34,
+  "b5_loi2": 34.92,
+  "b5_khop": 35.68,
+  "b6_muon": 39.26,
+  "b6_byte": 39.66,
+  "b6_dis": 40.48,
+  "b6_day": 41.44,
+  "b6_mh": 41.7,
+  "b6_py": 42.26,
+  "b6_vi": 43.82,
+  "b6_doi": 44.4,
+  "b7_cung": 45.88,
+  "b7_nhieu": 47.02,
+  "b7_cp": 48.26,
+  "b7_pypy": 49.26,
+  "b7_jit": 50.98,
+  "b7_tuc": 51.64,
+  "b7_comp": 51.82,
+  "b7_chay": 53.5,
+  "b8_nho": 54.1,
+  "b8_comp": 55.08,
+  "b8_dich": 55.32,
+  "b8_int": 56.18,
+  "b8_chay": 56.48,
+  "b8_cp": 57.16,
+  "b8_ca": 57.78,
+  "beat1": 0.0,
+  "beat1_end": 7.28,
+  "beat2": 7.58,
+  "beat2_end": 16.46,
+  "beat3": 16.76,
+  "beat3_end": 19.48,
+  "beat4": 19.78,
+  "beat4_end": 26.5,
+  "beat5": 26.8,
+  "beat5_end": 38.96,
+  "beat6": 39.26,
+  "beat6_end": 45.58,
+  "beat7": 45.88,
+  "beat7_end": 53.8,
+  "beat8": 54.1,
+  "beat8_end": 58.34,
+  "beat9": 58.94,
+  "beat9_end": 61.74
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "text": "Ví dụ minh hoạ:\nmột file Python 3 dòng.",
+   "beat": 1,
+   "t1": 2.191,
+   "burn": true
+  },
+  {
+   "t0": 2.191,
+   "text": "Hai dòng đầu in chữ,\ndòng 3 sai cú pháp.",
+   "beat": 1,
+   "t1": 4.78,
+   "burn": true
+  },
+  {
+   "t0": 4.78,
+   "text": "Chạy lên, không dòng\nnào được in ra. Vì sao?",
+   "beat": 1,
+   "t1": 7.58,
+   "burn": true
+  },
+  {
+   "t0": 7.58,
+   "text": "Câu trả lời nằm\nở hai khái niệm.",
+   "beat": 2,
+   "t1": 9.78,
+   "burn": true
+  },
+  {
+   "t0": 9.78,
+   "text": "Compiler dịch source code\nsang một dạng khác,",
+   "beat": 2,
+   "t1": 11.9,
+   "burn": true
+  },
+  {
+   "t0": 11.9,
+   "text": "thường cấp thấp hơn,\nvà không chạy nó.",
+   "beat": 2,
+   "t1": 13.94,
+   "burn": true
+  },
+  {
+   "t0": 13.94,
+   "text": "Ví dụ go build dịch code Go\nra machine code rồi dừng.",
+   "beat": 2,
+   "t1": 16.72,
+   "burn": true
+  },
+  {
+   "t0": 17.12,
+   "text": "Interpreter thì nhận\nsource code và thực thi ngay.",
+   "beat": 3,
+   "t1": 19.78,
+   "burn": true
+  },
+  {
+   "t0": 19.78,
+   "text": "Thực tế hay kết hợp cả hai.",
+   "beat": 4,
+   "t1": 21.58,
+   "burn": true
+  },
+  {
+   "t0": 21.58,
+   "text": "CPython có một compiler dịch\nsource code ra bytecode,",
+   "beat": 4,
+   "t1": 24.46,
+   "burn": true
+  },
+  {
+   "t0": 24.46,
+   "text": "rồi một virtual machine\nchạy bytecode đó.",
+   "beat": 4,
+   "t1": 26.8,
+   "burn": true
+  },
+  {
+   "t0": 26.8,
+   "text": "Quay lại ví dụ. Trong\nthử nghiệm của mình,",
+   "beat": 5,
+   "t1": 29.1,
+   "burn": true
+  },
+  {
+   "t0": 29.1,
+   "text": "lỗi cú pháp bị báo\ntrước khi chạy dòng nào.",
+   "beat": 5,
+   "t1": 31.2,
+   "burn": true
+  },
+  {
+   "t0": 31.2,
+   "text": "Còn lỗi lúc chạy,\nnhư chia cho 0 ở dòng 2,",
+   "beat": 5,
+   "t1": 33.6,
+   "burn": true
+  },
+  {
+   "t0": 33.6,
+   "text": "thì dòng 1 vẫn in rồi mới lỗi.\nKhớp với việc CPython dịch ra",
+   "beat": 5,
+   "t1": 37.18,
+   "burn": true
+  },
+  {
+   "t0": 37.18,
+   "text": "bytecode trước\nkhi máy ảo chạy.",
+   "beat": 5,
+   "t1": 39.26,
+   "burn": true
+  },
+  {
+   "t0": 39.26,
+   "text": "Muốn xem bytecode,\ndùng module dis.",
+   "beat": 6,
+   "t1": 41.44,
+   "burn": true
+  },
+  {
+   "t0": 41.44,
+   "text": "Đây là minh hoạ\ntrên Python 3.13,",
+   "beat": 6,
+   "t1": 43.82,
+   "burn": true
+  },
+  {
+   "t0": 43.82,
+   "text": "vì bytecode đổi\ngiữa các bản Python.",
+   "beat": 6,
+   "t1": 45.88,
+   "burn": true
+  },
+  {
+   "t0": 45.88,
+   "text": "Cùng một ngôn ngữ\ncó thể có nhiều",
+   "beat": 7,
+   "t1": 47.38,
+   "burn": true
+  },
+  {
+   "t0": 47.38,
+   "text": "cách cài đặt,\nnhư CPython hay PyPy.",
+   "beat": 7,
+   "t1": 50.2,
+   "burn": true
+  },
+  {
+   "t0": 50.2,
+   "text": "PyPy còn có JIT, tức",
+   "beat": 7,
+   "t1": 51.82,
+   "burn": true
+  },
+  {
+   "t0": 51.82,
+   "text": "compiler dịch ngay trong\nlúc chương trình chạy.",
+   "beat": 7,
+   "t1": 54.1,
+   "burn": true
+  },
+  {
+   "t0": 54.1,
+   "text": "Nhớ nhé: compiler dịch,\ninterpreter chạy,",
+   "beat": 8,
+   "t1": 57.16,
+   "burn": true
+  },
+  {
+   "t0": 57.16,
+   "text": "CPython có cả hai.",
+   "beat": 8,
+   "t1": 58.78,
+   "burn": true
+  },
+  {
+   "t0": 58.94,
+   "t1": 62.34,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 9,
+   "burn": true
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

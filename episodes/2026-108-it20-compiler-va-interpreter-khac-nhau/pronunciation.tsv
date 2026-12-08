@@ -1,0 +1,22 @@
+# Từ điển riêng IT-20: cột VO viết chữ số/thuật ngữ, TTS đọc theo cột tts. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+compiler	compiler	ear?	en_check PASS
+interpreter	interpreter	ear?	en_check PASS
+source code	source code	ear?	en_check PASS
+CPython	C Python	ear?	en_check: nguyên chữ FAIL; 'C Python' và 'see Python' PASS
+PyPy	pie pie	ear?	2026-12-08 người dùng yêu cầu đọc giống 'pie pie' (bỏ dấu phẩy ngắt cũ). en_check chỉ nghe ra PanPai/PiPi (ASR lệch, không đại diện). Cần NGHE
+bytecode	byte code	ear?	en_check PASS (cả nguyên chữ)
+virtual machine	virtual machine	ear?	en_check PASS
+machine code	machine-code	ear?	2026-12-08 đọc LIỀN một cụm, bỏ dấu phẩy ngắt cũ. en_check: 'machine-code' PASS, 'machine code' (không nối) FAIL. Cần NGHE: không ngắt giữa machine và code
+go build	go build	ear?	en_check PASS
+Go	Go	ear?	en_check PASS
+dis	diss	ear?	en_check: 'dis' PASS nhưng ASR nghe 'disk'; 'diss' cũng nghe 'disk'. 'D I S' FAIL. Cần NGHE: phải là 'dis' ngắn
+JIT	J I T	ear?	en_check: nguyên chữ FAIL; 'J I T' PASS
+Python	Python	ear?	en_check PASS
+SyntaxError	SyntaxError	ear?	en_check PASS ('syntax error' FAIL)
+print	print	ear?	en_check PASS
+3.13	ba phẩy mười ba	ear?	
+3	ba	ear?	
+0	không	ear?	
+2	hai	ear?	
+1	một	ear?	

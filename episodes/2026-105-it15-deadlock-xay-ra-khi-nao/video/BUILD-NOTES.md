@@ -1,0 +1,6 @@
+# BUILD-NOTES — IT-15 (iso-infographic, 1080×1920, 24 fps, 80,82 s)
+Dựng lại: `WORKERS=3 sh video/build.sh` (chạy nền; ~2 phút; Whisper chỉ khi `ALIGN=1`). Ra `exports/2026-105-it15-deadlock-xay-ra-khi-nao.vi.all.mp4`, `subtitles_vi.srt` (32 cụm, có outro), `poster.jpg` (t=9,8 s, vòng đang đổi san hô). Sau build chạy loudnorm (`LOUDNORM_TP=-2.5`, chạy lại 2026-12-08): −14,0 LUFS, LRA 1,7 LU, true peak −2,27 dBTP (astats oversample 192/384 kHz). Hình giữ nguyên (md5 luồng video không đổi).
+- Đổi style so với giao việc: `precise-mechanism` → `iso-infographic` (lý do ở TREATMENT.md).
+- `check_center`: lệch 0,00 px (số đo mã vẽ); đo lại trên mp4 (nét mực): tiêu đề hook 539,5 · cờ giả định 539,5 · phụ đề 539,5 · outro 539,5 · nhãn TTS 539,5 · tiêu đề thẻ 539–539,5 · diff 539,5. `check_layout`: chồng 0, ngoài vùng 0, sát 0 (81 khung đang chuyển bảng bỏ qua).
+- Whisper: "khoá" nghe thành "khóa", OSTEP thành "Psychostep"…; bảng A của prepare.py khớp chữ Whisper nghe được, assert từng chỉ số. Ba lặng thật (nhạc+foley=0): 32,02–32,32 · 47,82–48,12 · 54,52–54,82.
+- Rủi ro: chưa nghe toàn phim; 24 fps chưa thử trên nền tảng thật; code 30 px (thụt lề 2 ô); nhịp 7 nửa dưới khung thưa; vòng "đứt" ở nhịp 5 là wipe từ đầu cạnh (không phải đứt giữa chừng thật).

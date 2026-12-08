@@ -1,0 +1,320 @@
+{
+ "dur": 79.62,
+ "bpm": 100,
+ "s16": 0.15,
+ "K": {
+  "b1_may": 1.05,
+  "b1_pm": 2.025,
+  "b1_vm": 5.025,
+  "b1_ct": 6.6,
+  "b1_khac": 7.575,
+  "b1_kernel": 8.55,
+  "b2_mt": 10.65,
+  "b2_hyp": 13.05,
+  "b2_pc": 13.875,
+  "b2_guest": 16.05,
+  "b2_va": 17.325,
+  "b2_kernel": 17.7,
+  "b3_proc": 20.4,
+  "b3_cl": 21.45,
+  "b3_linux": 22.425,
+  "b3_dung": 23.7,
+  "b3_kernel": 24.15,
+  "b3_khong": 25.275,
+  "b3_he": 25.5,
+  "b4_kernel": 27.375,
+  "b4_ns": 29.55,
+  "b4_goc": 31.2,
+  "b4_cg": 32.325,
+  "b4_gh": 32.85,
+  "b4_tn": 33.15,
+  "b5_docker": 34.8,
+  "b5_cc": 35.625,
+  "b5_c2": 37.575,
+  "b5_rong": 38.475,
+  "b5_oci": 39.525,
+  "b6_img": 40.875,
+  "b6_layer": 41.775,
+  "b6_ko": 42.975,
+  "b6_kernel": 43.425,
+  "b6_khi": 44.1,
+  "b6_lop": 45.45,
+  "b6_xoa": 46.65,
+  "b6_mat": 47.55,
+  "b6_van": 48.6,
+  "b7_ct": 50.625,
+  "b7_kernel": 51.6,
+  "b7_chia": 52.65,
+  "b7_mac": 54.15,
+  "b7_dd": 55.275,
+  "b7_chay": 56.325,
+  "b7_ctl": 56.4,
+  "b7_ben": 57.225,
+  "b7_vm": 57.825,
+  "b8_dung": 59.475,
+  "b8_kernel": 59.775,
+  "b8_cn": 61.125,
+  "b8_pt": 61.5,
+  "b8_kd": 62.025,
+  "b8_win": 63.3,
+  "b8_hv": 64.125,
+  "b8_moi": 65.775,
+  "b8_nam": 66.375,
+  "b8_vm": 66.975,
+  "b8_kr": 67.95,
+  "b9_ct": 69.9,
+  "b9_k1": 70.725,
+  "b9_vm": 71.55,
+  "b9_k2": 72.525,
+  "b9_hai": 73.575,
+  "b9_kh": 74.1,
+  "b9_hop": 74.325,
+  "beat1": 0.0,
+  "beat1_end": 9.12,
+  "beat2": 9.42,
+  "beat2_end": 18.38,
+  "beat3": 18.68,
+  "beat3_end": 26.44,
+  "beat4": 26.74,
+  "beat4_end": 34.5,
+  "beat5": 34.8,
+  "beat5_end": 40.56,
+  "beat6": 40.86,
+  "beat6_end": 49.26,
+  "beat7": 49.56,
+  "beat7_end": 58.92,
+  "beat8": 59.22,
+  "beat8_end": 68.66,
+  "beat9": 68.96,
+  "beat9_end": 74.72,
+  "beat10": 75.32,
+  "beat10_end": 78.12
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "text": "Ví dụ giả định:\nmột máy chủ cần chạy",
+   "beat": 1,
+   "t1": 1.82,
+   "burn": true
+  },
+  {
+   "t0": 1.82,
+   "text": "hai phần mềm, mỗi phần mềm\ncần môi trường riêng.",
+   "beat": 1,
+   "t1": 4.66,
+   "burn": true
+  },
+  {
+   "t0": 4.66,
+   "text": "Dùng hai virtual machine,\nhay hai container?",
+   "beat": 1,
+   "t1": 7.5,
+   "burn": true
+  },
+  {
+   "t0": 7.5,
+   "text": "Một khác biệt cốt\nlõi nằm ở kernel.",
+   "beat": 1,
+   "t1": 9.42,
+   "burn": true
+  },
+  {
+   "t0": 9.42,
+   "text": "Virtual machine giống\nmột máy tính ảo,",
+   "beat": 2,
+   "t1": 11.56,
+   "burn": true
+  },
+  {
+   "t0": 11.56,
+   "text": "giả làm cả một máy tính.",
+   "beat": 2,
+   "t1": 13.06,
+   "burn": true
+  },
+  {
+   "t0": 13.06,
+   "text": "Hypervisor cung cấp\nphần cứng ảo, nên mỗi",
+   "beat": 2,
+   "t1": 15.2,
+   "burn": true
+  },
+  {
+   "t0": 15.2,
+   "text": "virtual machine có guest OS\nriêng, và kernel riêng.",
+   "beat": 2,
+   "t1": 18.86,
+   "burn": true
+  },
+  {
+   "t0": 18.86,
+   "text": "Container thì khác.",
+   "beat": 3,
+   "t1": 20.36,
+   "burn": true
+  },
+  {
+   "t0": 20.36,
+   "text": "Nó là một process bình\nthường, chạy cô lập.",
+   "beat": 3,
+   "t1": 22.259,
+   "burn": true
+  },
+  {
+   "t0": 22.259,
+   "text": "Container Linux thông thường\ndùng chung kernel của",
+   "beat": 3,
+   "t1": 24.64,
+   "burn": true
+  },
+  {
+   "t0": 24.64,
+   "text": "máy chủ, không boot\nhệ điều hành riêng.",
+   "beat": 3,
+   "t1": 26.74,
+   "burn": true
+  },
+  {
+   "t0": 26.74,
+   "text": "Trên Linux, kernel cung\ncấp hai cơ chế chính.",
+   "beat": 4,
+   "t1": 29.56,
+   "burn": true
+  },
+  {
+   "t0": 29.56,
+   "text": "Namespace cho mỗi nhóm process\nmột góc nhìn riêng.",
+   "beat": 4,
+   "t1": 32.32,
+   "burn": true
+  },
+  {
+   "t0": 32.32,
+   "text": "Cgroups thì giới hạn\ntài nguyên nhóm đó được dùng.",
+   "beat": 4,
+   "t1": 34.8,
+   "burn": true
+  },
+  {
+   "t0": 34.8,
+   "text": "Docker là một công cụ\nlàm việc với container.",
+   "beat": 5,
+   "t1": 37.6,
+   "burn": true
+  },
+  {
+   "t0": 37.6,
+   "text": "Container là khái niệm\nrộng hơn, có cả chuẩn OCI.",
+   "beat": 5,
+   "t1": 40.78,
+   "burn": true
+  },
+  {
+   "t0": 40.9,
+   "text": "Image gồm các layer chỉ đọc,\nvà không chứa kernel.",
+   "beat": 6,
+   "t1": 44.12,
+   "burn": true
+  },
+  {
+   "t0": 44.12,
+   "text": "Khi chạy, container thêm\nmột lớp ghi mỏng ở trên.",
+   "beat": 6,
+   "t1": 46.66,
+   "burn": true
+  },
+  {
+   "t0": 46.66,
+   "text": "Xoá container thì lớp ghi\nmất, image vẫn nguyên.",
+   "beat": 6,
+   "t1": 49.56,
+   "burn": true
+  },
+  {
+   "t0": 49.56,
+   "text": "Hệ quả: container Linux cần\nkernel Linux để chia sẻ.",
+   "beat": 7,
+   "t1": 53.68,
+   "burn": true
+  },
+  {
+   "t0": 53.68,
+   "text": "Vì thế trên Mac hay\nWindows, Docker Desktop",
+   "beat": 7,
+   "t1": 56.3,
+   "burn": true
+  },
+  {
+   "t0": 56.3,
+   "text": "chạy container Linux bên trong\nmột virtual machine Linux.",
+   "beat": 7,
+   "t1": 59.22,
+   "burn": true
+  },
+  {
+   "t0": 59.22,
+   "text": "Vì dùng chung kernel,\nranh giới cô lập",
+   "beat": 8,
+   "t1": 60.94,
+   "burn": true
+  },
+  {
+   "t0": 60.94,
+   "text": "của container phụ\nthuộc vào kernel đó.",
+   "beat": 8,
+   "t1": 63.32,
+   "burn": true
+  },
+  {
+   "t0": 63.32,
+   "text": "Windows có chế độ\nHyper-V isolation,",
+   "beat": 8,
+   "t1": 65.8,
+   "burn": true
+  },
+  {
+   "t0": 65.8,
+   "text": "mỗi container nằm trong",
+   "beat": 8,
+   "t1": 67.3,
+   "burn": true
+  },
+  {
+   "t0": 67.3,
+   "text": "một virtual machine\nvới kernel riêng.",
+   "beat": 8,
+   "t1": 68.96,
+   "burn": true
+  },
+  {
+   "t0": 68.96,
+   "text": "Nhớ nhé: container\ndùng chung kernel,",
+   "beat": 9,
+   "t1": 71.56,
+   "burn": true
+  },
+  {
+   "t0": 71.56,
+   "text": "virtual machine\nmang kernel riêng.",
+   "beat": 9,
+   "t1": 73.56,
+   "burn": true
+  },
+  {
+   "t0": 73.56,
+   "text": "Hai thứ này cũng\ncó thể kết hợp.",
+   "beat": 9,
+   "t1": 75.24,
+   "burn": true
+  },
+  {
+   "t0": 75.32,
+   "t1": 78.72,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": true
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

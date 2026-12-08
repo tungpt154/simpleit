@@ -1,0 +1,5 @@
+IT-11 Process và Thread — Isometric Infographic · Lemo-Opuscar
+All picture is drawn in code (Canvas 2D). No generated or photographic imagery.
+Fonts: Inter (SIL OFL 1.1, The Inter Project Authors), Jost (SIL OFL 1.1), JetBrains Mono (SIL OFL 1.1).
+Music: original, sampled instruments via core/audio/sampler.py — kalimba (FreePats, CC0), marimba (VCSL, CC0), electric_bass (CC0). Foley synthesised in tools/mix.py.
+Voice: VieNeu-TTS v3 Turbo (Apache-2.0), voice "Hải Đăng"; on-screen label "Giọng đọc tạo bằng TTS (AI)".

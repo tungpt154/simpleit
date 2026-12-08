@@ -1,0 +1,10 @@
+IT-24 · Firewall bảo vệ hệ thống thế nào? — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tools/fonts.sh tải, không commit; giấy phép ở fonts/OFL-*.txt, fonts/bevietnampro_OFL.txt):
+  Be Vietnam Pro — https://github.com/google/fonts/tree/main/ofl/bevietnampro  (nhãn, phụ đề)
+  JetBrains Mono — https://github.com/google/fonts/tree/main/ofl/jetbrainsmono  (IP, port)
+Sample nhạc (CC0 1.0): VSCO 2 Community Edition (Versilian Studios) — cellos_pizz, cellos, violins, violins_spic, timpani;
+  Versilian Community Sample Library (VCSL) — https://github.com/sgossner/VCSL — vibraphone, marimba, harp, glockenspiel.
+Âm thanh khác (âm console, rơ-le, servo, tiếng ù đường hầm, ổ khoá, tiếng phòng): tổng hợp bằng code (numpy), không dùng file bên ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (chủ kênh xác nhận được phép dùng, 2026-11-27). Nhãn AI hiện ở cảnh cuối.
+Phong cách: Lemo-Opuscar, style security-xray; engine.js và film.js viết mới (Canvas 2D) vì style không có mã demo; mọi hình vẽ bằng mã.

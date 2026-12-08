@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:03,000
+Hai chương trình cùng in ra
+địa chỉ 0x1000,
+
+2
+00:00:03,040 --> 00:00:04,660
+nhưng dữ liệu lại khác nhau.
+
+3
+00:00:04,700 --> 00:00:07,260
+Sao không đè lên nhau?
+Đây là ví dụ giả định,
+
+4
+00:00:07,300 --> 00:00:09,220
+còn cơ chế phía sau
+thì có thật.
+
+5
+00:00:09,260 --> 00:00:13,280
+Lý do là virtual memory.
+Địa chỉ in ra là địa chỉ ảo.
+
+6
+00:00:13,320 --> 00:00:15,250
+Mỗi process có không gian
+địa chỉ riêng,
+
+7
+00:00:15,290 --> 00:00:16,820
+như thể có bộ nhớ riêng.
+
+8
+00:00:16,860 --> 00:00:18,660
+Thực ra hệ điều hành cùng
+phần cứng đang chia nhau
+
+9
+00:00:18,700 --> 00:00:20,240
+RAM giữa nhiều chương trình.
+
+10
+00:00:20,280 --> 00:00:22,000
+Bộ nhớ được chia thành
+các trang.
+
+11
+00:00:22,040 --> 00:00:23,580
+Mỗi process có một bảng trang,
+
+12
+00:00:23,620 --> 00:00:25,580
+ghi trang ảo nào nằm ở
+khung RAM nào.
+
+13
+00:00:25,620 --> 00:00:28,620
+Trên x86-64, trang thường
+là 4 KiB.
+
+14
+00:00:28,660 --> 00:00:32,020
+Hai process dùng cùng địa chỉ
+ảo, nhưng bảng trang khác nhau
+
+15
+00:00:32,060 --> 00:00:33,980
+nên trỏ tới hai khung RAM
+khác nhau.
+
+16
+00:00:34,020 --> 00:00:35,960
+Mỗi lần truy cập, trên
+x86-64
+
+17
+00:00:36,000 --> 00:00:39,140
+phần cứng tự dịch địa chỉ.
+Hệ điều hành lập bảng.
+
+18
+00:00:39,180 --> 00:00:40,860
+Để nhanh, CPU giữ các
+bản dịch gần đây
+
+19
+00:00:40,900 --> 00:00:43,080
+trong một bộ nhớ đệm
+tên là TLB.
+
+20
+00:00:43,120 --> 00:00:44,640
+Nếu trang chưa nằm trong RAM,
+
+21
+00:00:44,680 --> 00:00:47,300
+phần cứng báo page fault
+và giao cho hệ điều hành.
+
+22
+00:00:47,340 --> 00:00:48,960
+Hệ điều hành tìm một
+khung trống,
+
+23
+00:00:49,000 --> 00:00:51,180
+nạp trang từ swap hoặc
+cấp trang mới,
+
+24
+00:00:51,220 --> 00:00:53,460
+rồi chạy lại lệnh.
+Với truy cập hợp lệ,
+
+25
+00:00:53,500 --> 00:00:55,860
+page fault không có nghĩa là
+chương trình sai.
+
+26
+00:00:55,900 --> 00:00:58,540
+Nhờ vậy tổng bộ nhớ ảo
+có thể lớn hơn RAM:
+
+27
+00:00:58,580 --> 00:01:00,540
+trang chưa cần dùng
+được đẩy ra swap.
+
+28
+00:01:00,580 --> 00:01:03,320
+Nhưng nếu nhu cầu vượt RAM,
+hệ thống liên tục paging,
+
+29
+00:01:03,360 --> 00:01:05,280
+gọi là thrashing, và
+chậm rõ rệt.
+
+30
+00:01:05,320 --> 00:01:07,380
+Tóm lại: mỗi process có
+không gian địa chỉ
+
+31
+00:01:07,420 --> 00:01:09,660
+ảo riêng. Bảng trang ánh xạ
+nó sang RAM,
+
+32
+00:01:09,700 --> 00:01:12,520
+và page fault giúp nạp
+trang khi cần.
+
+33
+00:01:12,560 --> 00:01:15,960
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

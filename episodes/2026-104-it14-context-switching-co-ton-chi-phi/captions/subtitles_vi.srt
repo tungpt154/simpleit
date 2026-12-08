@@ -1,0 +1,157 @@
+1
+00:00:00,000 --> 00:00:03,100
+Máy có 4 lõi, mà bạn
+cho chạy 40 luồng tính toán.
+
+2
+00:00:03,140 --> 00:00:05,400
+Có nhanh hơn 4 luồng không?
+Không tự động.
+
+3
+00:00:05,440 --> 00:00:07,680
+Vì mỗi lần CPU đổi luồng
+đều có chi phí.
+
+4
+00:00:07,720 --> 00:00:09,220
+Đây là ví dụ giả định.
+
+5
+00:00:09,260 --> 00:00:11,460
+Khi số luồng chạy được
+nhiều hơn số lõi,
+
+6
+00:00:11,500 --> 00:00:13,740
+CPU phải đổi qua đổi lại
+giữa các luồng.
+
+7
+00:00:13,780 --> 00:00:15,840
+Mỗi lần đổi gọi là
+context switch.
+
+8
+00:00:15,880 --> 00:00:18,440
+Lúc đó, hệ điều hành lưu
+thanh ghi của luồng cũ,
+
+9
+00:00:18,480 --> 00:00:20,300
+trong đó có vị trí lệnh
+đang chạy dở.
+
+10
+00:00:20,340 --> 00:00:22,140
+Rồi nạp thanh ghi
+của luồng mới.
+
+11
+00:00:22,180 --> 00:00:23,900
+Chi phí đầu tiên
+là trực tiếp.
+
+12
+00:00:23,940 --> 00:00:25,620
+Đó là công việc của
+hệ điều hành,
+
+13
+00:00:25,660 --> 00:00:28,520
+nên trong lúc ấy CPU
+không chạy code của bạn.
+
+14
+00:00:28,560 --> 00:00:30,360
+Chi phí thứ hai khó thấy
+hơn: cache.
+
+15
+00:00:30,400 --> 00:00:31,880
+Cache còn dữ liệu của
+luồng cũ,
+
+16
+00:00:31,920 --> 00:00:34,240
+nên luồng mới có thể phải
+nạp lại từ bộ nhớ.
+
+17
+00:00:34,280 --> 00:00:36,820
+Đó là cache miss.
+Bài đo lmbench nêu:
+
+18
+00:00:36,860 --> 00:00:39,300
+nếu tổng vùng dữ liệu của các
+tiến trình đang đổi qua lại,
+
+19
+00:00:39,340 --> 00:00:41,440
+gọi là working set,
+lớn hơn cache,
+
+20
+00:00:41,480 --> 00:00:43,620
+thì mỗi lần chuyển đều
+kèm cache miss.
+
+21
+00:00:43,660 --> 00:00:45,410
+Nếu vừa cache thì
+gần như không.
+
+22
+00:00:45,450 --> 00:00:47,810
+Chuyển giữa các luồng cùng
+một tiến trình thường nhẹ hơn:
+
+23
+00:00:47,850 --> 00:00:50,050
+chúng dùng chung không gian
+địa chỉ, nên không cần đổi
+
+24
+00:00:50,090 --> 00:00:53,250
+page table. Còn đổi sang
+tiến trình khác thì TLB,
+
+25
+00:00:53,290 --> 00:00:55,330
+nơi lưu bản dịch địa chỉ,
+không còn đúng.
+
+26
+00:00:55,370 --> 00:00:57,070
+Một cách xử lý là
+xoá TLB,
+
+27
+00:00:57,110 --> 00:00:59,140
+nhưng một số phần cứng
+giữ lại được.
+
+28
+00:00:59,180 --> 00:01:01,200
+Nên 40 luồng chưa chắc
+nhanh hơn 4.
+
+29
+00:01:01,240 --> 00:01:03,620
+Chi phí tuỳ phần cứng và
+khối lượng công việc.
+
+30
+00:01:03,660 --> 00:01:07,260
+Bộ lập lịch CFS của Linux
+cũng chủ ý tránh đổi quá dày,
+
+31
+00:01:07,300 --> 00:01:09,020
+để khỏi làm hỏng cache.
+
+32
+00:01:09,060 --> 00:01:12,460
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

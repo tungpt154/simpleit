@@ -1,0 +1,158 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 69.0,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–10s",
+      "text": "Một phòng họp, mỗi lần chỉ 1 người. 3 máy in dùng chung, mỗi lần tối đa 3 người. Hai tình huống giả định này cần hai công cụ khác nhau: mutex và semaphore.",
+      "tts_text": "Một phòng họp, mỗi lần chỉ một người. ba máy in dùng chung, mỗi lần tối đa ba người. Hai tình huống giả định này cần hai công cụ khác nhau: mutex và semaphore.",
+      "start": 0.0,
+      "duration": 8.72,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "10–20s",
+      "text": "Mutex là khoá loại trừ tương hỗ. Khi một luồng ở trong vùng găng, tức đoạn code chỉ 1 luồng được chạy, các luồng khác bị chặn ở ngoài.",
+      "tts_text": "Mutex là khoá loại trừ tương hỗ. Khi một luồng ở trong vùng găng, tức đoạn code chỉ một luồng được chạy, các luồng khác bị chặn ở ngoài.",
+      "start": 9.02,
+      "duration": 7.04,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "trừ",
+          "chứ"
+        ],
+        [
+          "code",
+          "cốt"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "20–30s",
+      "text": "Với mutex của POSIX, luồng nào khoá thì là chủ sở hữu. Luồng khác mở khoá thì hành vi không xác định, hoặc báo lỗi, tuỳ loại.",
+      "tts_text": "Với mutex của POSIX, luồng nào khoá thì là chủ sở hữu. Luồng khác mở khoá thì hành vi không xác định, hoặc báo lỗi, tuỳ loại.",
+      "start": 16.36,
+      "duration": 7.12,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mutex",
+          "mưu text"
+        ],
+        [
+          "posix luồng",
+          "failsex luôn"
+        ],
+        [
+          "luồng",
+          "luôn"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "30–40s",
+      "text": "Trong Python, 4 luồng cùng cộng một bộ đếm bên trong with lock. Mỗi lúc chỉ 1 luồng vào, kết quả đúng 400000.",
+      "tts_text": "Trong Python, bốn luồng cùng cộng một bộ đếm bên trong with lock. Mỗi lúc chỉ một luồng vào, kết quả đúng bốn trăm nghìn.",
+      "start": 23.78,
+      "duration": 5.92,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "with lock",
+          "quiz log"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "40–50s",
+      "text": "Semaphore là một bộ đếm. Gọi acquire thì đếm giảm, gọi release thì đếm tăng. Về 0 thì acquire phải chờ. Semaphore 3 nghĩa là có 3 chỗ.",
+      "tts_text": "Semaphore là một bộ đếm. Gọi a-quire thì đếm giảm, gọi release thì đếm tăng. về không thì a-quire phải chờ. Semaphore ba nghĩa là có ba chỗ.",
+      "start": 30.0,
+      "duration": 7.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "a quire",
+          "acquire"
+        ],
+        [
+          "a quire",
+          "acquire"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "50–60s",
+      "text": "Giờ 8 luồng giành 3 máy in giả định. Đo lại thì số luồng dùng cùng lúc đỉnh là 3, không vượt.",
+      "tts_text": "Giờ tám luồng giành ba máy in giả định. Đo lại thì số luồng dùng cùng lúc đỉnh là ba, không vượt.",
+      "start": 37.98,
+      "duration": 4.88,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 7,
+      "planned": "60–67s",
+      "text": "Nên semaphore hợp để giới hạn đồng thời. Tài liệu của Python nêu ví dụ giới hạn số kết nối tới database server.",
+      "tts_text": "Nên semaphore hợp để giới hạn đồng thời. Tài liệu của Python nêu ví dụ giới hạn số kết nối tới database server.",
+      "start": 43.16,
+      "duration": 5.92,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "planned": "67–78s",
+      "text": "Semaphore nhị phân, khởi tạo bằng 1, dùng được như khoá. Nhưng thường nó không có chủ sở hữu. Lock của Python cũng không có. Nên có chủ sở hữu hay không là tuỳ thư viện.",
+      "tts_text": "Semaphore nhị phân, khởi tạo bằng một, dùng được như khoá. Nhưng thường nó không có chủ sở hữu. Lock của Python cũng không có. Nên có chủ sở hữu hay không là tuỳ thư viện.",
+      "start": 49.38,
+      "duration": 9.04,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nhị",
+          "nghị"
+        ],
+        [
+          "tạo",
+          "tạ"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "78–85s",
+      "text": "Tóm lại, mutex cho 1 luồng vào. Semaphore cho tối đa N luồng vào. Chủ sở hữu có hay không thì đọc tài liệu thư viện bạn dùng.",
+      "tts_text": "Tóm lại, mutex cho một luồng vào. Semaphore cho tối đa N luồng vào. Chủ sở hữu có hay không thì đọc tài liệu thư viện bạn dùng.",
+      "start": 58.72,
+      "duration": 6.88,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "n",
+          "nờ"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 66.2,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

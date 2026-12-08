@@ -1,0 +1,344 @@
+{
+ "dur": 76.56,
+ "K": {
+  "b1_addr": 1.4,
+  "b1_nhung": 3.04,
+  "b1_khac": 3.68,
+  "b1_sao": 4.7,
+  "b1_day": 6.06,
+  "b1_vi": 6.38,
+  "b1_gd": 6.68,
+  "b1_co": 7.3,
+  "b1_that": 8.72,
+  "b2_virtual": 9.92,
+  "b2_diachi": 11.28,
+  "b2_ao": 12.68,
+  "b2_moi": 13.32,
+  "b2_nhu": 15.42,
+  "b2_thuc": 16.86,
+  "b2_he": 17.06,
+  "b2_chia": 18.3,
+  "b2_ram": 18.7,
+  "b3_trang": 20.86,
+  "b3_moi": 22.04,
+  "b3_bang": 22.86,
+  "b3_ghi": 23.62,
+  "b3_khung": 24.58,
+  "b3_x86": 25.74,
+  "b3_4kib": 27.84,
+  "b3_hai": 28.66,
+  "b3_nhung": 31.02,
+  "b3_non": 32.06,
+  "b3_hai2": 32.64,
+  "b4_truy": 34.4,
+  "b4_phan": 36.0,
+  "b4_he": 37.86,
+  "b4_cpu": 39.56,
+  "b4_ten": 41.84,
+  "b4_tlb": 42.24,
+  "b5_neu": 43.12,
+  "b5_ram": 44.1,
+  "b5_bao": 45.08,
+  "b5_pf": 45.36,
+  "b5_giao": 46.02,
+  "b5_he": 47.48,
+  "b5_tim": 47.84,
+  "b5_nap": 49.0,
+  "b5_swap": 49.7,
+  "b5_cap": 50.14,
+  "b5_roi": 51.22,
+  "b5_chay": 51.38,
+  "b5_voi": 52.42,
+  "b5_pf2": 53.5,
+  "b5_sai": 55.1,
+  "b6_lon": 57.44,
+  "b6_ram": 57.86,
+  "b6_chua": 58.68,
+  "b6_day": 59.42,
+  "b6_swap": 59.7,
+  "b6_nhung": 60.58,
+  "b6_vuot": 61.28,
+  "b6_paging": 62.6,
+  "b6_thr": 63.74,
+  "b6_cham": 64.44,
+  "b7_moi": 65.84,
+  "b7_bang": 68.38,
+  "b7_ram": 69.4,
+  "b7_pf": 70.06,
+  "b7_nap": 71.06,
+  "b8_follow": 72.56,
+  "beat1": 0.0,
+  "beat1_end": 8.96,
+  "beat2": 9.26,
+  "beat2_end": 19.98,
+  "beat3": 20.28,
+  "beat3_end": 33.72,
+  "beat4": 34.02,
+  "beat4_end": 42.82,
+  "beat5": 43.12,
+  "beat5_end": 55.6,
+  "beat6": 55.9,
+  "beat6_end": 65.02,
+  "beat7": 65.32,
+  "beat7_end": 71.96,
+  "beat8": 72.56,
+  "beat8_end": 75.36,
+  "sil1_a": 6.93,
+  "sil1_b": 7.19,
+  "sil2_a": 42.68,
+  "sil2_b": 43.18,
+  "sil3_a": 59.94,
+  "sil3_b": 60.55,
+  "dur": 76.56,
+  "end": 76.56,
+  "stamp": 7.23
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "text": "Hai chương trình cùng in ra\nđịa chỉ 0x1000,",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 3.04,
+   "t1": 4.66,
+   "text": "nhưng dữ liệu lại khác nhau.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 4.7,
+   "t1": 7.26,
+   "text": "Sao không đè lên nhau?\nĐây là ví dụ giả định,",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 7.3,
+   "t1": 9.22,
+   "text": "còn cơ chế phía sau\nthì có thật.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 9.26,
+   "t1": 13.28,
+   "text": "Lý do là virtual memory.\nĐịa chỉ in ra là địa chỉ ảo.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 13.32,
+   "t1": 15.25,
+   "text": "Mỗi process có không gian\nđịa chỉ riêng,",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 15.29,
+   "t1": 16.82,
+   "text": "như thể có bộ nhớ riêng.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 16.86,
+   "t1": 18.66,
+   "text": "Thực ra hệ điều hành cùng\nphần cứng đang chia nhau",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 18.7,
+   "t1": 20.24,
+   "text": "RAM giữa nhiều chương trình.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 20.28,
+   "t1": 22.0,
+   "text": "Bộ nhớ được chia thành\ncác trang.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 22.04,
+   "t1": 23.58,
+   "text": "Mỗi process có một bảng trang,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 23.62,
+   "t1": 25.58,
+   "text": "ghi trang ảo nào nằm ở\nkhung RAM nào.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 25.62,
+   "t1": 28.62,
+   "text": "Trên x86-64, trang thường\nlà 4 KiB.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 28.66,
+   "t1": 32.02,
+   "text": "Hai process dùng cùng địa chỉ\nảo, nhưng bảng trang khác nhau",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 32.06,
+   "t1": 33.98,
+   "text": "nên trỏ tới hai khung RAM\nkhác nhau.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 34.02,
+   "t1": 35.96,
+   "text": "Mỗi lần truy cập, trên\nx86-64",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 36.0,
+   "t1": 39.14,
+   "text": "phần cứng tự dịch địa chỉ.\nHệ điều hành lập bảng.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 39.18,
+   "t1": 40.86,
+   "text": "Để nhanh, CPU giữ các\nbản dịch gần đây",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 40.9,
+   "t1": 43.08,
+   "text": "trong một bộ nhớ đệm\ntên là TLB.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 43.12,
+   "t1": 44.64,
+   "text": "Nếu trang chưa nằm trong RAM,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 44.68,
+   "t1": 47.3,
+   "text": "phần cứng báo page fault\nvà giao cho hệ điều hành.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 47.34,
+   "t1": 48.96,
+   "text": "Hệ điều hành tìm một\nkhung trống,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 49.0,
+   "t1": 51.18,
+   "text": "nạp trang từ swap hoặc\ncấp trang mới,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 51.22,
+   "t1": 53.46,
+   "text": "rồi chạy lại lệnh.\nVới truy cập hợp lệ,",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 53.5,
+   "t1": 55.86,
+   "text": "page fault không có nghĩa là\nchương trình sai.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 55.9,
+   "t1": 58.54,
+   "text": "Nhờ vậy tổng bộ nhớ ảo\ncó thể lớn hơn RAM:",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 58.58,
+   "t1": 60.54,
+   "text": "trang chưa cần dùng\nđược đẩy ra swap.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 60.58,
+   "t1": 63.32,
+   "text": "Nhưng nếu nhu cầu vượt RAM,\nhệ thống liên tục paging,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 63.36,
+   "t1": 65.28,
+   "text": "gọi là thrashing, và\nchậm rõ rệt.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 65.32,
+   "t1": 67.38,
+   "text": "Tóm lại: mỗi process có\nkhông gian địa chỉ",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 67.42,
+   "t1": 69.66,
+   "text": "ảo riêng. Bảng trang ánh xạ\nnó sang RAM,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 69.7,
+   "t1": 72.52,
+   "text": "và page fault giúp nạp\ntrang khi cần.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 72.56,
+   "t1": 75.96,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 8,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   6.93,
+   7.19
+  ],
+  [
+   42.68,
+   43.18
+  ],
+  [
+   59.94,
+   60.55
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

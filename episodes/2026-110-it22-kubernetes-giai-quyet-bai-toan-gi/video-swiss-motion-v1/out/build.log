@@ -1,0 +1,48 @@
+retime cụm 5: 9.56 -> 9.32
+retime cụm 8: 16.60 -> 16.86
+bỏ retime cụm 9: sẽ làm cụm này < 1.5 s
+retime cụm 10: 20.38 -> 20.88
+bỏ retime cụm 12: sẽ làm cụm này < 1.5 s
+retime cụm 13: 27.10 -> 27.52
+retime cụm 16: 34.36 -> 33.80
+retime cụm 17: 36.64 -> 36.28
+bỏ retime cụm 21: sẽ làm cụm này < 1.5 s
+retime cụm 22: 47.82 -> 48.02
+bỏ retime cụm 25: sẽ làm cụm trước < 1.5 s
+retime cụm 27: 57.96 -> 58.48
+timeline.json: dur 65.54s, 82 mốc, 28 cụm phụ đề (ngắn nhất 1.72s)
+sampler: ../Workspace/simple-it/anthon/episodes/2026-110-it22-kubernetes-giai-quyet-bai-toan-gi/video/mix.py plays upright_bass_pizz, marimba, vibraphone, glockenspiel
+✓ sample libraries ready: karoryfer, vcsl
+events 91 dur 65.54 → /Users/tungpt/Workspace/simple-it/anthon/episodes/2026-110-it22-kubernetes-giai-quyet-bai-toan-gi/video/events.json
+trong lúc có lời: vo -20.8 dB, nhạc -34.8 dB (14.0 dB dưới lời), foley -32.8 dB peak 0.822970449924469
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-110-it22-kubernetes-giai-quyet-bai-toan-gi/exports/subtitles_vi.srt 28 cues
+w0 0/525  1s
+w1 0/525  1s
+w2 0/523  2s
+w0 60/525  3s
+w1 60/525  3s
+w2 60/523  4s
+w1 120/525  5s
+w2 120/523  5s
+w0 120/525  5s
+w1 180/525  6s
+w2 180/523  6s
+w1 240/525  7s
+w2 240/523  7s
+w0 180/525  7s
+w1 300/525  8s
+w2 300/523  8s
+w1 360/525  9s
+w2 360/523  9s
+w0 240/525  9s
+w1 420/525  10s
+w2 420/523  10s
+w1 480/525  11s
+w2 480/523  11s
+w0 300/525  11s
+w0 360/525  13s
+w0 420/525  15s
+w0 480/525  17s
+done /Users/tungpt/Workspace/simple-it/anthon/episodes/2026-110-it22-kubernetes-giai-quyet-bai-toan-gi/video/out/video.mp4 1573 frames 19s
+trước: -19.37 LUFS, -1.41 dBTP
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-110-it22-kubernetes-giai-quyet-bai-toan-gi/video/out/still/po_6.9.jpg 37ms

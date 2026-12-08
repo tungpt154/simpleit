@@ -1,0 +1,13 @@
+IT-20 · Compiler và Interpreter khác nhau? — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tools/fonts.sh tải từ google/fonts, không commit; xương nét sinh bằng tools/skeleton.py):
+  Mali Bold — Cadson Demak — https://github.com/google/fonts/tree/main/ofl/mali  (chữ tay đậm: tiêu đề, từ khoá)
+  Patrick Hand — Patrick Wagesreiter — https://github.com/google/fonts/tree/main/ofl/patrickhand  (ghi chú, code, phụ đề)
+Sample nhạc (qua core/audio/sampler.py của Lemo-Opuscar; thư viện nào có LICENSE nấy):
+  Versilian Community Sample Library (Versilian Studios) — CC0 1.0 — https://github.com/sgossner/VCSL
+  VS Chamber Orchestra: Community Edition (Versilian Studios) — CC0 1.0
+  FreePats project — CC0 — https://freepats.zenvoid.org
+  (danh sách dụng cụ dùng: cellos_pizz, marimba, kalimba, glockenspiel, harp, vibraphone, vibraphone_bowed; chi tiết out/instruments.txt)
+Foley (nét bút, gió giấy, tiếng phòng): tổng hợp bằng code (numpy), không dùng file ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (chủ kênh xác nhận được phép dùng, 2026-11-27). Nhãn AI hiện ở cảnh cuối.
+Engine vẽ: chép và chỉnh từ thư viện Lemo-Opuscar, style sketchnote (engine.js).

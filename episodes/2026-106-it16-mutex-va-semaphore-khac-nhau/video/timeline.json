@@ -1,0 +1,343 @@
+{
+ "dur": 70.2,
+ "K": {
+  "b1_phong": 0.22,
+  "b1_nguoi1": 1.52,
+  "b1_may": 2.48,
+  "b1_nguoi3": 4.28,
+  "b1_gia": 5.36,
+  "b1_mutex": 7.42,
+  "b1_sem": 8.06,
+  "b2_mutex": 9.32,
+  "b2_khi": 11.48,
+  "b2_vung": 12.24,
+  "b2_tuc": 12.98,
+  "b2_chi": 13.46,
+  "b2_cac": 14.64,
+  "b2_chan": 15.3,
+  "b3_luong": 18.6,
+  "b3_khoa": 18.86,
+  "b3_chu": 19.46,
+  "b3_khac": 20.46,
+  "b3_mo": 20.84,
+  "b3_kxd": 21.66,
+  "b3_dinh": 21.98,
+  "b3_loi": 22.74,
+  "b3_tuy": 22.94,
+  "b4_bon": 24.54,
+  "b4_lock": 26.02,
+  "b4_moi": 27.0,
+  "b4_chi": 27.24,
+  "b4_ket": 28.46,
+  "b4_400": 29.02,
+  "b5_dem": 31.0,
+  "b5_acq": 31.74,
+  "b5_giam": 32.56,
+  "b5_rel": 33.1,
+  "b5_tang": 33.86,
+  "b5_ve": 34.52,
+  "b5_acq2": 34.96,
+  "b5_cho": 35.52,
+  "b5_sem3": 36.04,
+  "b5_3": 37.06,
+  "b5_choo": 37.26,
+  "b6_8": 38.34,
+  "b6_3": 38.98,
+  "b6_gia": 39.46,
+  "b6_do": 40.28,
+  "b6_dinh": 41.64,
+  "b6_3b": 41.96,
+  "b6_khong": 42.4,
+  "b7_gh": 44.56,
+  "b7_tai": 45.68,
+  "b7_kn": 47.46,
+  "b7_db": 48.04,
+  "b8_nhiphan": 50.0,
+  "b8_khoitao": 50.8,
+  "b8_dung": 51.56,
+  "b8_nhung": 52.94,
+  "b8_thuong": 53.04,
+  "b8_lock": 54.66,
+  "b8_nen": 56.44,
+  "b8_tuy": 57.82,
+  "b9_mutex": 59.38,
+  "b9_sem": 60.8,
+  "b9_chu": 63.06,
+  "b9_doc": 64.28,
+  "beat1": 0.0,
+  "beat1_end": 8.72,
+  "beat2": 9.02,
+  "beat2_end": 16.06,
+  "beat3": 16.36,
+  "beat3_end": 23.48,
+  "beat4": 23.78,
+  "beat4_end": 29.7,
+  "beat5": 30.0,
+  "beat5_end": 37.68,
+  "beat6": 37.98,
+  "beat6_end": 42.86,
+  "beat7": 43.16,
+  "beat7_end": 49.08,
+  "beat8": 49.38,
+  "beat8_end": 58.42,
+  "beat9": 58.72,
+  "beat9_end": 65.6,
+  "beat10": 66.2,
+  "beat10_end": 69.0,
+  "sil1_a": 26.41,
+  "sil1_b": 26.9,
+  "sil2_a": 48.92,
+  "sil2_b": 49.46,
+  "sil3_a": 58.32,
+  "sil3_b": 58.8,
+  "dur": 70.2
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.2,
+   "text": "Một phòng họp, mỗi lần\nchỉ 1 người.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.24,
+   "t1": 4.76,
+   "text": "3 máy in dùng chung, mỗi lần\ntối đa 3 người.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 4.8,
+   "t1": 7.26,
+   "text": "Hai tình huống giả định\nnày cần hai công cụ khác nhau:",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 7.3,
+   "t1": 9.16,
+   "text": "mutex và semaphore.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 9.2,
+   "t1": 11.32,
+   "text": "Mutex là khoá loại trừ\ntương hỗ.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 11.36,
+   "t1": 12.88,
+   "text": "Khi một luồng ở trong\nvùng găng,",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 12.92,
+   "t1": 14.48,
+   "text": "tức đoạn code chỉ 1 luồng\nđược chạy,",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 14.52,
+   "t1": 16.32,
+   "text": "các luồng khác bị chặn\nở ngoài.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 16.36,
+   "t1": 18.44,
+   "text": "Với mutex của POSIX,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 18.48,
+   "t1": 20.3,
+   "text": "luồng nào khoá thì là\nchủ sở hữu.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 20.34,
+   "t1": 22.18,
+   "text": "Luồng khác mở khoá thì\nhành vi không xác định,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 22.22,
+   "t1": 23.74,
+   "text": "hoặc báo lỗi, tuỳ loại.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 23.78,
+   "t1": 25.86,
+   "text": "Trong Python, 4 luồng cùng\ncộng một bộ đếm bên trong",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 25.9,
+   "t1": 28.3,
+   "text": "with lock. Mỗi lúc chỉ\n1 luồng vào,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 28.34,
+   "t1": 30.02,
+   "text": "kết quả đúng 400000.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 30.06,
+   "t1": 31.64,
+   "text": "Semaphore là một bộ đếm.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 31.68,
+   "t1": 34.36,
+   "text": "Gọi acquire thì đếm giảm,\ngọi release thì đếm tăng.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 34.4,
+   "t1": 35.96,
+   "text": "Về 0 thì acquire phải chờ.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 36.0,
+   "t1": 37.94,
+   "text": "Semaphore 3 nghĩa là\ncó 3 chỗ.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 37.98,
+   "t1": 40.56,
+   "text": "Giờ 8 luồng giành 3 máy in\ngiả định. Đo lại thì",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 40.6,
+   "t1": 43.16,
+   "text": "số luồng dùng cùng lúc\nđỉnh là 3, không vượt.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 43.2,
+   "t1": 45.52,
+   "text": "Nên semaphore hợp để giới\nhạn đồng thời.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 45.56,
+   "t1": 47.3,
+   "text": "Tài liệu của Python nêu\nví dụ giới hạn số",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 47.34,
+   "t1": 49.48,
+   "text": "kết nối tới\ndatabase server.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 49.52,
+   "t1": 52.78,
+   "text": "Semaphore nhị phân, khởi tạo\nbằng 1, dùng được như khoá.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 52.82,
+   "t1": 54.5,
+   "text": "Nhưng thường nó không có\nchủ sở hữu.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 54.54,
+   "t1": 56.28,
+   "text": "Lock của Python\ncũng không có.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 56.32,
+   "t1": 58.68,
+   "text": "Nên có chủ sở hữu hay không\nlà tuỳ thư viện.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 58.72,
+   "t1": 60.64,
+   "text": "Tóm lại, mutex cho\n1 luồng vào.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 60.68,
+   "t1": 62.9,
+   "text": "Semaphore cho\ntối đa N luồng vào.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 62.94,
+   "t1": 64.6,
+   "text": "Chủ sở hữu có hay không thì\nđọc tài liệu",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 64.64,
+   "t1": 66.16,
+   "text": "thư viện bạn dùng.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 66.2,
+   "t1": 69.6,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   26.41,
+   26.9
+  ],
+  [
+   48.92,
+   49.46
+  ],
+  [
+   58.32,
+   58.8
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

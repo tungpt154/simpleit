@@ -1,0 +1,307 @@
+{
+ "dur": 77.14,
+ "bpm": 96,
+ "s16": 0.15625,
+ "K": {
+  "b1_tro": 0.4688,
+  "b1_xoa": 1.5625,
+  "b1_del": 2.6562,
+  "b1_vay": 3.4375,
+  "b1_chung": 4.6875,
+  "b1_song": 5.1562,
+  "b2_gar": 7.3438,
+  "b2_tuc": 8.9062,
+  "b2_quy": 10.4688,
+  "b2_doi": 11.25,
+  "b2_khong": 11.5625,
+  "b2_thi": 13.125,
+  "b3_truy": 15.1562,
+  "b3_di": 15.9375,
+  "b3_goc": 16.25,
+  "b3_thuong": 16.875,
+  "b3_danh": 19.0625,
+  "b3_phan": 20.7812,
+  "b3_thu": 21.7188,
+  "b3_mark": 22.9688,
+  "b3_amit": 24.5312,
+  "b3_nam": 25.3125,
+  "b4_dem": 27.8125,
+  "b4_moi": 29.0625,
+  "b4_bo": 29.8438,
+  "b4_bo2": 32.1875,
+  "b4_ve": 32.6562,
+  "b4_khong": 32.6562,
+  "b4_giai": 33.125,
+  "b4_cpy": 34.0625,
+  "b4_nen": 35.3125,
+  "b5_nhung": 38.2812,
+  "b5_chu": 39.0625,
+  "b5_A": 40.0,
+  "b5_B": 40.625,
+  "b5_nen": 41.25,
+  "b5_ve0": 42.1875,
+  "b5_du": 42.9688,
+  "b5_vi": 44.6875,
+  "b5_co": 45.4688,
+  "b5_bo": 45.625,
+  "b6_trong": 47.3438,
+  "b6_tat": 48.5938,
+  "b6_bang": 49.5312,
+  "b6_dis": 49.8438,
+  "b6_sau": 51.0938,
+  "b6_hai": 52.3438,
+  "b6_goi": 53.9062,
+  "b6_col": 54.5312,
+  "b6_bien": 55.3125,
+  "b7_gc": 56.25,
+  "b7_neu": 57.8125,
+  "b7_list": 58.125,
+  "b7_doi": 59.6875,
+  "b7_nen": 61.25,
+  "b7_col": 61.7188,
+  "b8_cho": 63.75,
+  "b8_tat": 64.0625,
+  "b8_neu": 65.4688,
+  "b8_chac": 65.9375,
+  "b8_khong": 66.4062,
+  "b9_nho": 67.8125,
+  "b9_gc": 68.75,
+  "b9_khong": 69.375,
+  "b9_duoc": 70.1562,
+  "b9_con": 70.7812,
+  "b9_thi": 71.4062,
+  "beat1": 0.0,
+  "beat1_end": 6.24,
+  "beat2": 6.54,
+  "beat2_end": 14.14,
+  "beat3": 14.44,
+  "beat3_end": 26.68,
+  "beat4": 26.98,
+  "beat4_end": 37.94,
+  "beat5": 38.24,
+  "beat5_end": 46.72,
+  "beat6": 47.02,
+  "beat6_end": 55.74,
+  "beat7": 56.04,
+  "beat7_end": 63.0,
+  "beat8": 63.3,
+  "beat8_end": 67.38,
+  "beat9": 67.68,
+  "beat9_end": 72.24,
+  "beat10": 72.84,
+  "beat10_end": 75.64
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "text": "Hai đối tượng trỏ vào nhau.\nMình xoá cả hai tên bằng del.",
+   "beat": 1,
+   "t1": 3.42,
+   "burn": true
+  },
+  {
+   "t0": 3.42,
+   "text": "Vậy mà trong ví dụ này,\nchúng vẫn còn sống. Vì sao?",
+   "beat": 1,
+   "t1": 6.54,
+   "burn": true
+  },
+  {
+   "t0": 6.54,
+   "text": "Đây là chuyện của\ngarbage collection,",
+   "beat": 2,
+   "t1": 8.94,
+   "burn": true
+  },
+  {
+   "t0": 8.94,
+   "text": "tức là tự thu hồi bộ nhớ.",
+   "beat": 2,
+   "t1": 10.5,
+   "burn": true
+  },
+  {
+   "t0": 10.5,
+   "text": "Quy tắc chung:\nđối tượng không còn truy cập",
+   "beat": 2,
+   "t1": 12.24,
+   "burn": true
+  },
+  {
+   "t0": 12.24,
+   "text": "được từ chương trình\nthì có thể bị thu hồi.",
+   "beat": 2,
+   "t1": 14.44,
+   "burn": true
+  },
+  {
+   "t0": 14.44,
+   "text": "Cách thứ nhất là\ntruy vết. Đi từ các gốc,",
+   "beat": 3,
+   "t1": 16.92,
+   "burn": true
+  },
+  {
+   "t0": 16.92,
+   "text": "thường hiểu là biến\ntoàn cục và biến",
+   "beat": 3,
+   "t1": 18.42,
+   "burn": true
+  },
+  {
+   "t0": 18.42,
+   "text": "trên stack, đánh dấu\nmọi thứ với tới được.",
+   "beat": 3,
+   "t1": 20.82,
+   "burn": true
+  },
+  {
+   "t0": 20.82,
+   "text": "Phần không được đánh\ndấu thì thu hồi.",
+   "beat": 3,
+   "t1": 22.6,
+   "burn": true
+  },
+  {
+   "t0": 22.6,
+   "text": "Đó là mark-and-sweep, có từ\ný tưởng của McCarthy năm 1960.",
+   "beat": 3,
+   "t1": 26.92,
+   "burn": true
+  },
+  {
+   "t0": 26.98,
+   "text": "Cách thứ hai là\nđếm tham chiếu.",
+   "beat": 4,
+   "t1": 29.12,
+   "burn": true
+  },
+  {
+   "t0": 29.12,
+   "text": "Mỗi đối tượng có một\nbộ đếm số nơi đang trỏ",
+   "beat": 4,
+   "t1": 31.1,
+   "burn": true
+  },
+  {
+   "t0": 31.1,
+   "text": "tới nó. Bộ đếm về 0\nthì giải phóng.",
+   "beat": 4,
+   "t1": 34.26,
+   "burn": true
+  },
+  {
+   "t0": 34.26,
+   "text": "CPython dùng cách này,\nnên phần lớn đối tượng",
+   "beat": 4,
+   "t1": 36.22,
+   "burn": true
+  },
+  {
+   "t0": 36.22,
+   "text": "được thu ngay khi\nkhông còn ai với tới.",
+   "beat": 4,
+   "t1": 38.24,
+   "burn": true
+  },
+  {
+   "t0": 38.24,
+   "text": "Nhưng có điểm yếu:\nchu trình. A trỏ B, B trỏ A,",
+   "beat": 5,
+   "t1": 41.26,
+   "burn": true
+  },
+  {
+   "t0": 41.26,
+   "text": "nên không bộ đếm nào về 0,\ndù không ai ngoài còn với tới.",
+   "beat": 5,
+   "t1": 44.68,
+   "burn": true
+  },
+  {
+   "t0": 44.68,
+   "text": "Vì thế CPython có thêm\nbộ phát hiện chu trình.",
+   "beat": 5,
+   "t1": 47.02,
+   "burn": true
+  },
+  {
+   "t0": 47.02,
+   "text": "Trong ví dụ giả định này,\nmình đã tắt GC tự động",
+   "beat": 6,
+   "t1": 49.58,
+   "burn": true
+  },
+  {
+   "t0": 49.58,
+   "text": "bằng gc.disable(). Sau del,\nhai đối tượng vẫn còn.",
+   "beat": 6,
+   "t1": 53.94,
+   "burn": true
+  },
+  {
+   "t0": 53.94,
+   "text": "Gọi gc.collect()\nthì mới biến mất.",
+   "beat": 6,
+   "t1": 56.04,
+   "burn": true
+  },
+  {
+   "t0": 56.04,
+   "text": "Nhưng GC không\nchống được rò rỉ.",
+   "beat": 7,
+   "t1": 57.88,
+   "burn": true
+  },
+  {
+   "t0": 57.88,
+   "text": "Nếu một list vẫn giữ\ntham chiếu, đối tượng còn",
+   "beat": 7,
+   "t1": 60.2,
+   "burn": true
+  },
+  {
+   "t0": 60.2,
+   "text": "truy cập được, nên\ngc.collect() cũng không thu.",
+   "beat": 7,
+   "t1": 63.3,
+   "burn": true
+  },
+  {
+   "t0": 63.3,
+   "text": "Python cho phép tắt\nbộ thu chu trình,",
+   "beat": 8,
+   "t1": 65.4,
+   "burn": true
+  },
+  {
+   "t0": 65.4,
+   "text": "nếu bạn chắc chương trình\nkhông tạo chu trình.",
+   "beat": 8,
+   "t1": 67.76,
+   "burn": true
+  },
+  {
+   "t0": 67.76,
+   "text": "Nhớ nhé: GC thu thứ không còn",
+   "beat": 9,
+   "t1": 69.64,
+   "burn": true
+  },
+  {
+   "t0": 69.64,
+   "text": "truy cập được. Còn giữ\ntham chiếu thì còn sống.",
+   "beat": 9,
+   "t1": 72.62,
+   "burn": true
+  },
+  {
+   "t0": 72.84,
+   "t1": 76.24,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

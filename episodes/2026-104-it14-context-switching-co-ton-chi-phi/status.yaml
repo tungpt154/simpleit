@@ -1,0 +1,16 @@
+id: 2026-104-it14-context-switching-co-ton-chi-phi
+title: "Context Switching có tốn chi phí?"
+pillar: IT
+format: explainer
+languages: [vi]
+stage: production
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar           # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-12-08
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

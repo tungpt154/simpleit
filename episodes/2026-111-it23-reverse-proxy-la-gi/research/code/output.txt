@@ -1,0 +1,6 @@
+GET /app/home?x=1  -> 200 {'backend': 'A', 'path_seen': '/home?x=1', 'x_forwarded_for': '127.0.0.1', 'client_addr_seen': '127.0.0.1'}
+GET /api/users     -> 200 {'backend': 'B', 'path_seen': '/users', 'x_forwarded_for': '127.0.0.1', 'client_addr_seen': '127.0.0.1'}
+XFF gia            -> 203.0.113.9, 127.0.0.1
+GET /khong-co      -> 404
+backend B tat      -> 502
+OK: tat ca assert deu dung

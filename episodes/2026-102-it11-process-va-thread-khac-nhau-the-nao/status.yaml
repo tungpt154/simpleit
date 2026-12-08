@@ -1,0 +1,16 @@
+id: 2026-102-it11-process-va-thread-khac-nhau-the-nao
+title: "Process và Thread khác nhau thế nào?"
+pillar: IT
+format: explainer
+languages: [vi]
+stage: production
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed # 2026-12-08 QA lan 2: 0 major, 3 minor (qa.md); chua nghe audio, can nguoi nghe
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-12-08
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

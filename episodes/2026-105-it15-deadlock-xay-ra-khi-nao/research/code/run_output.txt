@@ -1,0 +1,20 @@
+LOI: A lay 1->2, B lay 2->1|  A: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  B: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  tong thoi gian ~1.6s|
+LOI: A lay 1->2, B lay 2->1|  A: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  B: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  tong thoi gian ~1.6s|
+LOI: A lay 1->2, B lay 2->1|  A: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  B: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  tong thoi gian ~1.6s|
+LOI: A lay 1->2, B lay 2->1|  A: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  B: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  tong thoi gian ~1.6s|
+LOI: A lay 1->2, B lay 2->1|  A: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  B: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  tong thoi gian ~1.6s|
+LOI: A lay 1->2, B lay 2->1|  A: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  B: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  tong thoi gian ~1.6s|
+LOI: A lay 1->2, B lay 2->1|  A: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  B: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  tong thoi gian ~1.6s|
+LOI: A lay 1->2, B lay 2->1|  A: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  B: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  tong thoi gian ~1.6s|
+LOI: A lay 1->2, B lay 2->1|  A: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  B: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  tong thoi gian ~1.6s|
+LOI: A lay 1->2, B lay 2->1|  A: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  B: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)|  tong thoi gian ~1.6s|
+SUA: A va B deu 1->2|  A: lay duoc ca hai khoa|  B: lay duoc ca hai khoa|  tong thoi gian ~0.2s|
+SUA: A va B deu 1->2|  A: lay duoc ca hai khoa|  B: lay duoc ca hai khoa|  tong thoi gian ~0.2s|
+SUA: A va B deu 1->2|  A: lay duoc ca hai khoa|  B: lay duoc ca hai khoa|  tong thoi gian ~0.2s|
+SUA: A va B deu 1->2|  A: lay duoc ca hai khoa|  B: lay duoc ca hai khoa|  tong thoi gian ~0.2s|
+SUA: A va B deu 1->2|  A: lay duoc ca hai khoa|  B: lay duoc ca hai khoa|  tong thoi gian ~0.2s|
+SUA: A va B deu 1->2|  A: lay duoc ca hai khoa|  B: lay duoc ca hai khoa|  tong thoi gian ~0.2s|
+SUA: A va B deu 1->2|  A: lay duoc ca hai khoa|  B: lay duoc ca hai khoa|  tong thoi gian ~0.2s|
+SUA: A va B deu 1->2|  A: lay duoc ca hai khoa|  B: lay duoc ca hai khoa|  tong thoi gian ~0.2s|
+SUA: A va B deu 1->2|  A: lay duoc ca hai khoa|  B: lay duoc ca hai khoa|  tong thoi gian ~0.2s|
+SUA: A va B deu 1->2|  A: lay duoc ca hai khoa|  B: lay duoc ca hai khoa|  tong thoi gian ~0.2s|

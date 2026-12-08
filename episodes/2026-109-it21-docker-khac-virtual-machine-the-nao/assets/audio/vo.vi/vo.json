@@ -1,0 +1,152 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 78.12,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Ví dụ giả định: một máy chủ cần chạy hai phần mềm, mỗi phần mềm cần môi trường riêng. Dùng hai virtual machine, hay hai container? Một khác biệt cốt lõi nằm ở kernel.",
+      "tts_text": "Ví dụ giả định: một máy chủ cần chạy hai phần mềm, mỗi phần mềm cần môi trường riêng. Dùng hai virtual machine, hay hai container? Một khác biệt cốt lõi nằm ở Kernel.",
+      "start": 0.0,
+      "duration": 9.12,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "8–20s",
+      "text": "Virtual machine giống một máy tính ảo, giả làm cả một máy tính. Hypervisor cung cấp phần cứng ảo, nên mỗi virtual machine có guest OS riêng, và kernel riêng.",
+      "tts_text": "Virtual machine giống một máy tính ảo, giả làm cả một máy tính. Hypervisor cung cấp phần cứng ảo, nên mỗi virtual machine có guest O S riêng, và Kernel riêng.",
+      "start": 9.42,
+      "duration": 8.96,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "o s",
+          "os"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "20–32s",
+      "text": "Container thì khác. Nó là một process bình thường, chạy cô lập. Container Linux thông thường dùng chung kernel của máy chủ, không boot hệ điều hành riêng.",
+      "tts_text": "Container thì khác. Nó là một process bình thường, chạy cô lập. Container Linux thông thường dùng chung Kernel của máy chủ, không boot hệ điều hành riêng.",
+      "start": 18.68,
+      "duration": 7.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "boot",
+          "bút"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "32–44s",
+      "text": "Trên Linux, kernel cung cấp hai cơ chế chính. Namespace cho mỗi nhóm process một góc nhìn riêng. Cgroups thì giới hạn tài nguyên nhóm đó được dùng.",
+      "tts_text": "Trên Linux, Kernel cung cấp hai cơ chế chính. Namespace cho mỗi nhóm process một góc nhìn riêng. Cgroups thì giới hạn tài nguyên nhóm đó được dùng.",
+      "start": 26.74,
+      "duration": 7.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cơ chế",
+          "cửa chỉ"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "44–52s",
+      "text": "Docker là một công cụ làm việc với container. Container là khái niệm rộng hơn, có cả chuẩn OCI.",
+      "tts_text": "Dokker là một công cụ làm việc với container. Container là khái niệm rộng hơn, có cả chuẩn OCI.",
+      "start": 34.8,
+      "duration": 5.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "dokker",
+          "docker"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "52–64s",
+      "text": "Image gồm các layer chỉ đọc, và không chứa kernel. Khi chạy, container thêm một lớp ghi mỏng ở trên. Xoá container thì lớp ghi mất, image vẫn nguyên.",
+      "tts_text": "Image gồm các layer chỉ đọc, và không chứa Kernel. Khi chạy, container thêm một lớp ghi mỏng ở trên. Xoá container thì lớp ghi mất, image vẫn nguyên.",
+      "start": 40.86,
+      "duration": 8.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "kernel",
+          "con am"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "64–74s",
+      "text": "Hệ quả: container Linux cần kernel Linux để chia sẻ. Vì thế trên Mac hay Windows, Docker Desktop chạy container Linux bên trong một virtual machine Linux.",
+      "tts_text": "Hệ quả: container Linux cần Kernel Linux để chia sẻ. Vì thế trên mac hay Windows, Dokker Desktop chạy container Linux bên trong một virtual machine Linux.",
+      "start": 49.56,
+      "duration": 9.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "dokker",
+          "docker"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "74–84s",
+      "text": "Vì dùng chung kernel, ranh giới cô lập của container phụ thuộc vào kernel đó. Windows có chế độ Hyper-V isolation, mỗi container nằm trong một virtual machine với kernel riêng.",
+      "tts_text": "Vì dùng chung Kernel, ranh giới cô lập của container phụ thuộc vào Kernel đó. Windows có chế độ Hyper V isolation, mỗi container nằm trong một virtual machine với Kernel riêng.",
+      "start": 59.22,
+      "duration": 9.44,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ranh",
+          "danh"
+        ],
+        [
+          "cô",
+          "quốc"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "84–90s",
+      "text": "Nhớ nhé: container dùng chung kernel, virtual machine mang kernel riêng. Hai thứ này cũng có thể kết hợp.",
+      "tts_text": "Nhớ nhé: container dùng chung Kernel, virtual machine mang Kernel riêng. Hai thứ này cũng có thể kết hợp.",
+      "start": 68.96,
+      "duration": 5.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mang",
+          "bằng"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 75.32,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

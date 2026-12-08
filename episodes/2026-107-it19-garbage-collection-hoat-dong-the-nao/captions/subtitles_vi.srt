@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:03,420
+Hai đối tượng trỏ vào nhau.
+Mình xoá cả hai tên bằng del.
+
+2
+00:00:03,420 --> 00:00:06,540
+Vậy mà trong ví dụ này,
+chúng vẫn còn sống. Vì sao?
+
+3
+00:00:06,540 --> 00:00:08,940
+Đây là chuyện của
+garbage collection,
+
+4
+00:00:08,940 --> 00:00:10,500
+tức là tự thu hồi bộ nhớ.
+
+5
+00:00:10,500 --> 00:00:12,240
+Quy tắc chung:
+đối tượng không còn truy cập
+
+6
+00:00:12,240 --> 00:00:14,440
+được từ chương trình
+thì có thể bị thu hồi.
+
+7
+00:00:14,440 --> 00:00:16,920
+Cách thứ nhất là
+truy vết. Đi từ các gốc,
+
+8
+00:00:16,920 --> 00:00:18,420
+thường hiểu là biến
+toàn cục và biến
+
+9
+00:00:18,420 --> 00:00:20,820
+trên stack, đánh dấu
+mọi thứ với tới được.
+
+10
+00:00:20,820 --> 00:00:22,600
+Phần không được đánh
+dấu thì thu hồi.
+
+11
+00:00:22,600 --> 00:00:26,920
+Đó là mark-and-sweep, có từ
+ý tưởng của McCarthy năm 1960.
+
+12
+00:00:26,980 --> 00:00:29,120
+Cách thứ hai là
+đếm tham chiếu.
+
+13
+00:00:29,120 --> 00:00:31,100
+Mỗi đối tượng có một
+bộ đếm số nơi đang trỏ
+
+14
+00:00:31,100 --> 00:00:34,260
+tới nó. Bộ đếm về 0
+thì giải phóng.
+
+15
+00:00:34,260 --> 00:00:36,220
+CPython dùng cách này,
+nên phần lớn đối tượng
+
+16
+00:00:36,220 --> 00:00:38,240
+được thu ngay khi
+không còn ai với tới.
+
+17
+00:00:38,240 --> 00:00:41,260
+Nhưng có điểm yếu:
+chu trình. A trỏ B, B trỏ A,
+
+18
+00:00:41,260 --> 00:00:44,680
+nên không bộ đếm nào về 0,
+dù không ai ngoài còn với tới.
+
+19
+00:00:44,680 --> 00:00:47,020
+Vì thế CPython có thêm
+bộ phát hiện chu trình.
+
+20
+00:00:47,020 --> 00:00:49,580
+Trong ví dụ giả định này,
+mình đã tắt GC tự động
+
+21
+00:00:49,580 --> 00:00:53,940
+bằng gc.disable(). Sau del,
+hai đối tượng vẫn còn.
+
+22
+00:00:53,940 --> 00:00:56,040
+Gọi gc.collect()
+thì mới biến mất.
+
+23
+00:00:56,040 --> 00:00:57,880
+Nhưng GC không
+chống được rò rỉ.
+
+24
+00:00:57,880 --> 00:01:00,200
+Nếu một list vẫn giữ
+tham chiếu, đối tượng còn
+
+25
+00:01:00,200 --> 00:01:03,300
+truy cập được, nên
+gc.collect() cũng không thu.
+
+26
+00:01:03,300 --> 00:01:05,400
+Python cho phép tắt
+bộ thu chu trình,
+
+27
+00:01:05,400 --> 00:01:07,760
+nếu bạn chắc chương trình
+không tạo chu trình.
+
+28
+00:01:07,760 --> 00:01:09,640
+Nhớ nhé: GC thu thứ không còn
+
+29
+00:01:09,640 --> 00:01:12,620
+truy cập được. Còn giữ
+tham chiếu thì còn sống.
+
+30
+00:01:12,840 --> 00:01:16,240
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

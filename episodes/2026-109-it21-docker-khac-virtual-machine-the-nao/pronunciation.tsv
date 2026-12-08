@@ -1,0 +1,19 @@
+# Từ điển riêng IT-21: cột VO viết thuật ngữ, TTS đọc theo cột tts. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+container	container	ear?	en_check PASS
+Docker	Dokker	ear?	en_check: nguyên chữ FAIL (ASR nghe 'docking'); 'Dokker', 'Dock er', 'Dock-er' PASS
+Docker Desktop	Dokker Desktop	ear?	en_check: nguyên chữ FAIL; 'Dokker Desktop' PASS
+virtual machine	virtual machine	ear?	en_check PASS
+hypervisor	hypervisor	ear?	en_check PASS ('hyper visor' FAIL)
+kernel	Kernel	ear?	en_check: nguyên chữ thường FAIL (ASR nghe 'CURN-M'); 'Kernel' viết hoa PASS. Cần NGHE
+namespace	namespace	ear?	en_check PASS
+cgroups	cgroups	ear?	en_check PASS
+image	image	ear?	en_check PASS
+layer	layer	ear?	en_check PASS
+guest OS	guest O S	ear?	en_check PASS (cả 'guest OS')
+OCI	OCI	ear?	en_check: 'OCI' PASS; 'O C I' FAIL (ASR nghe 'OCE'), khác đề xuất script
+Hyper-V isolation	Hyper V isolation	ear?	en_check PASS (cả 'Hyper-V isolation')
+process	process	ear?	en_check PASS
+Linux	Linux	ear?	en_check PASS
+Windows	Windows	ear?	en_check PASS
+Mac	mac	ear?	en_check: 'Mac' FAIL; 'mac', 'Mac OS', 'Mac,' PASS

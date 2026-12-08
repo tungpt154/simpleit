@@ -1,0 +1,20 @@
+{
+ "py": "3.9.6",
+ "hook": [
+  "x.other, y.other = y, x",
+  "del x, y"
+ ],
+ "hook_result": "True True",
+ "disable": "gc.disable()",
+ "collect": "gc.collect()",
+ "after_del": "True True",
+ "collect_ret": "4",
+ "after_collect": "False False",
+ "keep": [
+  "keep.append(z); del z",
+  "gc.collect()",
+  "keep.clear()"
+ ],
+ "keep_alive": "True",
+ "keep_gone": "False"
+}

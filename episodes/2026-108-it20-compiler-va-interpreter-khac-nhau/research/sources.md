@@ -1,0 +1,39 @@
+# Sources — 2026-108-it20-compiler-va-interpreter-khac-nhau
+
+Môi trường chạy code: Python 3.9.6 (/usr/bin/python3, macOS arm64) và Python 3.13.12 (uv). Ngày truy cập tất cả: 2026-12-08. Ghi chú: nội dung nguồn lấy qua công cụ fetch có tóm tắt; đoạn trong ngoặc kép là đoạn công cụ trả về như nguyên văn, fact-checker nên mở lại trang gốc đối chiếu.
+
+| ID | Hạng | Tiêu đề | URL | Truy cập | Hỗ trợ khẳng định |
+|----|------|---------|-----|----------|-------------------|
+| S1 | A | Python 3 docs — Glossary (mục bytecode, interpreted, CPython) | https://docs.python.org/3/glossary.html | 2026-12-08 | KĐ4, 5, 3 (sắc thái: tài liệu Python tự gọi "interpreted" nhưng "blurry") |
+| S2 | A | Python 3 docs — dis (Disassembler for Python bytecode) | https://docs.python.org/3/library/dis.html | 2026-12-08 | KĐ4: bytecode là chi tiết cài đặt CPython, đổi giữa các bản |
+| S3 | A | Python 3 Language Reference — 1.1 Alternate Implementations | https://docs.python.org/3/reference/introduction.html | 2026-12-08 | KĐ3: nhiều implementation (CPython, Jython, PyPy, IronPython) cho cùng ngôn ngữ; PyPy có JIT |
+| S4 | A | Python 3 Tutorial — 6.1.3 "Compiled" Python files | https://docs.python.org/3/tutorial/modules.html | 2026-12-08 | KĐ4: `.pyc` trong `__pycache__`, chỉ tải nhanh hơn, không chạy nhanh hơn |
+| S5 | A | Python 3 Library — Built-in functions: compile(), exec() | https://docs.python.org/3/library/functions.html | 2026-12-08 | KĐ4, 6: compile ra code object; exec chuỗi: parse rồi chạy "unless a syntax error occurs" |
+| S6 | A | Python 3 Tutorial — 8.1 Syntax Errors | https://docs.python.org/3/tutorial/errors.html | 2026-12-08 | KĐ6: parser báo lỗi cú pháp (chỉ mô tả báo lỗi, không nêu thứ tự "trước khi chạy") |
+| S7 | A | PEP 744 — JIT Compilation | https://peps.python.org/pep-0744/ | 2026-12-08 | KĐ5: JIT thử nghiệm của CPython, mặc định tắt |
+| S8 | A | What's New in Python 3.13 — experimental JIT | https://docs.python.org/3/whatsnew/3.13.html | 2026-12-08 | KĐ5: cần build `--enable-experimental-jit`, mặc định tắt |
+| S9 | A | Java SE 21 JVM Specification, ch.1 Introduction | https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-1.html | 2026-12-08 | KĐ5: JVM chạy bytecode trong class file; "not inherently interpreted, but can ... be implemented by compiling its instruction set" |
+| S10 | B | Nystrom, Crafting Interpreters — A Map of the Territory | https://craftinginterpreters.com/a-map-of-the-territory.html | 2026-12-08 | KĐ1, 2, 3, 4, 5: định nghĩa compiler/interpreter; "CPython is an interpreter, and it has a compiler"; bytecode, VM, JIT |
+| S11 | C | Wikipedia — Interpreter (computing) | https://en.wikipedia.org/wiki/Interpreter_(computing) | 2026-12-08 | Chỉ để đối chiếu, KHÔNG làm căn cứ cuối |
+| S12 | code | `research/code/dis_demo.py` (+ `.py39.out`, `.py313.out`) | (local) | 2026-12-08 | KĐ4, 6: dis chạy thật, SyntaxError trước khi chạy dòng nào, .pyc, bytecode khác theo bản |
+
+## Trích dẫn nguyên văn (từ kết quả fetch)
+- S1 bytecode: "Python source code is compiled into bytecode, the internal representation of a Python program in the CPython interpreter. The bytecode is also cached in .pyc files so that executing the same file is faster the second time (recompilation from source to bytecode can be avoided). This "intermediate language" is said to run on a virtual machine that executes the machine code corresponding to each bytecode. Do note that bytecodes are not expected to work between different Python virtual machines, nor to be stable between Python releases."
+- S1 interpreted: "Python is an interpreted language, as opposed to a compiled one, though the distinction can be blurry because of the presence of the bytecode compiler. This means that source files can be run directly without explicitly creating an executable which is then run. Interpreted languages typically have a shorter development/debug cycle than compiled ones, though their programs generally also run more slowly." (câu so sánh tốc độ: KHÔNG dùng.)
+- S1 CPython: "The canonical implementation of the Python programming language, as distributed on python.org. The term "CPython" is used when necessary to distinguish this implementation from others such as Jython or IronPython."
+- S2: "Bytecode is an implementation detail of the CPython interpreter. No guarantees are made that bytecode will not be added, removed, or changed between versions of Python."
+- S3: CPython "is the original and most-maintained implementation of Python, written in C"; PyPy "supports several advanced features not found in other implementations like stackless support and a Just in Time compiler"; Jython "Python implemented in Java"; "Each of these implementations varies in some way from the language as documented in this manual".
+- S4: "A program doesn't run any faster when it is read from a .pyc file than when it is read from a .py file; the only thing that's faster about .pyc files is the speed with which they are loaded."
+- S5 exec: "If it is a string, the string is parsed as a suite of Python statements which is then executed (unless a syntax error occurs)." compile: "Compile the source into a code or AST object. Code objects can be executed by exec() or eval()."
+- S7: "Earlier this year, an experimental "just-in-time" compiler was merged into CPython's main development branch." / "The JIT is currently not part of the default build configuration," / "Until the JIT is non-experimental, it should not be used in production,"
+- S8: "A basic JIT compiler was added. It is currently disabled by default (though we may turn it on later). Performance improvements are modest" / "When CPython is configured and built using the --enable-experimental-jit option, a just-in-time (JIT) compiler is added which may speed up some Python programs."
+- S9: "It is not inherently interpreted, but can just as well be implemented by compiling its instruction set to that of a silicon CPU." / "A class file contains Java Virtual Machine instructions (or bytecodes) and a symbol table" / "Chapter 3 introduces compilation of code written in the Java programming language into the instruction set of the Java Virtual Machine."
+- S10: "Compiling is an implementation technique that involves translating a source language to some other—usually lower-level—form." / compiler: "it translates source code to some other form but doesn't execute it." / interpreter: "it takes in source code and executes it immediately." / "CPython is an interpreter, and it has a compiler." / "If you run go build, it compiles your Go source code to machine code and stops." / "I'll use "language" to refer to either a language or an implementation of it, or both, unless the distinction matters."
+
+## Không tìm được nguồn (BỎ)
+- Câu "compiler dịch TOÀN BỘ chương trình trước khi chạy" dạng tuyệt đối từ sách giáo khoa (Dragon Book): không đọc được sách; S10 chỉ nói "translates source code to some other form but doesn't execute it" (không nói "toàn bộ"). Dùng cách nói của S10.
+- Câu "compiled/interpreted là đặc tính của implementation, không của ngôn ngữ" nguyên văn trong nguồn A/B: chưa tìm thấy câu tuyên bố trực tiếp. Có nguồn gián tiếp: S3 (nhiều implementation cho cùng ngôn ngữ), S9 (JVM "not inherently interpreted"), S10 (CPython vs implementation; "Compiling is an implementation technique"). Diễn đạt an toàn: "cách chạy là chuyện của implementation".
+- Ngôn ngữ nào "là compiled" (C, Go, Java) như đặc tính cố hữu: không khẳng định. Chỉ nói Go `go build` biên dịch ra mã máy [S10].
+- Mọi so sánh tốc độ compiled vs interpreted, JIT nhanh bao nhiêu: không có nguồn đo, BỎ (S8 chỉ nói "modest", "may speed up some").
+- "JIT biên dịch sang mã máy lúc chạy" ở mức khái niệm: S10 ("compile it to native code" khi chương trình được nạp) + S7 ("compile ... just in time"). Chi tiết HotSpot/V8: không research, BỎ.
+- Python 3.14 trạng thái JIT: chưa đọc nguồn, BỎ.

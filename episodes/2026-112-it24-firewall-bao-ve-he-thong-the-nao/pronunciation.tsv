@@ -1,0 +1,14 @@
+# Từ điển riêng IT-24: cột VO viết chữ số/thuật ngữ, TTS đọc theo cột tts. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+firewall	firewall	ear?	en_check PASS
+rule	rule	ear?	en_check PASS (rule/rules)
+port	port	ear?	en_check: port, "port,", Port, ports đều FAIL (ASR nghe POP/POST/POTS; từ ngắn, ASR kém); chỉ "port number" PASS nhưng không hợp VO. Giữ nguyên chữ, ƯU TIÊN NGHE
+default deny	default deny	ear?	en_check PASS
+stateless	stateless	ear?	en_check PASS
+stateful	state ful	ear?	en_check: nguyên chữ FAIL (ASR nghe Step 4); "state ful" và "state full" PASS
+host-based firewall	host-based firewall	ear?	en_check: "host based firewall" (bỏ gạch) FAIL (nghe Hostbase); giữ gạch PASS, "host base firewall" PASS. Cần nghe
+NIST	NIST	ear?	en_check: NIST, N I S T, nist, Nist đều PASS; giữ nguyên chữ
+IP	IP	ear?	en_check: IP PASS; "I P" FAIL
+TCP	ti si pi	ear?	2026-12-08 theo yêu cầu chủ kênh: đọc "ti si pi" (chữ trên hình giữ TCP). Cần NGHE (en_check không áp dụng cho cách đọc kiểu Việt)
+UDP	iu di pi	ear?	2026-12-08 theo yêu cầu chủ kênh: đọc "iu di pi" (chữ trên hình giữ UDP). Cần NGHE
+3306	ba ba không sáu	ear?	2026-12-08 theo yêu cầu chủ kênh: đọc từng chữ số "ba ba không sáu" (thay "ba nghìn ba trăm linh sáu"). Cần NGHE
