@@ -1,0 +1,117 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 75.6,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "API trả về 5 bài viết, mỗi bài kèm tên tác giả. Trong ví dụ giả định này, code ngây thơ sẽ chạy bao nhiêu truy vấn? Câu trả lời là 6.",
+      "tts_text": "API trả về năm bài viết, mỗi bài kèm tên tác giả. Trong ví dụ giả định này, code ngây thơ sẽ chạy bao nhiêu truy vấn? Câu trả lời là sáu.",
+      "start": 0.0,
+      "duration": 7.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "code ngây",
+          "cốt nghề"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "8–22s",
+      "text": "Trước hết, một truy vấn lấy danh sách 5 bài. Sau đó, với mỗi bài, code lại hỏi database tên tác giả. Tổng cộng là 1 cộng 5, tức 6 truy vấn.",
+      "tts_text": "Trước hết, một truy vấn lấy danh sách năm bài. Sau đó, với mỗi bài, code lại hỏi database tên tác giả. Tổng cộng là một cộng năm, tức sáu truy vấn.",
+      "start": 7.98,
+      "duration": 8.4,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "22–34s",
+      "text": "Đây là N+1 query. Lấy N bản ghi bằng 1 truy vấn, rồi mỗi bản ghi thêm 1 truy vấn nữa, tổng là N+1. Tài liệu SQLAlchemy mô tả đúng như vậy.",
+      "tts_text": "Đây là N cộng 1 query. Lấy N bản ghi bằng một truy vấn, rồi mỗi bản ghi thêm một truy vấn nữa, tổng là N cộng 1. Tài liệu SQLAlchemy mô tả đúng như vậy.",
+      "start": 16.68,
+      "duration": 9.12,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "sqlalchemy",
+          "sql acme"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "34–46s",
+      "text": "Vì sao đáng ngại? Danh sách dài ra thì số truy vấn tăng theo. Tài liệu Django nói, truy cập database nhiều lần cho cùng một tập dữ liệu thường kém hiệu quả hơn lấy một lần, nhất là trong vòng lặp.",
+      "tts_text": "Vì sao đáng ngại? Danh sách dài ra thì số truy vấn tăng theo. Tài liệu Django nói, truy cập database nhiều lần cho cùng một tập dữ liệu thường kém hiệu quả hơn lấy một lần, nhất là trong vòng lặp.",
+      "start": 26.1,
+      "duration": 10.08,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "lặp",
+          "lập"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "46–62s",
+      "text": "Cách giảm thứ nhất là JOIN. Gộp bảng tác giả vào cùng truy vấn, chỉ còn 1 truy vấn. Cách thứ hai là truy vấn theo lô: 1 truy vấn lấy bài viết, 1 truy vấn dùng IN lấy các tác giả cần thiết, tổng là 2.",
+      "tts_text": "Cách giảm thứ nhất là JOIN. Gộp bảng tác giả vào cùng truy vấn, chỉ còn một truy vấn. Cách thứ hai là truy vấn theo lô: một truy vấn lấy bài viết, một truy vấn dùng IN lấy các tác giả cần thiết, tổng là hai.",
+      "start": 36.48,
+      "duration": 11.04,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "gộp",
+          "gũp"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "62–74s",
+      "text": "Django có select_related cho JOIN và prefetch_related cho IN. SQLAlchemy có joinedload và selectinload. Đổi lại, JOIN qua quan hệ một-nhiều có thể làm kết quả phình ra, và IN quá dài cũng có thể gây vấn đề riêng. Hãy profile trước khi chọn.",
+      "tts_text": "Django có select related cho JOIN và prefetch related cho IN. SQLAlchemy có joined load và selectinload. Đổi lại, JOIN qua quan hệ một-nhiều có thể làm kết quả phình ra, và IN quá dài cũng có thể gây vấn đề riêng. Hãy profile trước khi chọn.",
+      "start": 47.82,
+      "duration": 14.96,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "joined",
+          "join"
+        ],
+        [
+          "selectinload đổi",
+          "selecting load bởi"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "74–82s",
+      "text": "Làm sao phát hiện? Theo mình, nên đếm số truy vấn thật mỗi lần xử lý một yêu cầu. Trong ví dụ này, sqlite3 có set_trace_callback để đếm từng câu SQL.",
+      "tts_text": "Làm sao phát hiện? Theo mình, nên đếm số truy vấn thật mỗi lần xử lý một yêu cầu. Trong ví dụ này, S Q Lite three có set trace callback để đếm từng câu SQL.",
+      "start": 63.08,
+      "duration": 9.12,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 72.8,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

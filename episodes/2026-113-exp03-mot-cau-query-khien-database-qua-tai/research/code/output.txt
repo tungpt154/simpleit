@@ -1,0 +1,16 @@
+python 3.9.6 sqlite 3.54.0
+== A. Truoc/sau index (customer_id), query: SELECT count(*), sum(total) FROM orders WHERE customer_id = ?
+N=    1,000 | khong index: ['SCAN orders'] VMsteps=    3,032    0.023ms | co index: ['SEARCH orders USING INDEX idx_orders_customer (customer_id=?)'] VMsteps=   53    0.006ms | ket qua=(6, 3172) | tao index 1ms
+N=   10,000 | khong index: ['SCAN orders'] VMsteps=   30,041    0.163ms | co index: ['SEARCH orders USING INDEX idx_orders_customer (customer_id=?)'] VMsteps=   71    0.007ms | ket qua=(9, 4054) | tao index 2ms
+N=  100,000 | khong index: ['SCAN orders'] VMsteps=  300,050    1.400ms | co index: ['SEARCH orders USING INDEX idx_orders_customer (customer_id=?)'] VMsteps=   89    0.011ms | ket qua=(12, 4888) | tao index 17ms
+N=1,000,000 | khong index: ['SCAN orders'] VMsteps=3,000,044   25.652ms | co index: ['SEARCH orders USING INDEX idx_orders_customer (customer_id=?)'] VMsteps=   77    0.007ms | ket qua=(10, 5235) | tao index 275ms
+
+== B. Chi phi ghi + dung luong (N=100,000)
+co index=False insert 100,000 dong:      39ms | file 3,324 KiB
+co index=True  insert 100,000 dong:      74ms | file 4,472 KiB
+
+== C. Index co the khong duoc dung (N=100,000, index tren email thuong)
+email = ? (khop cot)               ['SEARCH orders USING COVERING INDEX idx_email (email=?)']
+lower(email) = ? (ham boc cot)     ['SCAN orders USING COVERING INDEX idx_email']
+email LIKE '%x' (wildcard dau)     ['SCAN orders USING COVERING INDEX idx_email']
+lower(email)=? + index bieu thuc   ['SEARCH orders USING COVERING INDEX idx_email_lower (<expr>=?)']

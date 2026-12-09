@@ -1,0 +1,11 @@
+SWE-11 · Retry đúng cách: exponential backoff — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tải bằng tools/fonts.sh, không commit):
+  STIX Two Text — The STIX Fonts Project Authors (https://github.com/stipub/stixfonts), qua google/fonts — https://fonts.google.com/specimen/STIX+Two+Text
+  JetBrains Mono — JetBrains, Philipp Nurullin, Konstantin Bulenkov — https://github.com/JetBrains/JetBrainsMono (tắt ligature)
+Sample nhạc: VCSL — Versilian Community Sample Library, Versilian Studios (CC0 1.0) — https://github.com/sgossner/VCSL : glockenspiel, vibraphone, vibraphone_bowed, marimba
+Âm thanh khác (foley, hum, nốt theo từng xung): tổng hợp bằng code (numpy), không dùng file bên ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (người dùng xác nhận được phép dùng, 2026-11-27). Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: research/code/backoff.py + onscreen_backoff.py của chính tập này, không dùng dữ liệu bên ngoài.
+Phong cách: Lemo-Opuscar, style oscilloscope-math (STYLE.md của thư viện); film.js viết riêng cho tập này (hạ tầng ánh sáng dùng lại từ EXP-01, cùng style), không chép hình/cảnh của demo.
+Chữ AWS: "clusters of calls" trên hình là trích dẫn ngắn bằng chữ (không logo AWS), nguồn S2 trong research/sources.md.

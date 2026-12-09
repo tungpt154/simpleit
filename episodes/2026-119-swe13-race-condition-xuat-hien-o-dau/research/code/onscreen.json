@@ -1,0 +1,45 @@
+{
+ "code": [
+  "tmp = shared[\"counter\"]",
+  "tmp = tmp + 1",
+  "shared[\"counter\"] = tmp"
+ ],
+ "serial": {
+  "steps": [
+   "A read 0",
+   "A add 1",
+   "A write 1",
+   "B read 1",
+   "B add 2",
+   "B write 2"
+  ],
+  "result": 2
+ },
+ "interleaved": {
+  "steps": [
+   "A read 0",
+   "B read 0",
+   "A add 1",
+   "A write 1",
+   "B add 1",
+   "B write 1"
+  ],
+  "result": 1
+ },
+ "locked": {
+  "steps": [
+   "A lock",
+   "A read 0",
+   "A add 1",
+   "A write 1",
+   "A unlock",
+   "B lock",
+   "B read 1",
+   "B add 2",
+   "B write 2",
+   "B unlock"
+  ],
+  "result": 2
+ },
+ "expected": 2
+}

@@ -1,0 +1,160 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 67.0,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "Theo VO",
+      "text": "Có garbage collector mà bộ nhớ vẫn tăng mãi? Xem ví dụ giả định này nhé.",
+      "tts_text": "Có garbage collecter mà bộ nhớ vẫn tăng mãi? Xem ví dụ giả định này nhé.",
+      "start": 0.0,
+      "duration": 4.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "garbage collecter",
+          "cabbage collector"
+        ],
+        [
+          "nhé",
+          "nha"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "Theo VO",
+      "text": "Giả sử một dịch vụ lưu hồ sơ người dùng vào một dict toàn cục. Mỗi người dùng mới thêm một mục, và không có đoạn nào xoá.",
+      "tts_text": "Giả sử một dịch vụ lưu hồ sơ người dùng vào một D I C T toàn cục. Mỗi người dùng mới thêm một mục, và không có đoạn nào xoá.",
+      "start": 4.3,
+      "duration": 6.56,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "vào",
+          "và"
+        ],
+        [
+          "d i c t",
+          "dict"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "Theo VO",
+      "text": "Garbage collector chỉ thu hồi object không còn truy cập được. Object nằm trong dict toàn cục vẫn truy cập được, nên nó không bị thu hồi.",
+      "tts_text": "garbage collecter chỉ thu hồi object không còn truy cập được. Object nằm trong D I C T toàn cục vẫn truy cập được, nên nó không bị thu hồi.",
+      "start": 11.16,
+      "duration": 7.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "collecter",
+          "collector"
+        ],
+        [
+          "d i c t",
+          "dict"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "Theo VO",
+      "text": "Ta chạy thử. Sau 1000 người dùng khác nhau, cache có 1000 mục. Gọi gc.collect, vẫn 1000 mục. Thêm lên 2000 người dùng, cache có 2000 mục.",
+      "tts_text": "Ta chạy thử. Sau một nghìn người dùng khác nhau, cache có một nghìn mục. Gọi G C dot collect, vẫn một nghìn mục. Thêm lên hai nghìn người dùng, cache có hai nghìn mục.",
+      "start": 18.98,
+      "duration": 7.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "g c dot collect",
+          "gccollect"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "Theo VO",
+      "text": "Bộ thu gom không biết bạn còn cần mục đó hay không. Nó chỉ biết mục đó còn truy cập được.",
+      "tts_text": "Bộ thu gom không biết bạn còn cần mục đó hay không. Nó chỉ biết mục đó còn truy cập được.",
+      "start": 27.12,
+      "duration": 4.48,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 6,
+      "planned": "Theo VO",
+      "text": "Muốn tìm chỗ tăng, chụp hai snapshot bằng tracemalloc, trước và sau, rồi so sánh. Trong demo, cache không giới hạn tăng nhiều hơn hẳn cache có giới hạn.",
+      "tts_text": "Muốn tìm chỗ tăng, chụp hai snapshot bằng trace malloc, trước và sau, rồi so sánh. Trong demo, cache không giới hạn tăng nhiều hơn hẳn cache có giới hạn.",
+      "start": 31.9,
+      "duration": 8.32,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "malloc",
+          "my lock"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "Theo VO",
+      "text": "Cách sửa là giới hạn kích thước. Với lru_cache, đặt maxsize bằng 128, cache chỉ giữ tối đa 128 mục gần nhất. Chạy 2000 người dùng, cache vẫn dừng ở 128.",
+      "tts_text": "Cách sửa là giới hạn kích thước. Với L R U cache, đặt max size bằng một trăm hai mươi tám, cache chỉ giữ tối đa một trăm hai mươi tám mục gần nhất. Chạy hai nghìn người dùng, cache vẫn dừng ở một trăm hai mươi tám.",
+      "start": 40.52,
+      "duration": 10.56,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "l r u cache",
+          "lờ giờ ucash"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "Theo VO",
+      "text": "Theo mình, cache nào cũng nên có giới hạn hoặc cách xoá rõ ràng. Còn theo mình, bộ nhớ tăng mà dữ liệu đó thật sự cần thì chưa chắc là leak.",
+      "tts_text": "Theo mình, cache nào cũng nên có giới hạn hoặc cách xoá rõ ràng. Còn theo mình, bộ nhớ tăng mà dữ liệu đó thật sự cần thì chưa chắc là leak.",
+      "start": 51.38,
+      "duration": 7.2,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "leak",
+          "lĩ"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "Theo VO",
+      "text": "Tóm lại, leak khi có garbage collector là object không cần nữa nhưng vẫn còn được tham chiếu.",
+      "tts_text": "Tóm lại, leak khi có garbage collecter là object không cần nữa nhưng vẫn còn được tham chiếu.",
+      "start": 58.88,
+      "duration": 4.72,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "collecter",
+          "collector"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 64.2,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

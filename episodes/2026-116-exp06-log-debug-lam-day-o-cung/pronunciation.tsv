@@ -1,0 +1,37 @@
+# Từ điển riêng EXP-06: cột VO viết chữ số/thuật ngữ, TTS đọc theo cột tts. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+OWASP	Oh wasp	ear?	2026-12-09: giữ 'Oh wasp'; nhịp 13 đổi hạt giống 5 -> 0: ASR nghe đúng 'OWASP ưu tiên' (bản cũ nghe 'OWAS yếu'). Thử 'O W A S P', 'Ô wasp', 'Oh-wasp', 'Ô oát p': đều tệ hơn. Nhịp 13 hạt giống 0 ASR nghe 'Bốn' thành 'ổn' (có thể do ASR): NGƯỜI NGHE câu 'Bốn: ...' và 'OWASP'
+ENOSPC	e no space	ear?	2026-12-09 (dựng lại hình): đổi từ 'E N O S P C' (đánh vần; ASR nghe NOSVC/OXVC) sang 'e no space' (cách đọc phổ biến của errno ENOSPC = 'error no space'; không đổi nghĩa). en_check carrier FAIL mọi biến thể (ASR rơi chữ E đầu), nhưng ASR tiếng Việt nghe đúng 'EnoSpace' (nhịp 6 hạt giống 0; nhịp 8 hạt giống 3). Hình giữ chữ ENOSPC. CẦN NGƯỜI NGHE
+stderr	standard error	ear?	en_check: 'stderr','std err','S T D E R R' FAIL; 'standard error' ASR nghe đúng 'Standard Error' (FAIL chỉ vì lệch chữ so với 'stderr'). Hình giữ chữ stderr
+RotatingFileHandler	RotatingFileHandler	ear?	en_check PASS (nghe ra 'Rotating File Handler')
+maxBytes	maxBytes	ear?	en_check PASS (nghe ra 'Maxbytes'); 'max bytes' FAIL
+backupCount	backupCount	ear?	en_check PASS (nghe ra 'backup count')
+DEBUG	dee bug	ear?	en_check: 'DEBUG' FAIL (nghe DMA-UG), 'debug' FAIL (D-Book); 'dee bug' và 'de bug' PASS
+INFO	INFO	ear?	en_check PASS
+WARNING	warning	ear?	en_check: 'WARNING' hoa FAIL (nghe 'VKAP A-Z-N-I-N-G'); 'warning' thường PASS
+logging	logging	ear?	en_check: mọi biến thể FAIL (ASR nghe 'locking': nguyên âm 'o' của log). Giữ như 'log' (người dùng đã chọn giữ nguyên 2026-10-26); NGHE
+logger	logger	ear?	en_check: mọi biến thể FAIL (ASR nghe 'locker'). Giữ nguyên chữ; NGHE
+log	log	ear?	giữ nguyên theo quyết định 2026-10-26; nghe
+level	level	ear?	en_check PASS
+request	request	ear?	en_check PASS
+production	production	ear?	en_check PASS
+partition	partition	ear?	en_check PASS
+token	token	ear?	en_check PASS
+docs	docs	ear?	en_check PASS
+ERROR	error	ear?	en_check PASS (chữ hoa/thường đều PASS; chữ thường cho an toàn)
+disk space low	disk space low	ear?	en_check: mọi biến thể FAIL (ASR nghe 'this space low/load'), giữ nguyên chữ; NGHE
+Python	Python	ear?	từ điển chung
+file	file	ear?	từ phổ biến
+byte	byte	ear?	đơn vị; 'byte' tiếng Anh
+MB	megabyte	ear?	đơn vị đọc theo tiếng Anh; 'megabyte'
+GB	gigabyte	ear?	đơn vị đọc theo tiếng Anh; 'gigabyte'
+0,76 MB	không phẩy bảy mươi sáu megabyte	ear?	số chuyển chữ cho TTS; hình giữ '0,76 MB'
+0,6 MB	không phẩy sáu megabyte	ear?	số chuyển chữ; hình giữ '0,6 MB'
+4 MB	bốn megabyte	ear?	số chuyển chữ
+10 GB	mười gigabyte	ear?	số chuyển chữ
+1000000	một triệu	ear?	số chuyển chữ; hình giữ '1.000.000'
+10000	mười nghìn	ear?	số chuyển chữ; hình giữ '10000'
+200000	hai trăm nghìn	ear?	số chuyển chữ; hình giữ '200.000' hoặc '200_000'
+25 ngày	hai mươi lăm ngày	ear?	số chuyển chữ
+3 file	ba file	ear?	số chuyển chữ
+bằng 0	bằng không	ear?	số chuyển chữ (tts_text không còn chữ số)

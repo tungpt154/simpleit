@@ -1,0 +1,16 @@
+id: 2026-115-exp05-cache-key-sai-nguoi-dung-thay-nham-du-lieu
+title: "Một cache key sai khiến người dùng thấy nhầm dữ liệu"
+pillar: EXP            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: incident-story            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi]
+stage: qa       # idea|brief|research|script|fact-check|storyboard|production|qa|localize|publish-ready|published
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-12-09
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

@@ -1,0 +1,160 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 70.34,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "Theo VO",
+      "text": "Cùng một chuỗi event, debounce chạy 2 lần, còn throttle chạy 4 lần. Vì sao? Xem ví dụ giả định này nhé.",
+      "tts_text": "Cùng một chuỗi event, dee bounce chạy hai lần, còn throttle chạy bốn lần. Vì sao? Xem ví dụ giả định này nhé.",
+      "start": 0.0,
+      "duration": 5.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "dee bounce",
+          "debounce"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "Theo VO",
+      "text": "Giả định có 13 event, cách nhau 100 mili giây. Rồi im lặng một lúc, và thêm 2 event nữa. Cả hai cách đều dùng khoảng chờ 500 mili giây.",
+      "tts_text": "Giả định có mười ba event, cách nhau một trăm mi li giây. Rồi im lặng một lúc, và thêm hai event nữa. Cả hai cách đều dùng khoảng chờ năm trăm mi li giây.",
+      "start": 6.06,
+      "duration": 7.76,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "Theo VO",
+      "text": "Debounce gộp các lần gọi sát nhau thành một. Nó chờ đến khi event ngừng đến. Mỗi event mới làm đồng hồ đếm lại từ đầu.",
+      "tts_text": "dee bounce gộp các lần gọi sát nhau thành một. Nó chờ đến khi event ngừng đến. Mỗi event mới làm đồng hồ đếm lại từ đầu.",
+      "start": 14.12,
+      "duration": 6.32,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "dee",
+          "de"
+        ],
+        [
+          "gộp",
+          "gục"
+        ],
+        [
+          "sát",
+          "sắt"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "Theo VO",
+      "text": "Event cuối của đợt đầu ở 1200. Yên lặng đủ 500 mili giây, debounce mới chạy, ở 1700. Đợt sau chạy ở 3600.",
+      "tts_text": "Event cuối của đợt đầu ở một nghìn hai trăm. Yên lặng đủ năm trăm mi li giây, dee bounce mới chạy, ở một nghìn bảy trăm. Đợt sau chạy ở ba nghìn sáu trăm.",
+      "start": 20.74,
+      "duration": 8.16,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "Theo VO",
+      "text": "Throttle thì khác. Event vẫn đến liên tục, nhưng nó chỉ cho chạy tối đa một lần trong mỗi khoảng 500 mili giây.",
+      "tts_text": "Throttle thì khác. Event vẫn đến liên tục, nhưng nó chỉ cho chạy tối đa một lần trong mỗi khoảng năm trăm mi li giây.",
+      "start": 29.2,
+      "duration": 5.92,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 6,
+      "planned": "Theo VO",
+      "text": "Trong mô phỏng này, nó chạy ngay ở event đầu tiên: 0, 500 và 1000. Đợt sau chạy ở 3000.",
+      "tts_text": "Trong mô phỏng này, nó chạy ngay ở event đầu tiên: không, năm trăm và một nghìn. Đợt sau chạy ở ba nghìn.",
+      "start": 35.42,
+      "duration": 5.36,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mô phỏng",
+          "mua phòng"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "Theo VO",
+      "text": "Theo tài liệu MDN, ô tìm kiếm là ví dụ điển hình của debounce: chờ người dùng dừng gõ rồi mới xử lý.",
+      "tts_text": "Theo tài liệu MDN, ô tìm kiếm là ví dụ điển hình của dee bounce: chờ người dùng dừng gõ rồi mới xử lý.",
+      "start": 41.08,
+      "duration": 5.28,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "dee bounce chờ",
+          "debounce cho"
+        ],
+        [
+          "dừng",
+          "dẫn"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "Theo VO",
+      "text": "Còn sự kiện scroll là ví dụ điển hình của throttle.",
+      "tts_text": "Còn sự kiện scroll là ví dụ điển hình của throttle.",
+      "start": 46.66,
+      "duration": 2.56,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 9,
+      "planned": "Theo VO",
+      "text": "Lưu ý, đây là mô hình đơn giản: debounce chỉ chạy ở cuối đợt, throttle chỉ chạy ở đầu. Lodash cho chọn chạy ở đầu, ở cuối, hoặc cả hai, nên kết quả thư viện thật có thể khác.",
+      "tts_text": "Lưu ý, đây là mô hình đơn giản: dee bounce chỉ chạy ở cuối đợt, throttle chỉ chạy ở đầu. Lodash cho chọn chạy ở đầu, ở cuối, hoặc cả hai, nên kết quả thư viện thật có thể khác.",
+      "start": 49.52,
+      "duration": 9.76,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "dee bounce",
+          "debounce"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "Theo VO",
+      "text": "Tóm lại: debounce chờ yên lặng rồi chạy một lần. Throttle chạy đều, tối đa một lần mỗi khoảng. Chọn cái nào là tuỳ bạn cần phản hồi vào lúc nào.",
+      "tts_text": "Tóm lại: dee bounce chờ yên lặng rồi chạy một lần. Throttle chạy đều, tối đa một lần mỗi khoảng. Chọn cái nào là tuỳ bạn cần phản hồi vào lúc nào.",
+      "start": 59.58,
+      "duration": 7.36,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "dee bounce chờ",
+          "nibals chơi"
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 67.54,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

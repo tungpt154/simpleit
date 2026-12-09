@@ -1,0 +1,10 @@
+EXP-03 · Một câu query khiến database quá tải — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tools/fonts.sh tải, không commit; giấy phép ở fonts/OFL-*.txt, fonts/bevietnampro_OFL.txt):
+  Be Vietnam Pro — https://github.com/google/fonts/tree/main/ofl/bevietnampro  (nhãn, phụ đề)
+  JetBrains Mono — https://github.com/google/fonts/tree/main/ofl/jetbrainsmono  (số, SQL, plan)
+Sample nhạc (CC0 1.0): VSCO 2 Community Edition (Versilian Studios) — cellos_pizz, cellos, violins, timpani;
+  Versilian Community Sample Library (VCSL) — https://github.com/sgossner/VCSL — vibraphone, marimba, harp, glockenspiel.
+Âm thanh khác (quạt, vạch quét, bíp khoá, clack, cảnh báo, tiếng phòng): tổng hợp bằng code (numpy), không dùng file bên ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (chủ kênh xác nhận được phép dùng, 2026-11-27). Nhãn AI hiện ở cảnh cuối.
+Phong cách: Lemo-Opuscar, style thermal-camera (ngữ pháp: ảnh nhiệt, thang màu, vạch quét, bộ theo dõi điểm nóng); engine.js và film.js viết mới (Canvas 2D); mọi hình vẽ bằng mã. Dữ liệu: research/code/missing_index_demo.py (SQLite 3.54.0, Python 3.9.6, dữ liệu giả).

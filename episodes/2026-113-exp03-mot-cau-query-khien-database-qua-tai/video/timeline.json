@@ -1,0 +1,297 @@
+{
+ "dur": 79.5,
+ "bpm": 96,
+ "s16": 0.15625,
+ "K": {
+  "b1_qt": 4.0625,
+  "b1_gd": 5.625,
+  "b1_sq": 6.5625,
+  "b2_cid": 13.125,
+  "b2_chua": 14.6875,
+  "b3_1000": 16.0938,
+  "b3_row2": 17.5,
+  "b3_row3": 18.4375,
+  "b3_row4": 19.0625,
+  "b3_dem": 20.625,
+  "b4_chi": 27.8125,
+  "b5_ex": 31.5625,
+  "b5_scan": 32.6562,
+  "b5_toan": 34.2188,
+  "b6_them": 36.875,
+  "b6_search": 39.6875,
+  "b6_tap": 40.9375,
+  "b6_vai": 43.125,
+  "b6_kq": 43.9062,
+  "b7_chuyen": 47.1875,
+  "b8_ghi": 51.0938,
+  "b8_file": 55.1562,
+  "b9_so": 58.5938,
+  "b9_lower": 60.3125,
+  "b9_scan": 61.4062,
+  "b9_mot": 62.1875,
+  "b9_tao": 62.5,
+  "b9_kh": 64.6875,
+  "b10_cham": 67.3438,
+  "b10_dung": 68.5938,
+  "b10_explain": 69.6875,
+  "b11_q": 73.2812,
+  "beat1": 0.0,
+  "beat1_end": 8.32,
+  "beat2": 8.62,
+  "beat2_end": 15.58,
+  "beat3": 15.88,
+  "beat3_end": 23.08,
+  "beat4": 23.38,
+  "beat4_end": 28.9,
+  "beat5": 29.2,
+  "beat5_end": 36.56,
+  "beat6": 36.86,
+  "beat6_end": 44.86,
+  "beat7": 45.16,
+  "beat7_end": 49.24,
+  "beat8": 49.54,
+  "beat8_end": 56.1,
+  "beat9": 56.4,
+  "beat9_end": 65.68,
+  "beat10": 65.98,
+  "beat10_end": 71.5,
+  "beat11": 71.8,
+  "beat11_end": 74.6,
+  "beat12": 75.2,
+  "beat12_end": 78.0
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "text": "Một trang đơn hàng\nchạy rất nhanh.",
+   "beat": 1,
+   "t1": 1.92,
+   "burn": true
+  },
+  {
+   "t0": 1.92,
+   "text": "Rồi dữ liệu lớn dần,\nvà database bắt đầu quá tải.",
+   "beat": 1,
+   "t1": 5.08,
+   "burn": true
+  },
+  {
+   "t0": 5.08,
+   "text": "Đây là tình huống giả định,\nmô phỏng bằng SQLite 3.54.",
+   "beat": 1,
+   "t1": 8.62,
+   "burn": true
+  },
+  {
+   "t0": 8.62,
+   "text": "Trang chỉ chạy một\ncâu query: tính số",
+   "beat": 2,
+   "t1": 10.72,
+   "burn": true
+  },
+  {
+   "t0": 10.72,
+   "text": "đơn và tổng tiền của\nmột khách, lọc theo",
+   "beat": 2,
+   "t1": 12.86,
+   "burn": true
+  },
+  {
+   "t0": 12.86,
+   "text": "cột customer_id. Cột\nnày chưa có index.",
+   "beat": 2,
+   "t1": 15.88,
+   "burn": true
+  },
+  {
+   "t0": 15.88,
+   "text": "Với 1.000 dòng thì\nổn. Cứ bảng lớn",
+   "beat": 3,
+   "t1": 17.9,
+   "burn": true
+  },
+  {
+   "t0": 17.9,
+   "text": "gấp 10, số bước lại\ntăng gần gấp 10.",
+   "beat": 3,
+   "t1": 20.18,
+   "burn": true
+  },
+  {
+   "t0": 20.18,
+   "text": "Con số này đếm lệnh máy ảo của\nSQLite, không phải số dòng.",
+   "beat": 3,
+   "t1": 23.38,
+   "burn": true
+  },
+  {
+   "t0": 23.38,
+   "text": "Mà trang này gọi\nquery liên tục.",
+   "beat": 4,
+   "t1": 25.6,
+   "burn": true
+  },
+  {
+   "t0": 25.6,
+   "text": "Mỗi lần gọi là\nmột lần quét lại",
+   "beat": 4,
+   "t1": 27.1,
+   "burn": true
+  },
+  {
+   "t0": 27.1,
+   "text": "cả bảng, nên chi phí\ncộng dồn lại.",
+   "beat": 4,
+   "t1": 29.2,
+   "burn": true
+  },
+  {
+   "t0": 29.2,
+   "text": "Nguyên nhân nằm ở\nkế hoạch thực thi.",
+   "beat": 5,
+   "t1": 31.26,
+   "burn": true
+  },
+  {
+   "t0": 31.26,
+   "text": "Lệnh EXPLAIN QUERY PLAN\nbáo SCAN: SQLite phải đi",
+   "beat": 5,
+   "t1": 34.06,
+   "burn": true
+  },
+  {
+   "t0": 34.06,
+   "text": "qua toàn bộ bảng,\nvì cột lọc chưa có index.",
+   "beat": 5,
+   "t1": 36.86,
+   "burn": true
+  },
+  {
+   "t0": 36.86,
+   "text": "Thêm index trên customer_id,\nkế hoạch đổi thành SEARCH:",
+   "beat": 6,
+   "t1": 40.38,
+   "burn": true
+  },
+  {
+   "t0": 40.38,
+   "text": "chỉ duyệt một\ntập con của các dòng.",
+   "beat": 6,
+   "t1": 42.06,
+   "burn": true
+  },
+  {
+   "t0": 42.06,
+   "text": "Ở 1 triệu dòng,\nchỉ còn vài chục bước,",
+   "beat": 6,
+   "t1": 43.52,
+   "burn": true
+  },
+  {
+   "t0": 43.52,
+   "text": "kết quả vẫn y hệt.",
+   "beat": 6,
+   "t1": 45.16,
+   "burn": true
+  },
+  {
+   "t0": 45.16,
+   "text": "Bảng nhỏ thì quét hết\ncũng chấp nhận được.",
+   "beat": 7,
+   "t1": 47.24,
+   "burn": true
+  },
+  {
+   "t0": 47.24,
+   "text": "Chuyện chỉ lộ ra\nkhi dữ liệu lớn dần.",
+   "beat": 7,
+   "t1": 49.54,
+   "burn": true
+  },
+  {
+   "t0": 49.54,
+   "text": "Nhưng index không miễn phí.",
+   "beat": 8,
+   "t1": 51.1,
+   "burn": true
+  },
+  {
+   "t0": 51.1,
+   "text": "Ghi dữ liệu thì index\ncũng phải cập nhật theo.",
+   "beat": 8,
+   "t1": 53.2,
+   "burn": true
+  },
+  {
+   "t0": 53.2,
+   "text": "Và trong lần chạy mô phỏng\ncủa mình, file to hơn.",
+   "beat": 8,
+   "t1": 56.4,
+   "burn": true
+  },
+  {
+   "t0": 56.4,
+   "text": "Và có index chưa\nchắc được dùng.",
+   "beat": 9,
+   "t1": 58.58,
+   "burn": true
+  },
+  {
+   "t0": 58.58,
+   "text": "Ở SQLite, bọc cột trong hàm",
+   "beat": 9,
+   "t1": 60.32,
+   "burn": true
+  },
+  {
+   "t0": 60.32,
+   "text": "lower thì kế hoạch\nquay lại SCAN.",
+   "beat": 9,
+   "t1": 62.24,
+   "burn": true
+  },
+  {
+   "t0": 62.24,
+   "text": "Một cách là tạo\nindex trên chính",
+   "beat": 9,
+   "t1": 63.76,
+   "burn": true
+  },
+  {
+   "t0": 63.76,
+   "text": "lower(email),\nvà kế hoạch trở lại SEARCH.",
+   "beat": 9,
+   "t1": 65.98,
+   "burn": true
+  },
+  {
+   "t0": 65.98,
+   "text": "Gợi ý của mình: query chậm dần\ntheo dữ liệu thì đừng đoán.",
+   "beat": 10,
+   "t1": 69.5,
+   "burn": true
+  },
+  {
+   "t0": 69.5,
+   "text": "Chạy EXPLAIN trước,\nrồi mới chọn index.",
+   "beat": 10,
+   "t1": 71.8,
+   "burn": true
+  },
+  {
+   "t0": 71.8,
+   "text": "Bạn từng gặp query nào như\nvậy chưa? Kể ở bình luận nhé.",
+   "beat": 11,
+   "t1": 75.16,
+   "burn": true
+  },
+  {
+   "t0": 75.2,
+   "t1": 78.6,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 12,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

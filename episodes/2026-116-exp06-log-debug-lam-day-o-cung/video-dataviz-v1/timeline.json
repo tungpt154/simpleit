@@ -1,0 +1,316 @@
+{
+ "dur": 87.78,
+ "K": {
+  "b1_day": 5.82,
+  "b3_bat": 14.32,
+  "b4_4mb": 17.12,
+  "b4_inf": 21.0,
+  "b5_trieu": 22.5,
+  "b5_25": 26.0,
+  "b5_do": 28.68,
+  "b6_enospc": 31.4,
+  "b7_stderr": 38.14,
+  "b7_xong": 41.42,
+  "b8_file": 44.88,
+  "b8_dl": 45.24,
+  "b8_en": 46.28,
+  "b8_gd": 48.94,
+  "b9_prod": 51.38,
+  "b9_xoay": 52.62,
+  "b9_docs": 53.58,
+  "b10_rot": 58.86,
+  "b10_max": 60.68,
+  "b10_backup": 61.44,
+  "b10_bang": 62.96,
+  "b10_xoay": 63.64,
+  "b11_06": 65.94,
+  "b13_matkhau": 72.94,
+  "b13_token": 73.56,
+  "b13_dl": 74.1,
+  "b13_owasp": 75.76,
+  "b13_part": 77.06,
+  "b14_hay": 82.2,
+  "b14_gioihan": 82.6,
+  "beat1": 0.0,
+  "beat1_end": 6.24,
+  "beat2": 6.54,
+  "beat2_end": 10.62,
+  "beat3": 10.92,
+  "beat3_end": 14.6,
+  "beat4": 14.9,
+  "beat4_end": 21.7,
+  "beat5": 22.0,
+  "beat5_end": 29.12,
+  "beat6": 29.42,
+  "beat6_end": 33.82,
+  "beat7": 34.12,
+  "beat7_end": 41.8,
+  "beat8": 42.1,
+  "beat8_end": 49.3,
+  "beat9": 49.6,
+  "beat9_end": 55.84,
+  "beat10": 56.14,
+  "beat10_end": 64.14,
+  "beat11": 64.44,
+  "beat11_end": 68.44,
+  "beat12": 68.74,
+  "beat12_end": 70.98,
+  "beat13": 71.28,
+  "beat13_end": 78.56,
+  "beat14": 78.86,
+  "beat14_end": 83.18,
+  "beat15": 83.78,
+  "beat15_end": 86.58,
+  "dur": 87.78,
+  "end": 87.78
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.9,
+   "text": "Tình huống giả định, mô phỏng.\nMột dịch vụ bật log DEBUG,",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.94,
+   "t1": 6.5,
+   "text": "ghi mọi request vào một file.\nVài tuần sau, ổ đĩa đầy.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 6.54,
+   "t1": 9.32,
+   "text": "Log có các mức. DEBUG là\nmức chi tiết dành cho",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 9.36,
+   "t1": 10.88,
+   "text": "lập trình viên\nchẩn đoán lỗi.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 10.92,
+   "t1": 12.96,
+   "text": "Mặc định logger gốc chỉ\nphát từ WARNING,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 13.0,
+   "t1": 14.86,
+   "text": "nên DEBUG phải có\nngười bật.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 14.9,
+   "t1": 18.88,
+   "text": "Trong mô phỏng, 10000 request\ntạo khoảng 4 MB log DEBUG,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 18.92,
+   "t1": 21.96,
+   "text": "so với 0,76 MB ở INFO.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 22.0,
+   "t1": 25.02,
+   "text": "Giả định 1000000 request\nmỗi ngày, ổ 10 GB:",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 25.06,
+   "t1": 27.12,
+   "text": "log đầy ổ sau khoảng 25 ngày.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 27.16,
+   "t1": 29.38,
+   "text": "Đó là phép tính giả định,\nkhông phải số đo.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 29.42,
+   "t1": 30.82,
+   "text": "Khi ổ hết chỗ, thao tác",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 30.86,
+   "t1": 34.08,
+   "text": "ghi trả lỗi ENOSPC: thiết bị\nkhông còn chỗ.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 34.12,
+   "t1": 36.84,
+   "text": "Nhưng mặc định, Python logging\nkhông làm chương trình sập:",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 36.88,
+   "t1": 39.38,
+   "text": "lỗi ghi log chỉ được in ra\nstderr.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 39.42,
+   "t1": 42.06,
+   "text": "Trong mô phỏng, 10000 request\nvẫn chạy xong.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 42.1,
+   "t1": 44.7,
+   "text": "Dịch vụ hỏng vì các lần ghi\nkhác trên cùng ổ đó,",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 44.74,
+   "t1": 47.86,
+   "text": "như file hay dữ liệu,\ncũng gặp ENOSPC.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 47.9,
+   "t1": 49.56,
+   "text": "Dịch vụ dừng ra sao\nlà giả định.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 49.6,
+   "t1": 51.34,
+   "text": "Gốc vấn đề:\nDEBUG bật ở",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 51.38,
+   "t1": 53.44,
+   "text": "production, file\nkhông xoay vòng.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 53.48,
+   "t1": 56.1,
+   "text": "Theo docs Python, mặc định\nfile lớn vô hạn.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 56.14,
+   "t1": 58.58,
+   "text": "Bài học một: chọn level\nhợp lý.",
+   "beat": 10,
+   "burn": true
+  },
+  {
+   "t0": 58.62,
+   "t1": 60.04,
+   "text": "Hai: dùng\nRotatingFileHandler,",
+   "beat": 10,
+   "burn": true
+  },
+  {
+   "t0": 60.08,
+   "t1": 62.08,
+   "text": "đặt cả maxBytes lẫn\nbackupCount,",
+   "beat": 10,
+   "burn": true
+  },
+  {
+   "t0": 62.12,
+   "t1": 64.4,
+   "text": "vì một trong hai bằng 0\nlà không xoay vòng.",
+   "beat": 10,
+   "burn": true
+  },
+  {
+   "t0": 64.44,
+   "t1": 66.88,
+   "text": "Trong mô phỏng, giữ log\nở khoảng 0,6 MB",
+   "beat": 11,
+   "burn": true
+  },
+  {
+   "t0": 66.92,
+   "t1": 68.7,
+   "text": "thay vì 4 MB.",
+   "beat": 11,
+   "burn": true
+  },
+  {
+   "t0": 68.74,
+   "t1": 71.24,
+   "text": "Ba: nên cảnh báo khi\ndung lượng sắp hết.",
+   "beat": 12,
+   "burn": true
+  },
+  {
+   "t0": 71.28,
+   "t1": 73.82,
+   "text": "Bốn: thường không nên ghi\nthẳng mật khẩu, token",
+   "beat": 13,
+   "burn": true
+  },
+  {
+   "t0": 73.86,
+   "t1": 77.02,
+   "text": "hay dữ liệu cá nhân vào log.\nOWASP ưu tiên đặt log ở",
+   "beat": 13,
+   "burn": true
+  },
+  {
+   "t0": 77.06,
+   "t1": 78.82,
+   "text": "partition tách khỏi\nhệ điều hành.",
+   "beat": 13,
+   "burn": true
+  },
+  {
+   "t0": 78.86,
+   "t1": 82.16,
+   "text": "Log là công cụ chẩn đoán,\nkhông phải thùng rác vô hạn.",
+   "beat": 14,
+   "burn": true
+  },
+  {
+   "t0": 82.2,
+   "t1": 83.74,
+   "text": "Hãy cho nó giới hạn.",
+   "beat": 14,
+   "burn": true
+  },
+  {
+   "t0": 83.78,
+   "t1": 87.18,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 15,
+   "burn": false
+  }
+ ],
+ "sil": [],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

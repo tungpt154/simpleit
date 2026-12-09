@@ -1,0 +1,254 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 86.58,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–7s",
+      "text": "Tình huống giả định, mô phỏng. Một dịch vụ bật log DEBUG, ghi mọi request vào một file. Vài tuần sau, ổ đĩa đầy.",
+      "tts_text": "Tình huống giả định, mô phỏng. Một dịch vụ bật log dee bug, ghi mọi request vào một file. Vài tuần sau, ổ đĩa đầy.",
+      "start": 0.0,
+      "duration": 6.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "mô",
+          "mua"
+        ],
+        [
+          "log dee bug",
+          "lock bí bắc"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "7–12s",
+      "text": "Log có các mức. DEBUG là mức chi tiết dành cho lập trình viên chẩn đoán lỗi.",
+      "tts_text": "Log có các mức. dee bug là mức chi tiết dành cho lập trình viên chẩn đoán lỗi.",
+      "start": 6.54,
+      "duration": 4.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "log",
+          "lock"
+        ],
+        [
+          "dee bug",
+          "debug"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "12–16s",
+      "text": "Mặc định logger gốc chỉ phát từ WARNING, nên DEBUG phải có người bật.",
+      "tts_text": "Mặc định logger gốc chỉ phát từ warning, nên dee bug phải có người bật.",
+      "start": 10.92,
+      "duration": 3.68,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "dee bug",
+          "debug"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "16–21s",
+      "text": "Trong mô phỏng, 10000 request tạo khoảng 4 MB log DEBUG, so với 0,76 MB ở INFO.",
+      "tts_text": "Trong mô phỏng, mười nghìn request tạo khoảng bốn megabyte log dee bug, so với không phẩy bảy mươi sáu megabyte ở INFO.",
+      "start": 14.9,
+      "duration": 6.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "info",
+          "innerapple"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "21–29s",
+      "text": "Giả định 1000000 request mỗi ngày, ổ 10 GB: log đầy ổ sau khoảng 25 ngày. Đó là phép tính giả định, không phải số đo.",
+      "tts_text": "Giả định một triệu request mỗi ngày, ổ mười gigabyte: log đầy ổ sau khoảng hai mươi lăm ngày. Đó là phép tính giả định, không phải số đo.",
+      "start": 22.0,
+      "duration": 7.12,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 6,
+      "planned": "29–33s",
+      "text": "Khi ổ hết chỗ, thao tác ghi trả lỗi ENOSPC: thiết bị không còn chỗ.",
+      "tts_text": "Khi ổ hết chỗ, thao tác ghi trả lỗi E N O S P C: thiết bị không còn chỗ.",
+      "start": 29.42,
+      "duration": 4.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "lỗi e",
+          "lối"
+        ],
+        [
+          "o s p c",
+          "oxvc"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "33–40s",
+      "text": "Nhưng mặc định, Python logging không làm chương trình sập: lỗi ghi log chỉ được in ra stderr. Trong mô phỏng, 10000 request vẫn chạy xong.",
+      "tts_text": "Nhưng mặc định, Python logging không làm chương trình sập: lỗi ghi log chỉ được in ra standard error. Trong mô phỏng, mười nghìn request vẫn chạy xong.",
+      "start": 34.12,
+      "duration": 7.68,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ra",
+          "gia"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "40–47s",
+      "text": "Dịch vụ hỏng vì các lần ghi khác trên cùng ổ đó, như file hay dữ liệu, cũng gặp ENOSPC. Dịch vụ dừng ra sao là giả định.",
+      "tts_text": "Dịch vụ hỏng vì các lần ghi khác trên cùng ổ đó, như file hay dữ liệu, cũng gặp E N O S P C. Dịch vụ dừng ra sao là giả định.",
+      "start": 42.1,
+      "duration": 7.2,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "cùng ổ",
+          "cổ gổ"
+        ],
+        [
+          "e n o s p c",
+          "nosvc"
+        ],
+        [
+          "sao",
+          "sau"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "47–54s",
+      "text": "Gốc vấn đề: DEBUG bật ở production, file không xoay vòng. Theo docs Python, mặc định file lớn vô hạn.",
+      "tts_text": "Gốc vấn đề: dee bug bật ở production, file không xoay vòng. Theo docs Python, mặc định file lớn vô hạn.",
+      "start": 49.6,
+      "duration": 6.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "dee bug",
+          "debug"
+        ],
+        [
+          "python",
+          "payton"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "54–63s",
+      "text": "Bài học một: chọn level hợp lý. Hai: dùng RotatingFileHandler, đặt cả maxBytes lẫn backupCount, vì một trong hai bằng 0 là không xoay vòng.",
+      "tts_text": "Bài học một: chọn level hợp lý. Hai: dùng RotatingFileHandler, đặt cả maxBytes lẫn backupCount, vì một trong hai bằng không là không xoay vòng.",
+      "start": 56.14,
+      "duration": 8.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "rotatingfilehandler",
+          "rotating file handler"
+        ],
+        [
+          "backupcount",
+          "backup count"
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "planned": "63–69s",
+      "text": "Trong mô phỏng, giữ log ở khoảng 0,6 MB thay vì 4 MB.",
+      "tts_text": "Trong mô phỏng, giữ log ở khoảng không phẩy sáu megabyte thay vì bốn megabyte.",
+      "start": 64.44,
+      "duration": 4.0,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "log",
+          "lóc"
+        ]
+      ]
+    },
+    {
+      "beat": 12,
+      "planned": "69–75s",
+      "text": "Ba: nên cảnh báo khi dung lượng sắp hết.",
+      "tts_text": "Ba: nên cảnh báo khi dung lượng sắp hết.",
+      "start": 68.74,
+      "duration": 2.24,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 13,
+      "planned": "75–83s",
+      "text": "Bốn: thường không nên ghi thẳng mật khẩu, token hay dữ liệu cá nhân vào log. OWASP ưu tiên đặt log ở partition tách khỏi hệ điều hành.",
+      "tts_text": "Bốn: thường không nên ghi thẳng mật khẩu, token hay dữ liệu cá nhân vào log. Oh wasp ưu tiên đặt log ở partition tách khỏi hệ điều hành.",
+      "start": 71.28,
+      "duration": 7.28,
+      "seed": 5,
+      "asr_diffs": [
+        [
+          "log oh wasp ưu",
+          "lock owas yếu"
+        ],
+        [
+          "log",
+          "lock"
+        ]
+      ]
+    },
+    {
+      "beat": 14,
+      "planned": "83–88s",
+      "text": "Log là công cụ chẩn đoán, không phải thùng rác vô hạn. Hãy cho nó giới hạn.",
+      "tts_text": "Log là công cụ chẩn đoán, không phải thùng rác vô hạn. Hãy cho nó giới hạn.",
+      "start": 78.86,
+      "duration": 4.32,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "log",
+          "lock"
+        ],
+        [
+          "rác",
+          "giác"
+        ]
+      ]
+    },
+    {
+      "beat": 15,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 83.78,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

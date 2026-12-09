@@ -1,0 +1,158 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 86.52,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–6s",
+      "text": "Chiều thứ Sáu, một đội phát hành bản mới cho mọi người dùng cùng lúc. Rồi cả đội mất luôn cuối tuần.",
+      "tts_text": "Chiều thứ Sáu, một đội phát hành bản mới cho mọi người dùng cùng lúc. Rồi cả đội mất luôn cuối tuần.",
+      "start": 0.0,
+      "duration": 4.96,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "6–10s",
+      "text": "Đây là tình huống giả định, không phải sự cố có thật.",
+      "tts_text": "Đây là tình huống giả định, không phải sự cố có thật.",
+      "start": 5.26,
+      "duration": 2.72,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "10–22s",
+      "text": "Lỗi lan tới toàn bộ người dùng cùng một lúc. Đội muốn quay về bản cũ, nhưng cách quay lại chưa từng được thử. Một thay đổi dữ liệu cũng đã chạy rồi. Và giả định thêm: thứ Sáu, ít người trực.",
+      "tts_text": "Lỗi lan tới toàn bộ người dùng cùng một lúc. Đội muốn quay về bản cũ, nhưng cách quay lại chưa từng được thử. Một thay đổi dữ liệu cũng đã chạy rồi. Và giả định thêm: thứ Sáu, ít người trực.",
+      "start": 8.28,
+      "duration": 9.2,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 4,
+      "planned": "22–34s",
+      "text": "Vậy thủ phạm là thứ Sáu à? Theo mình thì không. Mình không dùng số liệu theo ngày vì chưa có nguồn đáng tin để dẫn.",
+      "tts_text": "Vậy thủ phạm là thứ Sáu à? Theo mình thì không. Mình không dùng số liệu theo ngày vì chưa có nguồn đáng tin để dẫn.",
+      "start": 17.78,
+      "duration": 5.2,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "34–46s",
+      "text": "Theo mình, cái đáng sợ là phát hành một lần cho tất cả, rollback chưa thử, và thay đổi dữ liệu khó đảo ngược. Tài liệu Azure nói: rollback thay đổi database hay schema có thể phức tạp.",
+      "tts_text": "Theo mình, cái đáng sợ là phát hành một lần cho tất cả, rollback chưa thử, và thay đổi dữ liệu khó đảo ngược. Tài liệu Azzer nói: rollback thay đổi database hay schema có thể phức tạp.",
+      "start": 23.28,
+      "duration": 10.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "azzer",
+          "azure"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "46–56s",
+      "text": "Mình chạy mô phỏng thử, với tham số giả định. Phát hành một lần: gần như mọi người dùng dính lỗi. Triển khai dần có kiểm tra: chỉ một phần rất nhỏ. Số cụ thể ở trên hình.",
+      "tts_text": "Mình chạy mô phỏng thử, với tham số giả định. Phát hành một lần: gần như mọi người dùng dính lỗi. Triển khai dần có kiểm tra: chỉ một phần rất nhỏ. Số cụ thể ở trên hình.",
+      "start": 33.58,
+      "duration": 8.96,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "dần",
+          "dân"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "56–66s",
+      "text": "Nếu phát hiện chậm vì ít người trực, rollback xấu đi nhiều. Kiểm tra tự động theo từng bước thì không đổi.",
+      "tts_text": "Nếu phát hiện chậm vì ít người trực, rollback xấu đi nhiều. Kiểm tra tự động theo từng bước thì không đổi.",
+      "start": 42.84,
+      "duration": 5.28,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "planned": "66–74s",
+      "text": "Nhưng lỗi hiếm vẫn lọt qua, nên triển khai dần không phải là bảo đảm.",
+      "tts_text": "Nhưng lỗi hiếm vẫn lọt qua, nên triển khai dần không phải là bảo đảm.",
+      "start": 48.42,
+      "duration": 3.36,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 9,
+      "planned": "74–80s",
+      "text": "Bài học. Một: theo mình, nên thử rollback trước. Và nhớ rollback code khác rollback dữ liệu.",
+      "tts_text": "Bài học. Một: theo mình, nên thử rollback trước. Và nhớ rollback code khác rollback dữ liệu.",
+      "start": 52.08,
+      "duration": 4.8,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 10,
+      "planned": "80–85s",
+      "text": "Hai: kiểm tra sau deploy và theo dõi.",
+      "tts_text": "Hai: kiểm tra sau deploy và theo dõi.",
+      "start": 57.18,
+      "duration": 2.24,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 11,
+      "planned": "85–93s",
+      "text": "Ba: triển khai dần, có thể kèm feature flag. Cờ tắt được tính năng, nhưng theo cách mình hiểu, cờ không tự hoàn lại dữ liệu đã ghi.",
+      "tts_text": "Ba: triển khai dần, có thể kèm feature flag. Cờ tắt được tính năng, nhưng theo cách mình hiểu, cờ không tự hoàn lại dữ liệu đã ghi.",
+      "start": 59.72,
+      "duration": 6.96,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 12,
+      "planned": "93–100s",
+      "text": "Bốn: đổi dữ liệu theo từng bước, expand, migrate rồi contract. Đó là cách áp dụng mình suy ra, tài liệu gốc nói về interface.",
+      "tts_text": "Bốn: đổi dữ liệu theo từng bước, expand, migrate rồi contract. Đó là cách áp dụng mình suy ra, tài liệu gốc nói về interface.",
+      "start": 66.98,
+      "duration": 7.36,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 13,
+      "planned": "100–108s",
+      "text": "Theo mình, không deploy thứ Sáu chỉ là một quy ước, hữu ích như rào chắn tạm khi đội chưa có những thứ trên. Hãy đặt quy tắc theo năng lực đội, không theo ngày.",
+      "tts_text": "Theo mình, không deploy thứ Sáu chỉ là một quy ước, hữu ích như rào chắn tạm khi đội chưa có những thứ trên. Hãy đặt quy tắc theo năng lực đội, không theo ngày.",
+      "start": 74.64,
+      "duration": 8.48,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 14,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 83.72,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+EXP-06 · Một log debug làm đầy ổ cứng — tài sản bên thứ ba
+Font (SIL OFL 1.1): VT323 (video/fonts/, tools/fonts.sh; giấy phép OFL-VT323.txt).
+Âm thanh: tổng hợp bằng code; giọng đọc VieNeu-TTS Hải Đăng (local), có nhãn AI ở cảnh cuối.
+Phong cách: Lemo-Opuscar, style ascii-crt (CRT ASCII Terminal); term.js/crt.js chép từ demo của style (đổi khổ 1080×1920, thêm glyph tiếng Việt), main.js viết mới.

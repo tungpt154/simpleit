@@ -1,0 +1,12 @@
+1 + 5 = 6 truy vấn
+N+1: 6 truy vấn
+JOIN: 1 truy vấn
+IN: 2 truy vấn
+tăng theo N: 5 bài -> 6 truy vấn | 20 bài -> 21 truy vấn
+--- 6 câu SQL thật (N+1) ---
+SELECT id, title, author_id FROM posts
+SELECT name FROM authors WHERE id = 1
+SELECT name FROM authors WHERE id = 2
+SELECT name FROM authors WHERE id = 3
+SELECT name FROM authors WHERE id = 1
+SELECT name FROM authors WHERE id = 2

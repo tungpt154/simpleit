@@ -1,0 +1,299 @@
+{
+ "dur": 72.0,
+ "bpm": 120,
+ "s16": 0.125,
+ "K": {
+  "b1_cong": 0.64,
+  "b1_ketqua": 2.74,
+  "b2_doc": 9.9,
+  "b2_cong": 10.78,
+  "b2_ghi": 11.38,
+  "b3_gio": 19.76,
+  "b3_Adoc": 21.02,
+  "b3_Bdoc": 22.32,
+  "b3_Aghi": 23.08,
+  "b3_Bcong": 24.06,
+  "b3_Bghi": 25.84,
+  "b3_hai": 26.42,
+  "b4_race": 28.74,
+  "b4_cwe": 29.98,
+  "b4_khoang": 37.38,
+  "b5_giu": 42.76,
+  "b5_cho": 44.52,
+  "b5_nha": 45.5,
+  "b5_chay": 46.18,
+  "b5_Bcho": 47.18,
+  "b5_kq2": 47.78,
+  "b6_cach2": 48.78,
+  "b6_giam": 49.48,
+  "b6_db": 52.48,
+  "b6_theo": 58.56,
+  "b6_update1": 55.7,
+  "b6_update2": 57.76,
+  "b7_race": 61.88,
+  "beat1": 0.0,
+  "beat1_end": 7.68,
+  "beat2": 7.98,
+  "beat2_end": 19.34,
+  "beat3": 19.64,
+  "beat3_end": 27.96,
+  "beat4": 28.26,
+  "beat4_end": 40.34,
+  "beat5": 40.64,
+  "beat5_end": 48.48,
+  "beat6": 48.78,
+  "beat6_end": 61.58,
+  "beat7": 61.88,
+  "beat7_end": 65.8,
+  "beat8": 66.4,
+  "beat8_end": 69.2,
+  "b5_A_read": 43.36,
+  "b5_A_add": 43.96,
+  "b5_A_write": 44.66,
+  "b5_B_read": 46.73,
+  "b5_B_add": 47.08,
+  "b5_B_write": 47.78,
+  "b5_B_unlock": 48.08,
+  "poster": 5.2
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "text": "Hai luồng cùng cộng 1\nvào một bộ đếm đang là 0.",
+   "beat": 1,
+   "t1": 2.74,
+   "burn": true
+  },
+  {
+   "t0": 2.74,
+   "text": "Kết quả có thể là 1,\nkhông phải 2.",
+   "beat": 1,
+   "t1": 4.645,
+   "burn": true
+  },
+  {
+   "t0": 4.645,
+   "text": "Đây là ví dụ giả định,\nmô phỏng theo thứ tự các bước.",
+   "beat": 1,
+   "t1": 7.98,
+   "burn": true
+  },
+  {
+   "t0": 7.98,
+   "text": "Phép cộng này có thể\ntách thành ba bước:",
+   "beat": 2,
+   "t1": 10.04,
+   "burn": true
+  },
+  {
+   "t0": 10.04,
+   "text": "đọc giá trị,\ncộng 1, rồi ghi lại.",
+   "beat": 2,
+   "t1": 12.32,
+   "burn": true
+  },
+  {
+   "t0": 12.32,
+   "text": "Tài liệu Python\nliệt kê i = i + 1",
+   "beat": 2,
+   "t1": 14.22,
+   "burn": true
+  },
+  {
+   "t0": 14.22,
+   "text": "là không nguyên tử,\ndù đã có GIL.",
+   "beat": 2,
+   "t1": 16.82,
+   "burn": true
+  },
+  {
+   "t0": 16.82,
+   "text": "Nói chung, Python chỉ chuyển\nluồng giữa các lệnh bytecode.",
+   "beat": 2,
+   "t1": 19.76,
+   "burn": true
+  },
+  {
+   "t0": 19.76,
+   "text": "Giờ xen kẽ. A đọc 0.\nB cũng đọc 0. A ghi 1.",
+   "beat": 3,
+   "t1": 23.92,
+   "burn": true
+  },
+  {
+   "t0": 23.92,
+   "text": "B cộng 1 vào giá trị 0\nđã đọc, rồi cũng ghi 1.",
+   "beat": 3,
+   "t1": 26.42,
+   "burn": true
+  },
+  {
+   "t0": 26.42,
+   "text": "Hai lần cộng,\nkết quả chỉ là 1.",
+   "beat": 3,
+   "t1": 28.26,
+   "burn": true
+  },
+  {
+   "t0": 28.26,
+   "text": "Đây là race condition.\nTheo CWE-362,",
+   "beat": 4,
+   "t1": 32.1,
+   "burn": true
+  },
+  {
+   "t0": 32.1,
+   "text": "kết quả phụ thuộc\nthứ tự các luồng",
+   "beat": 4,
+   "t1": 33.62,
+   "burn": true
+  },
+  {
+   "t0": 33.62,
+   "text": "xen kẽ: đoạn mã cần\ntruy cập độc quyền",
+   "beat": 4,
+   "t1": 35.52,
+   "burn": true
+  },
+  {
+   "t0": 35.52,
+   "text": "vào dữ liệu dùng chung,\nnhưng có khoảng thời gian",
+   "beat": 4,
+   "t1": 37.9,
+   "burn": true
+  },
+  {
+   "t0": 37.9,
+   "text": "đoạn mã khác chạy cùng\nlúc và sửa được nó.",
+   "beat": 4,
+   "t1": 40.64,
+   "burn": true
+  },
+  {
+   "t0": 40.64,
+   "text": "Cách thứ nhất là khoá. Khi một\nluồng đã giữ threading.Lock,",
+   "beat": 5,
+   "t1": 43.58,
+   "burn": true
+  },
+  {
+   "t0": 43.58,
+   "text": "luồng khác muốn lấy phải\nchờ đến khi khoá được nhả.",
+   "beat": 5,
+   "t1": 46.18,
+   "burn": true
+  },
+  {
+   "t0": 46.18,
+   "text": "Chạy lại lịch cũ:\nB chờ A xong, kết quả là 2.",
+   "beat": 5,
+   "t1": 48.78,
+   "burn": true
+  },
+  {
+   "t0": 48.78,
+   "text": "Cách thứ hai là bớt dùng\nchung dữ liệu, như CWE khuyên.",
+   "beat": 6,
+   "t1": 51.66,
+   "burn": true
+  },
+  {
+   "t0": 51.66,
+   "text": "Với cơ sở dữ liệu, PostgreSQL",
+   "beat": 6,
+   "t1": 54.5,
+   "burn": true
+  },
+  {
+   "t0": 54.5,
+   "text": "ở mức Read Committed\nbắt UPDATE thứ hai",
+   "beat": 6,
+   "t1": 56.44,
+   "burn": true
+  },
+  {
+   "t0": 56.44,
+   "text": "trên cùng một hàng\nchờ UPDATE đầu xong.",
+   "beat": 6,
+   "t1": 58.151,
+   "burn": true
+  },
+  {
+   "t0": 58.151,
+   "text": "Theo mình, nếu làm được,",
+   "beat": 6,
+   "t1": 59.74,
+   "burn": true
+  },
+  {
+   "t0": 59.74,
+   "text": "hãy gộp đọc và ghi\nthành một lệnh UPDATE.",
+   "beat": 6,
+   "t1": 61.88,
+   "burn": true
+  },
+  {
+   "t0": 61.88,
+   "text": "Race có thể khó bắt khi\nkhoảng thời gian hẹp.",
+   "beat": 7,
+   "t1": 64.54,
+   "burn": true
+  },
+  {
+   "t0": 64.54,
+   "text": "Video này chỉ mô phỏng.",
+   "beat": 7,
+   "t1": 66.34,
+   "burn": true
+  },
+  {
+   "t0": 66.4,
+   "t1": 69.8,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 8,
+   "burn": true
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+ "code": [
+  "tmp = shared[\"counter\"]",
+  "tmp = tmp + 1",
+  "shared[\"counter\"] = tmp"
+ ],
+ "expected": 2,
+ "steps": {
+  "serial": [
+   "A read 0",
+   "A add 1",
+   "A write 1",
+   "B read 1",
+   "B add 2",
+   "B write 2"
+  ],
+  "interleaved": [
+   "A read 0",
+   "B read 0",
+   "A add 1",
+   "A write 1",
+   "B add 1",
+   "B write 1"
+  ],
+  "locked": [
+   "A lock",
+   "A read 0",
+   "A add 1",
+   "A write 1",
+   "A unlock",
+   "B lock",
+   "B read 1",
+   "B add 2",
+   "B write 2",
+   "B unlock"
+  ]
+ },
+ "results": {
+  "serial": 2,
+  "interleaved": 1,
+  "locked": 2
+ }
+}

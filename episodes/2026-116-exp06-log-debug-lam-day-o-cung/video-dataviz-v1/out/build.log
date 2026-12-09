@@ -1,0 +1,48 @@
+events 197 dur 87.78 → /Users/tungpt/Workspace/simple-it/anthon/episodes/2026-116-exp06-log-debug-lam-day-o-cung/video/events.json
+rms vo/music/foley dB -22.8 -27.7 -21.5 peak 0.6938513517379761
+đã kiểm 881 khung
+SẠCH: không chữ ra ngoài vùng, không chồng/chạm (< 12 px), không chữ < 30 px
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-116-exp06-log-debug-lam-day-o-cung/exports/subtitles_vi.srt 35 cues
+w1 0/703  1s
+w0 0/703  2s
+w2 0/701  2s
+w1 60/703  3s
+w0 60/703  4s
+w2 60/701  4s
+w1 120/703  6s
+w0 120/703  7s
+w2 120/701  7s
+w1 180/703  8s
+w0 180/703  9s
+w2 180/701  9s
+w1 240/703  11s
+w0 240/703  12s
+w2 240/701  12s
+w1 300/703  14s
+w0 300/703  14s
+w2 300/701  14s
+w1 360/703  16s
+w0 360/703  17s
+w2 360/701  17s
+w1 420/703  19s
+w0 420/703  19s
+w2 420/701  19s
+w1 480/703  21s
+w0 480/703  22s
+w2 480/701  22s
+w1 540/703  23s
+w0 540/703  24s
+w2 540/701  24s
+w1 600/703  26s
+w0 600/703  27s
+w2 600/701  27s
+w1 660/703  28s
+w0 660/703  29s
+w2 660/701  30s
+done /Users/tungpt/Workspace/simple-it/anthon/episodes/2026-116-exp06-log-debug-lam-day-o-cung/video/out/video.mp4 2107 frames 32s
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-116-exp06-log-debug-lam-day-o-cung/video/out/mux_tam.mp4
+    I:         -14.1 LUFS
+    LRA:         1.5 LU
+    Peak:       -1.4 dBFS
+mix.wav trước: -19.77 LUFS, -3.17 dBTP -> chuẩn hoá một lần, AAC một lần
+/Users/tungpt/Workspace/simple-it/anthon/episodes/2026-116-exp06-log-debug-lam-day-o-cung/video/out/still/po_4.8.jpg 76ms

@@ -1,0 +1,7 @@
+EXP-05 · Một cache key sai khiến người dùng thấy nhầm dữ liệu — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; tools/fonts.sh tải từ google/fonts, không commit): Noto Sans, IBM Plex Mono (Source Serif 4 Italic được nạp nhưng không vẽ); giấy phép ở fonts/.
+Nhạc (sample CC0 1.0 của thư viện Lemo-Opuscar; chi tiết out/instruments.txt): contrabass, cello, vibraphone.
+Âm thanh khác: foley tổng hợp bằng code (core/audio/sfx.py + video/mix.py).
+Giọng đọc: VieNeu-TTS, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: research/code/onscreen_exp05.py (assert) → video/onscreen.json. Dữ liệu giả (alice, bob, example.com).
+Phong cách: Lemo-Opuscar, style visual-investigation; engine.js và film.js viết cho khổ dọc, không dùng footage/ảnh.

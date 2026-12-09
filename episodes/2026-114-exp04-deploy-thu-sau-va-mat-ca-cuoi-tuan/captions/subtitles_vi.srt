@@ -1,0 +1,189 @@
+1
+00:00:00,000 --> 00:00:02,400
+Chiều thứ Sáu, một đội
+phát hành bản mới cho mọi
+
+2
+00:00:02,400 --> 00:00:05,260
+người dùng cùng lúc. Rồi
+cả đội mất luôn cuối tuần.
+
+3
+00:00:05,260 --> 00:00:08,280
+Đây là tình huống giả định,
+không phải sự cố có thật.
+
+4
+00:00:08,280 --> 00:00:10,640
+Lỗi lan tới toàn bộ
+người dùng cùng một lúc.
+
+5
+00:00:10,640 --> 00:00:12,066
+Đội muốn quay về bản cũ,
+
+6
+00:00:12,066 --> 00:00:13,756
+nhưng cách quay lại
+chưa từng được thử.
+
+7
+00:00:13,756 --> 00:00:15,780
+Một thay đổi dữ liệu
+cũng đã chạy rồi.
+
+8
+00:00:15,780 --> 00:00:17,780
+Và giả định thêm:
+thứ Sáu, ít người trực.
+
+9
+00:00:17,780 --> 00:00:20,400
+Vậy thủ phạm là thứ Sáu
+à? Theo mình thì không.
+
+10
+00:00:20,400 --> 00:00:21,600
+Mình không dùng
+số liệu theo ngày
+
+11
+00:00:21,600 --> 00:00:23,280
+vì chưa có nguồn
+đáng tin để dẫn.
+
+12
+00:00:23,280 --> 00:00:25,060
+Theo mình,
+cái đáng sợ là phát hành
+
+13
+00:00:25,060 --> 00:00:27,380
+một lần cho tất cả,
+rollback chưa thử,
+
+14
+00:00:27,380 --> 00:00:29,620
+và thay đổi dữ liệu
+khó đảo ngược.
+
+15
+00:00:29,620 --> 00:00:31,180
+Tài liệu Azure nói:
+rollback thay đổi
+
+16
+00:00:31,180 --> 00:00:33,580
+database hay schema
+có thể phức tạp.
+
+17
+00:00:33,580 --> 00:00:36,260
+Mình chạy mô phỏng thử,
+với tham số giả định.
+
+18
+00:00:36,260 --> 00:00:38,840
+Phát hành một lần: gần như
+mọi người dùng dính lỗi.
+
+19
+00:00:38,840 --> 00:00:40,540
+Triển khai dần có
+kiểm tra: chỉ một phần
+
+20
+00:00:40,540 --> 00:00:42,840
+rất nhỏ. Số cụ
+thể ở trên hình.
+
+21
+00:00:42,840 --> 00:00:44,700
+Nếu phát hiện chậm
+vì ít người trực,
+
+22
+00:00:44,700 --> 00:00:46,280
+rollback xấu đi nhiều.
+
+23
+00:00:46,280 --> 00:00:48,420
+Kiểm tra tự động theo
+từng bước thì không đổi.
+
+24
+00:00:48,420 --> 00:00:49,800
+Nhưng lỗi hiếm vẫn lọt qua,
+
+25
+00:00:49,800 --> 00:00:52,080
+nên triển khai dần
+không phải là bảo đảm.
+
+26
+00:00:52,080 --> 00:00:54,520
+Bài học. Một: theo mình,
+nên thử rollback trước.
+
+27
+00:00:54,520 --> 00:00:57,180
+Và nhớ rollback code
+khác rollback dữ liệu.
+
+28
+00:00:57,180 --> 00:00:59,780
+Hai: kiểm tra sau
+deploy và theo dõi.
+
+29
+00:00:59,780 --> 00:01:02,620
+Ba: triển khai dần,
+có thể kèm feature flag.
+
+30
+00:01:02,620 --> 00:01:04,840
+Cờ tắt được tính năng,
+nhưng theo cách mình hiểu,
+
+31
+00:01:04,840 --> 00:01:06,980
+cờ không tự hoàn
+lại dữ liệu đã ghi.
+
+32
+00:01:06,980 --> 00:01:09,000
+Bốn: đổi dữ liệu
+theo từng bước,
+
+33
+00:01:09,000 --> 00:01:11,240
+expand, migrate rồi contract.
+
+34
+00:01:11,240 --> 00:01:12,760
+Đó là cách áp dụng
+mình suy ra,
+
+35
+00:01:12,760 --> 00:01:14,640
+tài liệu gốc nói về interface.
+
+36
+00:01:14,640 --> 00:01:17,740
+Theo mình, không deploy
+thứ Sáu chỉ là một quy ước,
+
+37
+00:01:17,740 --> 00:01:20,820
+hữu ích như rào chắn tạm khi
+đội chưa có những thứ trên.
+
+38
+00:01:20,820 --> 00:01:23,560
+Hãy đặt quy tắc theo
+năng lực đội, không theo ngày.
+
+39
+00:01:23,720 --> 00:01:27,120
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

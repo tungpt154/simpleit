@@ -1,0 +1,24 @@
+term	tts	status	note
+API	API	ear?	en_check lần 2 (2026-12-10): "API" thô PASS ("A P I","A-P-I","A.P.I." FAIL; "ay pee eye" PASS nhưng là phiên âm). Render với --local-wins để dòng này thắng từ điển chung ("ây-pi-ai", fixed)
+database	database	ear?	en_check PASS
+code	code	ear?	en_check 2026-12-10: "code" PASS (cả "coed", "cod"); ASR tiếng Việt nghe "Cốt Ngây Thơ" ở nhịp 1 là sai lệch của Whisper-vi, không render lại; người nghe kiểm. 
+N+1	N cộng 1	ear?	en_check: "N+1"/"N cộng 1" nghe ra "N1" (PASS theo chuẩn hoá); "N plus one" FAIL. "cộng" là tiếng Việt, có chủ ý
+query	query	ear?	en_check PASS
+SQLAlchemy	SQLAlchemy	ear?	en_check lần 2: "SQLAlchemy" PASS, "SQL alchemy" PASS; "sequel alchemy", "S Q L Alchemy" FAIL; giữ nguyên chữ
+SQL	SQL	ear?	đã đạt ở SEC-02
+Django	Django	ear?	en_check PASS ("Django" và "jango" đều ra Django)
+JOIN	JOIN	ear?	en_check PASS
+IN	IN	ear?	en_check PASS "IN"; "in" bị nghe lẫn với "silence in" nên giữ chữ hoa; người nghe kiểm có ra "in" không
+select_related	select related	ear?	en_check PASS
+prefetch_related	prefetch related	ear?	en_check PASS
+joinedload	joined load	ear?	en_check lần 2: mọi biến thể FAIL theo chuẩn hoá chặt (joinedload, join load, joined load, join ed load, joined-load đều nghe ra "JoinLoad"/"Joint Load"); giữ "joined load" (gần nhất, ASR nghe JoinLoad); ĐẦU danh sách nghe
+selectinload	selectinload	ear?	en_check lần 2: "selectinload" PASS, "select-in-load" PASS, "select in load" FAIL; giữ nguyên chữ
+profile	profile	ear?	en_check PASS
+sqlite3	S Q Lite three	ear?	en_check: "sqlite3" FAIL (Excalibur); "S Q Lite three" PASS
+set_trace_callback	set trace callback	ear?	en_check PASS; dạng gạch dưới FAIL
+5	năm	-	số
+6	sáu	-	số
+1	một	-	số
+2	hai	-	số
+20	hai mươi	-	số (chỉ trên hình)
+21	hai mươi mốt	-	số (chỉ trên hình)

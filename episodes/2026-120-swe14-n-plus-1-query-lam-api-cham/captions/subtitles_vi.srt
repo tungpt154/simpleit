@@ -1,0 +1,141 @@
+1
+00:00:00,000 --> 00:00:03,240
+API trả về 5 bài viết, mỗi bài
+kèm tên tác giả.
+
+2
+00:00:03,280 --> 00:00:05,300
+Trong ví dụ giả định này, code
+ngây thơ sẽ chạy
+
+3
+00:00:05,340 --> 00:00:07,680
+bao nhiêu truy vấn?
+Câu trả lời là 6.
+
+4
+00:00:07,980 --> 00:00:10,700
+Trước hết, một truy vấn lấy
+danh sách 5 bài.
+
+5
+00:00:10,740 --> 00:00:14,140
+Sau đó, với mỗi bài, code lại
+hỏi database tên tác giả.
+
+6
+00:00:14,180 --> 00:00:16,380
+Tổng cộng là 1 cộng 5,
+tức 6 truy vấn.
+
+7
+00:00:16,680 --> 00:00:20,320
+Đây là N+1 query.
+Lấy N bản ghi bằng 1 truy vấn,
+
+8
+00:00:20,360 --> 00:00:23,160
+rồi mỗi bản ghi thêm
+1 truy vấn nữa, tổng là N+1.
+
+9
+00:00:23,200 --> 00:00:25,800
+Tài liệu SQLAlchemy mô tả
+đúng như vậy.
+
+10
+00:00:26,100 --> 00:00:28,600
+Vì sao đáng ngại? Danh sách
+dài ra thì số truy vấn
+
+11
+00:00:28,640 --> 00:00:31,820
+tăng theo. Tài liệu Django
+nói, truy cập database
+
+12
+00:00:31,860 --> 00:00:34,280
+nhiều lần cho cùng một tập dữ
+liệu thường kém hiệu quả hơn
+
+13
+00:00:34,320 --> 00:00:36,180
+lấy một lần, nhất là
+trong vòng lặp.
+
+14
+00:00:36,480 --> 00:00:38,000
+Cách giảm thứ nhất là JOIN.
+
+15
+00:00:38,040 --> 00:00:39,980
+Gộp bảng tác giả
+vào cùng truy vấn,
+
+16
+00:00:40,020 --> 00:00:43,020
+chỉ còn 1 truy vấn. Cách thứ
+hai là truy vấn theo lô:
+
+17
+00:00:43,060 --> 00:00:45,420
+1 truy vấn lấy bài viết,
+1 truy vấn dùng IN lấy
+
+18
+00:00:45,460 --> 00:00:47,520
+các tác giả cần thiết,
+tổng là 2.
+
+19
+00:00:47,820 --> 00:00:50,560
+Django có select_related cho
+JOIN và
+
+20
+00:00:50,600 --> 00:00:53,160
+prefetch_related cho IN.
+
+21
+00:00:53,200 --> 00:00:55,640
+SQLAlchemy có joinedload
+và selectinload.
+
+22
+00:00:55,680 --> 00:00:58,220
+Đổi lại, JOIN qua quan hệ
+một-nhiều có thể làm kết quả
+
+23
+00:00:58,260 --> 00:01:00,280
+phình ra, và IN quá dài cũng
+có thể
+
+24
+00:01:00,320 --> 00:01:02,780
+gây vấn đề riêng. Hãy profile
+trước khi chọn.
+
+25
+00:01:03,080 --> 00:01:05,820
+Làm sao phát hiện? Theo mình,
+nên đếm số truy vấn
+
+26
+00:01:05,860 --> 00:01:07,800
+thật mỗi lần xử lý
+một yêu cầu.
+
+27
+00:01:07,840 --> 00:01:10,580
+Trong ví dụ này, sqlite3 có
+set_trace_callback
+
+28
+00:01:10,620 --> 00:01:12,200
+để đếm từng câu SQL.
+
+29
+00:01:12,800 --> 00:01:16,200
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

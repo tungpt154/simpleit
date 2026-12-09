@@ -1,0 +1,13 @@
+# Từ điển riêng EXP-04: cột VO giữ chữ Latin; TTS đọc theo cột tts. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+deploy	deploy	ear?	en_check 2026-12-09 PASS (Hải Đăng, Whisper-en), giữ nguyên chữ
+rollback	rollback	ear?	en_check 2026-12-09 PASS (Hải Đăng, Whisper-en), giữ nguyên chữ
+database	database	ear?	en_check 2026-12-09 PASS (Hải Đăng, Whisper-en), giữ nguyên chữ
+schema	schema	ear?	en_check 2026-12-09 PASS (Hải Đăng, Whisper-en), giữ nguyên chữ
+feature flag	feature flag	ear?	en_check 2026-12-09 PASS (Hải Đăng, Whisper-en), giữ nguyên chữ
+expand	expand	ear?	en_check 2026-12-09 PASS (Hải Đăng, Whisper-en), giữ nguyên chữ
+contract	contract	ear?	en_check 2026-12-09 PASS (Hải Đăng, Whisper-en), giữ nguyên chữ
+code	code	ear?	en_check 2026-12-09 PASS (Hải Đăng, Whisper-en), giữ nguyên chữ
+Azure	Azzer	ear?	en_check 2026-12-09: chữ gốc 'Azure' chủ kênh nghe sai (cần /ˈæʒər/ 'át-zơ'); 'Azhur' bị loại (ASR trong câu nghe 'Asher' /ʃ/); 'Azzer' trong câu thật: ASR-vi nghe 'Azure' 2/2 hạt giống; chưa nghe
+migrate	migrate	ear?	en_check 2026-12-09 PASS (carrier 'expand, migrate, contract'), giữ nguyên chữ
+interface	interface	ear?	en_check 2026-12-09 PASS 4/4 biến thể kể cả chữ gốc, giữ nguyên chữ

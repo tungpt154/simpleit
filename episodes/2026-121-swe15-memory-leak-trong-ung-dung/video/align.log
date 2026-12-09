@@ -1,0 +1,10 @@
+1 Có cabbage collector mà bộ nhớ vẫn tăng mãi, xem ví dụ giả định này nha.
+2 Giả sử một dịch vụ lưu hồ sơ người dùng và một DICT toàn cục, mỗi người dùng mới thêm một mục và không có đoạn nào xóa.
+3 Gap bit cái lầy tơ chỉ thu hồi object không còn truy cập được, object nằm trong DICT toàn cục vẫn truy cập được nên nó không bị thu hồi.
+4 Ta chạy thử, sau 1 .000 người dùng khác nhau, cache có 1 .000 mục, gọi gc .collect vẫn 1 .000 mục thêm lên 2 .000 người dùng cache có 2 .000 mục.
+5 Bộ thu gom không biết bạn còn cần mục đó hay không, nó chỉ biết mục đó còn truy cập được.
+6 Muốn tìm chỗ tăng, trục hai snapshots bằng Trace My Lock trước và sau rồi so sánh. Trong demo, cache không giới hạn tăng nhiều hơn hẳn cache có giới hạn.
+7 Khách sửa là giới hạn kích thước. Với LR Ucash, đặt max size bằng 128, cache chỉ giữ tối đa 128 mục gần nhất. Chạy 2000 người dùng, cache vẫn dừng ở 128.
+8 Theo mình, cache nào cũng nên có giới hạn hoặc cách xóa rõ ràng. Còn theo mình, bộ nhớ tăng mà dữ liệu đó thật sự cần thì chưa chắc là lĩ.
+9 Tóm lại, Leak khi có garbage collector là object không cần nữa nhưng vẫn còn được tham chiếu.
+10 Follow kênh và ấn thích để không bỏ lỡ video mới.

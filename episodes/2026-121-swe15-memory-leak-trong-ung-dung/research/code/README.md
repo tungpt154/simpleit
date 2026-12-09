@@ -1,0 +1,1 @@
+Python 3.9.6 (macOS), thư viện chuẩn. Chạy `python3 -B verify.py`, `python3 -B demo.py`, `python3 -B onscreen_leak.py` trong thư mục này. Ví dụ là GIẢ ĐỊNH (cache hồ sơ theo user_id). Assert chỉ so sánh tương đối, không dùng số byte tuyệt đối. output.txt, onscreen_output.txt là kết quả lần chạy.

@@ -1,0 +1,131 @@
+1
+00:00:00,000 --> 00:00:02,410
+Cùng một chuỗi event,
+debounce chạy 2 lần,
+
+2
+00:00:02,410 --> 00:00:04,210
+còn throttle chạy
+4 lần. Vì sao?
+
+3
+00:00:04,210 --> 00:00:06,010
+Xem ví dụ giả định này nhé.
+
+4
+00:00:06,060 --> 00:00:09,260
+Giả định có 13 event,
+cách nhau 100 mili giây.
+
+5
+00:00:09,260 --> 00:00:11,700
+Rồi im lặng một lúc,
+và thêm 2 event nữa.
+
+6
+00:00:11,700 --> 00:00:14,070
+Cả hai cách đều dùng
+khoảng chờ 500 mili giây.
+
+7
+00:00:14,560 --> 00:00:16,740
+Debounce gộp các lần
+gọi sát nhau thành một.
+
+8
+00:00:16,740 --> 00:00:18,580
+Nó chờ đến khi
+event ngừng đến.
+
+9
+00:00:18,580 --> 00:00:20,690
+Mỗi event mới làm
+đồng hồ đếm lại từ đầu.
+
+10
+00:00:20,740 --> 00:00:22,547
+Event cuối của đợt đầu ở 1200.
+
+11
+00:00:22,547 --> 00:00:27,280
+Yên lặng đủ 500 mili giây,
+debounce mới chạy, ở 1700.
+
+12
+00:00:27,280 --> 00:00:29,150
+Đợt sau chạy ở 3600.
+
+13
+00:00:29,300 --> 00:00:31,770
+Throttle thì khác.
+Event vẫn đến liên tục,
+
+14
+00:00:31,770 --> 00:00:33,570
+nhưng nó chỉ cho
+chạy tối đa một lần
+
+15
+00:00:33,570 --> 00:00:35,370
+trong mỗi khoảng
+500 mili giây.
+
+16
+00:00:35,420 --> 00:00:37,960
+Trong mô phỏng này,
+nó chạy ngay ở event đầu tiên:
+
+17
+00:00:37,960 --> 00:00:41,030
+0, 500 và 1000.
+Đợt sau chạy ở 3000.
+
+18
+00:00:41,080 --> 00:00:43,800
+Theo tài liệu MDN,
+ô tìm kiếm là ví dụ điển hình
+
+19
+00:00:43,800 --> 00:00:46,610
+của debounce: chờ người dùng
+dừng gõ rồi mới xử lý.
+
+20
+00:00:46,660 --> 00:00:49,470
+Còn sự kiện scroll là ví dụ
+điển hình của throttle.
+
+21
+00:00:49,520 --> 00:00:51,320
+Lưu ý, đây là
+mô hình đơn giản:
+
+22
+00:00:51,320 --> 00:00:54,620
+debounce chỉ chạy ở cuối đợt,
+throttle chỉ chạy ở đầu.
+
+23
+00:00:54,620 --> 00:00:57,520
+Lodash cho chọn chạy ở đầu,
+ở cuối, hoặc cả hai,
+
+24
+00:00:57,520 --> 00:00:59,530
+nên kết quả thư viện
+thật có thể khác.
+
+25
+00:00:59,580 --> 00:01:02,180
+Tóm lại: debounce chờ
+yên lặng rồi chạy một lần.
+
+26
+00:01:02,180 --> 00:01:04,660
+Throttle chạy đều,
+tối đa một lần mỗi khoảng.
+
+27
+00:01:04,660 --> 00:01:07,190
+Chọn cái nào là tuỳ bạn
+cần phản hồi vào lúc nào.

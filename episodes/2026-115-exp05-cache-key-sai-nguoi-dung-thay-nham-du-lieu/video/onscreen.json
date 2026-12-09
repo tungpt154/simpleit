@@ -1,0 +1,52 @@
+{
+ "hook": [
+  "alice request /profile -> Alice",
+  "bob request /profile -> Alice"
+ ],
+ "badLog": [
+  {
+   "s": "alice -> Alice OK",
+   "bad": false
+  },
+  {
+   "s": "bob -> Alice SAI",
+   "bad": true
+  },
+  {
+   "s": "alice -> Alice OK",
+   "bad": false
+  },
+  {
+   "s": "bob -> Alice SAI",
+   "bad": true
+  }
+ ],
+ "goodLog": [
+  {
+   "s": "alice -> Alice OK",
+   "bad": false
+  },
+  {
+   "s": "bob -> Bob OK",
+   "bad": false
+  },
+  {
+   "s": "alice -> Alice OK",
+   "bad": false
+  },
+  {
+   "s": "bob -> Bob OK",
+   "bad": false
+  }
+ ],
+ "counts": "2 mục · 2 lần đọc DB · 0 lần sai",
+ "badHead": "4 lần gọi: 2 lần SAI",
+ "badCache": "1 mục cache",
+ "badDb": "1 lần đọc DB",
+ "code": [
+  "# key SAI",
+  "lambda path, uid: path",
+  "# key DUNG",
+  "lambda path, uid: (path, uid)"
+ ]
+}

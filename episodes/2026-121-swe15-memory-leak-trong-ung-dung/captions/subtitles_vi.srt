@@ -1,0 +1,137 @@
+1
+00:00:00,000 --> 00:00:02,740
+Có garbage collector
+mà bộ nhớ vẫn tăng mãi?
+
+2
+00:00:02,780 --> 00:00:04,280
+Xem ví dụ giả định này nhé.
+
+3
+00:00:04,300 --> 00:00:06,040
+Giả sử một dịch vụ lưu
+hồ sơ người dùng
+
+4
+00:00:06,080 --> 00:00:08,020
+vào một dict toàn cục.
+
+5
+00:00:08,060 --> 00:00:11,120
+Mỗi người dùng mới thêm một
+mục, và không có đoạn nào xoá.
+
+6
+00:00:11,160 --> 00:00:12,940
+Garbage collector chỉ
+thu hồi object
+
+7
+00:00:12,980 --> 00:00:14,480
+không còn truy cập được.
+
+8
+00:00:14,500 --> 00:00:16,400
+Object nằm trong dict toàn cục
+
+9
+00:00:16,440 --> 00:00:18,940
+vẫn truy cập được, nên nó
+không bị thu hồi.
+
+10
+00:00:18,980 --> 00:00:21,460
+Ta chạy thử. Sau 1000 người
+dùng khác nhau,
+
+11
+00:00:21,500 --> 00:00:23,900
+cache có 1000 mục. Gọi
+gc.collect,
+
+12
+00:00:23,940 --> 00:00:25,480
+vẫn 1000 mục. Thêm lên 2000
+
+13
+00:00:25,520 --> 00:00:27,080
+người dùng, cache có 2000 mục.
+
+14
+00:00:27,120 --> 00:00:29,860
+Bộ thu gom không biết bạn còn
+cần mục đó hay không.
+
+15
+00:00:29,900 --> 00:00:31,860
+Nó chỉ biết mục đó còn
+truy cập được.
+
+16
+00:00:31,900 --> 00:00:34,960
+Muốn tìm chỗ tăng, chụp hai
+snapshot bằng tracemalloc,
+
+17
+00:00:35,000 --> 00:00:37,200
+trước và sau, rồi so sánh.
+
+18
+00:00:37,240 --> 00:00:38,740
+Trong demo, cache không
+giới hạn tăng
+
+19
+00:00:38,780 --> 00:00:40,480
+nhiều hơn hẳn cache có
+giới hạn.
+
+20
+00:00:40,520 --> 00:00:42,360
+Cách sửa là giới hạn
+kích thước.
+
+21
+00:00:42,400 --> 00:00:45,540
+Với lru_cache, đặt maxsize
+bằng 128,
+
+22
+00:00:45,580 --> 00:00:48,300
+cache chỉ giữ tối đa 128
+mục gần nhất.
+
+23
+00:00:48,340 --> 00:00:51,340
+Chạy 2000 người dùng, cache
+vẫn dừng ở 128.
+
+24
+00:00:51,380 --> 00:00:53,600
+Theo mình, cache nào cũng
+nên có giới hạn hoặc
+
+25
+00:00:53,640 --> 00:00:56,100
+cách xoá rõ ràng. Còn theo
+mình, bộ nhớ
+
+26
+00:00:56,140 --> 00:00:58,840
+tăng mà dữ liệu đó thật sự
+cần thì chưa chắc là leak.
+
+27
+00:00:58,880 --> 00:01:01,540
+Tóm lại, leak khi có
+garbage collector là object
+
+28
+00:01:01,580 --> 00:01:04,160
+không cần nữa nhưng vẫn còn
+được tham chiếu.
+
+29
+00:01:04,200 --> 00:01:07,600
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

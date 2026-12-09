@@ -1,0 +1,296 @@
+{
+ "outroWords": [
+  64.3,
+  64.58,
+  64.88,
+  65.0,
+  65.14,
+  65.4,
+  65.7,
+  65.94,
+  66.1,
+  66.28,
+  66.58
+ ],
+ "dur": 68.14,
+ "K": {
+  "b2_dict": 6.5,
+  "b2_moi": 8.06,
+  "b2_xoa": 10.34,
+  "b3_thu": 12.4,
+  "b3_obj": 14.5,
+  "b3_dict": 15.2,
+  "b3_giu": 16.44,
+  "b4_1a": 20.16,
+  "b4_gc": 22.76,
+  "b4_1b": 24.16,
+  "b4_2k": 25.2,
+  "b5_can": 28.56,
+  "b5_ne": 30.0,
+  "b6_tm": 34.26,
+  "b6_truoc": 35.0,
+  "b6_sau": 35.66,
+  "b6_cmp": 36.08,
+  "b6_dem": 37.24,
+  "b7_max": 43.8,
+  "b7_run": 45.58,
+  "b7_2k": 48.54,
+  "b8_theo": 51.38,
+  "b8_theo2": 54.98,
+  "b9_leak": 59.78,
+  "b9_nc": 61.58,
+  "b9_nhung": 62.18,
+  "b9_van": 62.56,
+  "b9_eq": 63.04,
+  "beat1": 0.0,
+  "beat1_end": 4.0,
+  "beat2": 4.3,
+  "beat2_end": 10.86,
+  "beat3": 11.16,
+  "beat3_end": 18.68,
+  "beat4": 18.98,
+  "beat4_end": 26.82,
+  "beat5": 27.12,
+  "beat5_end": 31.6,
+  "beat6": 31.9,
+  "beat6_end": 40.22,
+  "beat7": 40.52,
+  "beat7_end": 51.08,
+  "beat8": 51.38,
+  "beat8_end": 58.58,
+  "beat9": 58.88,
+  "beat9_end": 63.6,
+  "beat10": 64.2,
+  "beat10_end": 67.0,
+  "trio0": 64.52,
+  "tts0": 66.22,
+  "pull0": 66.32,
+  "pull1": 68.02,
+  "H1_0": 4.0,
+  "H1_1": 4.46,
+  "H2_0": 10.86,
+  "H2_1": 11.32,
+  "H3_0": 18.68,
+  "H3_1": 19.14,
+  "H4_0": 26.82,
+  "H4_1": 27.28,
+  "H5_0": 31.6,
+  "H5_1": 32.06,
+  "H6_0": 40.22,
+  "H6_1": 40.68,
+  "H7_0": 51.08,
+  "H7_1": 51.54,
+  "H8_0": 58.58,
+  "H8_1": 59.04,
+  "H9_0": 63.9,
+  "H9_1": 64.36,
+  "dur": 68.14,
+  "end": 68.14
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.74,
+   "text": "Có garbage collector\nmà bộ nhớ vẫn tăng mãi?",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.78,
+   "t1": 4.28,
+   "text": "Xem ví dụ giả định này nhé.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 4.3,
+   "t1": 6.04,
+   "text": "Giả sử một dịch vụ lưu\nhồ sơ người dùng",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 6.08,
+   "t1": 8.02,
+   "text": "vào một dict toàn cục.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 8.06,
+   "t1": 11.12,
+   "text": "Mỗi người dùng mới thêm một\nmục, và không có đoạn nào xoá.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 11.16,
+   "t1": 12.94,
+   "text": "Garbage collector chỉ\nthu hồi object",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 12.98,
+   "t1": 14.48,
+   "text": "không còn truy cập được.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 14.5,
+   "t1": 16.4,
+   "text": "Object nằm trong dict toàn cục",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 16.44,
+   "t1": 18.94,
+   "text": "vẫn truy cập được, nên nó\nkhông bị thu hồi.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 18.98,
+   "t1": 21.46,
+   "text": "Ta chạy thử. Sau 1000 người\ndùng khác nhau,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 21.5,
+   "t1": 23.9,
+   "text": "cache có 1000 mục. Gọi\ngc.collect,",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 23.94,
+   "t1": 25.48,
+   "text": "vẫn 1000 mục. Thêm lên 2000",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 25.52,
+   "t1": 27.08,
+   "text": "người dùng, cache có 2000 mục.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 27.12,
+   "t1": 29.86,
+   "text": "Bộ thu gom không biết bạn còn\ncần mục đó hay không.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 29.9,
+   "t1": 31.86,
+   "text": "Nó chỉ biết mục đó còn\ntruy cập được.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 31.9,
+   "t1": 34.96,
+   "text": "Muốn tìm chỗ tăng, chụp hai\nsnapshot bằng tracemalloc,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 35.0,
+   "t1": 37.2,
+   "text": "trước và sau, rồi so sánh.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 37.24,
+   "t1": 38.74,
+   "text": "Trong demo, cache không\ngiới hạn tăng",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 38.78,
+   "t1": 40.48,
+   "text": "nhiều hơn hẳn cache có\ngiới hạn.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 40.52,
+   "t1": 42.36,
+   "text": "Cách sửa là giới hạn\nkích thước.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 42.4,
+   "t1": 45.54,
+   "text": "Với lru_cache, đặt maxsize\nbằng 128,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 45.58,
+   "t1": 48.3,
+   "text": "cache chỉ giữ tối đa 128\nmục gần nhất.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 48.34,
+   "t1": 51.34,
+   "text": "Chạy 2000 người dùng, cache\nvẫn dừng ở 128.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 51.38,
+   "t1": 53.6,
+   "text": "Theo mình, cache nào cũng\nnên có giới hạn hoặc",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 53.64,
+   "t1": 56.1,
+   "text": "cách xoá rõ ràng. Còn theo\nmình, bộ nhớ",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 56.14,
+   "t1": 58.84,
+   "text": "tăng mà dữ liệu đó thật sự\ncần thì chưa chắc là leak.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 58.88,
+   "t1": 61.54,
+   "text": "Tóm lại, leak khi có\ngarbage collector là object",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 61.58,
+   "t1": 64.16,
+   "text": "không cần nữa nhưng vẫn còn\nđược tham chiếu.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 64.2,
+   "t1": 67.6,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

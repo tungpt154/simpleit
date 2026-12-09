@@ -1,0 +1,374 @@
+{
+ "outroWords": [
+  83.52,
+  84.1,
+  84.4,
+  84.52,
+  84.66,
+  84.92,
+  85.22,
+  85.46,
+  85.62,
+  85.8,
+  86.1
+ ],
+ "sil": [
+  [
+   36.5,
+   37.0
+  ]
+ ],
+ "dur": 88.02,
+ "bpm": 90,
+ "s16": 0.16666666666666666,
+ "K": {
+  "wk": 3.6667,
+  "b1_bar": 1.1667,
+  "r1": 9.0,
+  "r2": 12.0,
+  "r3": 14.0,
+  "r4": 15.8333,
+  "q0": 17.8333,
+  "strike": 19.6667,
+  "n1": 20.3333,
+  "n2": 21.5,
+  "h3": 23.5,
+  "i1": 24.8333,
+  "i2": 26.5,
+  "i3": 27.6667,
+  "qt": 29.6667,
+  "qt1": 30.5,
+  "hd": 33.8333,
+  "lA": 36.3333,
+  "barA": 37.0,
+  "valA": 38.0,
+  "lB": 38.8333,
+  "barB": 40.0,
+  "valB": 40.3333,
+  "ring": 41.5,
+  "chip": 43.1667,
+  "toA2": 44.6667,
+  "rat": 45.0,
+  "toB": 46.3333,
+  "same": 47.3333,
+  "sim": 47.8333,
+  "resc": 48.8333,
+  "thr": 49.3333,
+  "lazy": 50.1667,
+  "p1": 52.6667,
+  "p1s": 55.0,
+  "p2": 57.1667,
+  "p3": 59.8333,
+  "p3s": 62.6667,
+  "p3t": 63.8333,
+  "p4": 67.0,
+  "p4s": 71.1667,
+  "q13": 75.5,
+  "src13": 77.6667,
+  "act13": 80.8333,
+  "beat1": 0.0,
+  "beat1_end": 4.96,
+  "beat2": 5.26,
+  "beat2_end": 7.98,
+  "beat3": 8.28,
+  "beat3_end": 17.48,
+  "beat4": 17.78,
+  "beat4_end": 22.98,
+  "beat5": 23.28,
+  "beat5_end": 33.28,
+  "beat6": 33.58,
+  "beat6_end": 42.54,
+  "beat7": 42.84,
+  "beat7_end": 48.12,
+  "beat8": 48.42,
+  "beat8_end": 51.78,
+  "beat9": 52.08,
+  "beat9_end": 56.88,
+  "beat10": 57.18,
+  "beat10_end": 59.42,
+  "beat11": 59.72,
+  "beat11_end": 66.68,
+  "beat12": 66.98,
+  "beat12_end": 74.34,
+  "beat13": 74.64,
+  "beat13_end": 83.12,
+  "beat14": 83.72,
+  "beat14_end": 86.52
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "text": "Chiều thứ Sáu, một đội\nphát hành bản mới cho mọi",
+   "beat": 1,
+   "t1": 2.4,
+   "burn": true
+  },
+  {
+   "t0": 2.4,
+   "text": "người dùng cùng lúc. Rồi\ncả đội mất luôn cuối tuần.",
+   "beat": 1,
+   "t1": 5.26,
+   "burn": true
+  },
+  {
+   "t0": 5.26,
+   "text": "Đây là tình huống giả định,\nkhông phải sự cố có thật.",
+   "beat": 2,
+   "t1": 8.28,
+   "burn": true
+  },
+  {
+   "t0": 8.28,
+   "text": "Lỗi lan tới toàn bộ\nngười dùng cùng một lúc.",
+   "beat": 3,
+   "t1": 10.64,
+   "burn": true
+  },
+  {
+   "t0": 10.64,
+   "text": "Đội muốn quay về bản cũ,",
+   "beat": 3,
+   "t1": 12.066,
+   "burn": true
+  },
+  {
+   "t0": 12.066,
+   "text": "nhưng cách quay lại\nchưa từng được thử.",
+   "beat": 3,
+   "t1": 13.756,
+   "burn": true
+  },
+  {
+   "t0": 13.756,
+   "text": "Một thay đổi dữ liệu\ncũng đã chạy rồi.",
+   "beat": 3,
+   "t1": 15.78,
+   "burn": true
+  },
+  {
+   "t0": 15.78,
+   "text": "Và giả định thêm:\nthứ Sáu, ít người trực.",
+   "beat": 3,
+   "t1": 17.78,
+   "burn": true
+  },
+  {
+   "t0": 17.78,
+   "text": "Vậy thủ phạm là thứ Sáu\nà? Theo mình thì không.",
+   "beat": 4,
+   "t1": 20.4,
+   "burn": true
+  },
+  {
+   "t0": 20.4,
+   "text": "Mình không dùng\nsố liệu theo ngày",
+   "beat": 4,
+   "t1": 21.6,
+   "burn": true
+  },
+  {
+   "t0": 21.6,
+   "text": "vì chưa có nguồn\nđáng tin để dẫn.",
+   "beat": 4,
+   "t1": 23.28,
+   "burn": true
+  },
+  {
+   "t0": 23.28,
+   "text": "Theo mình,\ncái đáng sợ là phát hành",
+   "beat": 5,
+   "t1": 25.06,
+   "burn": true
+  },
+  {
+   "t0": 25.06,
+   "text": "một lần cho tất cả,\nrollback chưa thử,",
+   "beat": 5,
+   "t1": 27.38,
+   "burn": true
+  },
+  {
+   "t0": 27.38,
+   "text": "và thay đổi dữ liệu\nkhó đảo ngược.",
+   "beat": 5,
+   "t1": 29.62,
+   "burn": true
+  },
+  {
+   "t0": 29.62,
+   "text": "Tài liệu Azure nói:\nrollback thay đổi",
+   "beat": 5,
+   "t1": 31.18,
+   "burn": true
+  },
+  {
+   "t0": 31.18,
+   "text": "database hay schema\ncó thể phức tạp.",
+   "beat": 5,
+   "t1": 33.58,
+   "burn": true
+  },
+  {
+   "t0": 33.58,
+   "text": "Mình chạy mô phỏng thử,\nvới tham số giả định.",
+   "beat": 6,
+   "t1": 36.26,
+   "burn": true
+  },
+  {
+   "t0": 36.26,
+   "text": "Phát hành một lần: gần như\nmọi người dùng dính lỗi.",
+   "beat": 6,
+   "t1": 38.84,
+   "burn": true
+  },
+  {
+   "t0": 38.84,
+   "text": "Triển khai dần có\nkiểm tra: chỉ một phần",
+   "beat": 6,
+   "t1": 40.54,
+   "burn": true
+  },
+  {
+   "t0": 40.54,
+   "text": "rất nhỏ. Số cụ\nthể ở trên hình.",
+   "beat": 6,
+   "t1": 42.84,
+   "burn": true
+  },
+  {
+   "t0": 42.84,
+   "text": "Nếu phát hiện chậm\nvì ít người trực,",
+   "beat": 7,
+   "t1": 44.7,
+   "burn": true
+  },
+  {
+   "t0": 44.7,
+   "text": "rollback xấu đi nhiều.",
+   "beat": 7,
+   "t1": 46.28,
+   "burn": true
+  },
+  {
+   "t0": 46.28,
+   "text": "Kiểm tra tự động theo\ntừng bước thì không đổi.",
+   "beat": 7,
+   "t1": 48.42,
+   "burn": true
+  },
+  {
+   "t0": 48.42,
+   "text": "Nhưng lỗi hiếm vẫn lọt qua,",
+   "beat": 8,
+   "t1": 49.8,
+   "burn": true
+  },
+  {
+   "t0": 49.8,
+   "text": "nên triển khai dần\nkhông phải là bảo đảm.",
+   "beat": 8,
+   "t1": 52.08,
+   "burn": true
+  },
+  {
+   "t0": 52.08,
+   "text": "Bài học. Một: theo mình,\nnên thử rollback trước.",
+   "beat": 9,
+   "t1": 54.52,
+   "burn": true
+  },
+  {
+   "t0": 54.52,
+   "text": "Và nhớ rollback code\nkhác rollback dữ liệu.",
+   "beat": 9,
+   "t1": 57.18,
+   "burn": true
+  },
+  {
+   "t0": 57.18,
+   "text": "Hai: kiểm tra sau\ndeploy và theo dõi.",
+   "beat": 10,
+   "t1": 59.78,
+   "burn": true
+  },
+  {
+   "t0": 59.78,
+   "text": "Ba: triển khai dần,\ncó thể kèm feature flag.",
+   "beat": 11,
+   "t1": 62.62,
+   "burn": true
+  },
+  {
+   "t0": 62.62,
+   "text": "Cờ tắt được tính năng,\nnhưng theo cách mình hiểu,",
+   "beat": 11,
+   "t1": 64.84,
+   "burn": true
+  },
+  {
+   "t0": 64.84,
+   "text": "cờ không tự hoàn\nlại dữ liệu đã ghi.",
+   "beat": 11,
+   "t1": 66.98,
+   "burn": true
+  },
+  {
+   "t0": 66.98,
+   "text": "Bốn: đổi dữ liệu\ntheo từng bước,",
+   "beat": 12,
+   "t1": 69.0,
+   "burn": true
+  },
+  {
+   "t0": 69.0,
+   "text": "expand, migrate rồi contract.",
+   "beat": 12,
+   "t1": 71.24,
+   "burn": true
+  },
+  {
+   "t0": 71.24,
+   "text": "Đó là cách áp dụng\nmình suy ra,",
+   "beat": 12,
+   "t1": 72.76,
+   "burn": true
+  },
+  {
+   "t0": 72.76,
+   "text": "tài liệu gốc nói về interface.",
+   "beat": 12,
+   "t1": 74.64,
+   "burn": true
+  },
+  {
+   "t0": 74.64,
+   "text": "Theo mình, không deploy\nthứ Sáu chỉ là một quy ước,",
+   "beat": 13,
+   "t1": 77.74,
+   "burn": true
+  },
+  {
+   "t0": 77.74,
+   "text": "hữu ích như rào chắn tạm khi\nđội chưa có những thứ trên.",
+   "beat": 13,
+   "t1": 80.82,
+   "burn": true
+  },
+  {
+   "t0": 80.82,
+   "text": "Hãy đặt quy tắc theo\nnăng lực đội, không theo ngày.",
+   "beat": 13,
+   "t1": 83.56,
+   "burn": true
+  },
+  {
+   "t0": 83.72,
+   "t1": 87.12,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 14,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

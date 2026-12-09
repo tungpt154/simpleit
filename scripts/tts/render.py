@@ -35,6 +35,8 @@ ap.add_argument("--verify-beat", action="append", default=[], metavar="NHỊP=N"
 ap.add_argument("--prefer", action="append", default=[], metavar="TỪ",
                 help="thuật ngữ cần nghe đúng: bản có lệch chứa TỪ bị xếp sau (chỉ dùng với --verify-beat)")
 ap.add_argument("--outro-gap", type=float, default=0.6, help="giây im lặng trước câu outro")
+ap.add_argument("--local-wins", action="store_true",
+                help="dòng của pronunciation.tsv trong tập thắng từ điển chung kể cả khi tts = term (giữ nguyên chữ). Mặc định tắt: hành vi cũ.")
 ap.add_argument("--outro", dest="outro", action="store_true", default=None)
 ap.add_argument("--no-outro", dest="outro", action="store_false")
 args = ap.parse_args()
@@ -48,7 +50,7 @@ script = args.episode / "script.vi.md"
 beats = lib.read_vo_beats(script)
 pairs = lib.load_lexicon()
 # Từ điển riêng của tập (tuỳ chọn): <tập>/pronunciation.tsv, cùng định dạng, ghi đè từ điển chung chỉ cho tập này.
-_local = lib.load_lexicon(args.episode / "pronunciation.tsv")
+_local = lib.load_lexicon(args.episode / "pronunciation.tsv", keep_same=args.local_wins)
 if _local:
     _lt = {t.lower() for t, _ in _local}
     pairs = sorted(_local + [p for p in pairs if p[0].lower() not in _lt], key=lambda p: -len(p[0]))
