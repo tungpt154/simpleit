@@ -1,0 +1,16 @@
+id: 2026-114-exp04-deploy-thu-sau-va-mat-ca-cuoi-tuan
+title: "Deploy thứ Sáu và mất cả cuối tuần"
+pillar: EXP            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: incident-story            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi]
+stage: production
+gates:
+  fact_check: passed  # delta VO 2026-12-09 đã kiểm lại (migrate nhịp 12, Azzer tts) # pending|failed|passed
+  qa: passed
+tool: "lemo-opuscar"
+owner: ""
+updated: 2026-12-09
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

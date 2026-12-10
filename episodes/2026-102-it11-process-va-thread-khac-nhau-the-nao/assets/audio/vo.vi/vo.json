@@ -1,0 +1,139 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 76.54,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–9s",
+      "text": "Hai thread cùng cộng 1 vào biến đếm đang là 50. Kỳ vọng là 52, nhưng có thể ra 51. Vì sao? Hãy so sánh process và thread.",
+      "tts_text": "Hai thread cùng cộng một vào biến đếm đang là năm mươi. Kỳ vọng là năm mươi hai, nhưng có thể ra năm mươi mốt. Vì sao? Hãy so sánh process và thread.",
+      "start": 0.0,
+      "duration": 8.0,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "9–17s",
+      "text": "Process là một chương trình đang chạy, với không gian địa chỉ riêng: vùng bộ nhớ mà nó truy cập được.",
+      "tts_text": "Process là một chương trình đang chạy, với không gian địa chỉ riêng: vùng bộ nhớ mà nó truy cập được.",
+      "start": 8.3,
+      "duration": 4.8,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "17–29s",
+      "text": "Trên Linux, sau fork, process cha và con chạy trong hai vùng nhớ riêng: bên này ghi, bên kia không bị ảnh hưởng. Muốn chia sẻ, process có thể dùng shared memory.",
+      "tts_text": "Trên Linux, sau fork, process cha và con chạy trong hai vùng nhớ riêng: bên này ghi, bên kia không bị ảnh hưởng. Muốn chia sẻ, process có thể dùng shared memory.",
+      "start": 13.4,
+      "duration": 8.4,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "fork",
+          "forb"
+        ],
+        [
+          "cha",
+          "chà"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "29–39s",
+      "text": "Thread là một luồng thực thi bên trong process. Các thread của cùng process dùng chung bộ nhớ toàn cục, gồm data và heap. Nhưng mỗi thread có stack và thanh ghi riêng.",
+      "tts_text": "Thread là một luồng thực thi bên trong process. Các thread của cùng process dùng chung bộ nhớ toàn cục, gồm data và heap. Nhưng mỗi thread có stack và thanh ghi riêng.",
+      "start": 22.1,
+      "duration": 8.88,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "chung",
+          "trung"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "39–49s",
+      "text": "Thử bằng Python: thread sửa biến toàn cục thì process chính thấy giá trị mới. Process con sửa biến đó trong vùng nhớ riêng, nên process cha vẫn thấy giá trị cũ.",
+      "tts_text": "Thử bằng Python: thread sửa biến toàn cục thì process chính thấy giá trị mới. Process con sửa biến đó trong vùng nhớ riêng, nên process cha vẫn thấy giá trị cũ.",
+      "start": 31.28,
+      "duration": 8.8,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "thử",
+          "thứ"
+        ],
+        [
+          "con",
+          "còn"
+        ],
+        [
+          "cha",
+          "chà"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "49–62s",
+      "text": "Thread chung bộ nhớ nên chia sẻ dữ liệu dễ, nhưng cũng dễ đụng nhau. Hai thread cùng ghi một biến chung thì kết quả phụ thuộc thời điểm chạy, có thể khác mỗi lần. Đó là race condition, như số 51 lúc đầu.",
+      "tts_text": "Thread chung bộ nhớ nên chia sẻ dữ liệu dễ, nhưng cũng dễ đụng nhau. Hai thread cùng ghi một biến chung thì kết quả phụ thuộc thời điểm chạy, có thể khác mỗi lần. Đó là race condition, như số năm mươi mốt lúc đầu.",
+      "start": 40.38,
+      "duration": 11.6,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chung",
+          "trung"
+        ],
+        [
+          "chung",
+          "trung"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "62–72s",
+      "text": "Trên Linux, thread truy cập bộ nhớ sai sẽ sinh tín hiệu lỗi, mà hành động mặc định là kết thúc cả process. Còn process bị cách ly nên lỗi ở một bên thường không kéo bên kia.",
+      "tts_text": "Trên Linux, thread truy cập bộ nhớ sai sẽ sinh tín hiệu lỗi, mà hành động mặc định là kết thúc cả process. Còn process bị cách ly nên lỗi ở một bên thường không kéo bên kia.",
+      "start": 52.28,
+      "duration": 9.68,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "sinh tín",
+          "xinh tiến"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "72–82s",
+      "text": "Nhưng thread không phải lúc nào cũng tốt hơn: với tác vụ tách biệt, ít chia sẻ dữ liệu, process hợp hơn. Tóm lại, process là bộ nhớ riêng; thread là chung bộ nhớ, dễ chia sẻ nhưng dễ đụng nhau.",
+      "tts_text": "Nhưng thread không phải lúc nào cũng tốt hơn: với tác vụ tách biệt, ít chia sẻ dữ liệu, process hợp hơn. Tóm lại, process là bộ nhớ riêng; thread là chung bộ nhớ, dễ chia sẻ nhưng dễ đụng nhau.",
+      "start": 62.26,
+      "duration": 10.88,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 9,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 73.74,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

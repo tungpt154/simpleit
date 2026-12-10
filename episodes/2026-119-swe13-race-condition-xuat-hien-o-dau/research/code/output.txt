@@ -1,0 +1,9 @@
+serial -> 2
+   ['A read 0', 'A add 1', 'A write 1', 'B read 1', 'B add 2', 'B write 2']
+interleaved -> 1
+   ['A read 0', 'B read 0', 'A add 1', 'A write 1', 'B add 1', 'B write 1']
+interleaved_lock -> 2
+   ['A lock', 'A read 0', 'A add 1', 'A write 1', 'A unlock', 'B lock', 'B read 1', 'B add 2', 'B write 2', 'B unlock']
+real threads with Lock: 2000
+ALL ASSERTS OK
+onscreen ok: {'serial': 2, 'interleaved': 1, 'locked': 2}

@@ -1,0 +1,16 @@
+id: 2026-098-swe03-none-chuoi-rong-va-falsy
+title: "None, chuỗi rỗng và giá trị falsy"
+pillar: SWE
+format: code-in-60s
+languages: [vi]
+stage: publish-ready
+gates:
+  fact_check: passed
+  qa: passed
+tool: lemo-opuscar
+owner: ""
+updated: 2026-12-07
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

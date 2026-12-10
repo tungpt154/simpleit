@@ -1,0 +1,32 @@
+# Từ điển riêng EXP-05: TTS đọc theo cột tts; thuật ngữ tiếng Anh giữ chữ Latin hoặc biến thể đã kiểm bằng en_check.py (Whisper-en, 2026-12-09). ASR chỉ kiểm sơ bộ; người nghe là phán quyết cuối.
+term	tts	status	note
+0	không	ok	số 0 -> chữ (0 lần sai)
+1	một	ok	số -> chữ
+2	hai	ok	số -> chữ
+4	bốn	ok	số -> chữ
+/profile	profile	ear?	bỏ dấu gạch chéo; en_check PASS 'profile'
+Alice	alice	ear?	ASR-en nghe 'aliSync' ở carrier tiếng Anh; ở tập 091 dùng 'alice'; ƯU TIÊN NGHE
+Bob	bob	ear?	en_check: nghe ra 'Bobbin' (carrier); ƯU TIÊN NGHE
+cache key	cache key	ear?	cache, key PASS
+cache	cache	ear?	en_check PASS
+key	key	ear?	en_check PASS (carrier nối 'and')
+database	database	ear?	en_check PASS
+email	email	ear?	en_check PASS
+method	method	ear?	en_check PASS
+URL	Ju Ar El	ear?	đọc từng chữ cái tiếng Anh (you-are-el); en_check trong câu thật: 'URL' trần FAIL (nghe UDL/UGL), 'U R L' FAIL (nghe UDL), 'Ju Ar El' PASS; 2026-12-09 theo phản hồi người nghe; ƯU TIÊN NGHE
+HTTP	HTTP	ear?	en_check PASS ('HTTP', 'H T T P')
+header	header	ear?	en_check PASS
+Header	header	ear?	như trên (đầu câu)
+Vary	Vary	ear?	en_check PASS; 'Very' FAIL; ưu tiên nghe (dễ nghe như 'very')
+Accept-Language	Accept-Language	ear?	en_check PASS (nghe ra 'accept language')
+Cache-Control	Cache-Control	ear?	en_check PASS
+private	private	ear?	en_check PASS
+no-cache	no-cache	ear?	en_check PASS với dấu gạch; 'no cache' FAIL
+no-store	no-store	ear?	en_check: không dấu phẩy sau FAIL ('no-storing' do carrier nối), có dấu phẩy PASS; 'no store' FAIL; ƯU TIÊN NGHE
+response	response	ear?	en_check PASS
+RFC	RFC	ear?	en_check PASS ('RFC', 'R F C')
+MDN	MDN	ear?	en_check PASS ('MDN', 'M D N')
+user id	user id	ear?	en_check PASS
+warm cache	warm cache	ear?	en_check PASS trong câu 'Cả khi đã là warm cache thì…' (carrier ngắn nghe 'WompCast'); ƯU TIÊN NGHE
+Follow	Follow	ear?	outro cố định; nghe thử
+video	video	ear?	outro cố định; nghe thử

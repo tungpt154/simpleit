@@ -1,0 +1,146 @@
+1
+00:00:00,000 --> 00:00:02,100
+Ví dụ giả định:
+một website có hai server.
+
+2
+00:00:02,100 --> 00:00:04,700
+Đường dẫn app là giao diện,
+đường dẫn api
+
+3
+00:00:04,700 --> 00:00:07,240
+là dữ liệu. Người dùng
+chỉ gõ một địa chỉ.
+
+4
+00:00:07,240 --> 00:00:09,100
+Ai chia request
+về đúng server?
+
+5
+00:00:09,100 --> 00:00:12,320
+Đó là việc của reverse proxy.
+Nó đứng trước các backend,
+
+6
+00:00:12,320 --> 00:00:14,240
+nhận request thay chúng,
+chuyển tới backend
+
+7
+00:00:14,240 --> 00:00:16,840
+phù hợp, rồi trả
+response về client.
+
+8
+00:00:16,840 --> 00:00:20,460
+Khác forward proxy:
+forward proxy do client chọn.
+
+9
+00:00:20,460 --> 00:00:22,440
+Reverse proxy đứng
+phía server, nên
+
+10
+00:00:22,440 --> 00:00:24,160
+client có thể
+không thấy backend.
+
+11
+00:00:24,260 --> 00:00:26,580
+Trong demo Python này,
+request vào app tới
+
+12
+00:00:26,580 --> 00:00:30,060
+backend A, request
+vào api tới backend B.
+
+13
+00:00:30,060 --> 00:00:32,400
+Cắt tiền tố đường dẫn
+là lựa chọn của demo.
+
+14
+00:00:32,400 --> 00:00:34,560
+Công dụng thường gặp:
+chọn backend theo đường dẫn
+
+15
+00:00:34,560 --> 00:00:37,620
+hoặc tên host,
+load balancing, cache, và giữ
+
+16
+00:00:37,620 --> 00:00:40,580
+chứng chỉ TLS để nói
+HTTPS với client.
+
+17
+00:00:40,580 --> 00:00:42,840
+Backend thấy kết nối
+đến từ proxy.
+
+18
+00:00:42,840 --> 00:00:44,860
+IP gốc có thể nằm
+trong header Forwarded,
+
+19
+00:00:44,860 --> 00:00:46,360
+hoặc X-Forwarded-For,
+
+20
+00:00:46,360 --> 00:00:48,200
+một header phổ biến
+nhưng không thuộc spec.
+
+21
+00:00:48,200 --> 00:00:49,950
+Nhưng header này
+có thể bị giả.
+
+22
+00:00:49,950 --> 00:00:52,340
+Trong demo,
+client gửi một IP giả,
+
+23
+00:00:52,340 --> 00:00:53,840
+proxy chỉ nối thêm vào sau.
+
+24
+00:00:53,840 --> 00:00:56,180
+Chỉ tin IP do proxy
+tin cậy thêm vào.
+
+25
+00:00:56,180 --> 00:01:00,300
+Backend B tắt thì demo trả
+502, là lựa chọn của demo.
+
+26
+00:01:00,300 --> 00:01:02,360
+Theo mình,
+nếu chỉ có một proxy,
+
+27
+00:01:02,360 --> 00:01:04,000
+nó là điểm đơn lẻ có thể hỏng.
+
+28
+00:01:04,000 --> 00:01:06,780
+Nhớ nhé: reverse proxy
+đứng trước backend,
+
+29
+00:01:06,780 --> 00:01:08,900
+nhận request thay
+chúng rồi chuyển đi.
+
+30
+00:01:09,080 --> 00:01:12,480
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

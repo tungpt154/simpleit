@@ -1,0 +1,10 @@
+const { build } = await import('./film.js');
+await Promise.all(['44px MB', '40px PH'].map(f => document.fonts.load(f, 'Aàảãạăằẳẵặâầẩẫậđêềểễệôồổỗộơờởỡợưừửữự0123456789')));
+const j = async f => (await fetch(f)).json();
+const [GLY, TLJ, ONS, CAL] = await Promise.all([j('glyphs.json'), j('timeline.json'), j('onscreen.json'), j('calib.json')]);
+const ctx = document.getElementById('c').getContext('2d');
+const F = await build(ctx, GLY, TLJ, ONS, CAL);
+window.F = F; window.DUR = F.dur; window.EV = F.ev; window.TEXTS = t => F.texts(t);
+window.render = t => F.render(t);
+window.render(0);
+window.READY = true;

@@ -1,0 +1,161 @@
+1
+00:00:00,000 --> 00:00:01,920
+Một trang đơn hàng
+chạy rất nhanh.
+
+2
+00:00:01,920 --> 00:00:05,080
+Rồi dữ liệu lớn dần,
+và database bắt đầu quá tải.
+
+3
+00:00:05,080 --> 00:00:08,620
+Đây là tình huống giả định,
+mô phỏng bằng SQLite 3.54.
+
+4
+00:00:08,620 --> 00:00:10,720
+Trang chỉ chạy một
+câu query: tính số
+
+5
+00:00:10,720 --> 00:00:12,860
+đơn và tổng tiền của
+một khách, lọc theo
+
+6
+00:00:12,860 --> 00:00:15,880
+cột customer_id. Cột
+này chưa có index.
+
+7
+00:00:15,880 --> 00:00:17,900
+Với 1.000 dòng thì
+ổn. Cứ bảng lớn
+
+8
+00:00:17,900 --> 00:00:20,180
+gấp 10, số bước lại
+tăng gần gấp 10.
+
+9
+00:00:20,180 --> 00:00:23,380
+Con số này đếm lệnh máy ảo của
+SQLite, không phải số dòng.
+
+10
+00:00:23,380 --> 00:00:25,600
+Mà trang này gọi
+query liên tục.
+
+11
+00:00:25,600 --> 00:00:27,100
+Mỗi lần gọi là
+một lần quét lại
+
+12
+00:00:27,100 --> 00:00:29,200
+cả bảng, nên chi phí
+cộng dồn lại.
+
+13
+00:00:29,200 --> 00:00:31,260
+Nguyên nhân nằm ở
+kế hoạch thực thi.
+
+14
+00:00:31,260 --> 00:00:34,060
+Lệnh EXPLAIN QUERY PLAN
+báo SCAN: SQLite phải đi
+
+15
+00:00:34,060 --> 00:00:36,860
+qua toàn bộ bảng,
+vì cột lọc chưa có index.
+
+16
+00:00:36,860 --> 00:00:40,380
+Thêm index trên customer_id,
+kế hoạch đổi thành SEARCH:
+
+17
+00:00:40,380 --> 00:00:42,060
+chỉ duyệt một
+tập con của các dòng.
+
+18
+00:00:42,060 --> 00:00:43,520
+Ở 1 triệu dòng,
+chỉ còn vài chục bước,
+
+19
+00:00:43,520 --> 00:00:45,160
+kết quả vẫn y hệt.
+
+20
+00:00:45,160 --> 00:00:47,240
+Bảng nhỏ thì quét hết
+cũng chấp nhận được.
+
+21
+00:00:47,240 --> 00:00:49,540
+Chuyện chỉ lộ ra
+khi dữ liệu lớn dần.
+
+22
+00:00:49,540 --> 00:00:51,100
+Nhưng index không miễn phí.
+
+23
+00:00:51,100 --> 00:00:53,200
+Ghi dữ liệu thì index
+cũng phải cập nhật theo.
+
+24
+00:00:53,200 --> 00:00:56,400
+Và trong lần chạy mô phỏng
+của mình, file to hơn.
+
+25
+00:00:56,400 --> 00:00:58,580
+Và có index chưa
+chắc được dùng.
+
+26
+00:00:58,580 --> 00:01:00,320
+Ở SQLite, bọc cột trong hàm
+
+27
+00:01:00,320 --> 00:01:02,240
+lower thì kế hoạch
+quay lại SCAN.
+
+28
+00:01:02,240 --> 00:01:03,760
+Một cách là tạo
+index trên chính
+
+29
+00:01:03,760 --> 00:01:05,980
+lower(email),
+và kế hoạch trở lại SEARCH.
+
+30
+00:01:05,980 --> 00:01:09,500
+Gợi ý của mình: query chậm dần
+theo dữ liệu thì đừng đoán.
+
+31
+00:01:09,500 --> 00:01:11,800
+Chạy EXPLAIN trước,
+rồi mới chọn index.
+
+32
+00:01:11,800 --> 00:01:15,160
+Bạn từng gặp query nào như
+vậy chưa? Kể ở bình luận nhé.
+
+33
+00:01:15,200 --> 00:01:18,600
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

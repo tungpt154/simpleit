@@ -1,0 +1,166 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 78.0,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Một trang đơn hàng chạy rất nhanh. Rồi dữ liệu lớn dần, và database bắt đầu quá tải. Đây là tình huống giả định, mô phỏng bằng SQLite 3.54.",
+      "tts_text": "Một trang đơn hàng chạy rất nhanh. Rồi dữ liệu lớn dần, và database bắt đầu quá tải. Đây là tình huống giả định, mô phỏng bằng SQLite ba chấm năm mươi bốn.",
+      "start": 0.0,
+      "duration": 8.32,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "8–15s",
+      "text": "Trang chỉ chạy một câu query: tính số đơn và tổng tiền của một khách, lọc theo cột customer_id. Cột này chưa có index.",
+      "tts_text": "Trang chỉ chạy một câu query: tính số đơn và tổng tiền của một khách, lọc theo cột customer id. Cột này chưa có index.",
+      "start": 8.62,
+      "duration": 6.96,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "15–27s",
+      "text": "Với 1.000 dòng thì ổn. Cứ bảng lớn gấp 10, số bước lại tăng gần gấp 10. Con số này đếm lệnh máy ảo của SQLite, không phải số dòng.",
+      "tts_text": "Với một nghìn dòng thì ổn. Cứ bảng lớn gấp mười, số bước lại tăng gần gấp mười. Con số này đếm lệnh máy ảo của SQLite, không phải số dòng.",
+      "start": 15.88,
+      "duration": 7.2,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 4,
+      "planned": "27–33s",
+      "text": "Mà trang này gọi query liên tục. Mỗi lần gọi là một lần quét lại cả bảng, nên chi phí cộng dồn lại.",
+      "tts_text": "Mà trang này gọi query liên tục. Mỗi lần gọi là một lần quét lại cả bảng, nên chi phí cộng dồn lại.",
+      "start": 23.38,
+      "duration": 5.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "trang",
+          "chăng"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "33–42s",
+      "text": "Nguyên nhân nằm ở kế hoạch thực thi. Lệnh EXPLAIN QUERY PLAN báo SCAN: SQLite phải đi qua toàn bộ bảng, vì cột lọc chưa có index.",
+      "tts_text": "Nguyên nhân nằm ở kế hoạch thực thi. Lệnh explain query plan báo scan: SQLite phải đi qua toàn bộ bảng, vì cột lọc chưa có index.",
+      "start": 29.2,
+      "duration": 7.36,
+      "seed": 5,
+      "asr_diffs": [
+        [
+          "lệnh",
+          "lệch"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "42–52s",
+      "text": "Thêm index trên customer_id, kế hoạch đổi thành SEARCH: chỉ duyệt một tập con của các dòng. Ở 1 triệu dòng, chỉ còn vài chục bước, kết quả vẫn y hệt.",
+      "tts_text": "Thêm index trên customer id, kế hoạch đổi thành search: chỉ duyệt một tập con của các dòng. Ở một triệu dòng, chỉ còn vài chục bước, kết quả vẫn y hệt.",
+      "start": 36.86,
+      "duration": 8.0,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 7,
+      "planned": "52–57s",
+      "text": "Bảng nhỏ thì quét hết cũng chấp nhận được. Chuyện chỉ lộ ra khi dữ liệu lớn dần.",
+      "tts_text": "Bảng nhỏ thì quét hết cũng chấp nhận được. Chuyện chỉ lộ ra khi dữ liệu lớn dần.",
+      "start": 45.16,
+      "duration": 4.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bảng",
+          "bàng"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "57–68s",
+      "text": "Nhưng index không miễn phí. Ghi dữ liệu thì index cũng phải cập nhật theo. Và trong lần chạy mô phỏng của mình, file to hơn.",
+      "tts_text": "Nhưng index không miễn phí. Ghi dữ liệu thì index cũng phải cập nhật theo. Và trong lần chạy mô phỏng của mình, phai lơ to hơn.",
+      "start": 49.54,
+      "duration": 6.56,
+      "seed": 4,
+      "asr_diffs": [
+        [
+          "miễn",
+          "miên"
+        ],
+        [
+          "phỏng",
+          "phòng"
+        ],
+        [
+          "phai",
+          "phải"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "68–79s",
+      "text": "Và có index chưa chắc được dùng. Ở SQLite, bọc cột trong hàm lower thì kế hoạch quay lại SCAN. Một cách là tạo index trên chính lower(email), và kế hoạch trở lại SEARCH.",
+      "tts_text": "Và có index chưa chắc được dùng. Ở SQLite, bọc cột trong hàm lower thì kế hoạch quay lại scan. Một cách là tạo index trên chính lower email, và kế hoạch trở lại search.",
+      "start": 56.4,
+      "duration": 9.28,
+      "seed": 4,
+      "asr_diffs": [
+        [
+          "cột",
+          "cô"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "79–86s",
+      "text": "Gợi ý của mình: query chậm dần theo dữ liệu thì đừng đoán. Chạy EXPLAIN trước, rồi mới chọn index.",
+      "tts_text": "Gợi ý của mình: query chậm dần theo dữ liệu thì đừng đoán. Chạy explain trước, rồi mới chọn index.",
+      "start": 65.98,
+      "duration": 5.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chạy",
+          "trại"
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "planned": "86–90s",
+      "text": "Bạn từng gặp query nào như vậy chưa? Kể ở bình luận nhé.",
+      "tts_text": "Bạn từng gặp query nào như vậy chưa? Kể ở bình luận nhé.",
+      "start": 71.8,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 12,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 75.2,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

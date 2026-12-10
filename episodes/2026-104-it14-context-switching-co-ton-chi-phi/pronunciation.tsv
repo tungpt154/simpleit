@@ -1,0 +1,18 @@
+# Từ điển riêng IT-14: cột VO viết chữ số/thuật ngữ, TTS đọc theo cột tts. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+CFS	C F S	ear?	en_check: CFS đọc thành CSS (FAIL); 'C F S' PASS
+TLB	TLB	ear?	en_check PASS (cả T L B)
+CPU	CPU	ear?	en_check PASS
+cache	cache	ear?	en_check: từ đơn lẻ FAIL (nghe ra cards), nhưng 'cache miss' PASS; biến thể 'cash' PASS nhưng giữ chữ gốc, ưu tiên nghe
+lmbench	el em bench	ear?	en_check: 'lmbench' FAIL (nghe 'Allen Bench'); 'L M bench' và 'el em bench' PASS
+kernel.org	kernel.org	ear?	en_check PASS
+Linux	Linux	ear?	en_check PASS
+over-schedule	over-schedule	ear?	en_check PASS
+trash the cache	trash the cash	ear?	en_check: 'trash the cache' FAIL (nghe 'Trash the Cast'); 'trash the cash' PASS
+context switch	context switch	ear?	en_check PASS
+working set	working set	ear?	en_check PASS
+page table	page table	ear?	en_check: mọi biến thể FAIL (ASR nghe 'Paytable'); giữ nguyên chữ, ưu tiên nghe
+4 lõi	bốn lõi	ear?	
+40 luồng	bốn mươi luồng	ear?	
+4 luồng	bốn luồng	ear?	
+hơn 4.	hơn bốn.	ear?	

@@ -1,0 +1,164 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 79.62,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "Theo VO",
+      "text": "Hai luồng, hai khoá, và cả hai chờ nhau. Đây là tình huống giả định.",
+      "tts_text": "Hai luồng, hai khoá, và cả hai chờ nhau. Đây là tình huống giả định.",
+      "start": 0.0,
+      "duration": 3.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chờ",
+          "chở"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "Theo VO",
+      "text": "Luồng A giữ khoá 1 và chờ khoá 2. Luồng B giữ khoá 2 và chờ khoá 1. Không ai nhả khoá, nên không ai đi tiếp. Đó là deadlock.",
+      "tts_text": "Luồng A giữ khoá một và chờ khoá hai. Luồng B giữ khoá hai và chờ khoá một. Không ai nhả khoá, nên không ai đi tiếp. Đó là deadlock.",
+      "start": 3.82,
+      "duration": 7.2,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "Theo VO",
+      "text": "Nhưng có khoá chưa chắc đã có deadlock. Theo Coffman và cộng sự năm 1971, qua sách OSTEP, deadlock cần đủ 4 điều kiện cùng lúc.",
+      "tts_text": "Nhưng có khoá chưa chắc đã có deadlock. Theo Coffman và cộng sự năm một nghìn chín trăm bảy mươi mốt, qua sách O step, deadlock cần đủ bốn điều kiện cùng lúc.",
+      "start": 11.32,
+      "duration": 8.08,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "coffman",
+          "kaufman"
+        ],
+        [
+          "o",
+          "old"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "Theo VO",
+      "text": "Một, mutual exclusion: mỗi khoá chỉ một luồng được giữ. Hai, hold and wait: vừa giữ khoá, vừa chờ khoá khác. Ba, no preemption: không thể giật khoá khỏi luồng đang giữ. Bốn, circular wait: các luồng chờ nhau thành vòng tròn.",
+      "tts_text": "Một, mutual exclusion,: mỗi khoá chỉ một luồng được giữ. Hai, hold, and wait: vừa giữ khoá, vừa chờ khoá khác. Ba, no preemption: không thể giật khoá khỏi luồng đang giữ. Bốn, circular wait: các luồng chờ nhau thành vòng tròn.",
+      "start": 19.7,
+      "duration": 12.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "and",
+          ""
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "Theo VO",
+      "text": "Thiếu một điều kiện, deadlock không thể xảy ra.",
+      "tts_text": "Thiếu một điều kiện, deadlock không thể xảy ra.",
+      "start": 32.0,
+      "duration": 2.4,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 6,
+      "planned": "Theo VO",
+      "text": "Xem trong Python. Mỗi luồng lấy khoá thứ hai với timeout 1 giây. A lấy khoá 1 rồi khoá 2, B lấy khoá 2 rồi khoá 1. Mình thêm sleep 0.1 giây để hai luồng xen kẽ đúng lúc, vì deadlock không xảy ra mỗi lần chạy.",
+      "tts_text": "Xem trong Python. Mỗi luồng lấy khoá thứ hai với time out một giây. A lấy khoá một rồi khoá hai, B lấy khoá hai rồi khoá một. Mình thêm sleep không phẩy một giây để hai luồng xen kẽ đúng lúc, vì deadlock không xảy ra mỗi lần chạy.",
+      "start": 34.7,
+      "duration": 12.8,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "python",
+          "bài turn"
+        ],
+        [
+          "xen",
+          "sen"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "Theo VO",
+      "text": "Kết quả: cả hai hết giờ do timeout của ví dụ. Timeout không sửa deadlock, nó chỉ giúp chương trình thoát khỏi chờ vô hạn.",
+      "tts_text": "Kết quả: cả hai hết giờ do time out của ví dụ. time out không sửa deadlock, nó chỉ giúp chương trình thoát khỏi chờ vô hạn.",
+      "start": 47.8,
+      "duration": 6.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "hết giờ",
+          "header"
+        ],
+        [
+          "time out",
+          "timeout"
+        ],
+        [
+          "time out",
+          "timeout"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "Theo VO",
+      "text": "Cách sửa: cho B cũng lấy khoá 1 trước, rồi mới khoá 2. Khi mọi luồng lấy khoá cùng một thứ tự, vòng tròn chờ biến mất, và cả hai lấy được đủ hai khoá.",
+      "tts_text": "Cách sửa: cho B cũng lấy khoá một trước, rồi mới khoá hai. Khi mọi luồng lấy khoá cùng một thứ tự, vòng tròn chờ biến mất, và cả hai lấy được đủ hai khoá.",
+      "start": 54.5,
+      "duration": 8.48,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 9,
+      "planned": "Theo VO",
+      "text": "Cách này phá điều kiện circular wait. Sách OSTEP nói đây có lẽ là kỹ thuật thực dụng nhất. Nhưng thứ tự khoá chỉ là quy ước, ai lờ nó thì vẫn có thể bị deadlock.",
+      "tts_text": "Cách này phá điều kiện circular wait. Sách O step nói đây có lẽ là kỹ thuật thực dụng nhất. Nhưng thứ tự khoá chỉ là quy ước, ai lờ nó thì vẫn có thể bị deadlock.",
+      "start": 63.28,
+      "duration": 8.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "wait sách o step",
+          "wick psychostep"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "planned": "Theo VO",
+      "text": "Nhớ nhé: deadlock cần đủ 4 điều kiện, và phá một điều kiện là tránh được.",
+      "tts_text": "Nhớ nhé: deadlock cần đủ bốn điều kiện, và phá một điều kiện là tránh được.",
+      "start": 72.22,
+      "duration": 4.0,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 11,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 76.82,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

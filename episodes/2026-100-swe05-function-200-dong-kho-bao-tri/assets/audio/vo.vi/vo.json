@@ -1,0 +1,98 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 51.04,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "Theo VO",
+      "text": "Sếp nhờ đổi cách trình bày báo cáo. Bạn mở ra, thấy một hàm 200 dòng làm đủ việc. Nên sửa ở đâu? Ví dụ giả định nhé.",
+      "tts_text": "Sếp nhờ đổi cách trình bày báo cáo. Bạn mở ra, thấy một hàm hai trăm dòng làm đủ việc. Nên sửa ở đâu? Ví dụ giả định nhé.",
+      "start": 0.0,
+      "duration": 6.8,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "nhé",
+          "nghe"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "Theo VO",
+      "text": "Đây là bản rút gọn. Cùng một hàm vừa làm sạch tên, vừa tính tổng số món, vừa ghép thành dòng báo cáo.",
+      "tts_text": "Đây là bản rút gọn. Cùng một hàm vừa làm sạch tên, vừa tính tổng số món, vừa ghép thành dòng báo cáo.",
+      "start": 7.1,
+      "duration": 5.28,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "Theo VO",
+      "text": "Muốn đổi câu chữ, bạn phải tìm đoạn trình bày giữa các bước kia. Theo mình, số dòng là dấu hiệu để xem lại. Hãy nhìn vào các việc đang bị trộn với nhau.",
+      "tts_text": "Muốn đổi câu chữ, bạn phải tìm đoạn trình bày giữa các bước kia. Theo mình, số dòng là dấu hiệu để xem lại. Hãy nhìn vào các việc đang bị trộn với nhau.",
+      "start": 12.68,
+      "duration": 8.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bước",
+          "bức"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "Theo VO",
+      "text": "Thử tách mỗi phần có việc riêng thành một hàm có tên rõ. Hàm xuất chỉ còn gọi các bước theo thứ tự cũ.",
+      "tts_text": "Thử tách mỗi phần có việc riêng thành một hàm có tên rõ. Hàm xuất chỉ còn gọi các bước theo thứ tự cũ.",
+      "start": 20.98,
+      "duration": 5.28,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "Theo VO",
+      "text": "Giờ muốn sửa cách hiển thị thì tìm hàm trình bày. Muốn kiểm tra cách tính tổng, gọi riêng hàm tính, khỏi tạo dòng báo cáo.",
+      "tts_text": "Giờ muốn sửa cách hiển thị thì tìm hàm trình bày. Muốn kiểm tra cách tính tổng, gọi riêng hàm tính, khỏi tạo dòng báo cáo.",
+      "start": 26.56,
+      "duration": 6.16,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 6,
+      "planned": "Theo VO",
+      "text": "Mình chạy bản trước và sau với cùng dữ liệu. Trong những ca đã thử, đầu ra khớp. Đây là bước kiểm xem việc tách có đổi hành vi không.",
+      "tts_text": "Mình chạy bản trước và sau với cùng dữ liệu. Trong những ca đã thử, đầu ra khớp. Đây là bước kiểm xem việc tách có đổi hành vi không.",
+      "start": 33.02,
+      "duration": 6.88,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 7,
+      "planned": "Theo VO",
+      "text": "Theo mình, khi sửa một hàm dài, thử hỏi phần nào có lý do thay đổi riêng. Tách phần đó, đặt tên theo việc nó làm, rồi chạy lại các ca kiểm tra.",
+      "tts_text": "Theo mình, khi sửa một hàm dài, thử hỏi phần nào có lý do thay đổi riêng. Tách phần đó, đặt tên theo việc nó làm, rồi chạy lại các ca kiểm tra.",
+      "start": 40.2,
+      "duration": 7.44,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 48.24,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+1
+00:00:00,000 --> 00:00:02,900
+Tình huống giả định, mô phỏng.
+Một dịch vụ bật log DEBUG,
+
+2
+00:00:02,940 --> 00:00:06,500
+ghi mọi request vào một file.
+Vài tuần sau, ổ đĩa đầy.
+
+3
+00:00:06,540 --> 00:00:09,320
+Log có các mức. DEBUG là
+mức chi tiết dành cho
+
+4
+00:00:09,360 --> 00:00:10,880
+lập trình viên
+chẩn đoán lỗi.
+
+5
+00:00:10,920 --> 00:00:12,960
+Mặc định logger gốc chỉ
+phát từ WARNING,
+
+6
+00:00:13,000 --> 00:00:14,860
+nên DEBUG phải có
+người bật.
+
+7
+00:00:14,900 --> 00:00:18,880
+Trong mô phỏng, 10000 request
+tạo khoảng 4 MB log DEBUG,
+
+8
+00:00:18,920 --> 00:00:21,960
+so với 0,76 MB ở INFO.
+
+9
+00:00:22,000 --> 00:00:25,020
+Giả định 1.000.000 request
+mỗi ngày, ổ 10 GB:
+
+10
+00:00:25,060 --> 00:00:27,120
+log đầy ổ sau khoảng 25 ngày.
+
+11
+00:00:27,160 --> 00:00:29,380
+Đó là phép tính giả định,
+không phải số đo.
+
+12
+00:00:29,420 --> 00:00:32,440
+Khi ổ hết chỗ, thao tác ghi
+trả lỗi ENOSPC:
+
+13
+00:00:32,480 --> 00:00:33,680
+thiết bị không còn chỗ.
+
+14
+00:00:33,720 --> 00:00:36,440
+Nhưng mặc định, Python logging
+không làm chương trình sập:
+
+15
+00:00:36,480 --> 00:00:38,980
+lỗi ghi log chỉ được in ra
+stderr.
+
+16
+00:00:39,020 --> 00:00:41,660
+Trong mô phỏng, 10000 request
+vẫn chạy xong.
+
+17
+00:00:41,700 --> 00:00:44,100
+Dịch vụ hỏng vì các lần ghi
+khác trên cùng ổ đó,
+
+18
+00:00:44,140 --> 00:00:47,000
+như file hay dữ liệu,
+cũng gặp ENOSPC.
+
+19
+00:00:47,040 --> 00:00:48,760
+Dịch vụ dừng ra sao
+là giả định.
+
+20
+00:00:48,800 --> 00:00:50,540
+Gốc vấn đề:
+DEBUG bật ở
+
+21
+00:00:50,580 --> 00:00:52,640
+production, file
+không xoay vòng.
+
+22
+00:00:52,680 --> 00:00:55,300
+Theo docs Python, mặc định
+file lớn vô hạn.
+
+23
+00:00:55,340 --> 00:00:57,780
+Bài học một: chọn level
+hợp lý.
+
+24
+00:00:57,820 --> 00:00:59,240
+Hai: dùng
+RotatingFileHandler,
+
+25
+00:00:59,280 --> 00:01:01,280
+đặt cả maxBytes lẫn
+backupCount,
+
+26
+00:01:01,320 --> 00:01:03,600
+vì một trong hai bằng 0
+là không xoay vòng.
+
+27
+00:01:03,640 --> 00:01:06,080
+Trong mô phỏng, giữ log
+ở khoảng 0,6 MB
+
+28
+00:01:06,120 --> 00:01:07,900
+thay vì 4 MB.
+
+29
+00:01:07,940 --> 00:01:10,440
+Ba: nên cảnh báo khi
+dung lượng sắp hết.
+
+30
+00:01:10,480 --> 00:01:12,760
+Bốn: thường không nên ghi
+thẳng mật khẩu, token
+
+31
+00:01:12,800 --> 00:01:15,200
+hay dữ liệu cá nhân vào log.
+
+32
+00:01:15,240 --> 00:01:16,660
+OWASP ưu tiên đặt log ở
+
+33
+00:01:16,700 --> 00:01:18,500
+partition tách khỏi
+hệ điều hành.
+
+34
+00:01:18,540 --> 00:01:21,840
+Log là công cụ chẩn đoán,
+không phải thùng rác vô hạn.
+
+35
+00:01:21,880 --> 00:01:23,420
+Hãy cho nó giới hạn.
+
+36
+00:01:23,460 --> 00:01:26,860
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

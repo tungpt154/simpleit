@@ -1,0 +1,130 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 75.36,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–10s",
+      "text": "Hai chương trình cùng in ra địa chỉ 0x1000, nhưng dữ liệu lại khác nhau. Sao không đè lên nhau? Đây là ví dụ giả định, còn cơ chế phía sau thì có thật.",
+      "tts_text": "Hai chương trình cùng in ra địa chỉ zero x one thousand, nhưng dữ liệu lại khác nhau. Sao không đè lên nhau? Đây là ví dụ giả định, còn cơ chế phía sau thì có thật.",
+      "start": 0.0,
+      "duration": 8.96,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "10–21s",
+      "text": "Lý do là virtual memory. Địa chỉ in ra là địa chỉ ảo. Mỗi process có không gian địa chỉ riêng, như thể có bộ nhớ riêng. Thực ra hệ điều hành cùng phần cứng đang chia nhau RAM giữa nhiều chương trình.",
+      "tts_text": "Lý do là virtual memory. Địa chỉ in ra là địa chỉ ảo. Mỗi process có không gian địa chỉ riêng, như thể có bộ nhớ riêng. Thực ra hệ điều hành cùng phần cứng đang chia nhau ram giữa nhiều chương trình.",
+      "start": 9.26,
+      "duration": 10.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ra",
+          "da"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "21–36s",
+      "text": "Bộ nhớ được chia thành các trang. Mỗi process có một bảng trang, ghi trang ảo nào nằm ở khung RAM nào. Trên x86-64, trang thường là 4 KiB. Hai process dùng cùng địa chỉ ảo, nhưng bảng trang khác nhau, nên trỏ tới hai khung RAM khác nhau.",
+      "tts_text": "Bộ nhớ được chia thành các trang. Mỗi process có một bảng trang, ghi trang ảo nào nằm ở khung ram nào. Trên x tám sáu sáu tư, trang thường là bốn kibi byte. Hai process dùng cùng địa chỉ ảo, nhưng bảng trang khác nhau, nên trỏ tới hai khung ram khác nhau.",
+      "start": 20.28,
+      "duration": 13.44,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "trỏ",
+          "chỏ"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "36–44s",
+      "text": "Mỗi lần truy cập, trên x86-64 phần cứng tự dịch địa chỉ. Hệ điều hành lập bảng. Để nhanh, CPU giữ các bản dịch gần đây trong một bộ nhớ đệm tên là TLB.",
+      "tts_text": "Mỗi lần truy cập, trên x tám sáu sáu tư phần cứng tự dịch địa chỉ. Hệ điều hành lập bảng. Để nhanh, CPU giữ các bản dịch gần đây trong một bộ nhớ đệm tên là TLB.",
+      "start": 34.02,
+      "duration": 8.8,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "trong",
+          "cho"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "44–60s",
+      "text": "Nếu trang chưa nằm trong RAM, phần cứng báo page fault và giao cho hệ điều hành. Hệ điều hành tìm một khung trống, nạp trang từ swap hoặc cấp trang mới, rồi chạy lại lệnh. Với truy cập hợp lệ, page fault không có nghĩa là chương trình sai.",
+      "tts_text": "Nếu trang chưa nằm trong ram, phần cứng báo page fault và giao cho hệ điều hành. Hệ điều hành tìm một khung trống, nạp trang từ swap hoặc cấp trang mới, rồi chạy lại lệnh. Với truy cập hợp lệ, page fault không có nghĩa là chương trình sai.",
+      "start": 43.12,
+      "duration": 12.48,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "trống",
+          "chống"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "60–72s",
+      "text": "Nhờ vậy tổng bộ nhớ ảo có thể lớn hơn RAM: trang chưa cần dùng được đẩy ra swap. Nhưng nếu nhu cầu vượt RAM, hệ thống liên tục paging, gọi là thrashing, và chậm rõ rệt.",
+      "tts_text": "Nhờ vậy tổng bộ nhớ ảo có thể lớn hơn ram: trang chưa cần dùng được đẩy ra swap. Nhưng nếu nhu cầu vượt ram, hệ thống liên tục paging, gọi là thrashing, và chậm rõ rệt.",
+      "start": 55.9,
+      "duration": 9.12,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "ram trang",
+          "jam chăng"
+        ],
+        [
+          "ram",
+          "jam"
+        ],
+        [
+          "paging",
+          "piecing"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "72–80s",
+      "text": "Tóm lại: mỗi process có không gian địa chỉ ảo riêng. Bảng trang ánh xạ nó sang RAM, và page fault giúp nạp trang khi cần.",
+      "tts_text": "Tóm lại: mỗi process có không gian địa chỉ ảo riêng. Bảng trang ánh xạ nó sang ram, và page fault giúp nạp trang khi cần.",
+      "start": 65.32,
+      "duration": 6.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ram",
+          "giam"
+        ],
+        [
+          "giúp",
+          "suốt"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 72.56,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

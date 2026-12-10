@@ -1,0 +1,28 @@
+# Từ điển riêng IT-23: cột VO viết chữ số/thuật ngữ, TTS đọc theo cột tts. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+reverse proxy	reverse proxy	ear?	en_check PASS
+forward proxy	forward, proxy	ear?	en_check: nguyên chữ FAIL (ASR 'Forward Proceed'); dấu phẩy giữa hai từ PASS; 'for ward proxy' cũng PASS
+proxy	proxy	ear?	en_check PASS
+backend	backend	ear?	en_check PASS
+load balancing	load balancing	ear?	en_check PASS
+TLS	TLS	ear?	en_check PASS ('T L S' cũng PASS)
+HTTPS	HTTPS	ear?	en_check PASS ('H T T P S' cũng PASS)
+HTTP	HTTP	ear?	en_check PASS
+cache	cash	ear?	en_check: 'cache' FAIL (ASR 'cards'); 'cash' PASS (đọc là cache); cần NGHE
+header	header	ear?	en_check PASS
+request	request	ear?	en_check PASS
+response	response	ear?	en_check PASS
+api	API	ear?	en_check: 'A P I' FAIL (ASR 'APE'), 'API' PASS
+IP	IP	ear?	en_check: 'I P' FAIL (ASR 'EFE'), 'IP' PASS
+X-Forwarded-For	X forwarded for	ear?	en_check mọi biến thể FAIL do ASR viết 'X-Forwarded 4' (nghe ra đúng âm 'for'); cần NGHE
+Forwarded	Forwarded	ear?	en_check PASS
+nginx	nginx	ear?	en_check PASS
+Python	Python	ear?	en_check PASS
+spec	spec	ear?	en_check PASS
+server	server	ear?	en_check PASS
+client	client	ear?	en_check: 'client' FAIL (ASR 'Clang'); 'client,' PASS nhưng dấu phẩy gây ngắt lạ giữa câu (và ',.' cuối câu) nên giữ nguyên chữ; cần NGHE
+demo	demo	ear?	en_check PASS
+host	host	ear?	en_check PASS
+website	website	ear?	en_check PASS
+app	app	ear?	en_check PASS
+502	năm không hai	ear?	số duy nhất trong VO, đọc thành chữ

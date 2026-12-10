@@ -1,0 +1,8 @@
+1. còn sống trước del: True
+1. sau del (không vòng), còn sống: False
+2. sau del (có vòng), còn sống: True True
+2. gc.collect() trả về: 4
+2. sau gc.collect(), còn sống: False False
+3. còn được list giữ, còn sống sau gc.collect(): True
+3. sau khi bỏ tham chiếu cuối, còn sống: False
+4. TypeError: cannot create weak reference to 'list' object

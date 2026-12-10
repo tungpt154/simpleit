@@ -34,7 +34,7 @@ def read_vo_beats(script_path: Path) -> list[dict]:
 
 
 # ── Từ điển phát âm ───────────────────────────────────────────────────────
-def load_lexicon(path: Path = LEXICON) -> list[tuple[str, str]]:
+def load_lexicon(path: Path = LEXICON, keep_same: bool = False) -> list[tuple[str, str]]:
     """Đọc pronunciation.tsv → [(term, tts_text)], xếp cụm dài trước. Bỏ các dòng tts trống hoặc bằng term."""
     pairs = []
     if not path.exists():
@@ -43,7 +43,7 @@ def load_lexicon(path: Path = LEXICON) -> list[tuple[str, str]]:
         rows = csv.DictReader((l for l in f if not l.startswith("#")), delimiter="\t")
         for r in rows:
             term, tts = (r.get("term") or "").strip(), (r.get("tts") or "").strip()
-            if term and tts and tts != term:
+            if term and tts and (keep_same or tts != term):
                 pairs.append((term, tts))
     pairs.sort(key=lambda p: -len(p[0]))
     return pairs

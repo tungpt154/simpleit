@@ -1,0 +1,176 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 75.64,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–6s",
+      "text": "Hai đối tượng trỏ vào nhau. Mình xoá cả hai tên bằng del. Vậy mà trong ví dụ này, chúng vẫn còn sống. Vì sao?",
+      "tts_text": "Hai đối tượng trỏ vào nhau. Mình xoá cả hai tên bằng delete. Vậy mà trong ví dụ này, chúng vẫn còn sống. Vì sao?",
+      "start": 0.0,
+      "duration": 6.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "trỏ",
+          "chỏ"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "6–15s",
+      "text": "Đây là chuyện của garbage collection, tức là tự thu hồi bộ nhớ. Quy tắc chung: đối tượng không còn truy cập được từ chương trình thì có thể bị thu hồi.",
+      "tts_text": "Đây là chuyện của garbage, collection, tức là tự thu hồi bộ nhớ. Quy tắc chung: đối tượng không còn truy cập được từ chương trình thì có thể bị thu hồi.",
+      "start": 6.54,
+      "duration": 7.6,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "15–26s",
+      "text": "Cách thứ nhất là truy vết. Đi từ các gốc, thường hiểu là biến toàn cục và biến trên stack, đánh dấu mọi thứ với tới được. Phần không được đánh dấu thì thu hồi. Đó là mark-and-sweep, có từ ý tưởng của McCarthy năm 1960.",
+      "tts_text": "Cách thứ nhất là truy vết. Đi từ các gốc, thường hiểu là biến toàn cục và biến trên stack, đánh dấu mọi thứ với tới được. Phần không được đánh dấu thì thu hồi. Đó là mark and sweep, có từ ý tưởng của McCarthy năm một nghìn chín trăm sáu mươi.",
+      "start": 14.44,
+      "duration": 12.24,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "gốc",
+          "góc"
+        ],
+        [
+          "mccarthy",
+          "amit kathi"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "26–37s",
+      "text": "Cách thứ hai là đếm tham chiếu. Mỗi đối tượng có một bộ đếm số nơi đang trỏ tới nó. Bộ đếm về 0 thì giải phóng. CPython dùng cách này, nên phần lớn đối tượng được thu ngay khi không còn ai với tới.",
+      "tts_text": "Cách thứ hai là đếm tham chiếu. Mỗi đối tượng có một bộ đếm số nơi đang trỏ tới nó. Bộ đếm về không thì giải phóng. C Python dùng cách này, nên phần lớn đối tượng được thu ngay khi không còn ai với tới.",
+      "start": 26.98,
+      "duration": 10.96,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "trỏ",
+          "trò"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "37–46s",
+      "text": "Nhưng có điểm yếu: chu trình. A trỏ B, B trỏ A, nên không bộ đếm nào về 0, dù không ai ngoài còn với tới. Vì thế CPython có thêm bộ phát hiện chu trình.",
+      "tts_text": "Nhưng có điểm yếu: chu trình. A trỏ B, B trỏ A, nên không bộ đếm nào về không, dù không ai ngoài còn với tới. Vì thế C Python có thêm bộ phát hiện chu trình.",
+      "start": 38.24,
+      "duration": 8.48,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "với",
+          "về"
+        ],
+        [
+          "c python",
+          "set page thân"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "46–56s",
+      "text": "Trong ví dụ giả định này, mình đã tắt GC tự động bằng gc.disable(). Sau del, hai đối tượng vẫn còn. Gọi gc.collect() thì mới biến mất.",
+      "tts_text": "Trong ví dụ giả định này, mình đã tắt G C tự động bằng G C dot disable. Sau delete, hai đối tượng vẫn còn. Gọi G C dot collect thì mới biến mất.",
+      "start": 47.02,
+      "duration": 8.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "g c",
+          "gc"
+        ],
+        [
+          "g c dot disable",
+          "gcdisable"
+        ],
+        [
+          "g c dot collect",
+          "gccollect"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "56–66s",
+      "text": "Nhưng GC không chống được rò rỉ. Nếu một list vẫn giữ tham chiếu, đối tượng còn truy cập được, nên gc.collect() cũng không thu.",
+      "tts_text": "Nhưng G C không chống được rò rỉ. Nếu một list vẫn giữ tham chiếu, đối tượng còn truy cập được, nên G C dot collect cũng không thu.",
+      "start": 56.04,
+      "duration": 6.96,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "g c",
+          "gc"
+        ],
+        [
+          "rò rỉ",
+          "giò gì"
+        ],
+        [
+          "g c dot collect",
+          "gccollect"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "66–72s",
+      "text": "Python cho phép tắt bộ thu chu trình, nếu bạn chắc chương trình không tạo chu trình.",
+      "tts_text": "Python cho phép tắt bộ thu chu trình, nếu bạn chắc chương trình không tạo chu trình.",
+      "start": 63.3,
+      "duration": 4.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "chu",
+          "chụ"
+        ],
+        [
+          "chu",
+          "chụ"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "72–78s",
+      "text": "Nhớ nhé: GC thu thứ không còn truy cập được. Còn giữ tham chiếu thì còn sống.",
+      "tts_text": "Nhớ nhé: G C thu thứ không còn truy cập được. Còn giữ tham chiếu thì còn sống.",
+      "start": 67.68,
+      "duration": 4.56,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "nhé g c",
+          "nghe gsi"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 72.84,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

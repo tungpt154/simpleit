@@ -1,0 +1,24 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+FAIL	garbage collector	garbage collector	Let's talk about Gabby's Collector in the program.
+PASS	garbage collector	garbage collecter	Let's talk about Garbage Collector in this tutorial.
+FAIL	dict	dict	Let's talk about DIC in the process.
+FAIL	dict	dictionary	Let's talk about Bictionary in the program.
+FAIL	dict	dikt	Let's talk about DX in the process.
+FAIL	cache	cache	Let's talk about CAS in action.
+FAIL	cache	cash	Let's talk about Cast in the course.
+PASS	object	object	Let's talk about the object in the process.
+FAIL	tracemalloc	tracemalloc	Let's talk about 3SmileLog in the program.
+PASS	tracemalloc	trace malloc	Let's talk about Trace Malloc in the program.
+FAIL	tracemalloc	trace m alloc	Let's talk about Trace M.A.Loc in this tutorial.
+PASS	snapshot	snapshot	Let's talk about Snapshot in the program.
+FAIL	lru_cache	lru cache	Let's talk about LLU Cache in the program.
+PASS	lru_cache	L R U cache	Let's talk about LRU cache in the program.
+FAIL	lru_cache	L R U cash	Let's talk about Ucache.
+FAIL	maxsize	maxsize	Let's talk about Maxi in the program.
+FAIL	maxsize	max size	Let's talk about MathSci in the program.
+PASS	gc.collect	gc.collect	We talk about GC, Collect in the program.
+PASS	gc.collect	G C dot collect	Let's talk about gc.collect in the program.
+PASS	gc.collect	G C collect	Let's talk about GC-Collect in the process.
+PASS	GC	GC	Let's talk about GC in the procedure.
+PASS	GC	G C	Let's talk about GC in the program.
+FAIL	cache	cache	Let's talk about CAS in action.

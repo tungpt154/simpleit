@@ -1,0 +1,16 @@
+id: 2026-107-it19-garbage-collection-hoat-dong-the-nao
+title: "Garbage Collection hoạt động thế nào?"
+pillar: IT
+format: explainer
+languages: [vi]
+stage: production
+gates:
+  fact_check: passed  # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-12-08
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

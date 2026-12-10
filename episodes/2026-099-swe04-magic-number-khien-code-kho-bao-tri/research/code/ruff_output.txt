@@ -1,0 +1,5 @@
+# ruff 0.17.6 · python3 3.9.6 · ruff check --isolated --select PLR2004 ruff_sample.py · 2026-12-07
+ruff_sample.py:6:11: PLR2004 Magic value used in comparison, consider replacing `14` with a constant variable
+ruff_sample.py:8:11: PLR2004 Magic value used in comparison, consider replacing `2` with a constant variable
+Found 2 errors.
+exit=1

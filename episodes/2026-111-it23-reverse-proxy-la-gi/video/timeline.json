@@ -1,0 +1,295 @@
+{
+ "dur": 73.38,
+ "bpm": 96,
+ "s16": 0.15625,
+ "K": {
+  "b1_app": 3.125,
+  "b1_api": 4.375,
+  "b1_ai": 7.1875,
+  "b1_req": 7.6562,
+  "b2_rev": 10.0,
+  "b2_dung": 11.25,
+  "b2_nhan": 12.3438,
+  "b2_chuyen": 13.5938,
+  "b2_tra": 15.1562,
+  "b2_client": 16.0938,
+  "b3_fwd": 18.2812,
+  "b3_chon": 19.375,
+  "b3_rev": 20.4688,
+  "b3_phia": 21.25,
+  "b3_nen": 22.1875,
+  "b3_khong": 22.9688,
+  "b4_req": 25.9375,
+  "b4_A": 27.0312,
+  "b4_req2": 27.8125,
+  "b4_B": 29.2188,
+  "b4_cat": 30.0,
+  "b5_cong": 32.3438,
+  "b5_chon": 33.5938,
+  "b5_duong": 34.2188,
+  "b5_load": 35.625,
+  "b5_cache": 36.5625,
+  "b5_giu": 37.3438,
+  "b5_https": 38.75,
+  "b6_ket": 41.25,
+  "b6_proxy": 41.875,
+  "b6_ip": 42.8125,
+  "b6_header": 43.9062,
+  "b6_fwded": 44.2188,
+  "b6_x": 45.1562,
+  "b6_pho": 46.5625,
+  "b6_spec": 47.3438,
+  "b7_nhung": 48.125,
+  "b7_gia": 49.0625,
+  "b7_trong": 50.0,
+  "b7_client": 50.9375,
+  "b7_proxy": 52.3438,
+  "b7_noi": 52.6562,
+  "b7_chi": 53.75,
+  "b7_proxy2": 54.6875,
+  "b8_tat": 56.875,
+  "b8_tra": 57.8125,
+  "b8_502": 57.9688,
+  "b8_la": 58.9062,
+  "b8_theo": 60.3125,
+  "b8_nang": 61.0938,
+  "b8_no": 62.3438,
+  "b9_rev": 64.8438,
+  "b9_dung": 65.4688,
+  "b9_nhan": 66.7188,
+  "b9_chuyen": 67.9688,
+  "beat1": 0.0,
+  "beat1_end": 8.8,
+  "beat2": 9.1,
+  "beat2_end": 16.54,
+  "beat3": 16.84,
+  "beat3_end": 23.96,
+  "beat4": 24.26,
+  "beat4_end": 32.1,
+  "beat5": 32.4,
+  "beat5_end": 40.24,
+  "beat6": 40.54,
+  "beat6_end": 47.9,
+  "beat7": 48.2,
+  "beat7_end": 55.88,
+  "beat8": 56.18,
+  "beat8_end": 63.7,
+  "beat9": 64.0,
+  "beat9_end": 68.48,
+  "beat10": 69.08,
+  "beat10_end": 71.88
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "text": "Ví dụ giả định:\nmột website có hai server.",
+   "beat": 1,
+   "t1": 2.1,
+   "burn": true
+  },
+  {
+   "t0": 2.1,
+   "text": "Đường dẫn app là giao diện,\nđường dẫn api",
+   "beat": 1,
+   "t1": 4.7,
+   "burn": true
+  },
+  {
+   "t0": 4.7,
+   "text": "là dữ liệu. Người dùng\nchỉ gõ một địa chỉ.",
+   "beat": 1,
+   "t1": 7.24,
+   "burn": true
+  },
+  {
+   "t0": 7.24,
+   "text": "Ai chia request\nvề đúng server?",
+   "beat": 1,
+   "t1": 9.1,
+   "burn": true
+  },
+  {
+   "t0": 9.1,
+   "text": "Đó là việc của reverse proxy.\nNó đứng trước các backend,",
+   "beat": 2,
+   "t1": 12.32,
+   "burn": true
+  },
+  {
+   "t0": 12.32,
+   "text": "nhận request thay chúng,\nchuyển tới backend",
+   "beat": 2,
+   "t1": 14.24,
+   "burn": true
+  },
+  {
+   "t0": 14.24,
+   "text": "phù hợp, rồi trả\nresponse về client.",
+   "beat": 2,
+   "t1": 16.84,
+   "burn": true
+  },
+  {
+   "t0": 16.84,
+   "text": "Khác forward proxy:\nforward proxy do client chọn.",
+   "beat": 3,
+   "t1": 20.46,
+   "burn": true
+  },
+  {
+   "t0": 20.46,
+   "text": "Reverse proxy đứng\nphía server, nên",
+   "beat": 3,
+   "t1": 22.44,
+   "burn": true
+  },
+  {
+   "t0": 22.44,
+   "text": "client có thể\nkhông thấy backend.",
+   "beat": 3,
+   "t1": 24.16,
+   "burn": true
+  },
+  {
+   "t0": 24.26,
+   "text": "Trong demo Python này,\nrequest vào app tới",
+   "beat": 4,
+   "t1": 26.58,
+   "burn": true
+  },
+  {
+   "t0": 26.58,
+   "text": "backend A, request\nvào api tới backend B.",
+   "beat": 4,
+   "t1": 30.06,
+   "burn": true
+  },
+  {
+   "t0": 30.06,
+   "text": "Cắt tiền tố đường dẫn\nlà lựa chọn của demo.",
+   "beat": 4,
+   "t1": 32.4,
+   "burn": true
+  },
+  {
+   "t0": 32.4,
+   "text": "Công dụng thường gặp:\nchọn backend theo đường dẫn",
+   "beat": 5,
+   "t1": 34.56,
+   "burn": true
+  },
+  {
+   "t0": 34.56,
+   "text": "hoặc tên host,\nload balancing, cache, và giữ",
+   "beat": 5,
+   "t1": 37.62,
+   "burn": true
+  },
+  {
+   "t0": 37.62,
+   "text": "chứng chỉ TLS để nói\nHTTPS với client.",
+   "beat": 5,
+   "t1": 40.58,
+   "burn": true
+  },
+  {
+   "t0": 40.58,
+   "text": "Backend thấy kết nối\nđến từ proxy.",
+   "beat": 6,
+   "t1": 42.84,
+   "burn": true
+  },
+  {
+   "t0": 42.84,
+   "text": "IP gốc có thể nằm\ntrong header Forwarded,",
+   "beat": 6,
+   "t1": 44.86,
+   "burn": true
+  },
+  {
+   "t0": 44.86,
+   "text": "hoặc X-Forwarded-For,",
+   "beat": 6,
+   "t1": 46.36,
+   "burn": true
+  },
+  {
+   "t0": 46.36,
+   "text": "một header phổ biến\nnhưng không thuộc spec.",
+   "beat": 6,
+   "t1": 48.2,
+   "burn": true
+  },
+  {
+   "t0": 48.2,
+   "text": "Nhưng header này\ncó thể bị giả.",
+   "beat": 7,
+   "t1": 49.95,
+   "burn": true
+  },
+  {
+   "t0": 49.95,
+   "text": "Trong demo,\nclient gửi một IP giả,",
+   "beat": 7,
+   "t1": 52.34,
+   "burn": true
+  },
+  {
+   "t0": 52.34,
+   "text": "proxy chỉ nối thêm vào sau.",
+   "beat": 7,
+   "t1": 53.84,
+   "burn": true
+  },
+  {
+   "t0": 53.84,
+   "text": "Chỉ tin IP do proxy\ntin cậy thêm vào.",
+   "beat": 7,
+   "t1": 56.18,
+   "burn": true
+  },
+  {
+   "t0": 56.18,
+   "text": "Backend B tắt thì demo trả\n502, là lựa chọn của demo.",
+   "beat": 8,
+   "t1": 60.3,
+   "burn": true
+  },
+  {
+   "t0": 60.3,
+   "text": "Theo mình,\nnếu chỉ có một proxy,",
+   "beat": 8,
+   "t1": 62.36,
+   "burn": true
+  },
+  {
+   "t0": 62.36,
+   "text": "nó là điểm đơn lẻ có thể hỏng.",
+   "beat": 8,
+   "t1": 64.0,
+   "burn": true
+  },
+  {
+   "t0": 64.0,
+   "text": "Nhớ nhé: reverse proxy\nđứng trước backend,",
+   "beat": 9,
+   "t1": 66.78,
+   "burn": true
+  },
+  {
+   "t0": 66.78,
+   "text": "nhận request thay\nchúng rồi chuyển đi.",
+   "beat": 9,
+   "t1": 68.9,
+   "burn": true
+  },
+  {
+   "t0": 69.08,
+   "t1": 72.48,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

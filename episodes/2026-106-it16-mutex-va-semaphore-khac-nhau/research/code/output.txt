@@ -1,0 +1,14 @@
+Python 3.9.6
+Darwin arm64
+== lock_counter
+counter = 400000 (ky vong 400000)
+exit=0
+== semaphore_limit
+peak concurrent = 3 (toi da 3)
+exit=0
+== ownership_demo
+locked sau khi luong khac release: False
+RuntimeError: release unlocked lock
+acquire(blocking=False) khi counter=0: False
+sau release, acquire: True
+exit=0

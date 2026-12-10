@@ -1,0 +1,21 @@
+   seed 0, còn lệch: [('garbage collecter', 'cabbage collector'), ('nhé', 'nha')]
+beat  1    4.0s  (kế hoạch Theo VO)
+   seed 0, còn lệch: [('vào', 'và'), ('d i c t', 'dict')]
+beat  2    6.6s  (kế hoạch Theo VO)
+   seed 0, còn lệch: [('collecter', 'collector'), ('d i c t', 'dict')]
+beat  3    7.5s  (kế hoạch Theo VO)
+   seed 0, còn lệch: [('g c dot collect', 'gccollect')]
+beat  4    7.8s  (kế hoạch Theo VO)
+   seed 1, còn lệch: []
+beat  5    4.5s  (kế hoạch Theo VO)
+   seed 0, còn lệch: [('malloc', 'my lock')]
+beat  6    8.3s  (kế hoạch Theo VO)
+   seed 0, còn lệch: [('l r u cache', 'lờ giờ ucash')]
+beat  7   10.6s  (kế hoạch Theo VO)
+   seed 2, còn lệch: [('leak', 'lĩ')]
+beat  8    7.2s  (kế hoạch Theo VO)
+   seed 1, còn lệch: [('collecter', 'collector')]
+beat  9    4.7s  (kế hoạch Theo VO)
+outro     2.8s  bắt đầu 64.20s
+
+Tổng 67.0s → episodes/2026-121-swe15-memory-leak-trong-ung-dung/assets/audio/vo.vi

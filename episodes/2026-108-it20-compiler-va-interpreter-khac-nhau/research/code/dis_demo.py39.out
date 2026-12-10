@@ -1,0 +1,21 @@
+Python 3.9.6 cpython
+  1           0 LOAD_CONST               0 (3)
+              2 STORE_NAME               0 (x)
+
+  2           4 LOAD_NAME                1 (print)
+              6 LOAD_NAME                0 (x)
+              8 LOAD_CONST               1 (10)
+             10 BINARY_MULTIPLY
+             12 CALL_FUNCTION            1
+             14 POP_TOP
+             16 LOAD_CONST               2 (None)
+             18 RETURN_VALUE
+
+exec output: '30\n'
+returncode: 1
+stdout: ''
+stderr: SyntaxError: invalid syntax
+runtime-error stdout: 'DONG 1 DA CHAY\n'
+pyc: mymod.cpython-39.pyc
+magic number: b'a\r\r\n' cache_tag: cpython-39
+ALL ASSERTS OK

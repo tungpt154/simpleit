@@ -1,0 +1,98 @@
+1
+00:00:00,000 --> 00:00:02,020
+Bạn xóa lời chào để nó biến mất.
+
+2
+00:00:02,020 --> 00:00:05,500
+Vừa lưu xong, chữ Xin chào
+lại hiện ra. Bạn đoán vì sao?
+
+3
+00:00:05,500 --> 00:00:07,580
+Trong ví dụ này, None
+nghĩa là chưa đặt lời chào,
+
+4
+00:00:07,580 --> 00:00:09,380
+nên dùng câu mặc định.
+
+5
+00:00:09,380 --> 00:00:11,180
+Chuỗi rỗng nghĩa là
+bạn đã chọn để trống.
+
+6
+00:00:11,500 --> 00:00:13,300
+Hàm cũ kiểm tra theo kiểu:
+
+7
+00:00:13,300 --> 00:00:15,880
+nếu giá trị được xem là
+sai, dùng câu mặc định.
+
+8
+00:00:15,880 --> 00:00:18,300
+Thế là nó thay cả
+chuỗi rỗng bằng Xin chào.
+
+9
+00:00:20,000 --> 00:00:22,360
+Trong Python, cả ba
+giá trị trên bảng
+
+10
+00:00:22,360 --> 00:00:24,680
+đều cho kết quả sai
+khi thử đúng sai.
+
+11
+00:00:24,680 --> 00:00:27,200
+Chúng có cùng kết quả
+kiểm tra dù ý nghĩa khác nhau.
+
+12
+00:00:28,000 --> 00:00:30,833
+Muốn giữ lựa chọn để trống?
+Chỉ kiểm tra trường hợp chưa đặt.
+
+13
+00:00:30,833 --> 00:00:33,400
+Hàm dùng câu mặc định
+khi điều kiện này khớp.
+
+14
+00:00:33,400 --> 00:00:35,200
+Các chuỗi được trả về nguyên vẹn.
+
+15
+00:00:35,500 --> 00:00:37,680
+Chạy lại nhé. Nếu bạn
+chưa đặt lời chào,
+
+16
+00:00:37,680 --> 00:00:39,980
+vẫn thấy Xin chào.
+Nếu đã chọn để trống,
+
+17
+00:00:39,980 --> 00:00:41,820
+lời chào biến mất như mong muốn.
+
+18
+00:00:42,000 --> 00:00:43,800
+Khi giá trị rỗng vẫn hợp lệ,
+
+19
+00:00:43,800 --> 00:00:45,980
+hãy kiểm tra đúng điều kiện
+thiếu dữ liệu của bạn.
+
+20
+00:00:45,980 --> 00:00:48,400
+Với ví dụ này,
+điều kiện đó là None.
+
+21
+00:00:50,000 --> 00:00:53,200
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

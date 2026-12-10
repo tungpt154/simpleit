@@ -1,0 +1,161 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 61.74,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–9s",
+      "text": "Ví dụ minh hoạ: một file Python 3 dòng. Hai dòng đầu in chữ, dòng 3 sai cú pháp. Chạy lên, không dòng nào được in ra. Vì sao?",
+      "tts_text": "Ví dụ minh hoạ: một file Python ba dòng. Hai dòng đầu in chữ, dòng ba sai cú pháp. Chạy lên, không dòng nào được in ra. Vì sao?",
+      "start": 0.0,
+      "duration": 7.28,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "file python",
+          "phai pin thần"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "9–20s",
+      "text": "Câu trả lời nằm ở hai khái niệm. Compiler dịch source code sang một dạng khác, thường cấp thấp hơn, và không chạy nó. Ví dụ go build dịch code Go ra machine code rồi dừng.",
+      "tts_text": "Câu trả lời nằm ở hai khái niệm. Compiler dịch source code sang một dạng khác, thường cấp thấp hơn, và không chạy nó. Ví dụ go build dịch code Go ra machine-code rồi dừng.",
+      "start": 7.58,
+      "duration": 8.88,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "thường",
+          "thưởng"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "20–25s",
+      "text": "Interpreter thì nhận source code và thực thi ngay.",
+      "tts_text": "Interpreter thì nhận source code và thực thi ngay.",
+      "start": 16.76,
+      "duration": 2.72,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 4,
+      "planned": "25–35s",
+      "text": "Thực tế hay kết hợp cả hai. CPython có một compiler dịch source code ra bytecode, rồi một virtual machine chạy bytecode đó.",
+      "tts_text": "Thực tế hay kết hợp cả hai. C Python có một compiler dịch source code ra byte code, rồi một virtual machine chạy byte code đó.",
+      "start": 19.78,
+      "duration": 6.72,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "c",
+          "xếp"
+        ],
+        [
+          "byte code",
+          "bytecode"
+        ],
+        [
+          "byte code",
+          "micro"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "35–49s",
+      "text": "Quay lại ví dụ. Trong thử nghiệm của mình, lỗi cú pháp bị báo trước khi chạy dòng nào. Còn lỗi lúc chạy, như chia cho 0 ở dòng 2, thì dòng 1 vẫn in rồi mới lỗi. Khớp với việc CPython dịch ra bytecode trước khi máy ảo chạy.",
+      "tts_text": "Quay lại ví dụ. Trong thử nghiệm của mình, lỗi cú pháp bị báo trước khi chạy dòng nào. Còn lỗi lúc chạy, như chia cho không ở dòng hai, thì dòng một vẫn in rồi mới lỗi. Khớp với việc C Python dịch ra byte code trước khi máy ảo chạy.",
+      "start": 26.8,
+      "duration": 12.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cú",
+          "của"
+        ],
+        [
+          "byte code",
+          "bytecode"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "49–58s",
+      "text": "Muốn xem bytecode, dùng module dis. Đây là minh hoạ trên Python 3.13, vì bytecode đổi giữa các bản Python.",
+      "tts_text": "Muốn xem byte code, dùng module diss. Đây là minh hoạ trên Python ba phẩy mười ba, vì byte code đổi giữa các bản Python.",
+      "start": 39.26,
+      "duration": 6.32,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "byte code",
+          "bytecode"
+        ],
+        [
+          "module diss",
+          "motion disk"
+        ],
+        [
+          "byte code",
+          "bytecode"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "58–70s",
+      "text": "Cùng một ngôn ngữ có thể có nhiều cách cài đặt, như CPython hay PyPy. PyPy còn có JIT, tức compiler dịch ngay trong lúc chương trình chạy.",
+      "tts_text": "Cùng một ngôn ngữ có thể có nhiều cách cài đặt, như C Python hay pie pie. pie pie còn có J I T, tức compiler dịch ngay trong lúc chương trình chạy.",
+      "start": 45.88,
+      "duration": 7.92,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "c python",
+          "cpython"
+        ],
+        [
+          "pie pie pie pie",
+          "pypy pypy"
+        ],
+        [
+          "j i t",
+          "jit"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "70–76s",
+      "text": "Nhớ nhé: compiler dịch, interpreter chạy, CPython có cả hai.",
+      "tts_text": "Nhớ nhé: compiler dịch, interpreter chạy, C Python có cả hai.",
+      "start": 54.1,
+      "duration": 4.24,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "c python",
+          "cpython"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 58.94,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

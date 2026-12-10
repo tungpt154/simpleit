@@ -1,0 +1,7 @@
+2026-12-07 19:47:07.045 python[71259:7397191] 2026-12-07 19:47:07.045783 [W:onnxruntime:Default, telemetry_1ds.cc:600 operator()] Failed to persist telemetry device ID; using an in-memory identifier
+3 Lớp còn chỗ nhưng đã đóng đăng ký, ham trả lời gì, thử đọc ví dụ giả định này nhe. [('hàm', 'ham'), ('nhé', 'nhe')]
+4 Lớp còn chỗ, nhưng lại đang đăng ký, ham trả lời gì, thử đọc ví dụ giả định này nha. [('đã đóng', 'lại đang'), ('hàm', 'ham'), ('nhé', 'nha')]
+5 Lớp còn chỗ, nhưng đã đóng đăng ký, hàm trả lời gì, thử đọc phí dụ giả định này nha. [('ví', 'phí'), ('nhé', 'nha')]
+6 Lớp còn chỗ nhưng đã đóng đăng ký, hàm trả lời gì, thử đọc ví dụ gia đình này nghe. [('giả định', 'gia đình'), ('nhé', 'nghe')]
+7 Lước còn chỗ nhưng đã đóng đăng ký, ham tra lời gì, thử đọc ví dụ giả định này nha. [('lớp', 'lước'), ('hàm trả', 'ham tra'), ('nhé', 'nha')]
+8 Lấp còn chỗ, nhưng đã đóng đăng ký, ham trả lời gì, thử đọc ví dụ giả định này nha. [('lớp', 'lấp'), ('hàm', 'ham'), ('nhé', 'nha')]

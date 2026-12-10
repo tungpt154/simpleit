@@ -1,0 +1,5 @@
+Python 3.9.6
+Trước: An, Bình | Tổng: 5
+Sau: An, Bình | Tổng: 5
+count_items(orders) → 5
+Khớp đầu ra với danh sách trống, một đơn và nhiều đơn.

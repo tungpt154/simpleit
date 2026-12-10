@@ -1,0 +1,67 @@
+{
+ "before": [
+  "return (today - order_date).days <= 14",
+  "return \"Bạn được đổi trả trong 14 ngày.\"",
+  "return order_date + timedelta(days=14)"
+ ],
+ "after": [
+  "return (today - order_date).days <= 30",
+  "return \"Bạn được đổi trả trong 30 ngày.\"",
+  "return order_date + timedelta(days=14)"
+ ],
+ "b": [
+  "return (today - order_date).days <= RETURN_WINDOW_DAYS",
+  "return f\"Bạn được đổi trả trong {RETURN_WINDOW_DAYS} ngày.\"",
+  "return order_date + timedelta(days=RETURN_WINDOW_DAYS)"
+ ],
+ "const": "RETURN_WINDOW_DAYS = 30",
+ "strip": "mua 2026-12-01 · hôm nay 2026-12-20 · 19 ngày",
+ "days": 19,
+ "deadline_a": "2026-12-15",
+ "deadline_b": "2026-12-31",
+ "out_a": [
+  "== Bản A (số trần, sót 1 chỗ) ==",
+  "can_return: True",
+  "thông báo : Bạn được đổi trả trong 30 ngày.",
+  "hạn đổi trả: 2026-12-15",
+  "mâu thuẫn : cho phép đổi hôm nay nhưng hạn đã qua = True"
+ ],
+ "out_b": [
+  "== Bản B (hằng số) ==",
+  "can_return: True",
+  "thông báo : Bạn được đổi trả trong 30 ngày.",
+  "hạn đổi trả: 2026-12-31",
+  "mâu thuẫn :  False"
+ ],
+ "note": "Lưu ý: hằng số đúng nghĩa chỉ khi giá trị đúng; đặt RETURN_WINDOW_DAYS = 3 sai vẫn chạy.",
+ "fin_out": [
+  "python 3.9.6",
+  "trước: 14",
+  "sau  : 30",
+  "không có ngoại lệ nào được ném ra khi gán lại"
+ ],
+ "fin_code": [
+  "RETURN_WINDOW_DAYS: Final = 14",
+  "RETURN_WINDOW_DAYS = 30"
+ ],
+ "ruff": {
+  "le1": {
+   "code": "d <= 1",
+   "flag": false
+  },
+  "le14": {
+   "code": "d <= 14",
+   "flag": true
+  },
+  "td14": {
+   "code": "order_date + timedelta(days=14)",
+   "flag": false
+  },
+  "eq2": {
+   "code": "d == 2",
+   "flag": true
+  }
+ },
+ "ruff_rule": "PLR2004"
+}
+ĐẠT: mọi assert khớp demo.py / output.txt / final_output.txt / ruff_output.txt

@@ -1,0 +1,5 @@
+IT-21 Docker khác Virtual Machine thế nào? — Swiss Motion · Lemo-Opuscar
+All picture is drawn in code (Canvas 2D). No generated or photographic imagery.
+Font: Inter (SIL OFL 1.1, The Inter Project Authors), fetched by tools/fonts.sh.
+Music: original score; sampled instruments via core/audio/sampler.py from the library: vibraphone, marimba, glockenspiel (VCSL, CC0), electric_bass (CC0 sample pack of the library). Foley synthesised in mix.py.
+Voice: VieNeu-TTS v3 Turbo (Apache-2.0), voice "Hải Đăng"; the label "Giọng đọc tạo bằng TTS (AI)" is on screen in the final scene (75,3 s to end) and in publish metadata.

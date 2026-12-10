@@ -1,0 +1,147 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 66.92,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Một gói tin đến port 3306 của máy chủ, mà không rule nào nhắc tới. Firewall cho qua hay chặn? Ví dụ giả định.",
+      "tts_text": "Một gói tin đến port ba ba không sáu của máy chủ, mà không rule nào nhắc tới. Firewall cho qua hay chặn? Ví dụ giả định.",
+      "start": 0.0,
+      "duration": 6.4,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "8–15s",
+      "text": "Firewall là bộ lọc lưu lượng mạng. Nó áp một bộ rule để cho phép hoặc chặn.",
+      "tts_text": "Firewall là bộ lọc lưu lượng mạng. Nó áp một bộ rule để cho phép hoặc chặn.",
+      "start": 6.7,
+      "duration": 3.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "áp",
+          "app"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "15–25s",
+      "text": "Mỗi rule có thể xét IP nguồn, IP đích, giao thức như TCP hay UDP, port, và chiều đi, vào hay ra.",
+      "tts_text": "Mỗi rule có thể xét IP nguồn, IP đích, giao thức như ti si pi hay iu di pi, port, và chiều đi, vào hay ra.",
+      "start": 10.84,
+      "duration": 6.88,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "đích",
+          "địch"
+        ],
+        [
+          "ti si pi hay iu di pi",
+          "tcpi udp"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "25–36s",
+      "text": "Trong mô hình này, rule xét theo thứ tự: gói đầu khớp rule cho phép, gói hai khớp rule chặn. Trong mô hình này, thêm rule lên đầu bảng, kết quả có thể đổi.",
+      "tts_text": "Trong mô hình này, rule xét theo thứ tự: gói đầu khớp rule cho phép, gói hai khớp rule chặn. Trong mô hình này, thêm rule lên đầu bảng, kết quả có thể đổi.",
+      "start": 18.02,
+      "duration": 8.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xét",
+          "set"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "36–50s",
+      "text": "Gói thứ ba không khớp rule nào, nên theo mặc định: default deny, tức là chặn. Hướng dẫn của NIST khuyến nghị, nói chung, chặn mọi lưu lượng chưa được cho phép rõ ràng, vì giảm rủi ro tấn công.",
+      "tts_text": "Gói thứ ba không khớp rule nào, nên theo mặc định: default deny, tức là chặn. Hướng dẫn của NIST khuyến nghị, nói chung, chặn mọi lưu lượng chưa được cho phép rõ ràng, vì giảm rủi ro tấn công.",
+      "start": 26.48,
+      "duration": 10.48,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ro",
+          "do"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "50–62s",
+      "text": "Có hai kiểu. Stateless không theo dõi trạng thái của luồng. Stateful thì theo dõi kết nối, và chặn gói lệch khỏi trạng thái mong đợi. Mô hình này chỉ là stateless.",
+      "tts_text": "Có hai kiểu. Stateless không theo dõi trạng thái của luồng. state ful thì theo dõi kết nối, và chặn gói lệch khỏi trạng thái mong đợi. Mô hình này chỉ là stateless.",
+      "start": 37.26,
+      "duration": 9.12,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "state ful",
+          "statful"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "62–69s",
+      "text": "Firewall còn chạy được ngay trên máy cần bảo vệ, gọi là host-based firewall, thêm một lớp bảo vệ.",
+      "tts_text": "Firewall còn chạy được ngay trên máy cần bảo vệ, gọi là host-based firewall, thêm một lớp bảo vệ.",
+      "start": 46.68,
+      "duration": 5.52,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "host based",
+          "hostbase"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "69–77s",
+      "text": "Nhưng firewall chỉ hiệu quả với lưu lượng nó kiểm tra được, và thường không đọc được dữ liệu ứng dụng đã mã hoá.",
+      "tts_text": "Nhưng firewall chỉ hiệu quả với lưu lượng nó kiểm tra được, và thường không đọc được dữ liệu ứng dụng đã mã hoá.",
+      "start": 52.5,
+      "duration": 5.2,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 9,
+      "planned": "77–84s",
+      "text": "Nhớ nhé: firewall xét lưu lượng theo rule, không khớp thì theo mặc định, và nó chỉ là một lớp bảo vệ.",
+      "tts_text": "Nhớ nhé: firewall xét lưu lượng theo rule, không khớp thì theo mặc định, và nó chỉ là một lớp bảo vệ.",
+      "start": 58.0,
+      "duration": 5.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xét",
+          "sẽ"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 64.12,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

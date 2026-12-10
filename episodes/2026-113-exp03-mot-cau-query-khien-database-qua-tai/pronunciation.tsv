@@ -1,0 +1,21 @@
+# Từ điển riêng EXP-03: cột VO viết chữ số/thuật ngữ, TTS đọc theo cột tts. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+query	query	ear?	en_check PASS (số nhiều queries FAIL, VO chỉ dùng số ít)
+index	index	ear?	en_check PASS
+database	database	ear?	en_check PASS
+SQLite	SQLite	ear?	en_check PASS (SQLite, S Q lite, sequel lite đều PASS); giữ nguyên chữ
+SQLite 3.54	SQLite ba chấm năm mươi bốn	ear?	cách đọc số phiên bản kiểu Việt; cần nghe
+explain query plan	explain query plan	ear?	en_check: viết hoa EXPLAIN QUERY PLAN FAIL, chữ thường nghe ra Explained Query Plan (gần đúng). Chữ trên hình giữ EXPLAIN QUERY PLAN. ƯU TIÊN NGHE
+EXPLAIN QUERY PLAN	explain query plan	ear?	như trên
+EXPLAIN	explain	ear?	en_check: EXPLAIN viết hoa FAIL (nghe E-X-L-I-N), chữ thường PASS
+SCAN	scan	ear?	SỬA 2026-12-09 theo người nghe: chữ HOA SCAN bị đọc/ASR nghe 'scrn' (0/3 seed trong câu). Chữ thường 'scan' ASR-vi nghe đúng 'scan' ở nhịp 5 và 9 (3/3 seed), en_check PASS. Chữ trên hình/VO/phụ đề vẫn SCAN. NGHE LẠI
+SEARCH	search	ear?	en_check: SEARCH viết hoa FAIL (nghe SARZCH), chữ thường PASS
+lower(email)	lower email	ear?	đọc tên hàm và cột, bỏ ngoặc; cần nghe
+lower	lower	ear?	en_check PASS
+email	email	ear?	en_check PASS
+customer_id	customer id	ear?	en_check PASS (customer_id, customer id, customer I D đều PASS)
+file	phai lơ	ear?	SỬA 2026-12-09 theo người nghe: 'file to hơn' bị đọc 'to' như tiếng Anh (ASR nghe thù/tù/too old/tool, 0/6). Ghi 'phai lơ' (cách người Việt đọc file) thì 'to' ra thanh ngang đúng, ASR-vi nghe 'to hơn' 3/3 seed; 'phai' không có 'lơ' nghe thành 'phải'. Chữ trên VO/phụ đề vẫn 'file to hơn'. NGHE LẠI
+TTS	TTS	ear?	en_check PASS
+1.000	một nghìn	ear?	số đọc thành chữ (quy tắc: tts_text không còn chữ số)
+gấp 10	gấp mười	ear?	số đọc thành chữ
+1 triệu	một triệu	ear?	số đọc thành chữ

@@ -1,0 +1,16 @@
+id: 2026-105-it15-deadlock-xay-ra-khi-nao
+title: "Deadlock xảy ra khi nào?"
+pillar: IT
+format: explainer
+languages: [vi]
+stage: production
+gates:
+  fact_check: passed
+  qa: passed                   # QA delta 2026-12-08 sau đổi VO; còn nợ người nghe VO; loudnorm lại, TP đo mới −2,27 dBTP
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-12-08
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

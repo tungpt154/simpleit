@@ -1,0 +1,1 @@
+Python 3.9.6 (macOS). Chạy `python3 -B verify.py` rồi `python3 -B onscreen_backoff.py` (thêm `--json` để lấy dữ liệu lên hình). Không sleep thật; `random.Random(seed)` và đồng hồ giả. Tham số (base 1 s, cap 30 s, 5 lần) là GIẢ ĐỊNH minh hoạ. Kết quả ở `output.txt`. Jitter ở đây là biến thể tự viết: chờ ngẫu nhiên đều trong [0, trần].

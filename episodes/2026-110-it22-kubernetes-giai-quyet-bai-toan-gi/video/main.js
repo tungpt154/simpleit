@@ -1,0 +1,11 @@
+const { build } = await import('./film.js');
+const CH = 'AÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬĐEÈÉẺẼẸÊỀẾỂỄỆIÌÍỈĨỊOÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢUÙÚỦŨỤƯỪỨỬỮỰYỲÝỶỸỴaàáảãạăằắẳẵặâầấẩẫậđeèéẻẽẹêềếểễệiìíỉĩịoòóỏõọôồốổỗộơờớởỡợuùúủũụưừứửữựyỳýỷỹỵ0123456789:·…≠→=?!.,()✗·…';
+await Promise.all([500, 600, 700, 800].map(w => document.fonts.load(`${w} 40px Inter`, CH)));
+const TLJ = await (await fetch('timeline.json')).json();
+const F = await build(TLJ);
+const ctx = document.getElementById('c').getContext('2d');
+window.F = F;
+window.DUR = F.dur; window.EV = F.ev; window.SUBS = F.subs;
+window.LABELS = () => F.labelsOf();
+window.render = t => F.render(ctx, t);
+window.READY = true;

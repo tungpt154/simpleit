@@ -1,0 +1,116 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 47.04,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "Theo VO",
+      "text": "Lớp còn chỗ, nhưng đã đóng đăng ký. Hàm trả lời gì? Thử đọc ví dụ giả định này nhé.",
+      "tts_text": "Lớp còn chỗ, nhưng đã đóng đăng ký. Hàm trả lời gì? Thử đọc ví dụ giả định này nhé.",
+      "start": 0.0,
+      "duration": 4.4,
+      "seed": 3,
+      "asr_diffs": [
+        [
+          "hàm",
+          "ham"
+        ],
+        [
+          "nhé",
+          "nhe"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "Theo VO",
+      "text": "Ở bản đầu, điều kiện còn chỗ nằm bên trong điều kiện đang mở. Muốn đọc tới nhánh có thể đăng ký, bạn đi qua hai tầng kiểm tra.",
+      "tts_text": "Ở bản đầu, điều kiện còn chỗ nằm bên trong điều kiện đang mở. Muốn đọc tới nhánh có thể đăng ký, bạn đi qua hai tầng kiểm tra.",
+      "start": 4.7,
+      "duration": 6.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "tới",
+          "tờ"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "Theo VO",
+      "text": "Đổi cách viết. Nếu đăng ký đã đóng, trả kết quả ngay. Lần gọi hàm kết thúc ở đó, nên nó bỏ qua bước kiểm tra số chỗ.",
+      "tts_text": "Đổi cách viết. Nếu đăng ký đã đóng, trả kết quả ngay. Lần gọi hàm kết thúc ở đó, nên nó bỏ qua bước kiểm tra số chỗ.",
+      "start": 11.08,
+      "duration": 6.4,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 4,
+      "planned": "Theo VO",
+      "text": "Nếu vẫn mở mà hết chỗ, trả kết quả hết chỗ. Qua cả hai bước, dòng cuối báo có thể đăng ký. Dòng này bớt thụt vào.",
+      "tts_text": "Nếu vẫn mở mà hết chỗ, trả kết quả hết chỗ. Qua cả hai bước, dòng cuối báo có thể đăng ký. Dòng này bớt thụt vào.",
+      "start": 17.78,
+      "duration": 6.16,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "trả",
+          "chả"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "Theo VO",
+      "text": "Chạy thử bản trước và sau. Với lớp đang mở, hết chỗ vẫn báo hết chỗ, còn chỗ vẫn báo có thể đăng ký.",
+      "tts_text": "Chạy thử bản trước và sau. Với lớp đang mở, hết chỗ vẫn báo hết chỗ, còn chỗ vẫn báo có thể đăng ký.",
+      "start": 24.24,
+      "duration": 5.36,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "vẫn",
+          "vận"
+        ],
+        [
+          "vẫn",
+          "vận"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "Theo VO",
+      "text": "Quay lại câu đầu. Đã đóng thì báo đã đóng. Ngay cả khi lớp cũng hết chỗ, kết quả vẫn vậy, vì điều kiện đóng được kiểm tra trước.",
+      "tts_text": "Quay lại câu đầu. Đã đóng thì báo đã đóng. Ngay cả khi lớp cũng hết chỗ, kết quả vẫn vậy, vì điều kiện đóng được kiểm tra trước.",
+      "start": 29.9,
+      "duration": 6.64,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 7,
+      "planned": "Theo VO",
+      "text": "Theo mình, kiểu trả về sớm hợp khi lý do dừng rõ ràng. Lúc đổi cách viết, nhớ kiểm tra cả ca có nhiều lý do dừng cùng lúc.",
+      "tts_text": "Theo mình, kiểu trả về sớm hợp khi lý do dừng rõ ràng. Lúc đổi cách viết, nhớ kiểm tra cả ca có nhiều lý do dừng cùng lúc.",
+      "start": 36.84,
+      "duration": 6.8,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 44.24,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

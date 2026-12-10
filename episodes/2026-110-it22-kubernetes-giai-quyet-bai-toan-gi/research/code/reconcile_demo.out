@@ -1,0 +1,9 @@
+vong 1 (khoi dong): current=3 desired=3 | tao pod-1 -> node-a, tao pod-2 -> node-b, tao pod-3 -> node-c
+vong 2 (on dinh): current=3 desired=3 | khong can lam gi
+-- Pod pod-1 bien mat (gia lap loi)
+vong 3: current=3 desired=3 | tao pod-4 -> node-a
+-- doi desired = 5
+vong 4: current=5 desired=5 | tao pod-5 -> node-a, tao pod-6 -> node-b
+-- doi desired = 2
+vong 5: current=2 desired=2 | xoa pod-5 khoi node-a, xoa pod-6 khoi node-b, xoa pod-4 khoi node-a
+OK: moi vong keo current ve desired (mo hinh gia dinh)

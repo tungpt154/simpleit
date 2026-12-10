@@ -1,0 +1,164 @@
+1
+00:00:00,000 --> 00:00:02,620
+Hai thread cùng cộng 1
+vào biến đếm đang là 50.
+
+2
+00:00:02,620 --> 00:00:05,480
+Kỳ vọng là 52,
+nhưng có thể ra 51.
+
+3
+00:00:05,480 --> 00:00:08,250
+Vì sao? Hãy so sánh
+process và thread.
+
+4
+00:00:08,400 --> 00:00:10,050
+Process là một
+chương trình đang chạy,
+
+5
+00:00:10,050 --> 00:00:11,700
+với không gian địa chỉ riêng:
+
+6
+00:00:11,700 --> 00:00:13,350
+vùng bộ nhớ mà
+nó truy cập được.
+
+7
+00:00:13,400 --> 00:00:15,560
+Trên Linux, sau fork,
+process cha và con
+
+8
+00:00:15,560 --> 00:00:17,360
+chạy trong hai vùng nhớ riêng:
+
+9
+00:00:17,360 --> 00:00:19,400
+bên này ghi, bên kia
+không bị ảnh hưởng.
+
+10
+00:00:19,400 --> 00:00:22,050
+Muốn chia sẻ, process có
+thể dùng shared memory.
+
+11
+00:00:22,100 --> 00:00:24,760
+Thread là một luồng
+thực thi bên trong process.
+
+12
+00:00:24,760 --> 00:00:26,560
+Các thread của cùng
+process dùng chung
+
+13
+00:00:26,560 --> 00:00:29,040
+bộ nhớ toàn cục,
+gồm data và heap.
+
+14
+00:00:29,040 --> 00:00:31,230
+Nhưng mỗi thread có
+stack và thanh ghi riêng.
+
+15
+00:00:31,280 --> 00:00:33,740
+Thử bằng Python:
+thread sửa biến toàn cục
+
+16
+00:00:33,740 --> 00:00:35,940
+thì process chính
+thấy giá trị mới.
+
+17
+00:00:35,940 --> 00:00:38,260
+Process con sửa biến đó
+trong vùng nhớ riêng,
+
+18
+00:00:38,260 --> 00:00:40,330
+nên process cha vẫn
+thấy giá trị cũ.
+
+19
+00:00:40,380 --> 00:00:42,880
+Thread chung bộ nhớ
+nên chia sẻ dữ liệu dễ,
+
+20
+00:00:42,880 --> 00:00:44,300
+nhưng cũng dễ đụng nhau.
+
+21
+00:00:44,300 --> 00:00:45,780
+Hai thread cùng
+ghi một biến chung
+
+22
+00:00:45,780 --> 00:00:47,760
+thì kết quả phụ
+thuộc thời điểm chạy,
+
+23
+00:00:47,760 --> 00:00:49,180
+có thể khác mỗi lần.
+
+24
+00:00:49,180 --> 00:00:52,230
+Đó là race condition,
+như số 51 lúc đầu.
+
+25
+00:00:52,280 --> 00:00:54,560
+Trên Linux, thread
+truy cập bộ nhớ sai
+
+26
+00:00:54,560 --> 00:00:56,360
+sẽ sinh tín hiệu
+lỗi, mà hành động
+
+27
+00:00:56,360 --> 00:00:58,240
+mặc định là
+kết thúc cả process.
+
+28
+00:00:58,240 --> 00:01:00,140
+Còn process bị cách ly nên lỗi
+
+29
+00:01:00,140 --> 00:01:02,210
+ở một bên thường
+không kéo bên kia.
+
+30
+00:01:02,260 --> 00:01:04,580
+Nhưng thread không phải
+lúc nào cũng tốt hơn:
+
+31
+00:01:04,580 --> 00:01:08,020
+với tác vụ tách biệt, ít chia
+sẻ dữ liệu, process hợp hơn.
+
+32
+00:01:08,020 --> 00:01:10,160
+Tóm lại, process
+là bộ nhớ riêng;
+
+33
+00:01:10,160 --> 00:01:13,390
+thread là chung bộ nhớ,
+dễ chia sẻ nhưng dễ đụng nhau.
+
+34
+00:01:13,740 --> 00:01:16,790
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

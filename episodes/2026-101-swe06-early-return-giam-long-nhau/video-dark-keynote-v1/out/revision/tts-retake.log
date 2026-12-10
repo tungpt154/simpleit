@@ -1,0 +1,6 @@
+2026-12-07 23:39:19.126 python[12664:7767897] 2026-12-07 23:39:19.126708 [W:onnxruntime:Default, telemetry_1ds.cc:600 operator()] Failed to persist telemetry device ID; using an in-memory identifier
+3 Trong ví dụ này, các điều kiện bớt lổng nhau, mỗi điều kiện dừng có kết quả ngay bên dưới, còn nhanh có thể đăng ký nằm ở dòng cuối của hàm. [('lồng', 'lổng'), ('nhánh', 'nhanh')]
+4 Trong ví dụ này, các điều kiện bớt lồng nhau, mỗi điều kiện rừng có kết quả ngay bên dưới, con nhánh có thể đăng ký nằm ở dòng cuối của hàm. [('dừng', 'rừng'), ('còn', 'con')]
+5 Trong ví dụ này, các điều kiện bớt lồng nhau, mỗi điều kiện dừng có kết quả ngay bên dưới, con nhánh có thể đăng ký nằm ở dòng cuối của hàm. [('còn', 'con')]
+6 Trong ví dụ này, các điều kiện bớt lồng nhau, mỗi điều kiện rừng có kết quả ngay bên dưới, còn nhanh có thể đăng ký nằm ở dòng cuối của hàm. [('dừng', 'rừng'), ('nhánh', 'nhanh')]
+7 Trong ví dụ này, các điều kiện bớt lồng nhau, mỗi điều kiện dừng có kết quả ngay bên dưới, con nhánh có thể đăng ký nằm ở dòng cuối của ham. [('còn', 'con'), ('hàm', 'ham')]

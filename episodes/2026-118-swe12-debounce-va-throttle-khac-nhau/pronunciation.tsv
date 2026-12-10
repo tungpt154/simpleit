@@ -1,0 +1,22 @@
+term	tts	status	note
+debounce	dee bounce	ear?	en_check: nguyên chữ "debounce" FAIL (nghe "debauched"); "dee bounce" và "de bounce" PASS; "debounced", "debounce," FAIL
+throttle	throttle	ear?	en_check PASS (throttle, throttle,) 2026-12-10
+event	event	ear?	en_check PASS (event, events) 2026-12-10
+scroll	scroll	ear?	en_check PASS (scroll, scroll,) 2026-12-10; vẫn nghe
+Lodash	Lodash	ear?	en_check PASS
+MDN	MDN	ear?	en_check PASS
+leading	leading	ear?	en_check PASS ("leading edge")
+trailing	trailing	ear?	en_check PASS ("trailing edge")
+ms	mi li giây	ear?	en_check với "mili giây" FAIL (ASR nghe "milliseconds"); đọc tiếng Việt, ưu tiên nghe. VO viết "mili giây"
+mili giây	mi li giây	ear?	như dòng ms; en_check lại 2026-12-10: ASR tiếng Anh nghe ra "milliseconds" (cả hai biến thể FAIL theo tiêu chí chữ Latin vì từ này là tiếng Việt); người nghe xác nhận
+13	mười ba	ear?	
+2	hai	ear?	
+4	bốn	ear?	
+100	một trăm	ear?	
+500	năm trăm	ear?	
+1200	một nghìn hai trăm	ear?	
+1700	một nghìn bảy trăm	ear?	
+3600	ba nghìn sáu trăm	ear?	
+0	không	ear?	
+1000	một nghìn	ear?	
+3000	ba nghìn	ear?	

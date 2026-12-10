@@ -1,0 +1,7 @@
+Python 3.9.6
+opened=False, seats=1: CLOSED -> CLOSED
+opened=True, seats=0: FULL -> FULL
+opened=True, seats=1: OK -> OK
+opened=False, seats=0: CLOSED -> CLOSED
+opened=False, seats=2: CLOSED -> CLOSED
+opened=True, seats=2: OK -> OK

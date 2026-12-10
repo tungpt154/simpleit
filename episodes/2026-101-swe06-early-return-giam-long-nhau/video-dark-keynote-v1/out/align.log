@@ -1,0 +1,8 @@
+1 Lớp còn chỗ nhưng đã đoán đăng ký, hàm trả lời gì, cứ đọc ví dụ giả định này nha.
+2 Ở bàn đầu, điều kiện còn chỗ nằm bên trong điều kiện đang mở. Muốn đọc tờ nhánh có thể đăng tí, bạn đi qua hai tầng kiểm tra.
+3 Đổi cách viết, nếu đăng ký đã đóng, chả kết quả ngay lần gọi hàm kết thúc ở đó, nên nó bỏ qua bước kiểm tra số chỗ.
+4 Nếu vẫn mở mà hết chỗ, chạy kết quả hết chỗ, qua cả hai bước dòng cuối báo có thể đăng ký, dòng này bớt thụt vào.
+5 Chạy thử bản trước và sau, với lớp đang mở, hết chỗ vận báo hết chỗ, còn chỗ vận báo có thể đăng ký.
+6 Quay lại câu đầu, đã đóng thì báo đã đóng. Ngay cả khi lớp cũng hết chỗ, kết quả vẫn vậy vì điều kiện đóng được kiểm tra trước.
+7 Theo mình, kiểu trả về sớm hợp khi lý do rừng rõ ràng. Lúc đổi cách viết, nhớ kiểm tra cả ca có nhiều lý do rừng cùng lúc.
+8 Follow kênh và ấn thích để không bỏ lỡ video mới.

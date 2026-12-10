@@ -1,0 +1,16 @@
+id: 2026-119-swe13-race-condition-xuat-hien-o-dau
+title: "swe13-race-condition-xuat-hien-o-dau"
+pillar: ""            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: ""            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi, en]
+stage: production
+gates:
+  fact_check: passed  # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-12-10
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

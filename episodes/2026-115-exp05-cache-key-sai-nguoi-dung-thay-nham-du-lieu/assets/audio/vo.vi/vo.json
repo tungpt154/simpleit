@@ -1,0 +1,168 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 79.56,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–6s",
+      "text": "Tình huống giả định. Alice mở trang hồ sơ. Vài giây sau, Bob mở cùng trang đó, và thấy tên với email của Alice.",
+      "tts_text": "Tình huống giả định. alice mở trang hồ sơ. Vài giây sau, bob mở cùng trang đó, và thấy tên với email của alice.",
+      "start": 0.0,
+      "duration": 6.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "bob",
+          "bóc"
+        ],
+        [
+          "với",
+          "về"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "6–13s",
+      "text": "Trong mô phỏng, 4 lần gọi thì 2 lần trả sai, và cả hai đều là lần của Bob.",
+      "tts_text": "Trong mô phỏng, bốn lần gọi thì hai lần trả sai, và cả hai đều là lần của bob.",
+      "start": 6.7,
+      "duration": 3.92,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "13–25s",
+      "text": "Nguyên nhân: cache key chỉ có đường dẫn /profile. Alice và Bob đi cùng một key, nên cùng trúng một mục cache. Cả mô phỏng chỉ có 1 mục, và 1 lần đọc database.",
+      "tts_text": "Nguyên nhân: cache key chỉ có đường dẫn profile. alice và bob đi cùng một key, nên cùng trúng một mục cache. Cả mô phỏng chỉ có một mục, và một lần đọc database.",
+      "start": 10.92,
+      "duration": 8.96,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "trúng",
+          "chúng"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "25–38s",
+      "text": "Với cache HTTP, key tối thiểu gồm method và URL. Header Vary mở rộng key, nhưng Vary Accept-Language chỉ tách theo ngôn ngữ. Hai người cùng ngôn ngữ vẫn chung một mục.",
+      "tts_text": "Với cache HTTP, key tối thiểu gồm method và Ju Ar El. header Vary mở rộng key, nhưng Vary Accept-Language chỉ tách theo ngôn ngữ. Hai người cùng ngôn ngữ vẫn chung một mục.",
+      "start": 20.18,
+      "duration": 9.52,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "key tối",
+          "ký túi"
+        ],
+        [
+          "ju ar el",
+          "url"
+        ],
+        [
+          "vary",
+          "very"
+        ],
+        [
+          "key",
+          "ký"
+        ],
+        [
+          "vary",
+          "very"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "38–52s",
+      "text": "Còn Cache-Control thì sao? private cấm cache dùng chung lưu response, nhưng trình duyệt của chính người dùng vẫn có thể lưu. no-cache không có nghĩa là không cache: nó chỉ buộc kiểm tra lại với máy chủ trước khi dùng. no-store cấm lưu, nhưng RFC cũng nói nó không đủ để bảo đảm riêng tư.",
+      "tts_text": "Còn Cache-Control thì sao? private cấm cache dùng chung lưu response, nhưng trình duyệt của chính người dùng vẫn có thể lưu. no-cache không có nghĩa là không cache: nó chỉ buộc kiểm tra lại với máy chủ trước khi dùng. no-store cấm lưu, nhưng RFC cũng nói nó không đủ để bảo đảm riêng tư.",
+      "start": 30.0,
+      "duration": 15.02,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "no cache",
+          "nocache"
+        ],
+        [
+          "no store",
+          "nostore"
+        ],
+        [
+          "rfc",
+          "giờ fc"
+        ],
+        [
+          "bảo",
+          "bào"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "52–62s",
+      "text": "Bài học một: key phải gồm mọi đầu vào làm đổi kết quả, như user id, ngôn ngữ, quyền. Sửa key, mô phỏng ra 2 mục, 2 lần đọc database, 0 lần sai. Cái giá là cache trúng ít hơn.",
+      "tts_text": "Bài học một: key phải gồm mọi đầu vào làm đổi kết quả, như user id, ngôn ngữ, quyền. Sửa key, mô phỏng ra hai mục, hai lần đọc database, không lần sai. Cái giá là cache trúng ít hơn.",
+      "start": 45.32,
+      "duration": 10.56,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ngôn",
+          "nguồn"
+        ],
+        [
+          "sai",
+          "xài"
+        ],
+        [
+          "cache trúng",
+          "các trung"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "62–72s",
+      "text": "Bài học hai, theo quan điểm của mình: nội dung riêng của từng người thì đừng đưa vào cache dùng chung. Chỉ cache phần dùng chung, còn phần cá nhân thì lấy riêng. MDN cũng khuyên dùng private cho nội dung cá nhân hoá.",
+      "tts_text": "Bài học hai, theo quan điểm của mình: nội dung riêng của từng người thì đừng đưa vào cache dùng chung. Chỉ cache phần dùng chung, còn phần cá nhân thì lấy riêng. MDN cũng khuyên dùng private cho nội dung cá nhân hoá.",
+      "start": 56.18,
+      "duration": 10.4,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 8,
+      "planned": "72–82s",
+      "text": "Bài học ba, mình khuyên: kiểm thử bằng hai người dùng, gọi lần lượt cùng một URL, kể cả khi đã là warm cache. Nếu nghi ngờ đã lộ dữ liệu, hãy xoá cache rồi rà lại key và header.",
+      "tts_text": "Bài học ba, mình khuyên: kiểm thử bằng hai người dùng, gọi lần lượt cùng một Ju Ar El, kể cả khi đã là warm cache. Nếu nghi ngờ đã lộ dữ liệu, hãy xoá cache rồi rà lại key và header.",
+      "start": 66.88,
+      "duration": 9.28,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "rà",
+          "giả"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 76.76,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

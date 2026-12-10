@@ -1,0 +1,15 @@
+term	tts	status	note
+process	process	ear?	en_check PASS
+thread	thread	ear?	en_check PASS
+shared memory	shared memory	ear?	en_check PASS (thêm dấu phẩy thì FAIL)
+race condition	race condition	ear?	en_check PASS
+Python	Python	ear?	en_check PASS
+Linux	Linux	ear?	en_check PASS
+fork	fork	ear?	en_check: 'fork' FAIL (ASR nghe 'security'); 'forked', 'fork()', 'a fork' PASS nhưng đổi chữ; giữ nguyên chữ, ưu tiên nghe
+heap	heap	ear?	en_check: 'heap' và 'heap,' FAIL (ASR nghe 'HIP'); 'the heap' PASS nhưng thêm chữ; giữ nguyên, ưu tiên nghe
+stack	stack	ear?	en_check PASS
+data	data	ear?	en_check PASS
+50	năm mươi	ear?	
+52	năm mươi hai	ear?	
+51	năm mươi mốt	ear?	
+1	một	ear?	

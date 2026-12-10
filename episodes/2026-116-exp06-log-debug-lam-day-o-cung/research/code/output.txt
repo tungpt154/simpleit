@@ -1,0 +1,11 @@
+3.9.6 darwin
+DEBUG, khong xoay vong: 4005046 bytes, 1 file: ['app.log']
+INFO, khong xoay vong: 758890 bytes, 1 file: ['app.log']
+DEBUG, Rotating maxBytes=200000 backupCount=3: 605728 bytes, 4 file: ['app.log', 'app.log.1', 'app.log.2', 'app.log.3']
+bytes/request DEBUG = 400.5; INFO = 75.9; ty le = 5.28x
+can tren ly thuyet cua Rotating = maxBytes*(backupCount+1) = 800000 bytes; dat 605728 <= 800000
+[gia dinh] 1,000,000 request/ngay x 400.5 B = 400.5 MB/ngay; o 10 GB day sau ~25.0 ngay
+o dia ao 50000 B: ung dung chay het 10000/10000 request; da ghi 49999 B; logging.raiseExceptions=True
+stderr dong dau: Traceback (most recent call last):
+so lan 'Logging error' = 48560
+errno.ENOSPC = 28 (gia tri phu thuoc he dieu hanh) ENOSPC

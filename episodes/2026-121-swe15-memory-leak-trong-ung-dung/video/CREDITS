@@ -1,0 +1,8 @@
+SWE-15 · Memory leak trong ứng dụng — tài sản bên thứ ba trong phim
+Font (SIL OFL 1.1; tools/fonts.sh tải từ google/fonts, ghim một commit; không commit font; giấy phép ở fonts/OFL-*.txt): Nunito (The Nunito Project Authors), Inconsolata (Raph Levien / Inconsolata Project Authors), Noto Sans Math (Google; dự phòng cho ≠ →), Inter (dự phòng).
+Nhạc (CC0 1.0): FreePats (ukulele, kalimba); VS Chamber Orchestra: Community Edition (upright bass); VCSL (glockenspiel, woodblock).
+Âm thanh khác: tổng hợp bằng code (click gạch, bước nhảy, trượt, nền phòng), không dùng file ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local. Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Dữ liệu trên hình: do research/code/onscreen_leak.py tính (assert), qua video/tools/make_onscreen.py → onscreen.json.
+Gạch, tấm nền, bàn gỗ, bút chì, cốc: vẽ bằng code (không dùng tên/logo/hình người nhỏ của hãng đồ chơi nào).
+Phong cách: Lemo-Opuscar, style brick-toy (STYLE.md của thư viện), bản 2D plan view tự dựng (engine từ ALG-04).

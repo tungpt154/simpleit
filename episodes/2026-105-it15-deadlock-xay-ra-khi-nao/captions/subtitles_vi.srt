@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:02,260
+Hai luồng, hai khoá,
+và cả hai chờ nhau.
+
+2
+00:00:02,300 --> 00:00:03,780
+Đây là tình huống
+giả định.
+
+3
+00:00:03,820 --> 00:00:05,920
+Luồng A giữ khoá 1 và
+chờ khoá 2.
+
+4
+00:00:05,960 --> 00:00:07,940
+Luồng B giữ khoá 2 và
+chờ khoá 1.
+
+5
+00:00:07,980 --> 00:00:11,280
+Không ai nhả khoá, nên không
+ai đi tiếp. Đó là deadlock.
+
+6
+00:00:11,320 --> 00:00:13,660
+Nhưng có khoá chưa chắc
+đã có deadlock.
+
+7
+00:00:13,700 --> 00:00:17,640
+Theo Coffman và cộng sự
+năm 1971, qua sách OSTEP,
+
+8
+00:00:17,680 --> 00:00:19,660
+deadlock cần đủ 4 điều kiện
+cùng lúc.
+
+9
+00:00:19,700 --> 00:00:23,160
+Một, mutual exclusion: mỗi
+khoá chỉ một luồng được giữ.
+
+10
+00:00:23,200 --> 00:00:25,820
+Hai, hold and wait: vừa giữ
+khoá, vừa chờ khoá khác.
+
+11
+00:00:25,860 --> 00:00:28,840
+Ba, no preemption: không thể
+giật khoá khỏi luồng đang giữ.
+
+12
+00:00:28,880 --> 00:00:31,960
+Bốn, circular wait: các luồng
+chờ nhau thành vòng tròn.
+
+13
+00:00:32,000 --> 00:00:34,660
+Thiếu một điều kiện, deadlock
+không thể xảy ra.
+
+14
+00:00:34,700 --> 00:00:37,580
+Xem trong Python. Mỗi luồng
+lấy khoá thứ hai với
+
+15
+00:00:37,620 --> 00:00:39,100
+timeout 1 giây.
+
+16
+00:00:39,140 --> 00:00:40,640
+A lấy khoá 1 rồi khoá 2,
+
+17
+00:00:40,680 --> 00:00:42,380
+B lấy khoá 2 rồi khoá 1.
+
+18
+00:00:42,420 --> 00:00:45,540
+Mình thêm sleep 0.1 giây để
+hai luồng xen kẽ đúng lúc,
+
+19
+00:00:45,580 --> 00:00:47,760
+vì deadlock không xảy ra
+mỗi lần chạy.
+
+20
+00:00:47,800 --> 00:00:50,740
+Kết quả: cả hai hết giờ do
+timeout của ví dụ.
+
+21
+00:00:50,780 --> 00:00:52,200
+Timeout không sửa deadlock,
+
+22
+00:00:52,240 --> 00:00:54,460
+nó chỉ giúp chương trình
+thoát khỏi chờ vô hạn.
+
+23
+00:00:54,500 --> 00:00:57,940
+Cách sửa: cho B cũng lấy
+khoá 1 trước, rồi mới khoá 2.
+
+24
+00:00:57,980 --> 00:01:00,320
+Khi mọi luồng lấy khoá cùng
+một thứ tự, vòng tròn chờ
+
+25
+00:01:00,360 --> 00:01:03,240
+biến mất, và cả hai lấy được
+đủ hai khoá.
+
+26
+00:01:03,280 --> 00:01:05,660
+Cách này phá điều kiện
+circular wait.
+
+27
+00:01:05,700 --> 00:01:08,300
+Sách OSTEP nói đây có lẽ là
+kỹ thuật thực dụng nhất.
+
+28
+00:01:08,340 --> 00:01:10,140
+Nhưng thứ tự khoá chỉ là
+quy ước,
+
+29
+00:01:10,180 --> 00:01:12,180
+ai lờ nó thì vẫn có thể bị
+deadlock.
+
+30
+00:01:12,220 --> 00:01:14,540
+Nhớ nhé: deadlock cần đủ
+4 điều kiện,
+
+31
+00:01:14,580 --> 00:01:16,780
+và phá một điều kiện
+là tránh được.
+
+32
+00:01:16,820 --> 00:01:20,220
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

@@ -1,0 +1,156 @@
+1
+00:00:00,000 --> 00:00:01,820
+Ví dụ giả định:
+một máy chủ cần chạy
+
+2
+00:00:01,820 --> 00:00:04,660
+hai phần mềm, mỗi phần mềm
+cần môi trường riêng.
+
+3
+00:00:04,660 --> 00:00:07,500
+Dùng hai virtual machine,
+hay hai container?
+
+4
+00:00:07,500 --> 00:00:09,420
+Một khác biệt cốt
+lõi nằm ở kernel.
+
+5
+00:00:09,420 --> 00:00:11,560
+Virtual machine giống
+một máy tính ảo,
+
+6
+00:00:11,560 --> 00:00:13,060
+giả làm cả một máy tính.
+
+7
+00:00:13,060 --> 00:00:15,200
+Hypervisor cung cấp
+phần cứng ảo, nên mỗi
+
+8
+00:00:15,200 --> 00:00:18,860
+virtual machine có guest OS
+riêng, và kernel riêng.
+
+9
+00:00:18,860 --> 00:00:20,360
+Container thì khác.
+
+10
+00:00:20,360 --> 00:00:22,259
+Nó là một process bình
+thường, chạy cô lập.
+
+11
+00:00:22,259 --> 00:00:24,640
+Container Linux thông thường
+dùng chung kernel của
+
+12
+00:00:24,640 --> 00:00:26,740
+máy chủ, không boot
+hệ điều hành riêng.
+
+13
+00:00:26,740 --> 00:00:29,560
+Trên Linux, kernel cung
+cấp hai cơ chế chính.
+
+14
+00:00:29,560 --> 00:00:32,320
+Namespace cho mỗi nhóm process
+một góc nhìn riêng.
+
+15
+00:00:32,320 --> 00:00:34,800
+Cgroups thì giới hạn
+tài nguyên nhóm đó được dùng.
+
+16
+00:00:34,800 --> 00:00:37,600
+Docker là một công cụ
+làm việc với container.
+
+17
+00:00:37,600 --> 00:00:40,780
+Container là khái niệm
+rộng hơn, có cả chuẩn OCI.
+
+18
+00:00:40,900 --> 00:00:44,120
+Image gồm các layer chỉ đọc,
+và không chứa kernel.
+
+19
+00:00:44,120 --> 00:00:46,660
+Khi chạy, container thêm
+một lớp ghi mỏng ở trên.
+
+20
+00:00:46,660 --> 00:00:49,560
+Xoá container thì lớp ghi
+mất, image vẫn nguyên.
+
+21
+00:00:49,560 --> 00:00:53,680
+Hệ quả: container Linux cần
+kernel Linux để chia sẻ.
+
+22
+00:00:53,680 --> 00:00:56,300
+Vì thế trên Mac hay
+Windows, Docker Desktop
+
+23
+00:00:56,300 --> 00:00:59,220
+chạy container Linux bên trong
+một virtual machine Linux.
+
+24
+00:00:59,220 --> 00:01:00,940
+Vì dùng chung kernel,
+ranh giới cô lập
+
+25
+00:01:00,940 --> 00:01:03,320
+của container phụ
+thuộc vào kernel đó.
+
+26
+00:01:03,320 --> 00:01:05,800
+Windows có chế độ
+Hyper-V isolation,
+
+27
+00:01:05,800 --> 00:01:07,300
+mỗi container nằm trong
+
+28
+00:01:07,300 --> 00:01:08,960
+một virtual machine
+với kernel riêng.
+
+29
+00:01:08,960 --> 00:01:11,560
+Nhớ nhé: container
+dùng chung kernel,
+
+30
+00:01:11,560 --> 00:01:13,560
+virtual machine
+mang kernel riêng.
+
+31
+00:01:13,560 --> 00:01:15,240
+Hai thứ này cũng
+có thể kết hợp.
+
+32
+00:01:15,320 --> 00:01:18,720
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

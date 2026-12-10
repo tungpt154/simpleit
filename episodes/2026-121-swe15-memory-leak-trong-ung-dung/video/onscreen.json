@@ -1,0 +1,31 @@
+{
+ "bad": [
+  "def profile_leaky(user_id):",
+  "    if user_id not in cache_global:",
+  "        cache_global[user_id] = [user_id] * 100",
+  "    return cache_global[user_id]"
+ ],
+ "fixed": [
+  "@functools.lru_cache(maxsize=128)",
+  "def profile_bounded(user_id):",
+  "    return [user_id] * 100"
+ ],
+ "n1": "1000",
+ "n2": "2000",
+ "n128": "128",
+ "n_gc": "1000",
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+ "outro_words": [
+  "Follow",
+  "kênh",
+  "và",
+  "ấn",
+  "thích",
+  "để",
+  "không",
+  "bỏ",
+  "lỡ",
+  "video",
+  "mới!"
+ ]
+}

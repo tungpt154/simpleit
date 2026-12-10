@@ -1,0 +1,23 @@
+{
+ "code": [
+  "TIMEOUT = 1.0",
+  "def worker(name, first, second, log):",
+  "  with first:",
+  "    time.sleep(0.1)",
+  "    if second.acquire(timeout=TIMEOUT):",
+  "      ..."
+ ],
+ "bug": {
+  "head": "LOI: A lay 1->2, B lay 2->1",
+  "a": "A: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)",
+  "b": "B: HET GIO khi cho khoa thu hai (van giu khoa thu nhat)"
+ },
+ "fix": {
+  "head": "SUA: A va B deu 1->2",
+  "a": "A: lay duoc ca hai khoa",
+  "b": "B: lay duoc ca hai khoa"
+ },
+ "tuple_bug": "(lock_2, lock_1)",
+ "tuple_fix": "(lock_1, lock_2)",
+ "order_line": "order_b = (lock_1, lock_2) if fixed else (lock_2, lock_1)"
+}

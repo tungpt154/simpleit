@@ -1,0 +1,152 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 71.88,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–9s",
+      "text": "Ví dụ giả định: một website có hai server. Đường dẫn app là giao diện, đường dẫn api là dữ liệu. Người dùng chỉ gõ một địa chỉ. Ai chia request về đúng server?",
+      "tts_text": "Ví dụ giả định: một website có hai server. Đường dẫn app là giao diện, đường dẫn API là dữ liệu. Người dùng chỉ gõ một địa chỉ. Ai chia request về đúng server?",
+      "start": 0.0,
+      "duration": 8.8,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "9–17s",
+      "text": "Đó là việc của reverse proxy. Nó đứng trước các backend, nhận request thay chúng, chuyển tới backend phù hợp, rồi trả response về client.",
+      "tts_text": "Đó là việc của reverse proxy. Nó đứng trước các backend, nhận request thay chúng, chuyển tới backend phù hợp, rồi trả response về client.",
+      "start": 9.1,
+      "duration": 7.44,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "các",
+          "cái"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "17–23s",
+      "text": "Khác forward proxy: forward proxy do client chọn. Reverse proxy đứng phía server, nên client có thể không thấy backend.",
+      "tts_text": "Khác forward, proxy: forward, proxy do client chọn. Reverse proxy đứng phía server, nên client có thể không thấy backend.",
+      "start": 16.84,
+      "duration": 7.12,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "khác",
+          "khắc"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "23–31s",
+      "text": "Trong demo Python này, request vào app tới backend A, request vào api tới backend B. Cắt tiền tố đường dẫn là lựa chọn của demo.",
+      "tts_text": "Trong demo Python này, request vào app tới backend A, request vào API tới backend B. Cắt tiền tố đường dẫn là lựa chọn của demo.",
+      "start": 24.26,
+      "duration": 7.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "app",
+          "add"
+        ],
+        [
+          "cắt tiền",
+          "các tiên"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "31–39s",
+      "text": "Công dụng thường gặp: chọn backend theo đường dẫn hoặc tên host, load balancing, cache, và giữ chứng chỉ TLS để nói HTTPS với client.",
+      "tts_text": "Công dụng thường gặp: chọn backend theo đường dẫn hoặc tên host, load balancing, cash, và giữ chứng chỉ TLS để nói HTTPS với client.",
+      "start": 32.4,
+      "duration": 7.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "cash",
+          "cache"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "39–48s",
+      "text": "Backend thấy kết nối đến từ proxy. IP gốc có thể nằm trong header Forwarded, hoặc X-Forwarded-For, một header phổ biến nhưng không thuộc spec.",
+      "tts_text": "Backend thấy kết nối đến từ proxy. IP gốc có thể nằm trong header Forwarded, hoặc X forwarded for, một header phổ biến nhưng không thuộc spec.",
+      "start": 40.54,
+      "duration": 7.36,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "kết",
+          "kiết"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "48–58s",
+      "text": "Nhưng header này có thể bị giả. Trong demo, client gửi một IP giả, proxy chỉ nối thêm vào sau. Chỉ tin IP do proxy tin cậy thêm vào.",
+      "tts_text": "Nhưng header này có thể bị giả. Trong demo, client gửi một IP giả, proxy chỉ nối thêm vào sau. Chỉ tin IP do proxy tin cậy thêm vào.",
+      "start": 48.2,
+      "duration": 7.68,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "do",
+          "dập"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "58–66s",
+      "text": "Backend B tắt thì demo trả 502, là lựa chọn của demo. Theo mình, nếu chỉ có một proxy, nó là điểm đơn lẻ có thể hỏng.",
+      "tts_text": "Backend B tắt thì demo trả năm không hai, là lựa chọn của demo. Theo mình, nếu chỉ có một proxy, nó là điểm đơn lẻ có thể hỏng.",
+      "start": 56.18,
+      "duration": 7.52,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "backend b",
+          "bài can bê"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "66–72s",
+      "text": "Nhớ nhé: reverse proxy đứng trước backend, nhận request thay chúng rồi chuyển đi.",
+      "tts_text": "Nhớ nhé: reverse proxy đứng trước backend, nhận request thay chúng rồi chuyển đi.",
+      "start": 64.0,
+      "duration": 4.48,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "backend",
+          "bác kèn"
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 69.08,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

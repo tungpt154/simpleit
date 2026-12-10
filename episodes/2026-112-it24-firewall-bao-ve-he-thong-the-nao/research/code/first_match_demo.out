@@ -1,0 +1,6 @@
+198.51.100.7 -> 192.0.2.10 tcp 443 => allow (quy tac 2)
+198.51.100.7 -> 192.0.2.10 tcp 22 => deny (quy tac 1)
+203.0.113.5 -> 192.0.2.10 tcp 22 => allow (quy tac 3)
+203.0.113.5 -> 192.0.2.10 tcp 3306 => deny (khong khop quy tac nao -> mac dinh)
+203.0.113.5 -> 192.0.2.10 udp 53 => deny (khong khop quy tac nao -> mac dinh)
+OK: tat ca assert dat

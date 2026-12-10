@@ -1,0 +1,31 @@
+MÔ PHỎNG - tham số giả định, không phải số đo thực
+USERS=20000 REQ_PROB=0.05/phút STAGES=[0.05, 0.25, 1.0] STAGE_MIN=10 THRESHOLD=0.01 MIN_REQ=100 ROLLBACK_MIN=10 FIX_FORWARD_MIN=240 seeds=100..119
+Trung bình 20 lần chạy; 'detect' = phút (kể từ lúc phát hành) mà người trực/ báo cáo người dùng phát hiện ở A, A2 và là phương án dự phòng của B
+
+bug_rate=30.0% detect=30 phút
+  A  người bị ảnh hưởng=   19660 ( 98.3%)  request lỗi=    80976  phút chạy bản lỗi=   270
+  A2 người bị ảnh hưởng=    9057 ( 45.3%)  request lỗi=    11970  phút chạy bản lỗi=    40
+  B  người bị ảnh hưởng=     257 (  1.3%)  request lỗi=      295  phút chạy bản lỗi=    20
+bug_rate=30.0% detect=180 phút
+  A  người bị ảnh hưởng=   19966 ( 99.8%)  request lỗi=   125942  phút chạy bản lỗi=   420
+  A2 người bị ảnh hưởng=   18854 ( 94.3%)  request lỗi=    56974  phút chạy bản lỗi=   190
+  B  người bị ảnh hưởng=     257 (  1.3%)  request lỗi=      295  phút chạy bản lỗi=    20
+
+bug_rate=5.0% detect=30 phút
+  A  người bị ảnh hưởng=    9822 ( 49.1%)  request lỗi=    13484  phút chạy bản lỗi=   270
+  A2 người bị ảnh hưởng=    1897 (  9.5%)  request lỗi=     1989  phút chạy bản lỗi=    40
+  B  người bị ảnh hưởng=      47 (  0.2%)  request lỗi=       48  phút chạy bản lỗi=    20
+bug_rate=5.0% detect=180 phút
+  A  người bị ảnh hưởng=   13001 ( 65.0%)  request lỗi=    20986  phút chạy bản lỗi=   420
+  A2 người bị ảnh hưởng=    7569 ( 37.8%)  request lỗi=     9481  phút chạy bản lỗi=   190
+  B  người bị ảnh hưởng=      47 (  0.2%)  request lỗi=       48  phút chạy bản lỗi=    20
+
+bug_rate=0.3% detect=30 phút
+  A  người bị ảnh hưởng=     796 (  4.0%)  request lỗi=      811  phút chạy bản lỗi=   270
+  A2 người bị ảnh hưởng=     120 (  0.6%)  request lỗi=      121  phút chạy bản lỗi=    40
+  B  người bị ảnh hưởng=      67 (  0.3%)  request lỗi=       67  phút chạy bản lỗi=    40
+bug_rate=0.3% detect=180 phút
+  A  người bị ảnh hưởng=    1226 (  6.1%)  request lỗi=     1264  phút chạy bản lỗi=   420
+  A2 người bị ảnh hưởng=     561 (  2.8%)  request lỗi=      569  phút chạy bản lỗi=   190
+  B  người bị ảnh hưởng=     511 (  2.6%)  request lỗi=      518  phút chạy bản lỗi=   190
+

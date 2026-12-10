@@ -1,0 +1,7 @@
+2026-12-07 23:50:38.296 python[17445:7807372] 2026-12-07 23:50:38.296853 [W:onnxruntime:Default, telemetry_1ds.cc:600 operator()] Failed to persist telemetry device ID; using an in-memory identifier
+7 0 7.44 [('ví', 'ý')]
+8 0 8.08 [('tầng lồng', 'tăng lông'), ('luồng', 'luôn'), ('dừng', 'rừng')]
+9 2 6.0 [('hàm', 'ham')]
+10 0 6.72 []
+11 1 6.72 []
+12 1 7.28 [('rải rác', 'giải giác'), ('tài', 'tay')]

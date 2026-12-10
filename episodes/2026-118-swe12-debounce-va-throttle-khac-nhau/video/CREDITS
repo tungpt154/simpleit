@@ -1,0 +1,5 @@
+SWE-12 Debounce và Throttle — Live Countdown Split-screen (adapted) · Lemo-Opuscar
+All picture is drawn in code (Canvas 2D). No footage, no generated or photographic imagery. Numbers on screen come from research/code/onscreen_sim.py.
+Fonts: Inter (SIL OFL 1.1, The Inter Project Authors), JetBrains Mono (SIL OFL 1.1, JetBrains).
+Music: original, sampled instruments via core/audio/sampler.py. Samples (CC0): Versilian Studios VSCO 2 CE (timpani, bass drum, crash), Versilian Community Sample Library (marimba, glockenspiel, tubular bells, hi-hat), FreePats (kalimba, electric bass). Foley synthesised in tools/mix.py.
+Voice: VieNeu-TTS v3 Turbo (Apache-2.0), voice "Hải Đăng"; on-screen label "Giọng đọc tạo bằng TTS (AI)".

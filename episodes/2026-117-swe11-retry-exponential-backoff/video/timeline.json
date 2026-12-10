@@ -1,0 +1,234 @@
+{
+ "dur": 69.14,
+ "bpm": 84,
+ "s16": 0.17857142857142858,
+ "K": {
+  "b2_trans": 10.06,
+  "b2_perm": 14.3,
+  "b3_idem": 19.36,
+  "b3_no": 23.0,
+  "b3_unsure": 24.1,
+  "b4_up": 27.18,
+  "b4_ceil": 29.96,
+  "b4_par": 30.86,
+  "b4_1": 31.36,
+  "b4_dbl": 32.22,
+  "b4_cap": 32.74,
+  "b5_3c": 35.34,
+  "b5_fail": 35.9,
+  "b5_same": 37.5,
+  "b5_1": 38.02,
+  "b5_3": 38.28,
+  "b5_7": 38.62,
+  "b5_15": 38.88,
+  "b6_jit": 40.0,
+  "b6_vals": 42.48,
+  "b6_sc": 44.32,
+  "b7_hdr": 47.0,
+  "b7_op": 50.08,
+  "b7_fmt": 51.64,
+  "b8_lim": 55.88,
+  "b8_err": 57.86,
+  "b9_adj": 62.84,
+  "beat1": 0.0,
+  "beat1_end": 7.68,
+  "beat2": 7.98,
+  "beat2_end": 18.3,
+  "beat3": 18.6,
+  "beat3_end": 25.24,
+  "beat4": 25.54,
+  "beat4_end": 33.54,
+  "beat5": 33.84,
+  "beat5_end": 39.36,
+  "beat6": 39.66,
+  "beat6_end": 45.02,
+  "beat7": 45.32,
+  "beat7_end": 53.08,
+  "beat8": 53.38,
+  "beat8_end": 58.5,
+  "beat9": 58.8,
+  "beat9_end": 64.24,
+  "beat10": 64.84,
+  "beat10_end": 67.64,
+  "b5_poster": 39.28,
+  "end": 69.14
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "text": "Dịch vụ đang quá tải\nvà trả về lỗi 503.",
+   "beat": 1,
+   "t1": 3.02,
+   "burn": true
+  },
+  {
+   "t0": 3.02,
+   "text": "Nếu nhiều client cùng\nthử lại ngay, dịch vụ đã chật",
+   "beat": 1,
+   "t1": 5.32,
+   "burn": true
+  },
+  {
+   "t0": 5.32,
+   "text": "có thể bị dội thêm.\nĐây là ví dụ giả định.",
+   "beat": 1,
+   "t1": 7.98,
+   "burn": true
+  },
+  {
+   "t0": 7.98,
+   "text": "Trước hết, đừng thử lại mọi\nlỗi. Lỗi tạm thời như 408,",
+   "beat": 2,
+   "t1": 11.45,
+   "burn": true
+  },
+  {
+   "t0": 11.45,
+   "text": "429 hay 5xx thường đáng thử.",
+   "beat": 2,
+   "t1": 14.3,
+   "burn": true
+  },
+  {
+   "t0": 14.3,
+   "text": "Lỗi vĩnh viễn,\nnhư sai quyền hoặc yêu cầu",
+   "beat": 2,
+   "t1": 16.24,
+   "burn": true
+  },
+  {
+   "t0": 16.24,
+   "text": "không hợp lệ,\nthử lại vẫn thất bại.",
+   "beat": 2,
+   "t1": 18.6,
+   "burn": true
+  },
+  {
+   "t0": 18.6,
+   "text": "Thao tác cũng cần\nidempotent: gửi nhiều",
+   "beat": 3,
+   "t1": 20.52,
+   "burn": true
+  },
+  {
+   "t0": 20.52,
+   "text": "lần cho cùng tác\ndụng như gửi một lần.",
+   "beat": 3,
+   "t1": 22.546,
+   "burn": true
+  },
+  {
+   "t0": 22.546,
+   "text": "Không idempotent thì nên tránh\ntự thử lại nếu chưa chắc.",
+   "beat": 3,
+   "t1": 25.7,
+   "burn": true
+  },
+  {
+   "t0": 26.08,
+   "text": "Exponential backoff nghĩa\nlà mỗi lần lỗi, chờ lâu",
+   "beat": 4,
+   "t1": 28.2,
+   "burn": true
+  },
+  {
+   "t0": 28.2,
+   "text": "hơn theo cấp số nhân,\ntới một mức trần.",
+   "beat": 4,
+   "t1": 30.4,
+   "burn": true
+  },
+  {
+   "t0": 30.4,
+   "text": "Giả định bắt đầu 1 giây,\nnhân đôi, trần 30 giây.",
+   "beat": 4,
+   "t1": 33.84,
+   "burn": true
+  },
+  {
+   "t0": 33.84,
+   "text": "Nhưng như vậy chưa đủ. Nếu\nba client lỗi cùng lúc,",
+   "beat": 5,
+   "t1": 36.2,
+   "burn": true
+  },
+  {
+   "t0": 36.2,
+   "text": "cả ba vẫn thử lại cùng lúc\nở giây 1, 3, 7, 15.",
+   "beat": 5,
+   "t1": 39.66,
+   "burn": true
+  },
+  {
+   "t0": 39.66,
+   "text": "Thêm jitter, tức là một khoảng\nngẫu nhiên vào thời gian chờ.",
+   "beat": 6,
+   "t1": 42.48,
+   "burn": true
+  },
+  {
+   "t0": 42.48,
+   "text": "Chạy thử với ba client:\ncác lần gọi tản ra.",
+   "beat": 6,
+   "t1": 45.32,
+   "burn": true
+  },
+  {
+   "t0": 45.32,
+   "text": "RFC cho phép server\ngửi header Retry-After",
+   "beat": 7,
+   "t1": 47.8,
+   "burn": true
+  },
+  {
+   "t0": 47.8,
+   "text": "để gợi ý thời gian chờ.\nNên cân nhắc dùng nó.",
+   "beat": 7,
+   "t1": 50.44,
+   "burn": true
+  },
+  {
+   "t0": 50.44,
+   "text": "Giá trị là số giây\nhoặc một mốc ngày giờ.",
+   "beat": 7,
+   "t1": 53.4,
+   "burn": true
+  },
+  {
+   "t0": 53.4,
+   "text": "Cuối cùng,\nđặt giới hạn. Ở ví dụ này,",
+   "beat": 8,
+   "t1": 55.48,
+   "burn": true
+  },
+  {
+   "t0": 55.48,
+   "text": "tối đa 5 lần gọi,\ngồm lần đầu, rồi báo lỗi.",
+   "beat": 8,
+   "t1": 58.8,
+   "burn": true
+  },
+  {
+   "t0": 58.8,
+   "text": "Theo mình, không có con\nsố chuẩn cho mức bắt đầu,",
+   "beat": 9,
+   "t1": 61.24,
+   "burn": true
+  },
+  {
+   "t0": 61.24,
+   "text": "trần hay số lần. Hãy chỉnh\ntheo dịch vụ của bạn.",
+   "beat": 9,
+   "t1": 64.7,
+   "burn": true
+  },
+  {
+   "t0": 64.84,
+   "t1": 68.24,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 10,
+   "burn": false
+  }
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

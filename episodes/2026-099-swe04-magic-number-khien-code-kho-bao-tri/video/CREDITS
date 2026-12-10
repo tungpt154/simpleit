@@ -1,0 +1,22 @@
+CREDITS — SWE-04 "Magic Number khiến code khó bảo trì ra sao?" (living-screencast)
+
+Engine và khung dựng
+- Mã dựng phim (core/render, core/audio, core/lib.js) từ thư viện Lemo Opuscar (~/lemo-opuscar), theo style `living-screencast` (Mascot Screencast). Treatment, cảnh, nhân vật "Nhãn" và giao diện là của tập này.
+- Chưa có xác nhận chính thức từ LemoLab; không ghi là sản phẩm hay được LemoLab duyệt.
+
+Font (SIL Open Font License 1.1; bản OFL ở video/fonts/OFL-*.txt; tải bằng video/tools/fonts.sh, không commit)
+- Inter (The Inter Project Authors, https://github.com/rsms/inter): chữ giao diện, pill, phụ đề.
+- JetBrains Mono (JetBrains, https://github.com/JetBrains/JetBrainsMono): code và terminal; tắt ligature.
+
+Nhạc và âm thanh (lấy qua core/audio/sampler.py)
+- FreePats project (https://freepats.zenvoid.org), CC0: bass điện (finger bass), guitar điện sạch, kalimba.
+- Versilian Community Sample Library (Versilian Studios), CC0 1.0: marimba, glockenspiel, vibraphone (bowed), harp, hi-hat.
+- Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Không sửa mẫu gốc; đã chuyển cao độ/âm lượng khi phối.
+- Xung vuông 25 % (chiptune, tiếng của Nhãn), foley, nền phòng: tổng hợp bằng numpy trong video/mix.py, không dùng mẫu ngoài.
+
+Giọng đọc
+- VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy cục bộ; người dùng xác nhận được phép dùng (2026-11-27). Nhãn "Giọng đọc tạo bằng TTS (AI)" hiện ở cảnh cuối.
+
+Hình
+- Nhân vật Nhãn, giao diện trình soạn code, terminal, mọi biểu tượng: vẽ bằng code cho tập này. Không có ảnh, logo hay UI của sản phẩm thật.
+- Kết quả ruff trên hình: chạy thật ruff 0.17.6 (MIT, Astral) trong venv tạm ngoài repo; mẫu ở research/code/ruff_sample.py, output ở research/code/ruff_output.txt.

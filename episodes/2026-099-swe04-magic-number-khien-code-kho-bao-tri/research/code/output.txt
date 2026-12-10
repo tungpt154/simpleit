@@ -1,0 +1,13 @@
+== Bản A (số trần, sót 1 chỗ) ==
+can_return: True
+thông báo : Bạn được đổi trả trong 30 ngày.
+hạn đổi trả: 2026-12-15
+mâu thuẫn : cho phép đổi hôm nay nhưng hạn đã qua = True
+
+== Bản B (hằng số) ==
+can_return: True
+thông báo : Bạn được đổi trả trong 30 ngày.
+hạn đổi trả: 2026-12-31
+mâu thuẫn :  False
+
+Lưu ý: hằng số đúng nghĩa chỉ khi giá trị đúng; đặt RETURN_WINDOW_DAYS = 3 sai vẫn chạy.

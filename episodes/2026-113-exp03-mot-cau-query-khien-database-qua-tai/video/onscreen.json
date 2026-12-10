@@ -1,0 +1,50 @@
+{
+ "sql": [
+  "SELECT count(*), sum(total)",
+  "FROM orders",
+  "WHERE customer_id = ?"
+ ],
+ "query": "SELECT count(*), sum(total) FROM orders WHERE customer_id = ?",
+ "rows": [
+  {
+   "n": "1.000",
+   "steps": "3.032",
+   "raw": 3032,
+   "isteps": 53
+  },
+  {
+   "n": "10.000",
+   "steps": "30.041",
+   "raw": 30041,
+   "isteps": 71
+  },
+  {
+   "n": "100.000",
+   "steps": "300.050",
+   "raw": 300050,
+   "isteps": 89
+  },
+  {
+   "n": "1.000.000",
+   "steps": "3.000.044",
+   "raw": 3000044,
+   "isteps": 77
+  }
+ ],
+ "scan": "SCAN orders",
+ "search": "SEARCH orders USING INDEX idx_orders_customer (customer_id=?)",
+ "create": "CREATE INDEX idx_orders_customer ON orders(customer_id)",
+ "kib": [
+  "3.324",
+  "4.472"
+ ],
+ "kibraw": [
+  3324,
+  4472
+ ],
+ "c_plain": "CREATE INDEX idx_email ON orders(email)",
+ "c_where": "WHERE lower(email) = ?",
+ "c_scan": "SCAN orders USING COVERING INDEX idx_email",
+ "c_expr": "CREATE INDEX idx_email_lower ON orders(lower(email))",
+ "c_search": "SEARCH orders USING COVERING INDEX idx_email_lower (<expr>=?)"
+}

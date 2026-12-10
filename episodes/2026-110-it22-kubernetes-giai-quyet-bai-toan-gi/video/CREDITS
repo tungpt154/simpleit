@@ -1,0 +1,7 @@
+IT-22 · Kubernetes giải quyết bài toán gì? (spreadsheet) — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tools/fonts.sh tải, không commit): Inter — The Inter Project Authors — https://github.com/google/fonts/tree/main/ofl/inter (fonts/OFL-inter.txt)
+Sample nhạc: Versilian Community Sample Library, Versilian Studios, CC0 1.0 — https://github.com/sgossner/VCSL ; Karoryfer samples (bass) qua thư viện Lemo-Opuscar, license trong gói mẫu.
+Âm thanh khác (kick, hat, foley, tiếng phòng, nốt sine): tổng hợp bằng code (numpy).
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (chủ kênh xác nhận được phép dùng, 2026-11-27). Nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối.
+Engine vẽ: tự viết cho phim này (engine/engine.js, film.js), theo ngữ pháp style spreadsheet của thư viện Lemo-Opuscar. Không có hình ảnh hay footage ngoài; vỏ phần mềm vẽ tay, không tên/logo/màu của sản phẩm nào.

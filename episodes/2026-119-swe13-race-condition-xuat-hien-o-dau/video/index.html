@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>SWE-13 · Hai Pip và một bộ đếm</title>
+  <style>
+    @font-face { font-family: Inter; src: url(fonts/Inter.ttf); font-weight: 100 900; font-display: block; }
+    @font-face { font-family: JetBrains; src: url(fonts/JetBrainsMono-var.ttf); font-weight: 100 800; font-display: block; }
+    @font-face { font-family: Fredoka; src: url(fonts/Fredoka.ttf); font-weight: 300 700; font-display: block; }
+    html, body { margin: 0; background: #EFE8DC; overflow: hidden; }
+    #stage, #ov { position: absolute; left: 0; top: 0; display: block; }
+  </style>
+  <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head>
+<body>
+  <canvas id="stage" width="1620" height="2880"></canvas>
+  <canvas id="ov" width="1080" height="1920"></canvas>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

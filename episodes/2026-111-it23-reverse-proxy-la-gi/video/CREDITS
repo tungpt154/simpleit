@@ -1,0 +1,11 @@
+IT-23 · Reverse Proxy là gì? — tài sản bên thứ ba trong phim
+
+Font (SIL Open Font License 1.1; tools/fonts.sh tải, không commit):
+  Inter Tight — Rasmus Andersson / The Inter Project Authors — https://github.com/google/fonts/tree/main/ofl/intertight
+  JetBrains Mono — JetBrains s.r.o. — https://github.com/google/fonts/tree/main/ofl/jetbrainsmono
+Sample nhạc (CC0 1.0; theo core/audio/sampler.py credits()): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios).
+  Nhạc cụ dùng: frame drum, cajon, claves, shaker, log drum, kalimba, marimba, hang, glockenspiel.
+Âm thanh khác (quét hàng lưới, pop, click, kéo cắt, thud, cảnh báo, tiếng phòng): tổng hợp bằng code (numpy), không dùng file ngoài.
+Giọng đọc: VieNeu-TTS v3 Turbo, giọng Hải Đăng, chạy local (xem assets/LICENSES.md). Nhãn "Giọng đọc tạo bằng TTS (AI)" hiện ở cảnh cuối. faster-whisper (MIT) chỉ để căn mốc từ.
+Hình: toàn bộ vẽ bằng code (Canvas2D); pictogram, họa tiết lưới và bảng màu do tập này tự dựng, không sao chép bộ pictogram, họa tiết hay biểu trưng có sẵn nào.
+Engine: ngữ pháp style `pictogram-motion` của thư viện Lemo-Opuscar (MIT); engine/engine.js và film.js viết lại cho tập này.

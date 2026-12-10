@@ -1,0 +1,8 @@
+1 'Màn hình báo đã xuất báo cáo, nhưng tệp đâu rồi, xem thử một tình huống giả định trong Python.' []
+2 'Tác vụ cần ghi một tệ báo cáo, lần này mình mô phỏng việc thiếu quyền ghi, hàm ghi phát sinh lỗi ngay trước khi tạo tệp.' [('tệp', 'tệ')]
+3 'Chương trình bắt lỗi ở đây, bên trong khối xử lý chỉ có một dòng và dòng đó chẳng làm gì, thế là chương trình chạy tiếp đến lệnh in thông báo thành công.' []
+4 'Người chạy thấy báo thành công dù báo cáo chưa được tạo. Từ thông báo đó, họ cũng chẳng biết rằng sự cố nằm ở quyền ghi.' []
+5 'Ở đây hàm xuất không thể tự sở quyền ghi, bỏ khối bắt lỗi đi để lỗi truyền lên. Khi hàm ghi thất bại, dòng báo thành công bên dưới sẽ không chạy.' [('sửa', 'sở')]
+6 'Chạy lại khi ghi được tẹp thì thông báo thành công mới xuất hiện, nếu tầng gọi có thể báo lỗi cho người dùng hoặc chọn một cách xử lý phù hợp, đó là nơi để bắt lỗi.' [('tệp', 'tẹp')]
+7 'Với việc bắt buộc như ghi báo cáo, hãy chỉ báo xong sau khi việc đó thực sự hoàn tất.' []
+8 'Follow kênh và ấn thích để không bỏ lỡ video mới.' []

@@ -1,0 +1,16 @@
+id: 2026-116-exp06-log-debug-lam-day-o-cung
+title: "Một log debug làm đầy ổ cứng"
+pillar: EXP            # ALG|SWE|IT|SYS|SEC|EXP|AI
+format: incident-story            # explainer|myth-vs-fact|trade-off|code-in-60s|incident-story|interview-q|series
+languages: [vi]
+stage: production
+gates:
+  fact_check: passed # pending|failed|passed
+  qa: passed
+tool: lemo-opuscar              # remotion|hyperframes|lemo-opuscar
+owner: ""
+updated: 2026-12-09
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

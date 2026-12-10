@@ -1,0 +1,3 @@
+Python 3.9.6 (macOS, chạy 2026-12-10). Chạy `python3 -B verify.py` (assert + in kết quả), `python3 -B onscreen_pip.py` (sinh `onscreen.json` cho hình, có assert).
+`demo.py` mô phỏng xác định (deterministic) hai luồng A, B cùng thực hiện đọc -> cộng 1 -> ghi trên một bộ đếm; lịch xen kẽ `ABAABB` cho kết quả 1 thay vì 2. Bản có khoá dùng `threading.Lock` thật (acquire không chặn, bộ lập lịch đơn luồng). `real_threads` chạy 2 luồng thật có Lock, kết quả 2000 luôn đúng. Không có bản race thật không khoá: không hứa tái hiện.
+`bytecode_py39.txt`: `dis` của `c += 1` trên Python 3.9.6 (LOAD, INPLACE_ADD, STORE); chỉ là bằng chứng cục bộ theo phiên bản, không dùng làm khẳng định chung.

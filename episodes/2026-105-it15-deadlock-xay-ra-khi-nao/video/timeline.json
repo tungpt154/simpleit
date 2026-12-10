@@ -1,0 +1,331 @@
+{
+ "dur": 80.82,
+ "K": {
+  "b1_khoa": 0.82,
+  "b1_cho": 1.56,
+  "b1_nhau": 1.74,
+  "b1_gia": 3.08,
+  "b2_A": 4.1,
+  "b2_giu1": 4.36,
+  "b2_cho2": 5.04,
+  "b2_B": 6.12,
+  "b2_giuB": 6.34,
+  "b2_choB": 7.1,
+  "b2_khong": 7.98,
+  "b2_ditiep": 9.36,
+  "b2_dl": 10.5,
+  "b3_cof": 13.84,
+  "b3_1971": 14.98,
+  "b3_ostep": 16.68,
+  "b3_4": 18.44,
+  "b4_1": 19.76,
+  "b4_mut": 20.16,
+  "b4_2": 23.2,
+  "b4_3": 25.86,
+  "b4_4": 28.88,
+  "b4_circ": 29.34,
+  "b4_tron": 31.12,
+  "b5_dl": 33.14,
+  "b5_xay": 33.86,
+  "b6_moi": 35.96,
+  "b6_time": 37.62,
+  "b6_A": 39.14,
+  "b6_B": 40.68,
+  "b6_slip": 42.8,
+  "b6_vi": 45.58,
+  "b7_hetgio": 48.94,
+  "b7_to1": 49.52,
+  "b7_to2": 50.88,
+  "b7_thoat": 53.2,
+  "b8_B": 55.2,
+  "b8_1": 56.0,
+  "b8_2": 56.94,
+  "b8_moi": 58.12,
+  "b8_vong": 59.82,
+  "b8_mat": 60.6,
+  "b8_ca": 61.58,
+  "b9_pha": 63.78,
+  "b9_circ": 64.34,
+  "b9_ostep": 65.7,
+  "b9_thutu": 68.48,
+  "b9_quy": 69.48,
+  "b9_ai": 70.18,
+  "b9_dl": 71.42,
+  "b10_du": 73.66,
+  "b10_pha": 74.84,
+  "b10_tranh": 75.78,
+  "b11_follow": 76.82,
+  "beat1": 0.0,
+  "beat1_end": 3.52,
+  "beat2": 3.82,
+  "beat2_end": 11.02,
+  "beat3": 11.32,
+  "beat3_end": 19.4,
+  "beat4": 19.7,
+  "beat4_end": 31.7,
+  "beat5": 32.0,
+  "beat5_end": 34.4,
+  "beat6": 34.7,
+  "beat6_end": 47.5,
+  "beat7": 47.8,
+  "beat7_end": 54.2,
+  "beat8": 54.5,
+  "beat8_end": 62.98,
+  "beat9": 63.28,
+  "beat9_end": 71.92,
+  "beat10": 72.22,
+  "beat10_end": 76.22,
+  "beat11": 76.82,
+  "beat11_end": 79.62,
+  "sil1_a": 31.7,
+  "sil1_b": 32.0,
+  "sil2_a": 47.5,
+  "sil2_b": 47.8,
+  "sil3_a": 54.2,
+  "sil3_b": 54.5,
+  "dur": 80.82,
+  "end": 80.82,
+  "tts0": 76.82
+ },
+ "cues": [
+  {
+   "t0": 0.0,
+   "t1": 2.26,
+   "text": "Hai luồng, hai khoá,\nvà cả hai chờ nhau.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 2.3,
+   "t1": 3.78,
+   "text": "Đây là tình huống\ngiả định.",
+   "beat": 1,
+   "burn": true
+  },
+  {
+   "t0": 3.82,
+   "t1": 5.92,
+   "text": "Luồng A giữ khoá 1 và\nchờ khoá 2.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 5.96,
+   "t1": 7.94,
+   "text": "Luồng B giữ khoá 2 và\nchờ khoá 1.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 7.98,
+   "t1": 11.28,
+   "text": "Không ai nhả khoá, nên không\nai đi tiếp. Đó là deadlock.",
+   "beat": 2,
+   "burn": true
+  },
+  {
+   "t0": 11.32,
+   "t1": 13.66,
+   "text": "Nhưng có khoá chưa chắc\nđã có deadlock.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 13.7,
+   "t1": 17.64,
+   "text": "Theo Coffman và cộng sự\nnăm 1971, qua sách OSTEP,",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 17.68,
+   "t1": 19.66,
+   "text": "deadlock cần đủ 4 điều kiện\ncùng lúc.",
+   "beat": 3,
+   "burn": true
+  },
+  {
+   "t0": 19.7,
+   "t1": 23.16,
+   "text": "Một, mutual exclusion: mỗi\nkhoá chỉ một luồng được giữ.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 23.2,
+   "t1": 25.82,
+   "text": "Hai, hold and wait: vừa giữ\nkhoá, vừa chờ khoá khác.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 25.86,
+   "t1": 28.84,
+   "text": "Ba, no preemption: không thể\ngiật khoá khỏi luồng đang giữ.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 28.88,
+   "t1": 31.96,
+   "text": "Bốn, circular wait: các luồng\nchờ nhau thành vòng tròn.",
+   "beat": 4,
+   "burn": true
+  },
+  {
+   "t0": 32.0,
+   "t1": 34.66,
+   "text": "Thiếu một điều kiện, deadlock\nkhông thể xảy ra.",
+   "beat": 5,
+   "burn": true
+  },
+  {
+   "t0": 34.7,
+   "t1": 37.58,
+   "text": "Xem trong Python. Mỗi luồng\nlấy khoá thứ hai với",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 37.62,
+   "t1": 39.1,
+   "text": "timeout 1 giây.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 39.14,
+   "t1": 40.64,
+   "text": "A lấy khoá 1 rồi khoá 2,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 40.68,
+   "t1": 42.38,
+   "text": "B lấy khoá 2 rồi khoá 1.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 42.42,
+   "t1": 45.54,
+   "text": "Mình thêm sleep 0.1 giây để\nhai luồng xen kẽ đúng lúc,",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 45.58,
+   "t1": 47.76,
+   "text": "vì deadlock không xảy ra\nmỗi lần chạy.",
+   "beat": 6,
+   "burn": true
+  },
+  {
+   "t0": 47.8,
+   "t1": 50.74,
+   "text": "Kết quả: cả hai hết giờ do\ntimeout của ví dụ.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 50.78,
+   "t1": 52.2,
+   "text": "Timeout không sửa deadlock,",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 52.24,
+   "t1": 54.46,
+   "text": "nó chỉ giúp chương trình\nthoát khỏi chờ vô hạn.",
+   "beat": 7,
+   "burn": true
+  },
+  {
+   "t0": 54.5,
+   "t1": 57.94,
+   "text": "Cách sửa: cho B cũng lấy\nkhoá 1 trước, rồi mới khoá 2.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 57.98,
+   "t1": 60.32,
+   "text": "Khi mọi luồng lấy khoá cùng\nmột thứ tự, vòng tròn chờ",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 60.36,
+   "t1": 63.24,
+   "text": "biến mất, và cả hai lấy được\nđủ hai khoá.",
+   "beat": 8,
+   "burn": true
+  },
+  {
+   "t0": 63.28,
+   "t1": 65.66,
+   "text": "Cách này phá điều kiện\ncircular wait.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 65.7,
+   "t1": 68.3,
+   "text": "Sách OSTEP nói đây có lẽ là\nkỹ thuật thực dụng nhất.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 68.34,
+   "t1": 70.14,
+   "text": "Nhưng thứ tự khoá chỉ là\nquy ước,",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 70.18,
+   "t1": 72.18,
+   "text": "ai lờ nó thì vẫn có thể bị\ndeadlock.",
+   "beat": 9,
+   "burn": true
+  },
+  {
+   "t0": 72.22,
+   "t1": 74.54,
+   "text": "Nhớ nhé: deadlock cần đủ\n4 điều kiện,",
+   "beat": 10,
+   "burn": true
+  },
+  {
+   "t0": 74.58,
+   "t1": 76.78,
+   "text": "và phá một điều kiện\nlà tránh được.",
+   "beat": 10,
+   "burn": true
+  },
+  {
+   "t0": 76.82,
+   "t1": 80.22,
+   "text": "Follow kênh và ấn thích\nđể không bỏ lỡ video mới!",
+   "beat": 11,
+   "burn": false
+  }
+ ],
+ "sil": [
+  [
+   31.7,
+   32.0
+  ],
+  [
+   47.5,
+   47.8
+  ],
+  [
+   54.2,
+   54.5
+  ]
+ ],
+ "outro": "Follow kênh và ấn thích để không bỏ lỡ video mới!"
+}

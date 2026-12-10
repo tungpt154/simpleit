@@ -1,0 +1,17 @@
+{
+ "bad": [
+  "def profile_leaky(user_id):",
+  "    if user_id not in cache_global:",
+  "        cache_global[user_id] = [user_id] * 100",
+  "    return cache_global[user_id]"
+ ],
+ "fixed": [
+  "@functools.lru_cache(maxsize=128)",
+  "def profile_bounded(user_id):",
+  "    return [user_id] * 100"
+ ],
+ "leaky_after_1000": 1000,
+ "leaky_after_2000": 2000,
+ "bounded_after_2000": 128,
+ "after_gc_collect": 1000
+}

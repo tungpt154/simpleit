@@ -1,0 +1,16 @@
+# Từ điển riêng IT-13: cột VO viết chữ số/thuật ngữ, TTS đọc theo cột tts. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+0x1000	zero x one thousand	ear?	theo yêu cầu chủ kênh 2026-12-08
+x86-64	x tám sáu sáu tư	ear?	theo yêu cầu chủ kênh 2026-12-08
+4 KiB	bốn kibi byte	ear?	theo yêu cầu chủ kênh 2026-12-08
+KiB	kibi byte	ear?	theo yêu cầu chủ kênh 2026-12-08
+TLB	TLB	ear?	en_check PASS
+MMU	MMU	ear?	en_check PASS
+CPU	CPU	ear?	en_check PASS
+RAM	ram	ear?	theo yêu cầu chủ kênh 2026-12-08 (đọc như tiếng Việt)
+page fault	page fault	ear?	en_check: mọi biến thể FAIL (ASR nghe PFO/PaxFold); giữ nguyên chữ, ưu tiên nghe
+paging	paging	ear?	en_check: mọi biến thể FAIL (nghe pinging/PAYZING); giữ nguyên chữ, ưu tiên nghe
+thrashing	thrashing	ear?	en_check PASS
+swap	swap	ear?	en_check PASS
+virtual memory	virtual memory	ear?	en_check PASS
+process	process	ear?	en_check PASS

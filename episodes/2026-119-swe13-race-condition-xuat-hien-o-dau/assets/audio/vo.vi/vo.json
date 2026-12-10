@@ -1,0 +1,146 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 69.2,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–8s",
+      "text": "Hai luồng cùng cộng 1 vào một bộ đếm đang là 0. Kết quả có thể là 1, không phải 2. Đây là ví dụ giả định, mô phỏng theo thứ tự các bước.",
+      "tts_text": "Hai luồng cùng cộng một vào một bộ đếm đang là không. Kết quả có thể là một, không phải hai. Đây là ví dụ giả định, mô phỏng theo thứ tự các bước.",
+      "start": 0.0,
+      "duration": 7.68,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "8–22s",
+      "text": "Phép cộng này có thể tách thành ba bước: đọc giá trị, cộng 1, rồi ghi lại. Tài liệu Python liệt kê i = i + 1 là không nguyên tử, dù đã có GIL. Nói chung, Python chỉ chuyển luồng giữa các lệnh bytecode.",
+      "tts_text": "Phép cộng này có thể tách thành ba bước: đọc giá trị, cộng một, rồi ghi lại. Tài liệu Python liệt kê i bằng i cộng 1 là không nguyên tử, dù đã có G I L. Nói chung, Python chỉ chuyển luồng giữa các lệnh bytecode.",
+      "start": 7.98,
+      "duration": 11.36,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "i",
+          ""
+        ],
+        [
+          "i",
+          "y"
+        ],
+        [
+          "g i l",
+          "gil"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "22–40s",
+      "text": "Giờ xen kẽ. A đọc 0. B cũng đọc 0. A ghi 1. B cộng 1 vào giá trị 0 đã đọc, rồi cũng ghi 1. Hai lần cộng, kết quả chỉ là 1.",
+      "tts_text": "Giờ xen kẽ. ây đọc không. bi cũng đọc không. ây ghi một. bi cộng một vào giá trị không đã đọc, rồi cũng ghi một. Hai lần cộng, kết quả chỉ là một.",
+      "start": 19.64,
+      "duration": 8.32,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "xen",
+          "xem"
+        ],
+        [
+          "ây",
+          "a"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "40–54s",
+      "text": "Đây là race condition. Theo CWE-362, kết quả phụ thuộc thứ tự các luồng xen kẽ: đoạn mã cần truy cập độc quyền vào dữ liệu dùng chung, nhưng có khoảng thời gian đoạn mã khác chạy cùng lúc và sửa được nó.",
+      "tts_text": "Đây là race condition. Theo C W E ba sáu hai, kết quả phụ thuộc thứ tự các luồng xen kẽ: đoạn mã cần truy cập độc quyền vào dữ liệu dùng chung, nhưng có khoảng thời gian đoạn mã khác chạy cùng lúc và sửa được nó.",
+      "start": 28.26,
+      "duration": 12.08,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "xen",
+          "sen"
+        ],
+        [
+          "vào",
+          "và"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "54–68s",
+      "text": "Cách thứ nhất là khoá. Khi một luồng đã giữ threading.Lock, luồng khác muốn lấy phải chờ đến khi khoá được nhả. Chạy lại lịch cũ: B chờ A xong, kết quả là 2.",
+      "tts_text": "Cách thứ nhất là khoá. Khi một luồng đã giữ thread ing Lock, luồng khác muốn lấy phải chờ đến khi khoá được nhả. Chạy lại lịch cũ: bi chờ ây xong, kết quả là hai.",
+      "start": 40.64,
+      "duration": 7.84,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "thread ing",
+          "threading"
+        ],
+        [
+          "ây",
+          "ấy"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "68–80s",
+      "text": "Cách thứ hai là bớt dùng chung dữ liệu, như CWE khuyên. Với cơ sở dữ liệu, PostgreSQL ở mức Read Committed bắt UPDATE thứ hai trên cùng một hàng chờ UPDATE đầu xong. Theo mình, nếu làm được, hãy gộp đọc và ghi thành một lệnh UPDATE.",
+      "tts_text": "Cách thứ hai là bớt dùng chung dữ liệu, như C W E khuyên. Với cơ sở dữ liệu, Postgres Q L ở mức read committed bắt update thứ hai trên cùng một hàng chờ update đầu xong. Theo mình, nếu làm được, hãy gộp đọc và ghi thành một lệnh update.",
+      "start": 48.78,
+      "duration": 12.8,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "c w",
+          "cvcap"
+        ],
+        [
+          "khuyên",
+          "khuyền"
+        ],
+        [
+          "postgres q l",
+          "postersquiller"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "80–88s",
+      "text": "Race có thể khó bắt khi khoảng thời gian hẹp. Video này chỉ mô phỏng.",
+      "tts_text": "Race có thể khó bắt khi khoảng thời gian hẹp. Video này chỉ mô phỏng.",
+      "start": 61.88,
+      "duration": 3.92,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "phỏng",
+          "phòng"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 66.4,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

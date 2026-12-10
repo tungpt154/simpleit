@@ -1,0 +1,153 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 64.04,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "0–7s",
+      "text": "Ví dụ giả định: ứng dụng chạy 3 bản sao trên 3 máy, rồi một bản biến mất. Ai tạo bản thay thế? Đó là việc của Kubernetes.",
+      "tts_text": "Ví dụ giả định: ứng dụng chạy ba bản sao trên ba máy, rồi một bản biến mất. Ai tạo bản thay thế? Đó là việc của Kubernetes.",
+      "start": 0.0,
+      "duration": 6.96,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "7–16s",
+      "text": "Kubernetes là hệ thống mã nguồn mở, tự động triển khai, mở rộng và quản lý ứng dụng container. Mỗi máy trong cụm gọi là một node.",
+      "tts_text": "Kubernetes là hệ thống mã nguồn mở, tự động triển khai, mở rộng và quản lý ứng dụng container. Mỗi máy trong cụm gọi là một node.",
+      "start": 7.26,
+      "duration": 7.04,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 3,
+      "planned": "16–27s",
+      "text": "Bạn không ra lệnh từng bước. Bạn khai báo desired state, ví dụ 3 bản sao. Trong tài liệu chính thức, đó là dòng replicas của một Deployment.",
+      "tts_text": "Bạn không ra lệnh từng bước. Bạn khai báo desired state, ví dụ ba bản sao. Trong tài liệu chính thức, đó là dòng replicas của một Deployment.",
+      "start": 14.6,
+      "duration": 7.92,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "desired",
+          "desire"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "27–38s",
+      "text": "Bản sao chạy trong Pod, đơn vị triển khai nhỏ nhất. Thường bạn không tạo Pod trực tiếp, mà để Deployment giữ đúng số bản sao.",
+      "tts_text": "Bản sao chạy trong pod ,, đơn vị triển khai nhỏ nhất. Thường bạn không tạo pod , trực tiếp, mà để Deployment giữ đúng số bản sao.",
+      "start": 22.82,
+      "duration": 6.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "pod",
+          "post"
+        ],
+        [
+          "pod",
+          "post"
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "planned": "38–50s",
+      "text": "Controller là một vòng lặp không kết thúc. Nó so sánh trạng thái hiện tại với desired state, rồi điều chỉnh cho gần hơn, như bộ điều nhiệt. Thiếu một Pod thì tạo Pod mới.",
+      "tts_text": "Controller là một vòng lặp không kết thúc. Nó so sánh trạng thái hiện tại với desired state, rồi điều chỉnh cho gần hơn, như bộ điều nhiệt. Thiếu một pod , thì tạo pod , mới.",
+      "start": 29.52,
+      "duration": 8.8,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "desired",
+          "design"
+        ],
+        [
+          "pod",
+          "port"
+        ],
+        [
+          "pod",
+          "port"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "50–60s",
+      "text": "Pod mới cần chỗ chạy: Scheduler chọn node phù hợp. Không có node phù hợp thì Pod phải chờ.",
+      "tts_text": "pod , mới cần chỗ chạy: Scheduler chọn node phù hợp. Không có node phù hợp thì pod , phải chờ.",
+      "start": 38.62,
+      "duration": 4.96,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "node",
+          "nốt"
+        ],
+        [
+          "node",
+          "nốt"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "60–70s",
+      "text": "Pod là tạm thời, có thể bị thay. Service giúp nơi khác tìm được ứng dụng, dù các Pod phía sau thay đổi.",
+      "tts_text": "pod , là tạm thời, có thể bị thay. Service giúp nơi khác tìm được ứng dụng, dù các pod , phía sau thay đổi.",
+      "start": 43.88,
+      "duration": 6.08,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "pod",
+          "port"
+        ],
+        [
+          "pod",
+          "port"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "70–77s",
+      "text": "Kubernetes không tự chạy container. Nó điều phối container chạy trên container runtime ở mỗi node.",
+      "tts_text": "Kubernetes không tự chạy container. Nó điều phối container chạy trên container runtime ở mỗi node.",
+      "start": 50.26,
+      "duration": 5.6,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 9,
+      "planned": "77–83s",
+      "text": "Nhớ nhé: bạn khai báo trạng thái mong muốn, Kubernetes liên tục kéo thực tế về gần đó.",
+      "tts_text": "Nhớ nhé: bạn khai báo trạng thái mong muốn, Kubernetes liên tục kéo thực tế về gần đó.",
+      "start": 56.16,
+      "duration": 4.48,
+      "seed": 2,
+      "asr_diffs": []
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 61.24,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

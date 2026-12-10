@@ -1,0 +1,35 @@
+{
+ "code": {
+  "bad": [
+   "def export_bad(write_report):",
+   "    try:",
+   "        write_report()",
+   "    except PermissionError:",
+   "        pass",
+   "    print(\"Đã xuất báo cáo\")"
+  ],
+  "fixed": [
+   "def export_fixed(write_report):",
+   "    write_report()",
+   "    print(\"Đã xuất báo cáo\")"
+  ]
+ },
+ "message": "Đã xuất báo cáo",
+ "error": {
+  "kind": "PermissionError",
+  "reason": "Không có quyền ghi"
+ },
+ "bad": {
+  "success": 1,
+  "file": 0,
+  "permission": 0
+ },
+ "denied": {
+  "success": 0,
+  "file": 0
+ },
+ "ok": {
+  "success": 1,
+  "file": 1
+ }
+}

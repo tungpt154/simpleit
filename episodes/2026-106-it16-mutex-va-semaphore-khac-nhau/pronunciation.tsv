@@ -1,0 +1,27 @@
+# Từ điển riêng IT-16: cột VO của script viết chữ số, TTS đọc theo cột tts. Ghi đè từ điển chung. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+mutex	mutex	ear?	en_check PASS (chữ gốc)
+semaphore	semaphore	ear?	en_check PASS (chữ gốc)
+POSIX	POSIX	ear?	en_check PASS (chữ gốc); "pah zicks" FAIL
+Python	Python	ear?	en_check PASS
+Lock	Lock	ear?	en_check PASS
+lock	lock	ear?	en_check PASS
+with lock	with lock	ear?	en_check ASR dính "WitLock" (ghép 2 từ), nghe kỹ
+acquire	a-quire	ear?	chữ gốc ASR nghe "Aquire" (FAIL); a-quire PASS
+release	release	ear?	en_check PASS
+database	database	ear?	en_check PASS
+server	server	ear?	en_check PASS
+N	N	ear?	en_check PASS (chữ cái); "en" cũng PASS
+400000	bốn trăm nghìn	ear?
+1 luồng	một luồng	ear?
+1 người	một người	ear?
+1 chỗ	một chỗ	ear?
+3 máy in	ba máy in	ear?
+3 chỗ	ba chỗ	ear?
+4 luồng	bốn luồng	ear?
+8 luồng	tám luồng	ear?
+Semaphore 3	Semaphore ba	ear?
+là 3	là ba	ear?
+về 0	về không	ear?
+bằng 1	bằng một	ear?
+3 người	ba người	ear?

@@ -1,0 +1,8 @@
+1 Máy có 4 lõi mà bạn cho chạy 40 luồng tính toán. Có nhanh hơn 4 luồng không? Không tự động, vì mỗi lần CPU đổi luồng đều có chi phí. Đây là ví dụ giả định.
+2 Khi số luồng chạy được nhiều hơn số lõi, CPU phải đổi qua đổi lại giữa các luồng, mỗi lần đổi gọi là context switch.
+3 Lúc đó, hệ điều hành lưu thanh ghi của luồng cũ, trong đó có vị trí lệnh đang chạy rở, rồi nạp thanh ghi của luồng mới.
+4 Chi phí đầu tiên là trực tiếp, đó là công việc của hệ điều hành, nên trong lúc ấy CPU không chạy cốt của bạn.
+5 Chi phi thứ hai khó thấy hơn cache, cache còn dữ liệu của luồng cũ nên luồng mới có thể nạp lại từ bộ nhớ, đó là cache miss. Bài đo em Ben Nail, nếu tổng vùng dữ liệu của các tiến trình đang đổi qua lại, gọi là working set, lớn hơn cache thì mỗi lần chuyển đều kèm cache miss, nếu vừa cache thì gần như không.
+6 Chuyển giữa các luồng cùng một tiến trình thường nhẹ hơn, chúng dùng chung không gian địa chỉ nên không cần đổi patch table. Còn đổi sang tiến trình khác thì TLB, nơi lưu bản dịch địa chỉ không còn đúng. Một cách xử lý là xóa TLB nhưng một số phần cứng giữ lại được.
+7 Nên 40 lương chưa chắc nhanh hơn 4, chi phí tùy phần cứng và khối lượng công việc, bộ lập lịch CFS của Linux cũng chú ý tránh đổi quá dày, để khỏi làm hỏng cash.
+8 Follow kênh và ấn thích để không bỏ lỡ video mới.

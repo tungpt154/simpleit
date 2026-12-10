@@ -1,0 +1,17 @@
+id: 2026-097-swe02-dung-nuot-exception
+title: "Vì sao không nên except rồi bỏ qua exception?"
+pillar: SWE
+format: code-in-60s
+languages: [vi]
+stage: localize   # giữ nguyên; chờ người nghe VO (xem publish.md) và xác nhận giấy phép Lemo-Opuscar trước khi publish-ready
+gates:
+  fact_check: passed   # script giữ passed; chữ mới của bản telestrator cần delta (xem storyboard)
+  qa: passed   # delta lượt 3 2026-12-08 đạt (m6/m8/m2/m9 đóng); trước publish: người nghe VO + credit CC BY 4.0 và thông số ở publish.md
+tool: lemo-opuscar
+style: telestrator
+owner: ""
+updated: 2026-12-08
+published:
+  tiktok: ""
+  youtube_shorts: ""
+  facebook_reels: ""

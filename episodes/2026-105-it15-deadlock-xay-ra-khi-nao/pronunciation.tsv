@@ -1,0 +1,19 @@
+# Từ điển riêng IT-15: cột VO viết chữ số/thuật ngữ, TTS đọc theo cột tts. Chưa ai nghe, mọi dòng cần người nghe duyệt.
+term	tts	status	note
+deadlock	deadlock	ear?	en_check PASS
+Coffman	Coffman	ear?	en_check PASS
+OSTEP	O step	ear?	en_check: OSTEP, O S T E P, ostep đều FAIL; 'O step' PASS
+mutual exclusion	mutual exclusion,	ear?	2026-12-08: bản 'exclu sion' bị đọc tách 'exclu'+'sion' (chủ kênh phản ánh). Nay viết nguyên chữ + dấu phẩy; en_check (carrier 'Điều kiện thứ nhất là …') PASS ('Mutual Exclusion'); nguyên chữ không dấu, ex-clusion, ex clusion, eks cloo zhun đều FAIL. Cần NGHE: 'exclusion' phải liền một từ
+hold and wait	hold, and wait	ear?	en_check: nguyên chữ FAIL; thêm dấu phẩy PASS
+no preemption	no preemption	ear?	en_check PASS
+circular wait	circular wait	ear?	en_check: mọi biến thể FAIL (ASR nghe 'web'/'wave'); giữ nguyên chữ, ưu tiên nghe
+lock	lock	ear?	en_check PASS
+sleep	sleep	ear?	en_check PASS
+Python	Python	ear?	en_check PASS
+1971	một nghìn chín trăm bảy mươi mốt	ear?	
+0.1 giây	không phẩy một giây	ear?	
+1 giây	một giây	ear?	
+4 điều kiện	bốn điều kiện	ear?	
+khoá 1	khoá một	ear?	
+khoá 2	khoá hai	ear?	
+timeout	time out	ear?	từ điển chung ghi "tham-ao" (phiên âm Việt) nên ghi đè; en_check PASS cả "timeout" và "time out"

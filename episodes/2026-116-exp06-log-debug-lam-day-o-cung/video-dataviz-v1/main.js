@@ -1,0 +1,11 @@
+const { build } = await import('./film.js');
+const V = 'ÀÁẢÃẠĂẰẲẴẶÂẦẨẪẬĐÊỀỂỄỆÔỒỔỖỘƠỜỞỠỢƯỪỬỮỰàảãạăằẳẵặâầẩẫậđêềểễệôồổỗộơờởỡợưừửữựíìỉĩịýỳỷỹỵ0123456789';
+await Promise.all(['400 30px Newsreader', '600 30px Newsreader', 'italic 400 30px Newsreader', '400 30px PatrickHand', '400 30px "IBM Plex Mono"', '500 30px "IBM Plex Mono"'].map(f => document.fonts.load(f, V)));
+const TLJ = await (await fetch('timeline.json')).json(), ONS = await (await fetch('onscreen.json')).json();
+const F = await build(TLJ, ONS);
+const Q = new URLSearchParams(location.search);
+const ctx = document.getElementById('c').getContext('2d');
+window.F = F; window.DUR = F.dur; window.EV = F.ev; window.PANS = F.pans;
+window.BOXES = () => F.boxes.map(b => ({ ...b }));
+window.render = t => F.render(ctx, t, { nosub: Q.has('nosub') });
+window.READY = true;

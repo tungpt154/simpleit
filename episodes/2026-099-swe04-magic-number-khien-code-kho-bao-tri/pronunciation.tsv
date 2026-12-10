@@ -1,0 +1,16 @@
+term	tts	status	note
+magic number	magic number	pass	Whisper-en nghe đúng khi để nguyên (2026-12-07).
+const	const	ear?	Whisper-en nghe "cons"; đúng âm /kɒnst/ nhưng cần người nghe.
+PEP 8	pep 8	pass	Biến thể "pep 8" đạt; "PEP 8" và "P E P 8" FAIL.
+Final	Final	pass	
+typing	typing	pass	
+RETURN_WINDOW_DAYS	return window days	pass	Đọc tách từ; viết nguyên tên FAIL.
+FOURTEEN	fourteen	ear?	Whisper-en nghe ra "14" (đúng nghĩa); cần người nghe.
+ruff	ruff	ear?	Whisper-en nghe "rough" (cùng âm /rʌf/); cần người nghe.
+timedelta	timedelta	pass	Nghe ra Time Delta.
+Python	Python	pass	
+0, 1 và -1	không, một và âm một	ok	
+15 tháng 12	mười lăm tháng mười hai	ok	
+14	mười bốn	ok	
+30	ba mươi	ok	
+19	mười chín	ok	

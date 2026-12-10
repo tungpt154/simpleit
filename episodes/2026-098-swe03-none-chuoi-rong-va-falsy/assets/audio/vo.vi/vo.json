@@ -1,0 +1,125 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 47.68,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "Theo VO",
+      "text": "Bạn xóa lời chào để nó biến mất. Vừa lưu xong, chữ Xin chào lại hiện ra. Bạn đoán vì sao?",
+      "tts_text": "Bạn xóa lời chào để nó biến mất. Vừa lưu xong, chữ Xin chào lại hiện ra. Bạn đoán vì sao?",
+      "start": 0.0,
+      "duration": 5.28,
+      "seed": 3,
+      "asr_diffs": []
+    },
+    {
+      "beat": 2,
+      "planned": "Theo VO",
+      "text": "Trong ví dụ này, None nghĩa là chưa đặt lời chào, nên dùng câu mặc định. Chuỗi rỗng nghĩa là bạn đã chọn để trống.",
+      "tts_text": "Trong ví dụ này, None nghĩa là chưa đặt lời chào, nên dùng câu mặc định. Chuỗi rỗng nghĩa là bạn đã chọn để trống.",
+      "start": 5.58,
+      "duration": 5.28,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "trống",
+          "chống"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "Theo VO",
+      "text": "Hàm cũ kiểm tra theo kiểu: nếu giá trị được xem là sai, dùng câu mặc định. Thế là nó thay cả chuỗi rỗng bằng Xin chào.",
+      "tts_text": "Hàm cũ kiểm tra theo kiểu: nếu giá trị được xem là sai, dùng câu mặc định. Thế là nó thay cả chuỗi rỗng bằng Xin chào.",
+      "start": 11.16,
+      "duration": 6.4,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "rỗng",
+          "dẫm"
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "planned": "Theo VO",
+      "text": "Trong Python, cả ba giá trị trên bảng đều cho kết quả sai khi thử đúng sai. Chúng có cùng kết quả kiểm tra dù ý nghĩa khác nhau.",
+      "tts_text": "Trong Python, cả ba giá trị trên bảng đều cho kết quả sai khi thử đúng sai. Chúng có cùng kết quả kiểm tra dù ý nghĩa khác nhau.",
+      "start": 17.86,
+      "duration": 6.8,
+      "seed": 3,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "Theo VO",
+      "text": "Muốn giữ lựa chọn để trống? Chỉ kiểm tra trường hợp chưa đặt. Hàm dùng câu mặc định khi điều kiện này khớp. Các chuỗi được trả về nguyên vẹn.",
+      "tts_text": "Muốn giữ lựa chọn để trống? Chỉ kiểm tra trường hợp chưa đặt. Hàm dùng câu mặc định khi điều kiện này khớp. Các chuỗi được trả về nguyên vẹn.",
+      "start": 24.96,
+      "duration": 6.8,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "trống",
+          "chống"
+        ],
+        [
+          "hàm dùng",
+          "ham dúng"
+        ],
+        [
+          "về",
+          "với"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "Theo VO",
+      "text": "Chạy lại nhé. Nếu bạn chưa đặt lời chào, vẫn thấy Xin chào. Nếu đã chọn để trống, lời chào biến mất như mong muốn.",
+      "tts_text": "Chạy lại nhé. Nếu bạn chưa đặt lời chào, vẫn thấy Xin chào. Nếu đã chọn để trống, lời chào biến mất như mong muốn.",
+      "start": 32.06,
+      "duration": 5.92,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "nhé",
+          "nha"
+        ],
+        [
+          "trống",
+          "chống"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "Theo VO",
+      "text": "Khi giá trị rỗng vẫn hợp lệ, hãy kiểm tra đúng điều kiện thiếu dữ liệu của bạn. Với ví dụ này, điều kiện đó là None.",
+      "tts_text": "Khi giá trị rỗng vẫn hợp lệ, hãy kiểm tra đúng điều kiện thiếu dữ liệu của bạn. Với ví dụ này, điều kiện đó là None.",
+      "start": 38.28,
+      "duration": 6.0,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "rỗng",
+          "giống"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 44.88,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

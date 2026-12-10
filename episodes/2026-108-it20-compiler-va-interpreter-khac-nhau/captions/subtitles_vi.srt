@@ -1,0 +1,126 @@
+1
+00:00:00,000 --> 00:00:02,191
+Ví dụ minh hoạ:
+một file Python 3 dòng.
+
+2
+00:00:02,191 --> 00:00:04,780
+Hai dòng đầu in chữ,
+dòng 3 sai cú pháp.
+
+3
+00:00:04,780 --> 00:00:07,580
+Chạy lên, không dòng
+nào được in ra. Vì sao?
+
+4
+00:00:07,580 --> 00:00:09,780
+Câu trả lời nằm
+ở hai khái niệm.
+
+5
+00:00:09,780 --> 00:00:11,900
+Compiler dịch source code
+sang một dạng khác,
+
+6
+00:00:11,900 --> 00:00:13,940
+thường cấp thấp hơn,
+và không chạy nó.
+
+7
+00:00:13,940 --> 00:00:16,720
+Ví dụ go build dịch code Go
+ra machine code rồi dừng.
+
+8
+00:00:17,120 --> 00:00:19,780
+Interpreter thì nhận
+source code và thực thi ngay.
+
+9
+00:00:19,780 --> 00:00:21,580
+Thực tế hay kết hợp cả hai.
+
+10
+00:00:21,580 --> 00:00:24,460
+CPython có một compiler dịch
+source code ra bytecode,
+
+11
+00:00:24,460 --> 00:00:26,800
+rồi một virtual machine
+chạy bytecode đó.
+
+12
+00:00:26,800 --> 00:00:29,100
+Quay lại ví dụ. Trong
+thử nghiệm của mình,
+
+13
+00:00:29,100 --> 00:00:31,200
+lỗi cú pháp bị báo
+trước khi chạy dòng nào.
+
+14
+00:00:31,200 --> 00:00:33,600
+Còn lỗi lúc chạy,
+như chia cho 0 ở dòng 2,
+
+15
+00:00:33,600 --> 00:00:37,180
+thì dòng 1 vẫn in rồi mới lỗi.
+Khớp với việc CPython dịch ra
+
+16
+00:00:37,180 --> 00:00:39,260
+bytecode trước
+khi máy ảo chạy.
+
+17
+00:00:39,260 --> 00:00:41,440
+Muốn xem bytecode,
+dùng module dis.
+
+18
+00:00:41,440 --> 00:00:43,820
+Đây là minh hoạ
+trên Python 3.13,
+
+19
+00:00:43,820 --> 00:00:45,880
+vì bytecode đổi
+giữa các bản Python.
+
+20
+00:00:45,880 --> 00:00:47,380
+Cùng một ngôn ngữ
+có thể có nhiều
+
+21
+00:00:47,380 --> 00:00:50,200
+cách cài đặt,
+như CPython hay PyPy.
+
+22
+00:00:50,200 --> 00:00:51,820
+PyPy còn có JIT, tức
+
+23
+00:00:51,820 --> 00:00:54,100
+compiler dịch ngay trong
+lúc chương trình chạy.
+
+24
+00:00:54,100 --> 00:00:57,160
+Nhớ nhé: compiler dịch,
+interpreter chạy,
+
+25
+00:00:57,160 --> 00:00:58,780
+CPython có cả hai.
+
+26
+00:00:58,940 --> 00:01:02,340
+Follow kênh và ấn thích
+để không bỏ lỡ video mới!

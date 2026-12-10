@@ -1,0 +1,150 @@
+{
+  "voice": "Hải Đăng",
+  "gap": 0.3,
+  "total": 76.28,
+  "beats": [
+    {
+      "beat": 1,
+      "planned": "Theo VO",
+      "text": "Cửa hàng đổi chính sách đổi trả từ 14 lên 30 ngày. Bạn sửa hai chỗ trong code, nhưng sót một chỗ. Đây là ví dụ giả định.",
+      "tts_text": "Cửa hàng đổi chính sách đổi trả từ mười bốn lên ba mươi ngày. Bạn sửa hai chỗ trong code, nhưng sót một chỗ. Đây là ví dụ giả định.",
+      "start": 0.0,
+      "duration": 6.48,
+      "seed": 2,
+      "asr_diffs": [
+        [
+          "code",
+          "cốt"
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "planned": "Theo VO",
+      "text": "Con số 14 nằm trực tiếp ở ba nơi: điều kiện cho đổi trả, thông báo cho khách, và hạn đổi trả. Số trần như vậy gọi là magic number. Nhìn vào, bạn không biết nó nghĩa là gì. Muốn đổi, phải tìm cho hết.",
+      "tts_text": "Con số mười bốn nằm trực tiếp ở ba nơi: điều kiện cho đổi trả, thông báo cho khách, và hạn đổi trả. Số trần như vậy gọi là magic number. Nhìn vào, bạn không biết nó nghĩa là gì. Muốn đổi, phải tìm cho hết.",
+      "start": 6.78,
+      "duration": 10.96,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "trần",
+          "chân"
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "planned": "Theo VO",
+      "text": "Chạy thử với đơn mua cách đây 19 ngày. Hàm kiểm tra cho phép đổi trả, thông báo ghi 30 ngày. Nhưng hạn đổi trả lại hiện ngày 15 tháng 12, đã qua. Một hệ thống, hai câu trả lời.",
+      "tts_text": "Chạy thử với đơn mua cách đây mười chín ngày. Hàm kiểm tra cho phép đổi trả, thông báo ghi ba mươi ngày. Nhưng hạn đổi trả lại hiện ngày mười lăm tháng mười hai, đã qua. Một hệ thống, hai câu trả lời.",
+      "start": 18.04,
+      "duration": 10.4,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 4,
+      "planned": "Theo VO",
+      "text": "Cách sửa: đặt tên một lần. RETURN_WINDOW_DAYS bằng 30, và cả ba chỗ cùng đọc tên đó. Chạy lại, hết mâu thuẫn.",
+      "tts_text": "Cách sửa: đặt tên một lần. return window days bằng ba mươi, và cả ba chỗ cùng đọc tên đó. Chạy lại, hết mâu thuẫn.",
+      "start": 28.74,
+      "duration": 6.4,
+      "seed": 1,
+      "asr_diffs": []
+    },
+    {
+      "beat": 5,
+      "planned": "Theo VO",
+      "text": "Python không có từ khoá const. Tên viết hoa chỉ là quy ước, theo PEP 8. Final của typing chỉ để trình kiểm tra kiểu báo lỗi; lúc chạy, mình đã thử, vẫn gán lại được.",
+      "tts_text": "Python không có từ khoá const. Tên viết hoa chỉ là quy ước, theo pep 8. Final của typing chỉ để trình kiểm tra kiểu báo lỗi; lúc chạy, mình đã thử, vẫn gán lại được.",
+      "start": 35.44,
+      "duration": 9.12,
+      "seed": 1,
+      "asr_diffs": [
+        [
+          "ước",
+          "ức"
+        ],
+        [
+          "gán",
+          "gắn"
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "planned": "Theo VO",
+      "text": "Theo mình, tên nên nói lý do nghiệp vụ. RETURN_WINDOW_DAYS tốt hơn FOURTEEN, vì khi chính sách đổi, FOURTEEN sẽ nói dối.",
+      "tts_text": "Theo mình, tên nên nói lý do nghiệp vụ. return window days tốt hơn fourteen, vì khi chính sách đổi, fourteen sẽ nói dối.",
+      "start": 44.86,
+      "duration": 6.64,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "window",
+          "windows"
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "planned": "Theo VO",
+      "text": "Nhưng đặt tên không làm giá trị đúng. Gõ nhầm một giá trị, code vẫn chạy. Tên chỉ cho ý nghĩa và một nơi để sửa.",
+      "tts_text": "Nhưng đặt tên không làm giá trị đúng. Gõ nhầm một giá trị, code vẫn chạy. Tên chỉ cho ý nghĩa và một nơi để sửa.",
+      "start": 51.8,
+      "duration": 5.84,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "và",
+          "vào"
+        ],
+        [
+          "sửa",
+          "xửa"
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "planned": "Theo VO",
+      "text": "Cũng không cần đặt tên mọi số. Ruff mặc định bỏ qua 0, 1 và -1 trong phép so sánh, đó là quy ước công cụ. Nó chỉ bắt số trong phép so sánh, không bắt timedelta days 14.",
+      "tts_text": "Cũng không cần đặt tên mọi số. Ruff mặc định bỏ qua không, một và âm một trong phép so sánh, đó là quy ước công cụ. Nó chỉ bắt số trong phép so sánh, không bắt timedelta days mười bốn.",
+      "start": 57.94,
+      "duration": 10.4,
+      "seed": 0,
+      "asr_diffs": [
+        [
+          "ruff mặc",
+          "roof mark"
+        ],
+        [
+          "timedelta",
+          "kim delta"
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "planned": "Theo VO",
+      "text": "Số nào người đọc phải đoán nghĩa, hãy đặt tên. Khi giá trị đổi, chỉ sửa một chỗ.",
+      "tts_text": "Số nào người đọc phải đoán nghĩa, hãy đặt tên. Khi giá trị đổi, chỉ sửa một chỗ.",
+      "start": 68.64,
+      "duration": 4.24,
+      "seed": 0,
+      "asr_diffs": []
+    },
+    {
+      "beat": 10,
+      "kind": "outro",
+      "planned": "outro",
+      "text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "tts_text": "Follow kênh và ấn thích để không bỏ lỡ video mới!",
+      "start": 73.48,
+      "duration": 2.8,
+      "seed": 0,
+      "asr_diffs": []
+    }
+  ]
+}

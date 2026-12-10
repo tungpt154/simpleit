@@ -1,0 +1,14 @@
+term	tts	status	note
+# SWE-15. en_check 2026-12-10 (Whisper-en, mang tai nang nen chi chay mot phan). Nghe lai la phan quyet cuoi.
+garbage collector	garbage collecter	ear?	en_check PASS ban "garbage collecter"; "garbage collector" FAIL (Gabby's Collector)
+gc.collect	G C dot collect	ear?	en_check PASS ca 3 bien the; chon "G C dot collect" (Whisper-en nghe gc.collect); TTS verify nghe "gccollect"
+dict	D I C T	ear?	en_check 2026-12-10 PASS "D I C T" (nghe ra DICT); thay "dick t" (nghe ky/phan cam, QA). "dict"/"dikt"/"dick"/"dictionary"/"dick tee"? FAIL hoac nghe sai; doc ro tung chu cai, can nghe
+cache	cache	ear?	en_check: "cache" nghe ra CAS, "cash" nghe ra Cast (ca hai FAIL); giu chu goc, dua dau danh sach nghe
+object	object	ear?	en_check PASS
+tracemalloc	trace malloc	ear?	en_check PASS; "tracemalloc" FAIL; verify-vi nghe "My Lock" cho malloc, can nghe
+snapshot	snapshot	ear?	en_check PASS
+lru_cache	L R U cache	ear?	en_check PASS; "lru cache" FAIL; verify-vi nghe "lo gio ucash", can nghe ky
+maxsize	max size	ear?	en_check FAIL ("maxsize"->Maxi, "max size"->MathSci); chua co bien the PASS; Whisper-vi trong ban VO nghe "max size" ok; dua dau danh sach nghe
+1000	một nghìn	ok	so
+2000	hai nghìn	ok	so
+128	một trăm hai mươi tám	ok	so

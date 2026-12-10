@@ -1,0 +1,29 @@
+term	tts	status	note
+retry	retry	ear?	en_check: ASR nghe "Retrieve" (nhiễu do câu mang); giữ nguyên chữ, NGHE
+client	client	ear?	en_check: ASR nghe "Clang" (nhiễu câu mang); giữ nguyên chữ, NGHE
+exponential backoff	exponential back off	ear?	en_check: "exponential backoff" FAIL (ASR "Backup"); "exponential back off" PASS
+backoff	back off	ear?	Tách từ ghép.
+jitter	jitter	ear?	en_check: ASR nghe "Geater"; giữ nguyên chữ, NGHE
+idempotent	idem potent	ear?	en_check: "idempotent" FAIL (ASR "AID-Booten"); "idem potent" PASS; NGHE kỹ
+header	header	ear?	
+Retry-After	retry, after	ear?	en_check: "retry after" FAIL (ASR "Retro After"); "retry, after" PASS
+AWS	A W S	ear?	Chỉ có trên hình, VO không đọc; en_check ASR không nhận ra mọi biến thể
+5xx	five x x	ear?	en_check: "five x x" PASS ("5xx" FAIL); NGHE
+503	năm trăm linh ba	ok	
+408	bốn trăm linh tám	ok	
+429	bốn trăm hai mươi chín	ok	
+1	một	ok	
+2	hai	ok	
+4	bốn	ok	
+5	năm	ok	
+7	bảy	ok	
+8	tám	ok	
+15	mười lăm	ok	
+16	mười sáu	ok	
+30	ba mươi	ok	
+0.3	không phẩy ba	ok	
+0.5	không phẩy năm	ok	
+0.0	không phẩy không	ok	
+3	ba	ok	còn sót ở nhịp 5 ("giây một, 3, bảy"): lần render đầu quên
+RFC	R F C	ear?	chưa chạy en_check; người nghe duyệt
+server	server	ear?	chưa chạy en_check; người nghe duyệt

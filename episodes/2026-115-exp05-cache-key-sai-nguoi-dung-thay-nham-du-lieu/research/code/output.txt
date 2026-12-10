@@ -1,0 +1,32 @@
+== key SAI: chi dung path ==
+  alice request /profile -> Alice OK
+  bob   request /profile -> Alice SAI: thay du lieu cua nguoi khac
+  alice request /profile -> Alice OK
+  bob   request /profile -> Alice SAI: thay du lieu cua nguoi khac
+  so muc cache: 1 | so lan doc DB: 1 | so lan sai: 2
+
+== key DUNG: path + user_id ==
+  alice request /profile -> Alice OK
+  bob   request /profile -> Bob   OK
+  alice request /profile -> Alice OK
+  bob   request /profile -> Bob   OK
+  so muc cache: 2 | so lan doc DB: 2 | so lan sai: 0
+
+== A. public max-age, KHONG Vary: Cache-Control: public, max-age=60; Vary: (khong) ==
+  alice lang=vi: [vi] trang cua alice         MISS (da luu)
+  bob   lang=en: [vi] trang cua alice         HIT
+  bob   lang=vi: [vi] trang cua alice         HIT
+  so lan toi origin: 1
+
+== B. Vary: Accept-Language (dung cho ngon ngu, KHONG bao ve du lieu theo user): Cache-Control: public, max-age=60; Vary: Accept-Language ==
+  alice lang=vi: [vi] trang cua alice         MISS (da luu)
+  bob   lang=en: [en] trang cua bob           MISS (da luu)
+  bob   lang=vi: [vi] trang cua alice         HIT
+  so lan toi origin: 2
+
+== C. private: Cache-Control: private, max-age=60; Vary: (khong) ==
+  alice lang=vi: [vi] trang cua alice         MISS (khong luu)
+  bob   lang=en: [en] trang cua bob           MISS (khong luu)
+  bob   lang=vi: [vi] trang cua bob           MISS (khong luu)
+  so lan toi origin: 3
+

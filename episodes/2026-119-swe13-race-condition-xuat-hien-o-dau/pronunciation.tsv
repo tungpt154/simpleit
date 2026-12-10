@@ -1,0 +1,22 @@
+term	tts	status	note
+# Số và thuật ngữ trong lời đọc. Chữ Latin giữ nguyên; thử en_check trước khi chốt; người nghe duyệt cuối.
+GIL	G I L	ear?	en_check 2026-12-10 PASS ("GIL" và "G I L"); dùng tách chữ cái; người nghe duyệt
+bytecode	bytecode	ear?	en_check PASS (bytecode, byte code); người nghe duyệt
+CWE-362	C W E ba sáu hai	ear?	CWE: mọi biến thể FAIL ở en_check (Whisper-en nghe C W E thành "CVE"/"CV-CAP-E"; thử cả "see double you E", "C, W, E"). Giữ C W E tách chữ cái; ĐẶT ĐẦU DANH SÁCH NGHE
+CWE	C W E	ear?	en_check FAIL cả 4 biến thể (ASR nhầm W thành V); người nghe quyết định; ĐẦU DANH SÁCH NGHE
+threading.Lock	thread ing Lock	ear?	en_check: "threading Lock" FAIL (nghe ra "log"); "thread ing Lock" PASS; người nghe duyệt
+race condition	race condition	ear?	en_check PASS; người nghe duyệt
+race	race	ear?	nằm trong "race condition"; chưa kiểm riêng
+PostgreSQL	Postgres Q L	ear?	en_check: "PostgreSQL" FAIL, "Postgres Q L" PASS; người nghe duyệt
+Read Committed	read committed	ear?	en_check: "Read Committed" FAIL (nghe ra "recommitted"), chữ thường "read committed" PASS; người nghe duyệt
+UPDATE	update	ear?	en_check: "UPDATE" FAIL (viết hoa bị đọc từng chữ), "update" PASS; người nghe duyệt
+i = i + 1	i bằng i cộng 1	ok	cú pháp đọc bằng tiếng Việt
+A	ây	ear?	tên luồng, đọc chữ cái tiếng Anh; nếu TTS sai thử "A" nguyên
+B	bi	ear?	tên luồng; tương tự
+0	không	ok	số
+1	một	ok	số
+2	hai	ok	số
+3	ba	ok	số
+362	ba sáu hai	ok	số trong CWE-362
+
+Python	Python	ok	en_check PASS

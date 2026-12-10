@@ -1,0 +1,6 @@
+IT-14 (hologram-hud) — tài sản bên thứ ba
+- Font Chakra Petch (Cadson Demak), SIL OFL 1.1 — fonts/ChakraPetch-*.ttf, fonts/OFL-chakrapetch.txt (nguồn: github.com/google/fonts/ofl/chakrapetch)
+- Font JetBrains Mono (JetBrains), SIL OFL 1.1 — fonts/JetBrainsMono.ttf, fonts/OFL-jetbrainsmono.txt
+- Nhạc và foley: sample CC0/free của thư viện lemo-opuscar (core/audio/INSTRUMENTS.md; danh sách nhạc cụ thật dùng ở out/instruments.txt sau khi build)
+- Giọng đọc: Hải Đăng (VieNeu TTS, scripts/tts/), tạo bằng AI; nhãn "Giọng đọc tạo bằng TTS (AI)" ở cảnh cuối
+- Engine wireframe: viết riêng cho tập này (film.js), không dùng mã của demo hologram-hud (thư viện không kèm engine)
